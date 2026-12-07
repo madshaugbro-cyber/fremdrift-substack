@@ -44,6 +44,10 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 | 9 | [The Universal Architecture of Exclusion](papers/laboratory-09-r21.md) | R21 |
 | 10 | [The Mathematics of Relation Without Primitive Identity](papers/laboratory-10-r15.md) | R15 |
 
+### Laboratory 6 companion reading
+
+[V · NC7 Operational Architecture · NC × LX × BA-LX](papers/nc7-operational-architecture.txt) develops reception, correction, and passage. The essay is the 9 October 2026 reception amendment.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
