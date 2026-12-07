@@ -16,6 +16,8 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 [The Plant Never Sees the Setpoint](papers/the-plant-never-sees-the-setpoint.txt) is the control companion to *Which Part Is Doing What*. It develops the estimator’s blind direction, correction through independent channels, and the structure-first gate.
 
+[The Human Y Basin Architecture](papers/the-human-y-basin-architecture.txt) is a companion to the four-node V-stack essay. It distinguishes a relation’s status from a receiver’s ability to recover it.
+
 ## Genesis and Exodus
 
 - [Genesis v7 · R13](papers/genesis-v7-r13.txt) sets out the foundational architecture of recoverable difference.
