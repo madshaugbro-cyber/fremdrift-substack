@@ -1,0 +1,384 @@
+FREMDRIFT · LABORATORY 8 · METHODS III
+
+DIMENSIONAL RENDERING AND ADMISSIBILITY
+
+From constitutional priority to physical selection
+
+22 November 2026 · R15
+
+Structural · non-ontological · type-clean · open
+
+Abstract
+
+This paper reverses the explanatory dependency between FREMDRIFT and dimensional physics. Emergent spacetime, ten-dimensional superstring descriptions, eleven-dimensional M-theory and supergravity descriptions and four-dimensional effective physics are treated as candidate Z-side renderings subject to FREMDRIFT's governing distinctions, not as premises from which its constitution is reconstructed.
+
+Architectural priority is not a physical derivation. The paper specifies a programme for dimensional admissibility, defines recoverability and compatibility tests for dimensional models, proves that unrestricted record maps cannot select a dimension and that physically realizable record maps need not either, and identifies the bridge obligations required before a dimension is selected. One conditional selection theorem of this kind is now available (Worked Instance 6, Theorem D); its structural premise is open. The paper does not derive 10D or 11D, and does not identify V with compactification.
+
+0. Type discipline
+
+Y is non-spatial and non-dimensional, and is not a mathematical object inside a physical model. V is the sole constitutional crossing from Y to Z. The Human V-stack articulates this crossing through two bound interfaces, V Y-bound and V Z-bound. V Y-bound is the Y-facing interface. V Z-bound is the Z-facing interface through which rendering lands in Z. Both are distinctions internal to V, not two independent crossings. Neither is a Z-side physical operator: neither V nor either interface is a Z-side projection, dimensional reduction, quotient, map, record map, duality or compactification. The constitutional ordering is
+
+Y
+
+↓
+
+V Y-bound
+
+↓
+
+V Z-bound
+
+↓
+
+Z.
+
+The arrows express constitutional ordering, not constructed physical maps, spacetime events or a composition of Z-side maps. Z contains every physical description, dimensional descriptor, record map, observable, correspondence, effective geometry, dynamics, decoder and admissibility test considered here. No Z-side theorem reconstructs V Y-bound, V Z-bound or Y.
+
+4D, 10D and 11D are therefore dimensional attributes of Z-side candidate descriptions. None is a dimension of Y or a level of V. The arrows below denote explanatory or logical obligations, not a constructed map from Y to a manifold.
+
+Notation. 𝔄 denotes an admissibility class and A a family of lawful variations, throughout the methods papers. Laboratory 8 uses 𝔄 for its admissible class from R14; its R13 wrote A, which corresponds to 𝔄 here.
+
+1. Reversed explanatory dependency
+
+The question is not how FREMDRIFT can be reconstructed from string theory, M-theory or general relativity. It is: under which independently declared constraints can those theories and their emergent spacetime descriptions count as admissible renderings within Z?
+
+Constitutional ordering:
+
+Y
+
+↓
+
+V Y-bound
+
+↓
+
+V Z-bound
+
+↓
+
+Z-side landing
+
+Physical research obligations:
+
+Independently specified admissibility
+
+↓
+
+Candidate physical realizations
+
+↓
+
+Dimensional descriptions
+
+↓
+
+Operational records and recoverable claims
+
+The separation between the two sequences is governing. The first is constitutional. The second is a Z-side research programme, in which the dimensional descriptions include 4D, 10D and 11D candidates. No arrow in the second sequence is a reconstruction of the first. The second sequence orders research obligations; it is not a derivation, a physical process or a unique genealogy of dimensional theories.
+
+2. Four distinct dimensional questions
+
+- Emergent spacetime. Which Z-side conditions make an effective geometry, locality, causal structure and gravitational dynamics available as an admissible description?
+- 10D. Under which hypotheses does perturbative superstring consistency require ten spacetime dimensions? Criticality, the cancellation of the conformal anomaly on the worldsheet, is conditional on the declared worldsheet theory and symmetries. It is not an observation that nature is ten-dimensional.
+- 11D. Under which hypotheses does maximal supergravity, and the strong-coupling limit of type IIA string theory, admit an eleven-dimensional description? Eleven is the largest dimension for supergravity with a single graviton and no higher-spin fields; that limit does not by itself establish eleven fundamental dimensions.
+- 4D. Under which dynamical, compactification, stability and measurement conditions does an effective spacetime with four large dimensions arise and remain admissible? A four-dimensional metric is insufficient: additional fields and their couplings must be accounted for.
+
+The numbers answer different conditional questions. They are not interchangeable candidates in one counting equation.
+
+3. The Z-side realization class
+
+A candidate realization M contains, as applicable: a description space X_M; dynamics E_M; physical equivalence and gauge identifications; an effective geometric regime, if one exists; a dimensional descriptor n(M), where meaningful; an exact record map F_M; a realizable observation channel W_M; lawful variations A_M; a target claim family T_M; resources and falsifiers.
+
+A declared admissibility class is
+
+𝔄 = {M : C_i(M) holds for every frozen constraint C_i},
+
+with the C_i specified without the desired dimension. A dimension-specific premise may be legitimate for studying one theory, but then the result is not a dimension-neutral selection theorem. Dimensional subclasses are 𝔄_n = {M ∈ 𝔄 : n(M) = n}, only where n(M) is well defined. Non-geometric models may carry no primitive dimension, and effective dimension may depend on scale and regime.
+
+For a frozen physical regime in which a dimensional descriptor is meaningful, define
+
+𝔄_dim = {M ∈ 𝔄 : n(M) is defined in that regime}.
+
+This class is not assumed to exhaust 𝔄. A non-geometric realization may remain admissible without possessing a primitive dimensional descriptor. Where dimension is emergent or scale-dependent, the regime must be included in the descriptor.
+
+4. Claim recovery across renderings
+
+For each M with a frozen record map F_M : X_M → R_M, the exactly recoverable predicates are ℛ(F_M) = {P : P = p ∘ F_M}, and a claim is exactly recoverable exactly when it is constant on the record fibres (Methods II, RH1).
+
+Comparing models requires an independently specified correspondence or common claim language: ℛ(F₄), ℛ(F₁₀) and ℛ(F₁₁) cannot be intersected when their domains differ. Where a common domain X and variation family A are legitimately declared, ℛ_pers(A) = ⋂_a ℛ(F_a) is distinct from ℛ_unif(A) = {P : ∃p ∀a, P = p ∘ F_a}, used when the records share one codomain and the decoder does not know a. The latter can be strictly smaller (Methods II, RH9): recoverability under every known rendering does not give recoverability when the rendering is unknown.
+
+5. Admissibility, permission, necessity, selection
+
+- A model is admissible for a task when it meets every frozen structural, dynamical, observational and resource condition.
+- A dimension is permitted if at least one admissible realization has it.
+- A dimension is necessary for a task if every admissible realization satisfying the task has it, or lies in a declared dimensional equivalence class.
+- A dimension n* is uniquely selected within a declared dimensional regime exactly when (i) 𝔄_dim ≠ ∅, and (ii) n(M) = n* for every M ∈ 𝔄_dim.
+
+Permission requires an existence witness. Necessity requires the universal statement over the relevant frozen class. No dimensional conclusion is assigned to models for which n(M) is undefined.
+
+If the conclusion is n ≥ 4, the theorem says so. A lower bound does not select exactly four.
+
+6. Records alone do not select
+
+Proposition DR1 (record-only underdetermination). Suppose a candidate class contains non-empty state sets X_n and X_m for two distinct dimensions. If record maps and targets may be chosen freely, without dimension-dependent physical constraints, the fibre criterion cannot exclude either dimension.
+
+Proof. With F_k = id_{X_k}, every predicate on X_k is recoverable, for each k. With constant records, no non-constant predicate is recoverable, for each k. Recoverability alone does not distinguish the classes. □
+
+Proposition DR2 (physical records need not select). For a sufficiently regular solution of □φ = J on ℝ^{1,d}, the source is recovered from the complete field by the same operator, J = □φ, in every dimension where the retarded problem is well posed (Worked Instance 6, Proposition 6.1). The complete retarded source-to-field map is injective in every such dimension, and a propagation tail does not prevent exact source recovery from complete field records. Exact injectivity is not stable inversion: differentiation can amplify high-frequency noise, and boundedness of the inverse in an observation norm is not established.
+
+DR2 concerns complete, exact field records. It does not establish injectivity for every physically realizable observation channel: finite-resolution, restricted, noisy and resource-bounded measurements may merge distinct source configurations. Even a physically defined record map need not select a dimension, and complete field recovery is possible in many dimensions; operational recoverability requires a separate analysis.
+
+Consequence. RH1–RH9 and CC2 are tests, not selectors. Neither free record maps nor complete physical field records select a dimension by recoverability alone; restricted operational records are not covered by DR2. In the one conditional selection theorem available, the selecting constraints are admissibility conditions (finite energy of isolated configurations and stability of bound structures) together with a structural premise, not exact-recoverability conditions on record maps (section 9). A stronger record condition can constrain the interaction law. For a point source with flux F(r) = Q h(r) through an enclosing sphere S_r, condition R*, calibrated uniform boundary recoverability, requires one fixed non-zero linear decoder p(y) = a y, independent of the radius and with no radius-dependent normalization, such that p(F(r)) = Q for every admissible radius and charge, the charge domain containing at least one non-zero charge. Under the declared linear, isotropic and static point-source assumptions, a Q h(r) = Q gives h(r) = 1/a for Q ≠ 0, so E(r) = Q / (a Ω_{d−1} r^{d−1}) r̂: R* selects the radial Gauss-law scaling, up to the fixed charge normalization (Worked Instance 7, Proposition W7.1). The implication is conditional on the declared assumptions. W7.1 is a result about static radial Gauss-law scaling; it does not derive dynamical masslessness. Arbitrary uniform recoverability does not suffice: a restricted charge domain can permit one non-linear decoder to recover the charge from radius-dependent flux. Exact recoverability alone does not select a dimension; calibrated uniform recovery selects a specific force-law structure only under its independently declared assumptions.
+
+7. The eleven-dimensional zero-mode test
+
+On ℝ^{3,1} × T⁷ with vanishing flux, eleven-dimensional supergravity has one massless four-dimensional graviton, 28 vectors and 70 scalars, with fermionic partners, and the flat torus stabilizes none of its moduli (Worked Instance 4). With O_W the linearized Weyl records and O_M those records together with declared weak-field records of matter-coupled probes, a pure volume-modulus perturbation can be invisible to O_W while a probe separates selected scalar configurations. Conditional on that witness, ℛ(O_W) ⊊ ℛ(O_M) (Methods II, section 10). This is a strict difference in claim recovery; it does not reconstruct the zero modes or show that eleven dimensions are necessary.
+
+A four-dimensional effective metric can coexist with physically consequential extra fields: recovered four-dimensional geometry is not complete four-dimensional physical equivalence. This is the adversarial control for any claimed reduction 11D → 4D.
+
+8. Bridge obligations for a dimensional theorem
+
+- B1, task independence: targets frozen without the desired dimension.
+- B2, realizability: record maps restricted to physically admissible measurements, not arbitrary set functions. By DR2 this is necessary for a physical theorem but not sufficient for selection.
+- B3, dynamics: admissible equations, conservation laws, causal constraints and regularity.
+- B4, comparability: claims transported across models through independently justified correspondences that preserve domain and error semantics.
+- B5, robustness: lawful variations of compactification, coupling, boundary, frame, probe and scale.
+- B6, operational cost: noise, resolution, preparation, energy, time and bandwidth.
+- B7, adversaries: lower- and alternative-dimensional realizations, including models with propagating massive degrees of freedom.
+- B8, necessity: excluded models fail a frozen obligation, not merely differ from a preferred construction.
+- B9, non-circularity: admissibility is not defined through a desired 4D, 10D or 11D conclusion.
+
+9. Two conditional routes to four
+
+Capacity route. For a common scale L and information measure, suppose a dimension-neutral task requires C_req(L) ≥ cL², and an applicable n-dimensional area bound gives C_hol(L) ≤ KL^{n−2}. If C_req(L) ≤ C_op(L) ≤ C_hol(L) at arbitrarily large L with fixed positive c and K, then n ≥ 4. This is a conditional lower bound, not selection of four; the dimension-neutral quadratic lower bound is not established, and the compatibility of the capacities and the applicability of the area bound are further obligations.
+
+Static and dynamical premises. Two claims are distinguished. P0_stat: the declared interaction has a static point-source field
+
+E(r) = Q / (a Ω_{d−1} r^{d−1}) r̂,
+
+with fixed non-zero charge normalization a, and the corresponding attractive central-force law required by the orbital calculation; the exterior field-energy functional is declared independently. P0_dyn: the static interaction admits a specified dynamical completion with genuinely massless propagating degrees of freedom. P0_dyn is not established by R*. The dimension-window proof requires P0_stat, not P0_dyn.
+
+Admissibility route (Worked Instance 6, Theorem D, static-premise refinement). Let the admissible class require:
+- P0_stat: the declared static Gauss-law interaction, with its specified force and exterior field-energy laws;
+- P1: at least one isolated bounded source carrying non-zero net charge exists with finite exterior field energy;
+- P2: the corresponding attractive point-source interaction admits a radially stable classical circular test-body orbit.
+
+None mentions a dimension. For Q ≠ 0 the exterior energy is proportional to ∫_R^∞ r^{−(d−1)} dr, finite exactly when d > 2; neutral sources, whose multipole fields fall faster, can have finite exterior energy where a nonzero charge cannot, so the charge condition is required. The existence clause is also required: a condition that only restricts charged sources is satisfied vacuously in d = 2 by a rendering with none. P2 requires d < 4. Hence d = 3 and n = 4. A dynamical massless completion is not required for these two calculations. If a further physical claim concerns massless propagation, radiative dynamics or a complete relativistic field theory, P0_dyn must be established separately. The refinement sharpens the sufficient premises used by Theorem D; the massless-field formulation of P0 in Worked Instance 6 remains a stronger sufficient assumption, and the two are not definitionally identical. An existence witness must satisfy every frozen premise. A classical four-dimensional model with an attractive static Gauss-law interaction provides an existence witness under the declared idealizations. Take a bounded source with non-zero charge Q and exterior radial field E(r) = Q/(4πr²) r̂, with a fixed coupling normalization, and declare the positive exterior field-energy functional U_ext(R) = ½ ∫_{|x|>R} |E|² d³x. For R outside the source,
+
+U_ext(R) = Q²/(8πR),
+
+which is finite. The corresponding attractive inverse-square interaction admits stable classical circular test-body orbits, so the witness satisfies P0_stat, P1 and P2, with charge and coupling conventions fixed within the model. Opposite-sign charges are not required as a universal premise, and P1 requires finite exterior energy, not finite interior self-energy. A Newtonian gravitational realization illustrates the same force law and orbital stability, but its gravitational energy conventions are not to be identified with the positive quadratic field-energy functional used in D1. The abstract attractive Gauss-law model is the governing witness; it establishes non-emptiness of the frozen conditional class, not universal FREMDRIFT admissibility. The class is therefore non-empty and existence (i) holds; Theorem D gives exclusion (ii). Four large spacetime dimensions are uniquely selected within the frozen class, provided the class is non-empty and the stated assumptions apply.
+
+The result does not establish that every admissible FREMDRIFT rendering belongs to this class. P0_stat is the structural premise specifying the static Gauss-law interaction. P1 is an admissibility and existence requirement: at least one isolated bounded source carrying nonzero net Gauss-law charge exists with finite exterior field energy. P2 is an admissibility and stability requirement: the corresponding attractive point-source interaction admits circular test-body orbits stable under small radial perturbations. Theorem D establishes the dimensional consequence of their conjunction. It does not establish that FREMDRIFT independently necessitates any of the three, and the derivation of P0_stat, of the existence requirement of P1 and of the stability requirement of P2 from independently established constitutional or admissibility obligations is open. Theorem D uses the classical form of P2; a quantum refinement holds only with its operator domain and short-distance assumptions frozen.
+
+Lower-dimensional countermodels need not be gapped; they must avoid the conjunction of P0_stat, P1 and P2. By Corollary D3, no rendering with d ≤ 2 satisfies all three, and in d ≤ 2 an admissible rendering cannot contain an isolated nonzero charge of the declared Gauss-law interaction with finite exterior energy. The absence of such charges does not by itself establish a mass gap. Lower-dimensional adversaries include four non-exclusive families:
+- A, fully gapped realizations;
+- B, gapless realizations without admissible isolated nonzero Gauss-law charges;
+- C, realizations with long-range interactions outside the frozen P0_stat structure;
+- D, realizations with binding mechanisms outside the frozen P2 structure.
+
+The families may overlap and are not asserted to exhaust the lower-dimensional realizations; no realization is excluded merely by belonging to one. Each candidate is evaluated against the same independently frozen target claims, admissibility constraints, dynamics and operational requirements. Failure to satisfy P0_stat, P1 or P2 does not by itself establish failure of FREMDRIFT faithfulness; exclusion requires an independent argument that the failed premise is necessary for the relevant admissible rendering class. Topologically massive gravity and new massive gravity in 2 + 1 dimensions are candidate lower-dimensional adversaries with massive gravitational sectors. Their classification as fully gapped renderings in family A requires an independent examination of the complete relevant excitation spectrum, interactions and boundary conditions. They are not excluded by Theorem D merely because their gravitational sectors are massive, and they remain undecided by the present route.
+
+The bridge. The conditional implication P0_stat ∧ P1 ∧ P2 ⇒ d = 3 ⇒ n = 4 is a theorem within the frozen classical model. The architectural implication FREMDRIFT ⇒ P0_stat ∧ P1 ∧ P2 is a different proposition. The bridge has two parts of different type. First, the constitutional crossing, Y → V Y-bound → V Z-bound → Z. This ordering belongs to V. It is not a Z-side theorem, not owed a Z-side proof and not available as a physical premise; no recursion of Z-side models reaches it (Laboratory 8, Proposition 14.8). Second, the Z-side landing obligations: once rendering lands in Z through V Z-bound, determine which independently specified conditions every faithful admissible physical realization must satisfy. The physical bridge begins at the Z-side landing, not within V. Worked Instance 7 proposes three conditions associated with positions of the relational diamond: R*, calibrated uniform recovery of the charge of the integrating relation; Θ, a non-vacuous isolated charge with finite exterior field energy; Η*, radially stable circular binding through the declared interaction within the frozen central-force dynamics. The conditional reduction also requires the independently declared auxiliary assumptions AUX_stat = A1 ∧ A2 ∧ A3 ∧ A4: A1 linearity, A2 isotropy of the point-source field, A3 staticity and A4 classical point mechanics, with AS, the source-domain, superposition, translation-invariance and regularity conditions, wherever extended-source claims are made. Finite exterior field energy belongs to Θ2 and is not a separate auxiliary assumption. Let B_stat denote the standing physical specifications of the static point-source domain: the declared relation between field and attractive central force, the independently specified exterior field-energy functional, and the applicable source-domain conditions. B_stat is a declaration of the physical model, not a newly derived premise, and it is not derived from R*. Within the frozen model,
+
+R* ∧ Θ ∧ Η* ∧ AUX_stat ∧ B_stat ⇒ P0_stat ∧ P1 ∧ P2 ⇒ 2 < d < 4 ⇒ d = 3 ⇒ n = 4,
+
+the first implication being the conditional reduction of Worked Instance 7 and the second the static-premise refinement of Theorem D of Worked Instance 6. No dynamical massless completion is included in that implication. The implications are allocated within the independently frozen physical model:
+
+(R* ∧ A1 ∧ A2 ∧ A3 ∧ B_stat) ⇒ P0_stat,
+
+(Θ1 ∧ Θ2 ∧ P0_stat) ⇒ P1,
+
+(Η* ∧ A4 ∧ P0_stat) ⇒ P2.
+
+R* with A1–A3 establishes the radial static Gauss-law scaling. B_stat supplies the associated force-law interpretation, energy functional and source specifications required by P0_stat. Θ1 supplies an isolated bounded source carrying non-zero net charge. Θ2 supplies finite exterior field energy for that source under the declared functional. Η* with A4 supplies stable classical circular binding under the same attractive interaction. AS supplies superposition, translation invariance and regularity where extended-source claims require them. Finite exterior field energy belongs to Θ2 and is not duplicated as an auxiliary assumption. No dynamical massless completion is inferred from these implications. The dimension-window calculation, the existence witness and the conditional status are unchanged. The universal landing obligation is different. Let 𝔄_F be the independently specified faithful admissible class, and
+
+𝔄_F,dim = {M ∈ 𝔄_F : n(M) is defined in the frozen regime}.
+
+Why must every relevant M ∈ 𝔄_F,dim satisfy R*, Θ, Η*, AUX_stat and B_stat, with AS wherever applicable? That necessity, or for B_stat applicability, is not established; the physical force-law interpretation and the exterior energy functional must not enter universal necessity by omission. Alternatively, Route II may establish four-dimensional necessity through different independently justified physical mechanisms, provided coverage of the relevant admissible class is complete. Neither route may define faithfulness through the desired dimensional result. Theorem W7 applies to models satisfying its physical-domain assumptions. A proof covering only 𝔄_F,dim does not automatically establish a result for non-geometric realizations outside it, and 𝔄_F,dim may not be defined by the desired four-dimensional conclusion. The crossing itself requires no Z-side certification. In terms of the physical premises, the landing obligation has three parts:
+- B-P0: why a faithful admissible physical rendering must contain the declared static Gauss-law interaction; a dynamical massless completion P0_dyn, where a further claim requires it, is a separate obligation;
+- B-P1: why such a rendering must admit at least one isolated bounded nonzero charge with finite exterior field energy;
+- B-P2: why stable classical circular binding under that interaction is necessary.
+
+Deriving P0_stat does not imply the existence requirement P1, and deriving P0_stat and P1 does not imply P2. A proof of all three would complete the conditional bridge to four large dimensions within the declared framework. A faithful lower-dimensional countermodel that avoids one or more premises would refute their proposed universal necessity without contradicting Theorem D.
+
+No analogous bridge deriving 10D or 11D from FREMDRIFT is established.
+
+10. Three targeted runs
+
+- Run D1, emergent geometry. Freeze a non-geometric Z-side model and a family of geometric claims. Prove or refute recovery of locality, causal order, metric or effective field equations under explicit limits, identifying which geometric distinctions are determined and which remain in record fibres.
+- Run D2, conditional necessity of 10D and 11D. Reproduce the dimensional consistency results with their actual assumptions, then determine which assumptions are independent of the dimensional conclusion and which, if any, follow from FREMDRIFT's declared Z-side admissibility constraints. Eleven dimensions are not inferred from the existence of an eleven-dimensional supergravity limit.
+- Run D3, four large dimensions. Target: whether four large spacetime dimensions are necessary under independently established FREMDRIFT admissibility obligations. Tests:
+- A. derive or refute the necessity of P0_stat; Worked Instance 7 reduces its radial static Gauss-law component to R*, conditional on the declared auxiliary assumptions; the necessity of R*, the auxiliary assumptions and the associated force-law interpretation remains open; any required dynamical massless completion is a separate obligation;
+- B. derive or refute the necessity of P1, including its existence requirement;
+- C. derive or refute the necessity of P2;
+- D. lower-dimensional fully gapped realizations;
+- E. lower-dimensional gapless realizations without admissible isolated nonzero Gauss-law charges;
+- F. alternative long-range interactions and alternative binding mechanisms;
+- G. higher-dimensional realizations with compactification, additional fields and stabilized bound structures;
+- H. claim-specific recovery and common-decoder requirements preserved across lawful variations;
+- I. dimensional permission kept distinct from dimensional necessity;
+- J. audit the complete Route I reduction: whether every relevant faithful admissible landing must satisfy R*, Θ, Η*, AUX_stat and B_stat, without defining faithfulness through the desired dimensional result;
+- K. test whether alternative faithful realizations preserve the required constitutional distinctions through different Z-side mechanisms, as Route II allows.
+
+The adversarial families are non-exclusive. A lower-dimensional countermodel is not excluded merely because it lacks an interaction or binding mechanism assumed by Theorem D.
+
+A completed run yields a proof, a quantitative bound, a counterexample or a sharply located unresolved obligation.
+
+11. Certificate
+
+RUN / VERSION:
+
+CONSTITUTIONAL DISTINCTIONS PRESERVED:
+
+Z-SIDE MODEL / DESCRIPTION DOMAIN:
+
+DIMENSIONAL DESCRIPTOR AND REGIME:
+
+INDEPENDENT ADMISSIBILITY CONSTRAINTS (𝔄):
+
+TARGET CLAIM FAMILY:
+
+GAUGE / PHYSICAL EQUIVALENCE:
+
+RECORD MAPS AND FIBRES:
+
+OBSERVATION CHANNEL / DECODERS:
+
+ERROR / RESOLUTION / RESOURCES:
+
+CORRESPONDENCE AND INDEPENDENCE AUDIT:
+
+PERSISTENCE / COMMON-DECODER COMPATIBILITY (A):
+
+DYNAMICS / COMPACTIFICATION / STABILITY:
+
+EXTRA FIELDS AND MATTER-COUPLED PROBES:
+
+ADVERSARIAL DIMENSIONAL MODELS:
+
+EXISTENCE PROOF:
+
+EXCLUSION OR NECESSITY PROOF:
+
+PROVED / CITED / CONDITIONAL / OPEN:
+
+FALSIFIER / CORRECTION CONDITION:
+
+LABORATORY 8 VERDICT OR PENDING:
+
+12. Evidence ledger
+
+constitutional ordering Y → V Y-bound → V Z-bound → Z
+
+Status: FREMDRIFT constitutional premise. V is the sole constitutional crossing. V Y-bound and V Z-bound are internal interfaces of V, as articulated by the Human V-stack. Rendering lands in Z through V Z-bound. Neither interface is a Z-side physical operator or map. The constitutional ordering is not a Z-side theorem. No physical admissibility or dimensional selection result certifies Y or the crossing
+
+DR1 record-only underdetermination
+
+Status: proved; elementary
+
+DR2 complete physical field records need not select
+
+Status: proved, via Worked Instance 6, Proposition 6.1; restricted operational records not covered
+
+RH1–RH9, CC2
+
+Status: Methods II R5, with their domains and conditions
+
+10D superstring criticality
+
+Status: established within declared perturbative frameworks; not derived here
+
+11D supergravity and the type IIA strong-coupling relation
+
+Status: established conditional structures; not derived here
+
+11D torus zero-mode obstruction
+
+Status: Worked Instance 4, conditional
+
+capacity route to n ≥ 4
+
+Status: conditional; the quadratic lower bound is open
+
+existence witness
+
+Status: supplied within the frozen classical model: an attractive three-dimensional Gauss-law field with a bounded non-zero source, positive finite exterior quadratic field energy Q²/(8πR) and stable circular test-body motion; no universal opposite-sign requirement; Newtonian gravity an illustrative analogue with separately declared energy conventions
+
+Theorem D, selection of n = 4
+
+Status: proved within the frozen classical model from P0_stat, P1 and P2 (Worked Instance 6, static-premise refinement); the massless-field formulation of P0 is a stronger sufficient premise
+
+dimensional domain
+
+Status: selection asserted only over 𝔄_dim, the models with n(M) defined in the frozen regime; non-geometric candidates retained without a dimensional conclusion
+
+the crossing (V), Y → V Y-bound → V Z-bound → Z
+
+Status: constitutional; both interfaces internal to V; outside the domain of Z-side proof
+
+landing reduction R* ∧ Θ ∧ Η* ∧ AUX_stat ∧ B_stat ⇒ P0_stat ∧ P1 ∧ P2 ⇒ d = 3 ⇒ n = 4
+
+Status: conditional reduction established within the frozen static Gauss-law and classical central-force model (Worked Instance 7); R* requires one fixed non-zero linear flux decoder; arbitrary uniform recoverability does not establish the Gauss law; a complete dynamical massless completion is not established
+
+dependency allocation
+
+Status: (R* ∧ A1 ∧ A2 ∧ A3 ∧ B_stat) ⇒ P0_stat; (Θ1 ∧ Θ2 ∧ P0_stat) ⇒ P1; (Η* ∧ A4 ∧ P0_stat) ⇒ P2; AS where applicable; finite exterior energy belongs to Θ2, not to a separate A5
+
+B_stat: attractive force-law interpretation, exterior field-energy functional, source-domain conditions
+
+Status: independently declared; not derived from R*; static Gauss-law scaling alone is conditionally established by W7.1
+
+P0_stat from FREMDRIFT
+
+Status: open: the necessity of R*, with the required linearity, isotropy, staticity and source assumptions, is not established for every faithful admissible landing
+
+P0_dyn
+
+Status: not established by R*; a separate obligation where a physical claim requires dynamical masslessness
+
+P1 from FREMDRIFT
+
+Status: open: necessity of at least one admissible isolated bounded nonzero charge with finite exterior energy not established
+
+P2 from FREMDRIFT
+
+Status: open: necessity of stable classical circular binding under the point-source interaction not established
+
+unconditional four-dimensional selection
+
+Status: not established
+
+lower-dimensional adversaries
+
+Status: four non-exclusive, non-exhaustive research families A–D; TMG and NMG are candidate adversaries with massive gravitational sectors, and a fully gapped classification needs further spectral and boundary analysis; no universal exclusion
+
+universal landing necessity
+
+Status: open: no proof that every relevant M ∈ 𝔄_F,dim satisfies R*, Θ, Η*, AUX_stat and B_stat, with AS where applicable
+
+emergence of physical spacetime from FREMDRIFT
+
+Status: open bridge obligation
+
+10D and 11D from FREMDRIFT
+
+Status: no independent architectural derivation established
+
+13. Final result
+
+FREMDRIFT is architecturally upstream. Emergent spacetime and dimensional physical theories are candidate Z-side renderings. Architectural priority is not a physical derivation.
+
+Dimensional consistency is not dimensional necessity. A four-dimensional metric is not complete four-dimensional physical equivalence.
+
+Exact recoverability alone does not select dimension: complete exact field records can determine their sources in many dimensions. Operational recovery remains claim-specific, decoder-specific and resource-dependent.
+
+Under declared static, linear and isotropic point-source assumptions, calibrated uniform boundary recovery with one fixed linear decoder selects the radial Gauss-law scaling. Arbitrary uniform recoverability does not establish that law.
+
+The bridge has two parts. V crosses through its Y-bound and Z-bound interfaces; rendering lands in Z through V Z-bound; Z tests the admissibility of the landing. Neither interface is reduced to a physical model, and the crossing is not the test. The conditional landing reduction is R* ∧ Θ ∧ Η* ∧ AUX_stat ∧ B_stat ⇒ P0_stat ∧ P1 ∧ P2, with B_stat the declared force law, energy functional and source domain. The field scaling is not the complete force law, and the energy functional is not derived from the decoder. The static-premise dimension theorem gives P0_stat ∧ P1 ∧ P2 ⇒ d = 3 ⇒ n = 4. The universal necessity of the landing conditions remains open. Dynamical masslessness, where required, remains a separate physical obligation.
+
+The outstanding obligation is therefore Z-side: why must every relevant faithful admissible landing preserve the specific calibrated relation, non-vacuous boundary and stable integration requirements? That question does not ask Z to certify Y, and does not make V, V Y-bound or V Z-bound a physical map. It asks which Z-side realizations can preserve the required distinctions under independently established admissibility constraints.
+
+Route I remains open at necessity. Route II remains available. No derivation of 10D or 11D from FREMDRIFT is claimed.
+
+The record is not the boundary. The quotient is not Return. Fidelity before completion.

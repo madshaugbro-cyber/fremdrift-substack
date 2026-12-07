@@ -1,0 +1,287 @@
+FREMDRIFT · LABORATORY 8 · WORKED INSTANCE 6
+
+THE DIMENSION WINDOW
+
+Four large dimensions from isolation and stable binding, stated without reference to dimension
+
+22 November 2026 · R11
+
+Structural · non-ontological · type-clean · open
+
+1. Object and result
+
+The target is a theorem in which a dimension-dependent structure follows from constraints that do not mention dimension. Laboratory 8 pursues selection through capacity (Conjectures 12.11 and 12.19), and that route is open. This instance follows a second route, through admissibility.
+
+Result (Theorem D). Let the rendering contain a long-range interaction obeying Gauss's law in d large spatial dimensions. Suppose:
+- the rendering admits at least one isolated bounded source with nonzero net charge and finite field energy outside it;
+- the attractive field of a point source admits a circular orbit of a test body, stable under small radial perturbations.
+
+Then d = 3, so n = 4. The isolation condition asserts the existence of such a source; a condition that only restricts charged sources would be satisfied vacuously by a rendering with none. The binding condition is the classical stability of circular orbits. Both conditions concern the static Gauss-law interaction. The radial field strength scales as
+
+E(r) ∝ r^{−(d−1)}.
+
+For d > 2 the corresponding potential scales as
+
+V(r) ∝ r^{−(d−2)},
+
+and for d = 2 the potential is logarithmic. Isolation of a nonzero net charge with finite exterior quadratic field energy requires d > 2. Stable circular motion under the corresponding attractive force requires d < 4. The only integer satisfying both conditions is d = 3, so n = d + 1 = 4.
+
+Further results:
+- Independent cross-check. Hadamard's sharp-propagation criterion with stable binding selects the same dimension (section 5).
+- Typing. The premises are admissibility conditions, not faithfulness conditions or observed values (section 6).
+- Exact recoverability cannot replace them. Within the declared well-posed wave-equation class, complete exact field records determine their sources in every applicable dimension. Exact recoverability alone therefore does not select a dimension; stable operational recovery is a separate question (Proposition 6.1).
+- Lower-dimensional survivors. In d ≤ 2 an admissible rendering cannot contain an isolated nonzero charge of the long-range Gauss-law interaction. Survivors are not thereby gapped: they are fully gapped, gapless without admissible isolated charges, carry long-range interactions outside P0, or bind by mechanisms outside P2 (section 7).
+- Refinement. Laboratory 8 states that propagation does not discriminate, which holds for characteristic cones. The support of the massless retarded Green function does discriminate, by the parity of the dimension (section 5).
+
+Status. The component results are classical: the orbit criterion (Ehrenfest), the absence of stable atoms above three spatial dimensions (Tangherlini), the infrared divergence of the field energy of an isolated charge in two spatial dimensions, and Hadamard's theorem on sharp propagation. This instance types them, assembles them into one theorem with dimension-free premises, and draws their consequence for the open selection problem.
+
+2. Frozen task
+
+- Background: flat Minkowski spacetime ℝ^{1,d}, n = d + 1, with d ≥ 1 large spatial dimensions at the scale of the bound structures considered. Compact dimensions are treated in section 8.
+- P0, long-range interaction: the rendering contains a massless field whose static field strength, for a point source of charge Q, is E(r) = Q / (Ω_{d−1} r^{d−1}). Ω_{d−1} is the area of the unit sphere, and the potential is the Green's function of the flat spatial Laplacian. This is Gauss's law, stated for every d.
+- P1, isolation and existence: the rendering admits at least one isolated bounded source carrying nonzero net Gauss-law charge whose field energy outside a ball containing it is finite. The existence clause is indispensable: the weaker condition "a charged isolated source is admissible only if its exterior energy is finite" is satisfied vacuously in d = 2 by a rendering with no isolated charges, and does not give d ≥ 3.
+- P2, stable binding: the attractive field of a point source admits a circular orbit of a test body, stable under small radial perturbations. A quantum refinement is stated separately, with its operator domain frozen (Proposition D2′); Theorem D does not depend on it.
+
+No premise mentions a value of d or n. P0 states the form of a law, valid in every dimension. P1 and P2 are conditions on admissible configurations. The observed four-dimensional regime is a witness, not a premise (Laboratory 8, Rule 6.4).
+
+3. The two halves
+
+Proposition D1 (isolation). Under P0, for a sufficiently regular bounded source carrying nonzero net Gauss-law charge Q, the exterior field energy is finite exactly when d ≥ 3.
+
+Proof. Outside a ball of radius R containing the source, the field has a leading monopole part determined by Q, E₀(r) = Q / (Ω_{d−1} r^{d−1}), whose exterior energy is
+
+U₀(R) = (Q² / (2Ω_{d−1})) ∫_R^∞ r^{−(d−1)} dr.
+
+The integral converges exactly when d − 1 > 1, that is d > 2; for d = 2 it diverges logarithmically and for d = 1 linearly. For a general bounded source the exterior field need not be radial, and its total exterior energy need not equal the monopole expression. Under the declared static Gauss-law model, with the appropriate regularity and asymptotic multipole expansion, the higher multipoles, and their cross terms with the monopole, decay fast enough not to change convergence at infinity. The nonzero monopole part therefore determines the infrared criterion, and finite exterior energy for a bounded source with Q ≠ 0 is possible exactly when d ≥ 3. □
+
+The charge condition is essential. A neutral bounded source has a multipole field that falls faster, and can have finite exterior energy in dimensions where an isolated nonzero charge has infinite energy. D1 therefore excludes isolated nonzero charges in d ≤ 2, not every source.
+
+For d = 2 the potential grows as log r, and an isolated charge carries infinite field energy: such charges cannot exist as finite-energy isolated subsystems.
+
+Proposition D2 (stable binding). Under P0, with d ≥ 2 so that orbital motion exists, P2 holds exactly when d ≤ 3.
+
+Proof. The attractive force is F(r) = c r^{−m}, with m = d − 1. Motion is planar in every d ≥ 2. A circular orbit of radius r₀ has angular momentum L with L² = μ r₀³ F(r₀). Small radial oscillations about it have
+
+μ ω² = 3F(r₀)/r₀ + F′(r₀) = (3 − m) F(r₀)/r₀.
+
+They are stable exactly when m < 3, that is d < 4. At d = 4, ω = 0 and the orbit is marginal, not stable; for d > 4 it is unstable. □
+
+Proposition D2′ (quantum refinement; operator domain frozen). For d ≥ 3, let p = d − 2 and κ > 0, and consider the quadratic form
+
+q_κ[ψ] = ∫ |∇ψ|² dx − κ ∫ |x|^{−p} |ψ|² dx,
+
+initially defined on C_c^∞(ℝᵈ ∖ {0}), with no short-distance regularization. The conclusions depend on p and, where the form is semibounded, on the declared Friedrichs realization.
+- d = 3, p = 1. The Coulomb form is bounded below. Its Friedrichs realization has a negative ground-state eigenvalue and the hydrogen-like bound-state spectrum.
+- d = 4, p = 2. The sharp Hardy inequality gives ∫ |∇ψ|² dx ≥ κ_H ∫ |x|^{−2} |ψ|² dx, with κ_H = (d − 2)²/4 = 1. For κ ≤ κ_H the form is non-negative, and its non-negative Friedrichs realization has no negative-energy bound state. At κ = κ_H the critical form requires its corresponding closed realization; the conclusion is not extended to arbitrary self-adjoint extensions. For κ > κ_H the form is unbounded below.
+- d ≥ 5, p > 2. The form is unbounded below for every κ > 0.
+
+Short-distance regularization, additional physical interactions or other self-adjoint boundary conditions may change the spectral conclusions. Such modifications are declared independently and are not part of the unregularized proposition. The classical proof of D2, and therefore Theorem D, does not depend on D2′.
+
+Theorem D (the dimension window). Under P0, P1 and P2, with d ≥ 2, d = 3: P0 and P1 give d > 2 by D1, since the source P1 provides has finite exterior energy only if d ≥ 3; P0 and P2 give d < 4 by D2. Hence d = 3, that is n = 4 large spacetime dimensions at the scale of the bound structures.
+
+Proof. By D1, d ≥ 3. By D2, d ≤ 3. □
+
+Corollary D_stat (static-premise refinement). Let P0_stat be the weaker premise: the declared interaction has the static point-source field E(r) = Q / (a Ω_{d−1} r^{d−1}) r̂, with fixed non-zero charge normalization a, and the corresponding attractive central-force law; the exterior field-energy functional U_ext(R) = ½ ∫_{|x|>R} |E|² dᵈx is declared independently. Then
+
+P0_stat ∧ P1 ∧ P2 ⇒ d = 3 ⇒ n = 4.
+
+Proof. D1 uses only the static point-source field and the declared exterior energy functional; the normalization a rescales the energy by 1/a² and does not change convergence. D2 uses only the attractive central force proportional to r^{−(d−1)}. Neither uses masslessness of a propagating field. □
+
+P0 as stated in section 2 includes a massless field and is a stronger sufficient premise; P0 and P0_stat are not definitionally identical. A dynamical completion with genuinely massless propagating degrees of freedom, P0_dyn, is needed only for claims about massless propagation, radiative dynamics or a complete relativistic field theory, such as the sharpness cross-check of section 5. Worked Instance 7 lands on P0_stat and cites this corollary.
+
+In terms of the potential exponent p = d − 2: isolation requires p > 0, and stable binding requires p < 2. The window 0 < p < 2 contains one integer.
+
+4. What each premise does
+
+Within the frozen Gauss-law model:
+- Without P1: d = 2 satisfies P0 and P2. The force is proportional to 1/r and circular orbits are stable, but an isolated nonzero charge has infinite exterior energy.
+- Without P2: every d ≥ 3 satisfies P0 and P1.
+- Without P0: the derivation is unavailable. P1 and P2 are formulated for the interaction that P0 specifies, so removing P0 requires an independently declared replacement interaction with its own isolation and stability tests. Alternative interaction laws, short-range ones among them, may admit finite-energy isolated configurations and stable bound motion in dimensions other than three. Such examples show that the selection depends on the declared force law; without reformulation they do not establish the logical independence of P0 from P1 and P2.
+
+Within the frozen Gauss-law model, isolation and stable binding impose independent dimensional restrictions: removing P1 admits d = 2, with stable circular motion and divergent exterior energy for isolated nonzero charges; removing P2 admits every d ≥ 3, with finite exterior energy and unstable circular orbits. P0 fixes the interaction law to which both restrictions apply. Replacing that law changes the physical task and requires new isolation and stability conditions. Theorem D establishes conditional selection for the declared interaction class, not a universal selection theorem independent of the interaction law.
+
+5. Cross-check: sharp propagation
+
+A second, independent condition picks out the same dimension within P2's range.
+
+Theorem S (Hadamard; cited). The retarded fundamental solution of the massless scalar wave operator □ on flat ℝ^{1,d} is supported on the light cone exactly when d is odd and d ≥ 3. For even d, and for d = 1, it has support inside the cone: a tail.
+
+Representative forms, up to normalization:
+- d = 1: θ(t − |x|), constant inside the cone;
+- d = 2: θ(t − r)(t² − r²)^{−1/2}, a tail decaying like 1/t at fixed r;
+- d = 3: δ(t − r)/r, sharp;
+- even d ≥ 4: a tail decaying like t^{−(d−1)}; at fixed separation the generic late-time tail in every even d ≥ 2 scales as t^{−(d−1)}.
+
+Theorem S concerns the scalar wave operator on flat spacetime. It does not by itself apply to every massless physical field, every gauge-invariant observable or curved backgrounds.
+
+With sharp propagation in place of isolation, Theorem S gives d odd and at least 3, and D2 gives d ≤ 3, so again d = 3. Two independent conditions, isolation and sharpness, each combined with stable binding, select the same dimension. The cross-check is a conditional selection within the declared scalar-wave and point-source orbital models; sharp propagation is not established as a universal FREMDRIFT admissibility condition.
+
+Refinement of Laboratory 8. Laboratory 8 records that propagation does not discriminate. For Klein–Gordon operators sharing the Minkowski wave operator as their principal part, the characteristic cone is determined by that principal part and is independent of the mass. The corresponding null-cone structure is present in each spacetime dimension, with the appropriate dimensional Minkowski metric; this is the sense in which the claim was corrected in R2. The support of the retarded fundamental solution is a different property. For the massless scalar wave equation on flat Minkowski spacetime, sharp propagation holds in odd spatial dimensions d ≥ 3; for even spatial dimensions and d = 1, the retarded fundamental solution has support inside the light cone. Massive Klein–Gordon fields exhibit interior tails. Consequently, characteristic propagation does not by itself select dimension, while sharpness of the massless retarded Green function can discriminate between dimensional classes. Theorem S applies to the declared massless scalar operator, not to arbitrary physical fields or curved-background dynamics; any use of sharpness as a premise must be restricted to massless record carriers, or it would exclude the massive fields that four-dimensional physics contains.
+
+6. Typing: admissibility, not faithfulness
+
+Proposition 6.1 (exact source recoverability does not select a dimension). Let φ be a sufficiently regular retarded solution of □φ = J on flat ℝ^{1,d}, with the operator and solution class declared independently, and assume access to the complete exact field φ on the domain needed to evaluate □φ. Then J = □φ, and the source-to-retarded-field map is injective within the declared well-posed class, in every dimension for which the assumptions hold.
+
+Proof. If J₁ and J₂ generate the same complete field φ, then J₁ = □φ = J₂. □
+
+A propagation tail does not prevent exact source recovery from complete field records under the declared equation. This does not establish stable inversion under perturbations, boundedness of the inverse in a chosen observation norm, recovery from restricted spacetime observations, recovery from noisy or finite-resolution records, recovery when the operator is unknown, or recovery under finite operational resources. In particular, differentiation can amplify high-frequency measurement noise. Exact injectivity and stable operational reconstruction are different properties; the proposition establishes the first, not the second. Exact recoverability alone therefore does not select a dimension.
+
+Consequently neither (S) nor P1 follows from exact faithfulness in the sense of Methods II, RH1: the claims about sources are recoverable in every dimension. The premises of Theorem D are of a different type:
+- P1 is an admissibility and existence condition. It requires that an isolated configuration with nonzero net charge and finite energy exist. It belongs with the conditions of Laboratory 8's admissible class (𝔄 in the notation of Methods III), which include energy bounded below and stability, and with the candidate ΗΗ position of Φ₇ × Φ₇.
+- P2 is an admissibility condition. It requires stability of bound composites, in the sense of MDSL and Gate 1.
+- P0 is a structural premise. It asserts the existence of a long-range massless interaction obeying Gauss's law. It is the contentful assumption, and its justification is the open obligation of section 7.
+
+Revised claim. Let 𝔄 be an admissibility class defined through independently frozen conditions. If every relevant realization M ∈ 𝔄 satisfies P0, P1 and P2, then every such realization for which the large-scale spacetime dimension n(M) is defined satisfies n(M) = 4. Here P0 is the declared static Gauss-law interaction; P1 requires at least one isolated bounded nonzero charged source with finite exterior field energy; P2 requires a radially stable circular test-body orbit under the corresponding attractive interaction. Theorem D establishes the dimensional consequence. It does not establish that faithful admissible landing necessarily requires P0, P1 and P2; that universal necessity remains a separate Z-side obligation. Exact recoverability is silent; admissibility decides.
+
+7. Bearing on the selection problem
+
+Corollary D3 (lower-dimensional survivors). No rendering with d ≤ 2 satisfies P0, P1 and P2. In d ≤ 2 an admissible rendering cannot contain an isolated nonzero charge of the long-range Gauss-law interaction of P0 with finite exterior energy.
+
+Proof. By D1, such a charge has infinite exterior energy in d ≤ 2, which P1 excludes. □
+
+The corollary does not exclude every lower-dimensional rendering. Lower-dimensional models may avoid the premises through the absence of isolated charges, alternative interaction laws or different binding mechanisms. Lower-dimensional adversaries for Conjecture 12.19 include four non-exclusive families:
+- A, fully gapped renderings: all interactions short-range;
+- B, gapless renderings without admissible isolated nonzero Gauss-law charges: for example, a massless gauge field in 2 + 1 dimensions whose charges occur only in neutral bound combinations, since the logarithmic potential confines them;
+- C, renderings whose long-range interactions do not satisfy P0;
+- D, renderings with binding mechanisms outside P2.
+
+The families may overlap. They are research categories, not an exhaustive partition of all possible renderings, and no candidate is excluded merely by belonging to one. Each candidate is evaluated against the same independently frozen target claims, admissibility requirements and operational conditions. Failure to satisfy P0, P1 or P2 does not by itself establish failure of FREMDRIFT faithfulness; exclusion requires an independent argument that the failed premise is necessary for the relevant admissible rendering class. Whether any such realization satisfies the frozen target claims is an open discrimination problem. Topologically massive and new massive gravity in 2 + 1 dimensions are candidate adversaries with massive gravitational sectors. Their classification as fully gapped renderings in family A requires an independent examination of the complete relevant spectrum, interactions and boundary conditions; they are not excluded by Theorem D merely because their gravitational sectors are massive. The theorem does not decide them, and Laboratory 8's first test (12.20) remains open.
+
+The bridge has two parts of different type. The crossing from Y into Z is V's: it is constitutional, not a Z-side theorem, not owed a Z-side proof and not available as a premise of one; no recursion of Z-side models reaches it (Laboratory 8, Proposition 14.8). The landing is Z-side: the conditions that any faithful rendering satisfies, from which the physical premises follow. Worked Instance 7 states such conditions, R*, Θ and Η*, and proves that with declared auxiliary assumptions they imply P0, P1 and P2. The open obligations are landing obligations: why a faithful landing must satisfy R*, Θ and Η*. The calculation P0 + P1 + P2 ⇒ d = 3 is established conditionally; the landing part of the bridge FREMDRIFT ⇒ P0 + P1 + P2 is open, and it consists of three distinct obligations: that the constitutional and admissibility requirements necessitate a long-range Gauss-law interaction (P0), the existence of isolated nonzero charges with finite exterior energy (P1), and stable bound motion governed by that interaction (P2). Deriving P0 alone would not establish P1 or P2. A successful bridge establishes all three, or an alternative set of dimension-neutral premises sufficient for the same conclusion; then selection follows without the quadratic capacity bound. A faithful lower-dimensional rendering that avoids the premises would defeat their proposed universal necessity without contradicting Theorem D.
+
+The conjunction P0 ∧ P1 ∧ P2 is a sufficient route to four-dimensional selection, not a route that every proof of four-dimensional necessity must take. Let 𝔄_F be the independently defined class of faithful admissible Z-side realizations for which a large-scale spacetime dimension n(M) is meaningful. The general target is
+
+𝔄_F ≠ ∅  and  n(M) = 4 for every M ∈ 𝔄_F.
+
+A proof that every member of 𝔄_F satisfies P0, P1 and P2 would suffice. It is not required that every admissible realization use the same selecting mechanism: different subclasses may satisfy different dimension-neutral admissibility constraints, each forcing four dimensions. The programme therefore has two routes:
+- Route I, universal premise bridge: establish that P0, P1 and P2 are necessary for every relevant faithful admissible landing, and apply Theorem D; Worked Instance 7 reduces this to the conditions R*, Θ and Η*;
+- Route II, class-complete selection: cover the relevant admissible realizations by independently justified subclasses, establish four-dimensional necessity within each, possibly by different mechanisms, and prove that the coverage is complete and no admissible alternative dimension remains.
+
+Both routes require an existence witness, independent admissibility conditions and exclusion of alternative dimensions. Neither may assume the four-dimensional conclusion in the definition of admissibility. If O can be met by a rendering in one of the families A–D, the countermodel is to be sought there. Either outcome is a result. Whether a faithful lower-dimensional rendering can exclude isolated Gauss-law charges, and whether the selecting conditions can be established independently of observed four-dimensional physics, are precise questions not yet answered here.
+
+Relation to Conjecture 12.11. Theorem D does not prove or use the quadratic capacity bound. It offers a route to selection whose premises are admissibility conditions and one structural premise. The two routes are independent: capacity bounds what can be recovered, Theorem D what can exist stably.
+
+8. Scope
+
+- Compact dimensions. With k compact dimensions of size R_c, the point-source Gauss-law force has d_eff = 3 for r ≫ R_c and d_eff = 3 + k for r ≪ R_c, where it scales as r^{−(2+k)}. Circular orbits need a force exponent below 3: for k = 1 the exponent is 3 and orbits below R_c are marginal; for k > 1 they are unstable. This concerns the frozen point-source interaction in that approximation. It does not show that every composite smaller than R_c is unstable: other interactions, finite size, modified short-distance potentials and other binding mechanisms can change the stability of physical composites. The theorem constrains the number of effective spatial dimensions at the scales where the frozen Gauss-law force governs the relevant bound motion. Compact dimensions remain compatible with four large spacetime dimensions provided their effects do not violate the declared admissibility requirements at the tested scales.
+- Curvature. The theorem is stated on flat backgrounds. In the Schwarzschild–Tangherlini solutions of general relativity in d ≥ 4 spatial dimensions, there are no stable circular orbits either (cited), so the conclusion is not an artefact of the Newtonian limit. A curved-background version is not proved here.
+- Sources. Charges are assumed to be point-like at the scale considered, with a net charge for the binding premise.
+- Quantum refinement. Proposition D2′ holds only with its operator domain frozen; regularization or other boundary conditions at the origin can create bound states in d ≥ 4.
+
+9. Ledger
+
+D1 finite exterior energy of a bounded source with nonzero Gauss-law charge exactly when d ≥ 3
+
+Status: proved under the declared static Gauss-law asymptotics and regularity; the monopole term determines infrared convergence and is not asserted to equal the total exterior energy of every bounded source
+
+P1 as an existence condition
+
+Status: required: the necessary-condition form is vacuous in d = 2
+
+D2 classical orbit stability exactly when d ≤ 3
+
+Status: proved here; classical (Ehrenfest)
+
+D2′ quantum refinement
+
+Status: established within the declared quadratic-form framework: the Coulomb result for the Friedrichs realization in d = 3; the subcritical and critical inverse-square conclusions in d = 4 for the non-negative Friedrichs realization; the supercritical and higher-dimensional forms unbounded below; other extensions and regularizations outside the statement; independent of Theorem D
+
+general four-dimensional necessity
+
+Status: open; universal necessity of P0–P2 is one sufficient bridge (Route I), and a class-complete proof (Route II) remains available in principle
+
+Theorem D, d = 3
+
+Status: proved here from D1 and D2
+
+Corollary D_stat, P0_stat ∧ P1 ∧ P2 ⇒ d = 3
+
+Status: proved: D1 and D2 use only the static field, force and declared exterior energy; P0 with a massless field is a stronger sufficient premise; P0_dyn separate
+
+premise independence
+
+Status: P1 and P2 shown independent within the frozen P0 model (section 4); removing P0 requires reformulation; full logical independence not claimed
+
+Theorem S, sharp propagation exactly for odd d ≥ 3
+
+Status: classical (Hadamard), for the massless scalar wave operator on flat spacetime; cited
+
+compact dimensions
+
+Status: point-source stability restriction below R_c, conditional on the declared force law
+
+Proposition 6.1, exact source recovery from complete field records
+
+Status: proved within the declared well-posed class by J = □φ; injectivity established; stable inversion and restricted operational recoverability not established
+
+Corollary D3, no rendering with d ≤ 2 satisfies P0–P2
+
+Status: proved; adversaries in four non-exclusive families A–D, no exhaustive partition claimed
+
+justification of P0 from faithfulness
+
+Status: open
+
+curved-background version
+
+Status: open; Tangherlini orbits cited
+
+the crossing (V)
+
+Status: constitutional; not a Z-side obligation
+
+P0, the existence requirement of P1, and P2 as landing conditions
+
+Status: reduced to R*, Θ, Η* with auxiliary assumptions (Worked Instance 7); necessity of R*, Θ, Η* open
+
+unconditional selection of four dimensions
+
+Status: not established
+
+10. Run certificate
+
+RUN ID / VERSION: Worked Instance 6 R11
+
+DOMAIN / REGIME: flat ℝ^{1,d}, d large spatial dimensions, static and radiative massless fields
+
+TARGET: the number of large dimensions compatible with declared admissibility conditions
+
+PREMISES: P0 Gauss-law long-range field; P1 existence of an isolated nonzero charge with finite exterior energy; P2 a stable circular orbit (classical)
+
+TYPE: P1, P2 admissibility (class 𝔄); P0 structural; none mentions d
+
+RESULT: d = 3 (Theorem D); cross-check d = 3 from sharpness and binding (Theorem S with D2)
+
+EXACT RECOVERABILITY: complete exact field records recover the source by J = □φ in every applicable dimension; the source-to-field map is injective within the declared class; stable inversion, finite-resolution and restricted operational recovery are separate questions; exact recoverability alone does not select
+
+ADVERSARIAL CONTROL: P1 and P2 dropped in turn within the P0 model; removal of P0 requires reformulation (section 4); compact dimensions (section 8)
+
+BEARING: Theorem D selects four large spacetime dimensions within the frozen classical Gauss-law admissibility class; the independent necessity of P0, P1 and P2 from FREMDRIFT is open; universal necessity of their conjunction is sufficient but not required for general four-dimensional selection, which may instead be established across a complete coverage of faithful admissible realization classes by different dimension-neutral mechanisms; non-exclusive adversary families A–D; TMG and NMG candidate adversaries with massive gravitational sectors; family-A classification needs spectral analysis
+
+PROVED / CITED / CONDITIONAL / OPEN: D1, D2 (classical), Theorem D, Corollary D_stat, 6.1, D3 proved; Hadamard, Hardy, Tangherlini cited; selection conditional on P0–P2 in A; justification of P0 open
+
+FALSIFIER / CORRECTION: mathematical falsifier: a realization in d ≠ 3 satisfying all frozen premises P0, P1 and P2, including their regularity, energy and stability requirements; it would challenge Theorem D or its supporting lemmas. Architectural countermodel: a faithful admissible Z-side realization in d ≠ 3 that avoids one or more of P0, P1 and P2, for example in one of the families A–D; it would challenge their proposed universal necessity without contradicting Theorem D. Route II remains available: different admissible subclasses may require different dimensional selection mechanisms
+
+11. Final result
+
+Isolation needs the potential exponent d − 2 to be positive: at least three dimensions of space.
+
+Stable binding needs it to be less than two: at most three.
+
+Between them lies one dimension: three of space, four of spacetime.
+
+Sharp propagation, in place of isolation, selects the same.
+
+Exact recoverability alone does not select a dimension: complete field records determine their sources under the declared wave equation, even when propagation has a tail. Stable operational inversion is a separate obligation.
+
+The selecting premises are admissibility, not faithfulness, and one structural premise: a long-range interaction.
+
+Below three dimensions no isolated charge of a long-range Gauss-law field is admissible; survivors must do without one.
+
+Whether a faithful rendering can do without one is now the question.
+
+Theorem D establishes one conditional dimension window. It does not establish that this window is the only possible mechanism of selection.
+
+The general target is the necessity of four large dimensions across the complete relevant class of faithful admissible Z-side renderings, reached through the universal P0–P2 bridge or through a class-complete collection of selection theorems.
+
+The conditional theorem is established. The general architectural bridge is open.
