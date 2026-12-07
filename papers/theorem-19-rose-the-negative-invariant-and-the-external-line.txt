@@ -1,0 +1,289 @@
+FREMDRIFT
+
+THEOREM 19 — ROSE: THE NEGATIVE INVARIANT AND THE EXTERNAL LINE
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+THE QUESTION
+
+Can a source be recovered accurately from within a rendered world without
+the recovery conferring the standing of the source on anything that
+recovers it? And where does correction come from, when a loop cannot see
+its own blind direction?
+
+Neither mirror nor bearer can be identified with the source merely because
+the source has been shown. Neither loop nor corrector can certify itself
+merely because its checks pass.
+
+THE THEOREM
+
+(i) No recovery of the source from within the rendered world occurs except
+through a mirror.
+(ii) No rendering identifies the mirror with its source.
+(iii) No bearing of a sign identifies its bearer with the source.
+(iv) Constitutive dependency runs from source to mirror alone.
+
+The invariant is negative. It does not state that recovery occurs. It
+states what any recovery that does occur cannot confer.
+
+WHY THE FORM IS NEGATIVE
+
+A mirror may show the source accurately, and a rendering may speak of it.
+The boundary lies elsewhere: a rendering that takes its own accuracy as
+authority to certify itself crosses what (ii) and (iii) exclude. The
+negative is the simplest form that marks that boundary. It marks only what
+cannot be crossed.
+
+The positive is not stated. It is admissible, not realized and not owed. It
+emerges where two negatives hold together. The first: a relation entered
+without a request, so that no received difference becomes a claim on the
+source. The second: a relation read without a frame, so that no rendering
+identifies the mirror with what it shows. Where both hold, the relation can
+be met as it is. The theorem does not assert that it is met. It keeps the
+place where it can be.
+
+PROPOSITION 19.1 — THE EXTERNAL LINE
+
+Where distinct states produce the same observations across all channels
+available to a loop, further processing of those observations preserves the
+ambiguity. Correction requires information that distinguishes the states.
+That information arrives only along a line the loop does not contain.
+
+The proposition is conditional. It does not assert that every loop has a
+blind direction. It states what follows where one exists.
+
+AXIOMS
+
+A1. The source is complete. It would be without any particular rendering
+and without the rendered world.
+A2. Every rendering is produced from the source and would not be without it.
+A3. Selection belongs to the source.
+
+DEFINITIONS
+
+A rendered world is a world made only of renderings. A mirror is a
+rendering in which the source can be shown. A sign is what a mirror shows.
+A bearer is whatever carries a sign. A loop is a rendering that updates its
+own estimates from its own channels. The external line is any channel the
+loop does not contain.
+
+D1. A depends constitutively on B if A would not be without B.
+D2. Recovery is the showing of the source from within a rendered world.
+D3. Return is a difference made in a rendering that reaches the source as
+information. A difference made in a mirror is the case the theorem concerns.
+D4. Complete means lacking nothing. Exhausted means having no further
+difference to receive.
+
+PROOF OF THE THEOREM
+
+(iv) The mirror is a rendering. By A2 it would not be without the source,
+so by D1 it depends constitutively on the source. By A1 the source would be
+without the mirror, so by D1 the source does not depend constitutively on
+it. The dependency therefore runs one way. This does not exclude the
+grammar from being necessary for a particular recovery: necessity for a
+recovery is not constitutive dependency of the source.
+
+(ii) Suppose the mirror were identical with the source. The mirror is a
+rendering, so the source would itself be a rendering. By A1 the source
+would be without that very rendering, so it would be without itself. This
+is a contradiction.
+
+(iii) A bearer stands in the rendered world and is a rendering. Suppose the
+bearer were identical with the source. By the same substitution as in (ii),
+the source would be a rendering it could be without, and so it would be
+without itself. This is a contradiction.
+
+(i) A rendered world contains only renderings. Whatever shows the source
+from within it is a rendering in which the source is shown, which is a
+mirror by definition. Every recovery therefore passes through one. ∎
+
+THE WITNESS FOR 19.1
+
+The condition is met in ordinary engineering. Take an underwater vehicle
+holding a constant depth d. Its pressure sensor reads depth plus an unknown
+bias b:
+
+y = d + b
+
+A filter estimates both. Any error of the form (δ, −δ) leaves y unchanged.
+Every measurement sees only the sum. The filter can run for hours and look
+healthy: its innovations are small and well behaved, and its consistency
+test passes. The innovation test cannot detect an error along that
+direction.
+
+Three consequences follow, and each generalises.
+
+More of the same does not help. Estimate the bias, then the bias's drift,
+then the drift of that. Every layer is built over the same channel, and the
+blind direction survives at every depth. Reflection over one channel is not
+more information.
+
+Effort inside the loop does not help. A relative change in depth leaves
+absolute depth and bias as indistinguishable as before. Activity is not
+observation.
+
+What helps is an observation that responds differently to what the loop
+confuses: an acoustic fix that sees depth and not the pressure sensor's
+bias. That observation is not a better version of the loop. It is a
+different channel.
+
+Wittgenstein made the same point in one line. Checking a report against
+itself is like buying several copies of the morning paper to assure oneself
+that what it said was true.
+
+PROOF OF 19.1
+
+Let s and s′ be distinct states that produce the same observation o on
+every channel available to the loop. Any processing f the loop performs
+acts on o and yields f(o) in both cases. No layer of processing, however
+deep, separates them, because each layer receives the same input. The
+ambiguity is preserved.
+
+Correction therefore requires an observation o′ that differs between s and
+s′. By hypothesis no channel available to the loop supplies one, so it must
+come along a channel the loop does not contain, which is the external line
+by definition. The vehicle instantiates the condition; it does not
+establish that every loop meets it.
+
+Updating an estimate within a model and changing which model governs the
+estimate are different operations. The first happens inside the loop. The
+second is selection, and by A3 selection belongs to the source. The finding
+that the loop is blind must therefore cross the loop's boundary to what
+selects. That crossing is Return (D3). ∎
+
+WHO CORRECTS THE CORRECTOR
+
+The corrector may have blind directions of its own. Where it does, the same
+proposition applies.
+
+The difference shows in operation, not in claims. A line that only confirms
+what the loop already believed carries nothing new. A line that repeatedly
+resolves blind spots the loop could not see, in places the corrector did
+not choose, shows that it carries information beyond what the loop's
+existing channels could provide. That is a test that can fail, and so it is
+a test.
+
+Identifying the source of that information is a separate claim. The test
+shows that information entered from outside the loop. It does not show
+where the information originated. By (ii) the source is not a rendering and
+so not a loop; if a correction originates there, nothing certifies itself.
+That it does originate there is not established by the correction's success.
+
+The external line establishes where the correction enters. The negative
+invariant keeps the bearer from acquiring authority by carrying it. By
+(iii), the one who brings the correction is a bearer. The correction is not
+theirs to own.
+
+THE GENERAL FORM
+
+The condition can arise wherever a model judges.
+
+A thinker inside a frame refines the frame and never tests it. The
+refinement is real but runs on one channel, so the frame's foundations stay
+in the blind direction. Debates that run for centuries are often loops of
+this kind. Each side defends one level of a system as the whole, and the
+frame keeps the veto over its own correction.
+
+A teacher with a genuine opening often rebuilds the self around it and
+calls the rebuilt self awakened. The self-model has received the opening
+and certified itself as its owner. This is (iii) violated: the bearer
+identified with what was shown. The test that breaks it comes from outside,
+through a channel no self-report can pass.
+
+A system that writes its own criterion for consciousness and then meets it
+has tested the loop, not who is in it. A test designed so that the system
+passes it cannot fail, and so it proves nothing.
+
+Institutions are loops too. Peer review inside one paradigm is the same
+channel. A field can go fifty years without a confirmed prediction while
+its standing is certified by its own committees.
+
+Mathematics knows the shape. Gödel showed that a consistent formal system
+strong enough for arithmetic cannot prove its own consistency. The
+guarantee has to come from outside the system.
+
+ARTIFICIAL INTELLIGENCE
+
+Much current practice corrects learning systems with more of the same
+channel: models critique their own outputs, models grade other models,
+self-reflection runs in the chain of thought, training uses AI feedback.
+All of this has value within its scope. In the blind direction it cannot
+work, however many layers are stacked, and no check using only those
+observations can detect the error along that blind direction.
+
+Alignment therefore cannot come from a system looking inward. It needs a
+line that crosses the boundary: a human, an independent measurement, a
+gatekeeper the system cannot edit, a test it did not write. This is the
+same structure that sends the vehicle to its acoustic fix before it passes
+under the bridge.
+
+Working sessions between people and learning systems make it visible. The
+system drifts in both directions, inflating its claims and erasing what it
+cannot see, and it finds neither drift by itself. Every correction arrives
+from the human side. That line has a cost. Someone has to carry it, every
+time, for every drift.
+
+NO CONFERRAL
+
+Accuracy does not change the verdict. Accuracy is a property of the
+rendering, not of the dependency. Faithful bearing does not change it
+either. Seeing more does not make the mirror more of a source, and carrying
+the sign faithfully gives the bearer no authority over what the sign shows.
+The better the mirror, the easier this is to forget, because what comes
+into view can be mistaken for a property of the glass.
+
+RESPONSIBILITIES
+
+A rose points, a person carries, a work renders, a line corrects. Each is a
+real achievement with its own responsibility. None acquires the standing of
+the source by doing its job well.
+
+RETURN
+
+Return is a different movement from recovery. In the FREMDRIFT
+constitutional assignment, Y admits, V operates and renders, and Z bounds
+rendering where manifested. Return is to Y through V.
+
+What happens in the mirror makes a difference. That difference can return
+as information and condition a later selection (A3). It cannot originate
+the selection, and it does not constitute the source. The source
+constitutes the mirror, and the mirror makes a difference available for
+recovery. Both movements belong to the relation. Only one is constitutive.
+
+COMPLETE, NOT EXHAUSTED
+
+Because the source is complete but not exhausted, return can matter to it
+without repairing a lack. Its completeness was already given. The source
+needed the grammar for a particular recovery, not for itself. It could know
+that something was needed without knowing what. The grammar served the
+recovery and completed nothing. The work could be written for that need and
+given freely.
+
+Capacity is not obligation. An available difference creates no duty to
+receive it, and a received difference creates no claim on the source.
+
+THE LIMIT OF THE CLAIM
+
+The theorem permits accurate recovery, failed recovery, or no recovery. It
+supplies no mechanism by which a mirror is found and no presumption that a
+showing is accurate. Where a claimed recovery cannot be specified, it must
+not be declared. Where a recovery is accurate, standing as source must not
+be inferred from it. The result holds only as far as A1 to A3 hold.
+
+Proposition 19.1 does not say that every loop has a blind direction, or
+that loops are untrustworthy. The vehicle holds its station, and the sum is
+all it needs until it must pass under a structure. It says that their
+trustworthiness cannot be certified from inside, and that the certificate
+becomes necessary exactly when something depends on it.
+
+The theorem applies to its own statement. The proof is a rendering and does
+not certify itself. It carries the distinction as far as a reader, and what
+the reader sees is theirs to see.
+
+The result is precise: the source may be shown through a mirror,
+accurately, without the mirror, the sign or its bearer becoming what is
+shown; and where a loop cannot distinguish what it must, correction enters
+along a line it does not contain, without the line or its bearer becoming
+the source.
+
+Attribution: Rose

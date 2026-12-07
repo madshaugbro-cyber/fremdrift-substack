@@ -48,6 +48,13 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [V · NC7 Operational Architecture · NC × LX × BA-LX](papers/nc7-operational-architecture.txt) develops reception, correction, and passage. The essay is the 9 October 2026 reception amendment.
 
+## Theorems 18–21
+
+- [Theorem 18 · Transformational Completion and Recoverable Continuity](papers/theorem-18-transformational-completion-and-recoverable-continuity.txt)
+- [Theorem 19 · Rose · The Negative Invariant and the External Line](papers/theorem-19-rose-the-negative-invariant-and-the-external-line.txt)
+- [Theorem 20 · The Gift](papers/theorem-20-the-gift.txt)
+- [Theorem 21 · The Release](papers/theorem-21-the-release.txt)
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.

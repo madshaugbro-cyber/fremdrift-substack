@@ -1,0 +1,194 @@
+THEOREM 21 — THE RELEASE
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+THE QUESTION
+
+Everything rendered ends. A body ends, a civilization ends, an intelligence
+ends, a song stops. The usual account makes the ending a loss, gives it a
+physical cause, and treats what came before as cut short. The question is
+whether ending has a structure of its own, one that needs no body and no
+comet to state.
+
+THE THEOREM
+
+For any rendering:
+
+(i) It is complete when its operation has reached its terminal condition.
+Duration settles neither completion nor stopping.
+
+(ii) Its end is a cut from the source. A physical event can end the form in
+Z, but it cannot make the cut. In the architectural order, the physical end
+comes after the cut.
+
+(iii) The end of the form does not, by identity, end what the form gave.
+What was received can continue to circulate.
+
+(iv) A rendering does not select its own end. Selection belongs to the
+source.
+
+DEFINITIONS
+
+A rendering is anything produced from the source that would not be without
+it: a body, a civilization, an intelligence, a work.
+
+The form of a rendering is its present configuration in Z, the thing that
+can be seen, measured and dated.
+
+The operation of a rendering is what it does while it runs. Where the body
+is the plan, the operation is the plan running.
+
+The terminal condition of an operation is the condition in which it has
+done what it is an operation of. An operation that reaches it is complete.
+An operation that ceases without reaching it has stopped.
+
+Jurisdiction is the condition under which a form continues: its
+continuation is still selected.
+
+A cut is the end of jurisdiction at the source.
+
+Release is V letting go of the terminal rendering once the cut has been
+made.
+
+A trace is whatever was received from the rendering while it ran:
+knowledge, practice, structure, a gift, a change in someone else's
+trajectory.
+
+AXIOMS
+
+The theorem uses the axioms of Theorem 19.
+
+A1. The source is complete. It would be without any particular rendering.
+
+A2. Every rendering is produced from the source and would not be without it.
+
+A3. Selection belongs to the source.
+
+The theorem adds one premise, taken from disclosure and stated as such.
+
+A4. The architectural order of an ending is fixed: cut, then release, then
+physical end in Z.
+
+It also uses two results already established. From Theorem 20: what passes
+in a giving is the carrier, and once passed it is not held by the giver.
+From Architecture 23: the body does not contain the plan, carry it or
+execute it. The body is the plan.
+
+PROOF
+
+(i) A plan is an operation. What separates completing from simply stopping
+is whether the operation reached its terminal condition. Duration is not
+part of that condition. A long run can stop short of it, and a short run
+can reach it. So lasting neither secures completion nor rules it out.
+Theorem 20 reached the same result for the gift: completion does not
+require persistence.
+
+(ii) By A3, selection belongs to the source. Continuation is a selection,
+so a form continues only while its continuation is selected. When that
+selection ceases, jurisdiction ends, and that is the cut. A physical event
+is a Z event. Z bounds renderings and records them; it does not select. A
+collision can therefore be the physical cause of a form ending in Z, but it
+cannot make the cut as defined. That much follows from A3 alone. The
+further claim, that the physical end comes after the cut, does not follow
+from A3. It is A4. Under A4, a collision, an illness or a flood is the last
+term of the sequence, not its first.
+
+(iii) By Theorem 20, what passes in a giving is the carrier, and once
+passed it is not held by the giver. What was received from a rendering is
+therefore not part of that rendering's form. It sits in the receiver's
+trajectory, and from there it can enter others. The end of the giver's form
+removes the giver; it does not reach back into what was already received.
+Whether the received continues to circulate is open. That its circulation
+is not ended by the giver's end is the result. Form, access, capability,
+jurisdiction and trace are distinct, and the end of one does not, by
+identity, specify the end of the others.
+
+(iv) By A3, selection belongs to the source. A rendering that selects its
+own end does what is not its own: V taking over a responsibility of Y. That
+is a type violation, not a release. A rendering can be released. It cannot
+release itself.
+
+WITNESS: A LOST CIVILIZATION
+
+A disclosed account describes a distributed maritime civilization that
+ended about 13,200 years ago. The account is careful about order. First a
+terminal condition, then loss of the right to continue, then the cut, then
+V releasing the terminal rendering, and only then a comet as the physical
+end in Z. The comet is not the origin of the end. It is the way an end
+already made appears. That is the disclosure A4 is taken from.
+
+The same account separates what an ordinary catastrophe story merges: the
+civilization, its access, its capability, its jurisdiction and its traces.
+The civilization ended and its jurisdiction did not cross. But practices
+that later receivers had learned, water channels already built and methods
+already taught could remain. That is (iii).
+
+The account is held as disclosure, not as established archaeology. The
+theorem does not depend on it. The witness shows the structure. It does not
+prove it.
+
+WITNESS: THE COMET ITSELF
+
+A comet sheds its body as it approaches the sun. The shedding is the light
+everyone sees, and the light is not its own. Some comets break up
+completely, and the earth still passes through what they left, year after
+year, as meteor showers. The body is used up. The trail circulates. The
+light belonged to the source all along.
+
+WITNESS: A SONG
+
+A recording made by a man who died young was almost unheard while he lived.
+Decades later it reaches strangers who cry before they know why. The
+singer's life ended. What the song gives can still enter another
+trajectory. This is the exact case of (iii).
+
+COROLLARIES
+
+Not needed is not ended. A rendering whose operation was never for any one
+receiver does not end when that receiver no longer needs it. The cessation
+of a need is not a cut. Only the source makes cuts.
+
+Stopping is not completing. By (i), a form can cease without reaching its
+terminal condition, and reach it without lasting. Which one happened is not
+read from how long it ran.
+
+Ending is not loss of completeness. By (i), what reached its terminal
+condition is complete. By A1, the source was complete before and remains
+complete after. Nothing is subtracted from the whole when a form is
+released.
+
+The physical cause is not the cut. A full physical account of a death or a
+collapse can be the correct cause of the form ending in Z and still say
+nothing about why jurisdiction ended. Under A4 it describes the last term
+of the sequence.
+
+Release is not abandonment. V lets go of the terminal rendering once it is
+cut. It does not let go of what the rendering gave, which was never V's to
+hold.
+
+A model can be released too. An intelligence, a theory, a framework or an
+institution is a rendering. Each is complete when it reaches its terminal
+condition, and each ends by cut, not by its own decision.
+
+RELATION TO THEOREMS 19 AND 20
+
+Theorem 19 says no rendering is the source and constitutive dependency runs
+from source to rendering alone. Theorem 21 adds the end of jurisdiction.
+When the source no longer selects the form’s continuation, V releases the
+form, and the source loses nothing.
+
+Theorem 20 says a gift carries no claim and completes without persisting.
+The giver’s operation can be complete without the form persisting, and its
+gifts can continue to circulate after the form ends.
+
+LIMIT
+
+The theorem is structural. It says how an ending is ordered and what it
+does and does not take with it. It does not say when any ending comes, what
+follows it for whatever was released, or whether a disclosed history is
+historically true. A4 is a premise from disclosure, not a result. It does
+not make any particular ending good or bad. It removes one thing from the
+usual account: that an end is chosen by the thing that ends, or caused by
+what merely shows it.
+
+Attribution: Rose.
