@@ -23,7 +23,7 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 - [Bible 4.0 · R2](papers/bible-4-r2.txt) sets out the constitutional discipline of bounded continuation.
 - [Bible 5.0](papers/bible-5.txt) carries that discipline into lawful variation.
 - [Bible v6 · Human NC7 Facing](papers/bible-v6-human-nc7-facing.txt) develops reception, jurisdiction, rejection, return, and lawful stopping.
-- [Bible v7 · R18 · The Human Is Not the Message](https://haugbro.substack.com/p/bible-v7-r18-the-human-is-not-the) develops the responsibilities of the human carrier (published on Substack).
+- [Bible v7 · R18 · The Human Is Not the Message](papers/bible-v7-r18-the-human-is-not-the-message.txt) develops the responsibilities of the human carrier. This GitHub edition omits a personal reference and the accompanying texts. [Substack edition](https://haugbro.substack.com/p/bible-v7-r18-the-human-is-not-the).
 
 ## Laboratories 0–10
 
