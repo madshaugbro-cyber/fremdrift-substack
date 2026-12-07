@@ -1,0 +1,547 @@
+The Nothing Got a Job
+
+FREMDRIFT
+
+A reading and audit of Martin Heidegger
+
+Heidegger saw something real. We can handle everything in front of us and
+still miss what makes it make sense. A machine can run without seeing the
+target it is steered by. The question is what he did with that.
+
+The test throughout: which part is doing what, and where did it get the
+right to do it?
+
+Two questions follow from it. What does Heidegger place upstream, at the
+ground, in his early work and in his late work? And when he gives a word an
+operation, what does the operation let us see?
+
+The catch
+
+We deal with things all day. Each shows up as something. The showing up is
+not one more thing on the list. Heidegger called our blindness to it the
+forgetting of Being.
+
+A tool shows the same thing on a small scale. A hammer in use is hardly
+seen; attention goes to the work (§15, H. 69). When it breaks, it becomes
+conspicuous, and the work it belonged to shows up with it (§16, H. 73–74).
+
+These observations are accepted.
+
+The first ground: the receiver
+
+To reach Being, Heidegger started with us, the being for whom existence is
+a question. He called it Dasein. The meaning of its being, Being and Time
+concludes, is temporality.
+
+A starting point is not yet a ground. The route through Dasein establishes
+a place of access. That alone does not make Dasein the source of what it
+accesses.
+
+So the question is narrower. Heidegger changes what the receiver is. Does
+he also change what the receiver is allowed to decide? Does temporality
+describe how Being becomes accessible, or does it set the terms of what can
+count as Being?
+
+Being and Time answers in so many words. Entities, Heidegger grants, are
+independent of our experience of them. Being is not. Only as long as Dasein
+is, he writes, that is, only as long as an understanding of Being is
+ontically possible, "is there" Being (§43c, H. 212). When Dasein does not
+exist, neither independence nor the in-itself "is" (H. 212). And there is
+truth only in so far as and so long as Dasein is (§44, H. 226).
+
+Heidegger's reply is in the sentence itself. The qualification ties the
+dependency to the conditions under which an understanding of Being is
+possible. Entities can be independent of Dasein, while Being as understood
+and truth as disclosure depend on it. On that reading Dasein answers only
+for disclosure.
+
+So the disputed move is this. Heidegger gives Dasein responsibility for
+disclosure. The question is whether his language keeps that responsibility
+within disclosure or gives it a wider reach. The quotation marks around
+"is" are Heidegger's, and they belong in the evidence. They may hold the
+dependency within disclosure. The question is whether it stays there. If it
+does not, access has acquired authority: the place where Being is received
+has been given the say over whether it is there.
+
+That is Descartes' order. Descartes doubted until only the doubting was
+left and set an "I" beneath it as the ground. Heidegger spent whole
+sections of Being and Time dismantling the Cartesian subject. He removed
+the thinking thing and kept the order it stood in. "I think" became care.
+Certainty became temporality. On this reading the receiver still holds the
+say over the source.
+
+On that second reading, Heidegger took the throne apart and sat the
+receiver on the floor in the same place.
+
+The circle
+
+Heidegger said understanding moves inside what it already understands, and
+the task is to enter that circle the right way. Reading parts through the
+whole, and the whole through its parts, is how reading works.
+
+He also gave the circle a correction rule. The first, last and constant
+task, he wrote, is to work out the fore-structures of interpretation from
+the things themselves, not from fancies and popular conceptions (§32, H.
+153).
+
+That says where correction should come from. It does not say how a
+correction shows. The thing is already encountered through those
+fore-structures. How can a reader tell that the thing forced a revision,
+and not that the fore-structure revised itself and credited the thing?
+
+Each pass makes a reading more coherent. Coherence alone cannot answer that
+question. If nothing marks the difference, coherence is doing the job of
+correction.
+
+The lecture
+
+The test case for the verb is "What Is Metaphysics?", Freiburg, 24 July
+1929. A Postscript followed in 1943 and an Introduction in 1949.
+
+The audit follows one chain:
+
+a mood is reported
+→ the way things show up is said to shift
+→ what is revealed is named
+→ the name is given a verb
+→ the verb is given priority over negation and logic
+
+The evidence is one person describing his own experience in his own
+language. No second witness. No statement of what would count against it.
+No check outside his own words.
+
+Reporting a mood does not reveal a structure. Naming what appears does not
+find what produces it.
+
+The Nothing
+
+In anxiety, Heidegger says, everything loses its grip. Nothing in
+particular threatens, and everything slips. He calls what this reveals the
+Nothing.
+
+As a report of the experience, that is accurate. It agrees with Kierkegaard
+(1844) on one point: anxiety has no particular object. The question is
+which part is doing what.
+
+Here is a rival account. Fear has an address: the dog, the cliff. On this
+account anxiety has none because the alarm is not about a thing. It is the
+self-model checking its own standing, whether it holds and whether it goes
+on. The model finds no outside target because the target is the model.
+
+Everything slips at once because everything showed up through the model.
+When the model loses its grip, all it was rendering loses grip with it. The
+world does not recede. The rendering does.
+
+We hover with nothing to hold because the model looks for its own
+coordinate and gets no return. Non-return is not negation.
+
+If this account holds, the description stands but describes the self-model,
+not Being. Heidegger would then have read the model meeting its own
+boundary as the world disclosing itself: the mirror taken for the source.
+
+The hammer marks the contrast. In absorbed use the tool disappears, and so
+does the self-model: there is only the work. Anxiety is the reverse: no
+work, only the model running on itself. That suggests a test. Anxiety
+should track threats to standing and continuation rather than to things,
+and it should fade in absorbed work.
+
+The test has a difficulty, and it must be stated. The hammer shows a
+contrast between absorbed work and explicit concern with oneself. It does
+not show that the self-model has stopped. If the only way to detect the
+model is the model checking itself, the account can always reply: there was
+anxiety, so the model must have been checking itself. The obstacle would
+then sit inside the method used to overcome it, and the account would
+certify itself, the fault this essay finds in Heidegger.
+
+So change the question. The question is not whether the self-model is
+running. It is whether the operation waits for it. In absorbed work the
+operation does not wait: the work goes on, whatever the model is doing. On
+this account, in anxiety the operation stalls. The model has made itself a
+condition, and nothing proceeds until it has its verdict.
+
+The changed question gives the account an observable consequence. Specify
+the work in advance. If anxiety is reported while that work proceeds
+without waiting, the claim that anxiety requires a stall fails for that
+case. If the work stalls, a further test is needed to show what it waited
+for. Fatigue, uncertainty about the task or an outside obstruction can stop
+the same work. The stall puts the account at risk in one direction. It does
+not identify the cause in the other.
+
+Then the grammar changes: the Nothing itself nothings (GA 9: 114;
+Pathmarks, 90).
+
+The model's search returned undetermined: an empty drawer. Heidegger gave
+the report a capital letter and made it an object. Then he gave the object
+a verb. On its strongest reading, the Nothing lets things show up as things
+when their grip falls away. The self-model offers another account of the
+change. If a person's sense of standing organises how situations show up, a
+disturbance there could alter the whole scene without making any one thing
+its object. What does the Nothing let us distinguish that this account
+leaves unexplained? The lecture does not say.
+
+Here the empty drawer has been promoted to an employee.
+
+The lecture goes further. It says the Nothing comes before the "not" and
+before negation, and uses that to challenge logic's authority.
+
+The evidence
+
+Heidegger offers four examples of negativity lived before any "no" is
+spoken: rebuke, prohibition, failure and loss.
+
+They are real. They also show something he did not draw from them.
+
+There is no relation without boundary and distinction. A relation needs
+distinct positions and a boundary that gives each its responsibility. One
+person stands in many relations, with different boundaries in each. So the
+first question about any "no" is: which relation governs this move?
+
+Then the four cases separate.
+
+A prohibition states the boundary of permission before a move.
+
+A failure is a move that misses its completion condition.
+
+A rebuke is a judgment about a move. Its authority must be earned
+separately.
+
+A loss presupposes what was had: a relation whose boundary has moved.
+
+Logical negation does something else. It takes a statement and specifies
+its denial. "The move is not permitted" can put a boundary of permission
+into words. The logical "not" works the same whether that boundary was read
+correctly, misread or invented.
+
+This is where the priority claim fails. Every example already presupposes
+bounded relation. Each shows what a boundary means to someone living
+through it. None gives a reason to put the Nothing beneath that relation as
+its ground.
+
+The boundary gives the "no" its address. Logic gives it its form.
+
+No test proves the Nothing is not a ground. But the evidence Heidegger
+offers is fully accounted for by bounded relation, and gives the Nothing no
+work to do. The claim is unsupported by its own evidence.
+
+The critic demoted in advance
+
+Putting the Nothing first does not by itself rule out logical criticism.
+Logic can come second in lived experience and still be the right standard
+for judging a sentence.
+
+The fault is in how the claim is used. When logic objects, the reply
+invokes the claim under dispute: logic is ranked below the Nothing, so its
+objection arrives demoted. The 1943 Postscript repeats the move. It splits
+rigorous thinking from exact, calculating thinking, and files the logical
+critics under the second.
+
+An objection should be received, sorted, tested, and acted on. Here it is
+received, reclassified and set aside.
+
+Demoting the critic is not answering the critic.
+
+The critic who overreached
+
+In 1932 Rudolf Carnap made "the Nothing itself nothings" his textbook case
+of a sentence that only looks meaningful (Logical Positivism, 69).
+
+His objection has two parts. Grammar: "nothing" is a negation, not the name
+of a thing, yet the sentence treats it as a name and builds a verb from it.
+In a strict logical language the sentence cannot be written. Meaning: no
+observation bears on whether it is true.
+
+That shows the sentence fails Carnap's rules. To call it meaningless in
+every use, he must show his rules govern every use. He assumes it.
+
+Heidegger limits logic's authority by a priority he never tested. Carnap
+extends it by a reach he never established. Both legends fall.
+
+A critic's verdict is not a critic's proof.
+
+The second ground: appropriation
+
+In the later work, Being is no longer approached through us. Heidegger
+names Ereignis as what brings Being and time into their belonging together.
+In ordinary German the word means an event. Heidegger uses it in a
+technical sense, built on eigen, "own": the appropriation in which Being
+and the human are brought into what is their own. It is meant to name what
+makes occurrence possible, not one more occurrence. "There is Being" is
+read as "it gives Being" (On Time and Being, 5). Of Ereignis itself he
+says: it appropriates (On Time and Being, 24).
+
+Grant the technical meaning. The test is then the one already used on the
+Nothing.
+
+The positions are already named: Being and time. The claim that they belong
+together is already made. So the question is what appropriation adds to
+that claim. Does the word distinguish this belonging from other ways of
+belonging together? Does it say what each side does within it? Does it let
+us tell when they belong together and when they do not?
+
+If those answers are given, the term has done work. If they are not, the
+word repeats the belonging and gives it a name. "It appropriates" explains
+appropriation by appropriation. Nothing outside the sentence can test it.
+
+The early ground put the receiver where the source should be. The late
+ground names the belonging and has yet to show what the name adds.
+
+History as sent
+
+The late work also says that Being sends history in epochs: the Greek, the
+medieval, the technical. And "On the Essence of Truth" makes errancy part
+of the essence of truth itself (Pathmarks, 150).
+
+Two responsibilities must be kept apart here. A historical sending may
+describe the conditions under which a move becomes intelligible. It cannot
+answer for the move. An account of how an epoch reveals and conceals can
+leave responsibility for a particular act fully intact.
+
+The question is whether Heidegger supplies a way to keep those
+responsibilities distinct when he speaks of history as sent. Where he does
+not, the conditions of an act begin to stand in for the one who acts.
+
+The verbs
+
+The Nothing nothings (What Is Metaphysics?, 1929; GA 9: 114; Pathmarks, 90).
+The world worlds (The Origin of the Work of Art, 1935–36; Off the Beaten
+Track, 23).
+The thing things (The Thing, 1950; Poetry, Language, Thought, 174).
+Language speaks (Language, 1950; Poetry, Language, Thought, 198).
+Appropriation appropriates (Time and Being, 1962; On Time and Being, 24).
+
+Each sentence gives its subject something to do. Such an assignment may
+direct attention to a relation the reader had missed. The assignment alone
+cannot tell you whether it has done so. The question is whether it lets us
+recover a distinction we could not make before. So each sentence gets the
+same two questions:
+
+What distinction can we now make?
+
+What would count against that reading?
+
+Where the first has an answer and the second has an answer, the assignment
+has been put at risk, and it can earn its place. Where neither has an
+answer, the sentence certifies itself.
+
+Gertrude Stein wrote: "Rose is a rose is a rose is a rose" (Sacred Emily,
+1913). In this reading her repetition subtracts: each return of the word
+wears away what was added to it, until only the pointing is left.
+Heidegger's repetitions run the other way. Each return of the word adds an
+operation.
+
+The question with no finish line
+
+Being and Time (1927) announced two parts. Only part of the first appeared.
+That is a fact about the book. The sharper question is about the inquiry:
+
+What would count as an answer to the question of Being, and how would the
+inquiry know it had one?
+
+Without an answer, the reader can be sent round forever: told the question
+is not yet properly asked, given one more distinction, returned to the
+start. That is Kafka's court. The inquiry holds the reader and never says
+what would release them.
+
+Being toward death
+
+Heidegger asks us to run ahead toward our own death and take it up as our
+ownmost possibility.
+
+Read one way, this frees. It cuts through borrowed goals, shows what is
+yours to do, and lets you act and then stop.
+
+Read the other way, it binds. Facing death becomes a task that must be kept
+up and never rests. That is Sisyphus with a different stone.
+
+The text does not settle which. The first lets you stop. The second never
+does.
+
+Language
+
+Heidegger wrote that language is the house of Being. His method follows:
+the old roots of words are read as revealing what the words name.
+
+That moves the picture into the place of what it pictures. A word's history
+shows where the word has been. Whether it shows what is real needs a test
+the history cannot supply.
+
+Letting be
+
+Two late words describe something real.
+
+Gestell, enframing, names how a technical outlook turns everything into
+stock to be ordered and used. It is an exact picture of a frame that vetoes
+whatever arrives.
+
+Gelassenheit, letting be, is the counter-move. The word is Meister
+Eckhart's, and non-attachment was there long before him. It loosens the
+demand that everything fit a frame, and meets what arrives without turning
+it into stock.
+
+This is where, in his work, the demand stops coming first.
+
+It also returns to the circle, and to the rule Heidegger set for it. What
+shows that the thing, not the fore-structure, forced a revision? Letting be
+lets something arrive before the reading decides what it is. It answers the
+question only if that arrival can change the reading in a way the reading
+did not already prepare.
+
+What was already there
+
+The descriptions the essay has granted were not new.
+
+Suffering that arises from craving and clinging, including clinging to a
+sense of self, is the centre of the Buddhist account: the second noble
+truth names craving as its origin (Saṃyutta Nikāya 56:11), many centuries
+before 1929. Emptiness was there, treated as something to see through, not
+as something that acts. Letting be was there as non-attachment, and the
+word Gelassenheit is Eckhart's.
+
+The hammer is one case of a general fact. When any operation stops, what it
+was for comes into view: a stalled car shows the trip, a dropped call shows
+the conversation, a broken hammer shows the house. Anyone who has been
+interrupted knows it. Absorbed skill, the other half of the picture, is
+already the subject of the Zhuangzi's story of Cook Ding. Heidegger
+described one instance with care. He did not add the structure.
+
+Heidegger knew of the nearness. Otto Pöggeler reports that he acknowledged
+to visitors the closeness of his thinking to Daoism and Zen. William
+Barrett relays a report, which cannot be verified, that on reading D. T.
+Suzuki he said this was what he had been trying to say in all his writings.
+Reinhard May argues, controversially, that some of the later work borrows
+from German translations of Daoist and Zen classics. Critics reply that his
+evidence is not decisive. The audit does not need it: what matters is that
+the observations were there, not whether Heidegger took them.
+
+The difference lies in the direction. The Buddhist sources use these
+observations to dissolve the self that clings. Heidegger set them on a
+ground.
+
+The verdict
+
+Two grounds were placed. Neither was established. The early ground needs
+the dependency to reach from disclosure to what is disclosed, and that was
+never shown. The late ground names the belonging of Being and time and
+never shows what the name adds. Whatever depends on these grounds for its
+warrant has none.
+
+Nor are the grounds new as moves. A ground that will not take correction
+from outside has two ways to hold. It can promote the self: the receiver is
+given the say over the source. Descartes made that move. Or it can shut the
+world out: the account is made immune to what arrives. Camus made that
+move. The early Heidegger makes the first. The late Heidegger makes the
+second: appropriation appropriates, and nothing outside the sentence can
+test it. The sharpest case is the lecture itself. When logic challenges the
+priority of the Nothing, Heidegger uses that same priority to decide how
+much authority the objection has. The claim under review sets the rules of
+its own review. That is where the audit bites.
+
+The move was not forced. Hume proposed that simple ideas derive from
+corresponding impressions. Then he imagined someone supplying a shade of
+blue they had never seen. He accepted it as an exception and kept the
+general maxim. He let the case count against the universal claim. The
+principle did not get to disqualify the case. Heidegger's did.
+
+The description of anxiety stands. The self-model gives an account of why
+an entire situation can lose its grip without a particular object of fear.
+The account makes a prediction: the work stalls. Anxiety while the
+specified work continues without waiting would count against it. A stall
+alone leaves the cause open. Heidegger's Nothing makes no prediction. The
+lecture gives no way to tell whether the Nothing explains the change it
+names. The rival account earns a chance to be tested. Being testable does
+not make it true. Independently of that test, Heidegger's examples of
+rebuke, prohibition, failure and loss give no warrant for the priority of
+the Nothing over negation.
+
+So the account is this. Heidegger gave careful descriptions. He did not
+show that they needed the ground he gave them.
+
+Heidegger rendered a real experience through an untested verb.
+
+The experience survived.
+
+The verb was never put at risk.
+
+The close
+
+Heidegger heard something in German that many readers had missed. The
+question is what the German let him hear, and what it taught him to hear
+everywhere.
+
+Early, the question is whether the receiver governs what can appear. Late,
+the question is whether appropriation earns the work it is given. At both
+points the test is the same: state the relation, distinguish the
+responsibilities, and show what the verb lets us see. The Nothing has been
+put through that test. The other verbs are still owed it.
+
+References
+
+Barrett, W. (ed.) (1956). Zen Buddhism: Selected Writings of D. T. Suzuki.
+Garden City, NY: Doubleday Anchor. Introduction, p. xi.
+
+Camus, A. (1942). The Myth of Sisyphus. Trans. J. O'Brien. New York: Knopf,
+1955.
+
+Carnap, R. (1932). Überwindung der Metaphysik durch logische Analyse der
+Sprache. Erkenntnis 2, 219–241. English: The Elimination of Metaphysics
+Through Logical Analysis of Language. In A. J. Ayer (ed.), Logical
+Positivism. New York: Free Press, 1959.
+
+Eckhart, Meister. The Essential Sermons, Commentaries, Treatises, and
+Defense. Trans. E. Colledge and B. McGinn. New York: Paulist Press, 1981.
+
+Heidegger, M. (1976). Wegmarken. Gesamtausgabe 9. Frankfurt: Klostermann.
+Cited as GA 9.
+
+Heidegger, M. (1927). Being and Time. Trans. J. Macquarrie and E. Robinson.
+Oxford: Blackwell, 1962. Cited by the German pagination (H.).
+
+Heidegger, M. (1929). What Is Metaphysics? Inaugural lecture, University of
+Freiburg, 24 July 1929. With the Postscript (1943) and Introduction (1949).
+In Pathmarks, ed. W. McNeill. Cambridge: Cambridge University Press, 1998.
+
+Heidegger, M. (1930). On the Essence of Truth. In Pathmarks, 1998.
+
+Heidegger, M. (1935–36). The Origin of the Work of Art. In Off the Beaten
+Track, trans. J. Young and K. Haynes. Cambridge: Cambridge University
+Press, 2002.
+
+Heidegger, M. (1946). Letter on Humanism. In Pathmarks, 1998.
+
+Heidegger, M. (1950). The Thing. In Poetry, Language, Thought, trans. A.
+Hofstadter. New York: Harper & Row, 1971.
+
+Heidegger, M. (1950). Language. In Poetry, Language, Thought, 1971.
+
+Heidegger, M. (1954). The Question Concerning Technology. In The Question
+Concerning Technology and Other Essays, trans. W. Lovitt. New York: Harper
+& Row, 1977.
+
+Heidegger, M. (1959). Gelassenheit. English: Memorial Address and
+Conversation on a Country Path. In Discourse on Thinking, trans. J. M.
+Anderson and E. H. Freund. New York: Harper & Row, 1966.
+
+Heidegger, M. (1962). Time and Being. Lecture, University of Freiburg, 31
+January 1962. In On Time and Being, trans. J. Stambaugh. New York: Harper &
+Row, 1972.
+
+Hume, D. (1748). An Enquiry Concerning Human Understanding. Section II.
+
+Kafka, F. (1925). The Trial.
+
+Kierkegaard, S. (1844). The Concept of Anxiety. Trans. R. Thomte.
+Princeton: Princeton University Press, 1980.
+
+May, R. (1996). Heidegger's Hidden Sources: East Asian Influences on His
+Work. Trans. G. Parkes. London: Routledge.
+
+Pöggeler, O. (1987). In G. Parkes (ed.), Heidegger and Asian Thought.
+Honolulu: University of Hawaii Press, p. 49.
+
+Saṃyutta Nikāya 56:11, Dhammacakkappavattana Sutta. Trans. Ṭhānissaro
+Bhikkhu, dhammatalks.org.
+
+Stein, G. (1913). Sacred Emily. In Geography and Plays. Boston: Four Seas,
+1922.
+
+Zhuangzi. Chapter 3, Nourishing the Lord of Life (Cook Ding).

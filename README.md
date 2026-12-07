@@ -63,6 +63,10 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Theorem 20 · The Gift](papers/theorem-20-the-gift.txt)
 - [Theorem 21 · The Release](papers/theorem-21-the-release.txt)
 
+## Philosophical audits
+
+[The Nothing Got a Job](papers/the-nothing-got-a-job.txt) reads Martin Heidegger against a structural test of what each part does and what gives it the right to do it.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
