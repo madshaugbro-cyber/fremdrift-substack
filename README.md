@@ -52,6 +52,10 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [V · NC7 Operational Architecture · NC × LX × BA-LX](papers/nc7-operational-architecture.txt) develops reception, correction, and passage. The essay is the 9 October 2026 reception amendment.
 
+### Laboratory 8 companion reading
+
+[Daily Paper Audit · Observational Cosmology · Hubble 1929](papers/paper-audit-observational-cosmology-hubble-1929.txt) examines how Hubble’s distance–velocity relation survived a correction to its numerical calibration.
+
 ## Theorems 18–21
 
 - [Theorem 18 · Transformational Completion and Recoverable Continuity](papers/theorem-18-transformational-completion-and-recoverable-continuity.txt)

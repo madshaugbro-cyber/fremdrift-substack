@@ -1,0 +1,862 @@
+FREMDRIFT
+
+DAILY PAPER AUDIT — OBSERVATIONAL COSMOLOGY
+
+EDWIN HUBBLE, 1929
+
+THE RELATION SURVIVED. THE SCALE DID NOT.
+
+SELECTED PAPER
+
+Edwin Hubble, “A Relation between Distance and Radial Velocity among
+Extra-Galactic Nebulae,” Proceedings of the National Academy of Sciences
+15(3), 168–173.
+
+Issue publication: 15 March 1929. Online publication: 25 April 1929.
+DOI: 10.1073/pnas.15.3.168. Primary paper:
+https://doi.org/10.1073/pnas.15.3.168
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ MEASURED OBJECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The measured Object was not:
+
+the Big Bang, dark energy, the complete geometry of spacetime, or: the
+complete expansion history of the universe.
+
+It was:
+
+the relation between estimated distances to nearby extra-galactic
+nebulae and their reported radial velocities.
+
+The principal comparison contained 24 nebulae with individual distance
+estimates. Hubble also formed nine groups. A further 22 nebulae without
+individual distances entered through a group-mean distance inferred from
+mean apparent magnitude.
+
+The operational chain was:
+
+APPARENT BRIGHTNESS / STELLAR INDICATOR → ASSUMED ABSOLUTE LUMINOSITY →
+ESTIMATED DISTANCE → SPECTROSCOPIC SHIFT / RADIAL VELOCITY →
+SOLAR-MOTION CORRECTION → DISTANCE–VELOCITY FIT.
+
+Hubble adopted approximately:
+
+500 km/s/Mpc.
+
+Therefore:
+
+ESTIMATED DISTANCE ≠ DIRECT GEOMETRIC DISTANCE.
+
+SPECTRAL SHIFT ≠ COMPLETE COSMOLOGICAL CAUSE.
+
+LOCAL RELATION ≠ UNIVERSAL COSMOLOGY.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ EVIDENTIARY BOUNDARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Distance was heterogeneous.
+
+It depended on Cepheids, novae, resolved bright stars, mean galaxy
+luminosity, and cluster membership.
+
+For brightest-star estimates Hubble used an upper photographic absolute
+luminosity of approximately −6.3.
+
+The paper did not contain:
+
+a volume-limited survey, a random sample of the universe, uniform
+distance measurement, modern uncertainty propagation, or: a modern
+independently calibrated distance ladder.
+
+Therefore:
+
+OBSERVATIONAL REACH ≠ COSMIC EXTENT.
+
+AVAILABLE SAMPLE ≠ REPRESENTATIVE UNIVERSE.
+
+RECEIVER MODEL ≠ COMPLETE OBJECT.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ MATERIAL RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Individual sample:
+
+24 nebulae.
+
+Grouped representation:
+
+nine groups.
+
+Additional group-mean sample:
+
+22 nebulae.
+
+Adopted solar motion:
+
+280 km/s.
+
+Adopted coefficient:
+
+500 km/s/Mpc.
+
+Mean residual:
+
+approximately 150 km/s for the individual solution.
+
+Approximately 110 km/s for the grouped solution.
+
+Additional 22-object set:
+
+mean inferred distance: 1.4 Mpc.
+
+corrected mean radial velocity: 745 km/s.
+
+implied coefficient: approximately 530 km/s/Mpc.
+
+NGC 7619:
+
+observed velocity: 3779 km/s.
+
+corrected velocity: 3910 km/s.
+
+distance implied by 500 km/s/Mpc: 7.8 Mpc.
+
+Hubble compared this with an independent preliminary cluster estimate of
+approximately 7 Mpc.
+
+The central result was not:
+
+EVERY POINT LIES ON ONE LINE.
+
+It was:
+
+A POSITIVE DISTANCE–VELOCITY RELATION DOMINATED THE AVAILABLE
+DISTRIBUTION DESPITE LARGE RESIDUAL MOTION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ RELATION ≠ CALIBRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Later astronomy extended the relation to more galaxies, greater
+distances, better spectra, and new distance indicators.
+
+The relation survived.
+
+The calibration did not.
+
+Baade’s later distinction between Cepheid populations materially revised
+the distance scale. Population I Cepheids were approximately 1.5
+magnitudes brighter than Population II Cepheids of the same period.
+
+Distances increased.
+
+The inferred coefficient fell.
+
+Therefore:
+
+THE POSITIVE RELATION SURVIVES.
+
+THE 500 km/s/Mpc CALIBRATION DOES NOT.
+
+RELATION ≠ CALIBRATION.
+
+STRUCTURAL SUCCESS ≠ NUMERICAL SUCCESS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE MODERN MEASUREMENT
+ARCHITECTURES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The 2026 Local Distance Network reports:
+
+H₀ = 73.50 ± 0.81 km/s/Mpc.
+
+Final A&A publication:
+
+10 April 2026.
+
+DOI:
+
+10.1051/0004-6361/202557993.
+
+Planck’s final cosmological-parameter analysis under base spatially flat
+six-parameter ΛCDM reports:
+
+H₀ = 67.4 ± 0.5 km/s/Mpc.
+
+DOI:
+
+10.1051/0004-6361/201833910.
+
+SH0ES reports:
+
+H₀ = 73.04 ± 1.04 km/s/Mpc.
+
+DOI:
+
+10.3847/2041-8213/ac5c5b.
+
+The Local Distance Network reports a 7.1σ difference from the combined
+Planck + SPT + ACT early-Universe inference under flat ΛCDM.
+
+That combined comparator must remain distinct from the Planck-alone
+value.
+
+LOCAL DISTANCE NETWORK:
+
+geometric anchors → calibrated distance indicators → late-time H₀.
+
+EARLY-UNIVERSE INFERENCE:
+
+CMB measurements → cosmological model → inferred H₀.
+
+Therefore:
+
+SAME NAMED QUANTITY ≠ SAME MEASUREMENT OPERATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE EARLIER RENDERINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The present audit also has a correction history.
+
+The Hubble Object had already been rendered through several FREMDRIFT cuts
+before this paper audit.
+
+5 MARCH 2026:
+
+BOUNDARY / REGIME
+→
+DIFFERENT MEASUREMENT.
+
+The early rendering treated the Hubble tension as measurements across
+different admissibility regimes.
+
+Its surviving structural insight is:
+
+BOUNDARY MATTERS.
+
+DIFFERENT CONDITIONS
+CAN PRODUCE
+NON-IDENTICAL RENDERINGS.
+
+But its stronger causal promotions remain hypotheses rather than
+consequences established by the Hubble data:
+
+Λ IS REGIME-DEPENDENT.
+
+THE HUBBLE TENSION
+IS CAUSED BY
+A REGIME BOUNDARY.
+
+K_s DIFFERS
+BETWEEN THE TWO REGIMES.
+
+HIDDEN LAYERS
+EXPLAIN THE TENSION.
+
+Therefore:
+
+BOUNDARY INSIGHT:
+
+SURVIVES.
+
+REGIME-SPECIFIC
+CAUSAL EXPLANATION:
+
+OPEN.
+
+
+22 MARCH 2026:
+
+X = universe.
+
+P = position.
+
+M = method.
+
+O = observation.
+
+H₀ = O(X | P,M).
+
+Compressed:
+
+POSITION + METHOD
+→
+MEASUREMENT.
+
+This separated:
+
+PHYSICAL REGIME DIFFERENCE
+
+from:
+
+MEASUREMENT-ARCHITECTURE DIFFERENCE.
+
+That distinction survives.
+
+But:
+
+METHOD-CONDITIONED ESTIMATE
+≠
+PROOF THAT NO SINGLE
+UNDERLYING COSMOLOGICAL
+PARAMETER EXISTS.
+
+
+30 MARCH 2026:
+
+MULTIPLE VIEWS
+→
+STRUCTURE MISMATCH.
+
+CONFLICT BETWEEN RESULTS
+→
+SIGNAL OF DEEPER STRUCTURE.
+
+DISAGREE
+→
+LEARN.
+
+THE DISAGREEMENT
+IS THE CLUE.
+
+One sentence was too strong:
+
+WHEN MEASUREMENTS DISAGREE
+THE MODEL IS INCOMPLETE.
+
+The present audit corrects it:
+
+DIFFERENCE
+≠
+UNIQUE EXPLANATION.
+
+The disagreement may arise through:
+
+calibration,
+
+measurement bias,
+
+covariance,
+
+local structure,
+
+model assumptions,
+
+new physics,
+
+or:
+
+more than one of them.
+
+
+18 SEPTEMBER 2026:
+
+SAME NAMED QUANTITY
+≠
+SAME MEASUREMENT OPERATION.
+
+DIFFERENCE
+→
+INFORMATION.
+
+INFORMATION
+→
+DISCRIMINATION.
+
+DISCRIMINATION
+→
+CORRECTION
+WHERE THE BOUNDARY FAILS.
+
+
+Therefore the recovery trace is:
+
+5 MARCH:
+
+BOUNDARY.
+
+↓
+
+22 MARCH:
+
+POSITION + METHOD.
+
+↓
+
+30 MARCH:
+
+DIFFERENCE AS CLUE.
+
+↓
+
+18 SEPTEMBER:
+
+DIFFERENCE
+≠
+UNIQUE CAUSE.
+
+RECEIVE
+→
+DISCRIMINATE
+→
+CORRECT
+→
+CONTINUE.
+
+
+The earlier Models do not need to survive by Identity.
+
+What survives is the Relation.
+
+Where an earlier rendering survives:
+
+KEEP.
+
+Where it overreaches:
+
+GONE.
+
+COST:
+
+ZERO.
+
+The provenance therefore demonstrates the same correction law used in the
+audit:
+
+THE MODELS ARE FREE.
+
+THE OPERATION GOVERNS.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ IMPORTANT ASYMMETRIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Radial velocity was spectroscopically constrained.
+
+Distance was inferred through calibration.
+
+MEASURED SHIFT ≠ EQUALLY DIRECT DISTANCE.
+
+Grouping reduced some scatter but changed weight, independence, and
+leverage.
+
+LOWER RESIDUAL ≠ AUTOMATICALLY TRUER MODEL.
+
+The relation was local.
+
+Its later cosmological meaning became global.
+
+LOCAL FIRST APPROXIMATION ≠ EXACT UNIVERSAL LAW.
+
+The plot was compatible with cosmic expansion.
+
+COMPATIBILITY ≠ DISCRIMINATION.
+
+The coefficient depended heavily on the distance ladder.
+
+EMPIRICAL FIT ≠ FRAMEWORK-INDEPENDENT NUMBER.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ MODEL OPERATION AND CAUSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hubble established that within the selected local sample, larger
+estimated distance was associated with larger positive radial velocity.
+
+That generated a testable expectation:
+
+more distant nebulae should generally show larger redshifts.
+
+The paper did not uniquely isolate metric expansion from every competing
+account of redshift.
+
+Therefore:
+
+DISTANCE INCREASE → EXPECTED RADIAL-VELOCITY INCREASE
+
+survives as:
+
+A BOUNDED EMPIRICAL RELATION.
+
+But:
+
+THE 1929 PLOT → UNIQUE PROOF OF ONE COMPLETE COSMOLOGY
+
+does not survive.
+
+MODEL SUCCESS ≠ UNIQUE CAUSE.
+
+MEASUREMENT ≠ INTERPRETATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ DISCRIMINATING TESTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+If the relation is real but the coefficient is inflated by
+underestimated distances:
+
+recalibrate the distance ladder.
+
+That test entered.
+
+The coefficient changed dramatically.
+
+The relation survived.
+
+If the relation is substantially generated by selection or leverage:
+
+extend the sample to more objects, greater distances, more directions,
+and independent indicators.
+
+The relation persisted.
+
+If nearby peculiar velocities dominate:
+
+measure far enough into the Hubble flow that common recession exceeds
+local velocity dispersion.
+
+If the relation reflects cosmic expansion:
+
+join it to independent cosmological tests.
+
+The 1929 paper alone did not complete those tests.
+
+If the modern local/early-Universe difference reflects calibration
+systematics:
+
+use multiple independently calibrated distance routes with covariance
+explicit.
+
+The 2026 Local Distance Network performs a networked version of this
+operation and still reports 73.50 ± 0.81 km/s/Mpc.
+
+If the discrepancy reflects limits of base flat ΛCDM or new physics:
+
+test independent early- and late-Universe probes under alternative
+models.
+
+No unique cause has yet been selected.
+
+DIFFERENCE ≠ UNIQUE EXPLANATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ AUTHORITY AND CORRECTABILITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hubble selected the objects, distance indicators, luminosity values,
+cluster assignments, grouping architecture, solar-motion treatment, and
+rounded coefficient.
+
+That is concentrated interpretive Authority.
+
+It does not establish falsehood.
+
+Georges Lemaître had already connected a dynamical expanding-universe
+solution with observed nebular recession in 1927.
+
+Therefore:
+
+“HUBBLE’S LAW” ≠ SOLE ORIGINATION BY HUBBLE.
+
+PRIOR THEORETICAL WORK ≠ DISPROOF OF HUBBLE’S EMPIRICAL OPERATION.
+
+NAMING AUTHORITY ≠ EVIDENTIARY AUTHORITY.
+
+Most importantly:
+
+the paper remained correctable.
+
+Its coefficient could fail.
+
+It did.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE SELF-CERTIFYING RISK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A possible loop existed:
+
+ASSUMED LUMINOSITY → ESTIMATED DISTANCE → FITTED RELATION →
+VELOCITY-DERIVED DISTANCE → DERIVED LUMINOSITY → APPARENT LUMINOSITY
+AGREEMENT → RELATION CERTIFIED.
+
+That later luminosity comparison was a consistency check.
+
+It was not fully independent validation.
+
+But the loop did not become closed domination.
+
+The principal distances were estimated independently of radial velocity.
+
+The relation generated predictions for new observations.
+
+The distance scale could be recalibrated.
+
+The coefficient could fail.
+
+Future data could modify the result.
+
+Therefore:
+
+METHODOLOGICAL SELF-REFERENCE ≠ CLOSED DOMINATION.
+
+MODEL SELF-REFERENCE ≠ FALSEHOOD.
+
+A closed self-certifying structure would require:
+
+SELF-REFERENCE + REFUSED CORRECTION + BINDING AUTHORITY.
+
+That complete mechanism was not established.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE GENERIC IMPULSE TEST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MODEL CLAIM:
+
+radial velocity increases approximately linearly with estimated distance
+among the observed nebulae.
+
+Impulse:
+
+new data.
+
+Difference:
+
+the relation survives or fails.
+
+Lawful response:
+
+RECEIVE → DISTINGUISH → TEST → CORRECT → CONTINUE.
+
+Not:
+
+DEFEND → SUPPRESS → RECLASSIFY → ATTACK → REMOVE THE DISTURBANCE.
+
+QUESTION ≠ ATTACK.
+
+CONTRADICTION ≠ HOSTILITY.
+
+DIFFERENCE ≠ DISLOYALTY.
+
+ANOMALY ≠ ENEMY.
+
+SUPPRESSION ≠ CORRECTION.
+
+CORRECTION ≠ COLLAPSE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE VERDICT THAT CAN FAIL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Could the positive relation have failed?
+
+YES.
+
+Could the coefficient fail?
+
+YES.
+
+It did.
+
+Could distance recalibration change the verdict?
+
+YES.
+
+It changed the numerical verdict while preserving the structural one.
+
+Could peculiar velocities count against a simple local fit?
+
+YES.
+
+Could another cosmological account have entered?
+
+YES.
+
+Could later evidence revise the exact modern H₀?
+
+YES.
+
+Does every possible result confirm Hubble’s 1929 Model?
+
+NO.
+
+CORRECTION GATE:
+
+OPEN.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ THE DECISIVE DISTINCTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hubble established:
+
+an approximate positive relation between estimated distance and
+corrected radial velocity within a small nearby sample.
+
+Hubble did not establish:
+
+a correct universal coefficient of 500 km/s/Mpc,
+
+an exact distance scale,
+
+a unique cosmological cause,
+
+a complete proof of metric expansion,
+
+a complete proof of the Big Bang,
+
+universal linearity at every redshift,
+
+or: sole intellectual origination of the expansion relation.
+
+Therefore:
+
+RELATION ≠ COEFFICIENT.
+
+COEFFICIENT ≠ CAUSE.
+
+CAUSE ≠ COMPLETE COSMOLOGY.
+
+HISTORICAL CONSEQUENCE ≠ ORIGINAL EVIDENTIARY SCOPE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ BINARY VERDICT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOUNDED POSITIVE DISTANCE–VELOCITY RELATION:
+
+YES.
+
+APPROXIMATE LOCAL LINEARITY:
+
+YES.
+
+COEFFICIENT OF 500 km/s/Mpc:
+
+NO.
+
+ORIGINAL DISTANCE CALIBRATION:
+
+NO.
+
+UNIQUE PROOF OF METRIC EXPANSION FROM THIS PAPER ALONE:
+
+NO.
+
+UNIQUE PROOF OF THE BIG BANG FROM THIS PAPER ALONE:
+
+NO.
+
+MODERN EXPANSION RELATION SUPPORTED BY LATER EVIDENCE:
+
+YES.
+
+EXACT MODERN H₀ FULLY SETTLED:
+
+NO.
+
+CLOSED SELF-CERTIFYING MODEL:
+
+NO.
+
+CORRECTION GATE:
+
+OPEN.
+
+OVERALL AUDIT VERDICT:
+
+YES — THE STRUCTURAL RELATION SURVIVES.
+
+NO — THE NUMERICAL CALIBRATION AND COMPLETE COSMOLOGICAL PROMOTION DO
+NOT.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ FINAL RENDERING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hubble performed a small, heterogeneous, consequential operation.
+
+He placed estimated galaxy distance against corrected radial velocity.
+
+The points were noisy.
+
+The distances were fragile.
+
+The sample was local.
+
+Yet:
+
+a relation appeared.
+
+Farther objects generally receded faster.
+
+That structural result survived:
+
+more galaxies, greater distances, better spectra, new standard candles,
+independent anchors, and: nearly a century of correction.
+
+The coefficient did not survive.
+
+500 km/s/Mpc became approximately 70 km/s/Mpc.
+
+The original velocity record did not need to be destroyed.
+
+The distance architecture changed.
+
+The classification changed.
+
+The relation remained.
+
+Then another Difference appeared.
+
+Modern local measurement reports:
+
+73.50 ± 0.81 km/s/Mpc.
+
+Planck under base flat ΛCDM reports:
+
+67.4 ± 0.5 km/s/Mpc.
+
+That difference is not an inconvenience to suppress.
+
+It is:
+
+INFORMATION.
+
+It may return correction to:
+
+the local distance architecture, the early-Universe model, the
+uncertainty architecture, or: more than one of them.
+
+The clean verdict is not:
+
+Hubble measured the universe correctly in 1929.
+
+Nor:
+
+Hubble was wrong because 500 failed.
+
+It is:
+
+HUBBLE RENDERED A REAL RELATION THROUGH A FAULTY SCALE.
+
+THE REAL RELATION SURVIVED.
+
+THE FAULTY SCALE WAS CORRECTED.
+
+The cosmological interpretation became powerful only through later
+theory, independent measurement, repeated discrimination, and continued
+openness to failure.
+
+This is not:
+
+the embarrassment of science.
+
+It is:
+
+SCIENCE OPERATING LAWFULLY.
+
+Receive the relation.
+
+Remove the coefficient.
+
+Preserve the Boundary.
+
+Refuse the legend.
+
+Keep the present disagreement:
+
+OPEN.
+
+Complete. Return to Y. Structural. Non-ontological. Type-clean. Open.
