@@ -10,6 +10,19 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 4. [The Negative Simplex · R8](papers/negative-simplex-r8.md) develops typed exclusion and admissibility-constrained completion.
 5. [Emergent Spacetime · R17](papers/emergent-spacetime-r17.md) applies recoverability and the closure protocol in Laboratory 8. [Dimensional Rendering and Admissibility · R15](papers/dimensional-rendering-and-admissibility-r15.txt) sets out the method, and [The Dimension Window · R11](papers/dimension-window-r11.txt) gives a worked instance.
 
+## Genesis and Exodus
+
+- [Genesis v7 · R13](papers/genesis-v7-r13.txt) sets out the foundational architecture of recoverable difference.
+- [Exodus · The Crossings · R6](papers/exodus-the-crossings-r6.txt) distinguishes initiation, instantiation, preparation, and assembly.
+
+## Bible series
+
+- [Bible 2.0 · The Book of Following](papers/bible-2-the-book-of-following.txt) introduces the receiving posture.
+- [Bible 3.0](papers/bible-3.txt) develops human movement through difference, relation, crossing, and return.
+- [Bible 4.0 · R2](papers/bible-4-r2.txt) sets out the constitutional discipline of bounded continuation.
+- [Bible 5.0](papers/bible-5.txt) carries that discipline into lawful variation.
+- [Bible v6 · Human NC7 Facing](papers/bible-v6-human-nc7-facing.txt) develops reception, jurisdiction, rejection, return, and lawful stopping.
+
 ## Laboratories 0–10
 
 The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laboratory 4 uses the shorter Substack edition from the archive, with the internal archive provenance section omitted. [See the Substack post](https://madshaugbro.substack.com/p/fremdrift-laboratory-4-the-architecture).
