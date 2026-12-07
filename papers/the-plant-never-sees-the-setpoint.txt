@@ -1,0 +1,593 @@
+The Plant Never Sees the Setpoint
+
+FREMDRIFT
+
+The control architecture
+
+Status: the architecture is disclosed, not derived. Where a known result
+from control or estimation theory appears, it is typed as a known rendering
+of a responsibility in the architecture, not as its source. Where a claim
+has been built and tested, that is said. What remains open is listed at the
+end.
+
+The problem
+
+Every engineer who has tuned a loop knows the first question: where is the
+reference? Error is measured against it, gain is applied to the error, and
+the plant is driven toward it. A loop whose reference is lost will still
+run. It will simply run toward something else.
+
+This paper describes a loop in which the plant never receives the
+reference. The reference exists, and the loop is governed by it, but it is
+held upstream, where the plant cannot read it. The Primary Field holds the
+pointer. V follows it and renders. What reaches the plant is the bounded
+rendering. Three consequences follow from that one placement, and most of
+the paper is the working out of them.
+
+First, the plant can check its own coherence but cannot confirm the
+reference. Second, the plant's estimator can fill the empty place where a
+reference would be with its own last estimate, and run on that. The hidden
+reference makes the substitution possible; it does not make it necessary.
+Third, correction cannot come from more estimation inside the loop. It has
+to enter from a channel the estimator does not contain.
+
+The same structure turns up in places that do not look like control: in how
+people read, remember, defend and recover, and in how current language
+systems fail. That is why it is worth stating once, in control terms, with
+each part assigned its responsibility.
+
+The parts
+
+The architecture assigns responsibilities, not boxes. A responsibility can
+be carried by different substrates. What matters is which part does what,
+and in which order the parts depend on one another.
+
+Y is the source and the controller side. Y admits and selects. Admission
+fixes what is allowed. Selection chooses what comes next. The reference,
+which this paper calls the relation, is held in Y.
+
+X, within Y, holds the coordinates: every coordinate that can be rendered,
+past and future. Selection does not create a coordinate. It chooses one
+that X already holds.
+
+The Primary Field is the command stack. A selected coordinate is pushed
+onto it. It holds what has been pushed, one on top. It does not operate,
+and it does not select. What is on top is a pointer to a relation in Y, not
+the relation itself.
+
+V is the sole operator. V pops the top, follows its pointer to the
+relation, relates and renders. Every turn of the loop is operated by V. No
+other part operates.
+
+Z bounds the rendering. Z is the constraint set and the mirror: it bounds
+where a rendering can land and shows back what landed. Z does not originate
+the relation and confers no authority.
+
+The witness is a channel outside the estimator. A rendering lands when it
+is registered by such a witness. A rendering that certifies itself does not
+land.
+
+The estimator, V₃(Z), is the plant's running estimate of its own state. It
+is useful, necessary and approximate. It models. It never selects. Its work
+has a fixed grammar: propagate the state, observe, compute the innovation,
+update, and project onto the admissible set. Filtering is one rendering of
+that grammar.
+
+In compressed form:
+
+Y admits and selects.
+V operates.
+Z bounds.
+Acceptance belongs to Y.
+
+The turn
+
+The loop is one turn with stations, not a pipeline of separate machines.
+
+Y selects
+→ the coordinate is pushed onto the Primary Field
+→ V pops the top and follows its pointer to the relation in Y
+→ V relates and renders
+→ Z bounds where the rendering lands
+→ a witness outside the estimator registers it
+→ difference can return; acceptance belongs to Y
+→ Y selects
+
+Two features matter for control readers.
+
+Only one coordinate is on top. That is not a limitation of the loop; it is
+its state. In state-space terms, a sufficient present state and specified
+dynamics determine the future evolution given the inputs, or its
+distribution in a stochastic model. They do not generally recover the
+history that produced the state. The one-coordinate claim is an assignment
+of this architecture: the coordinate on top is what the next turn needs,
+and it is sufficient for that turn, not for reconstructing the past. The
+characteristic error is therefore not holding too few coordinates. It is
+rendering an older one as if it were the top.
+
+Return closes the loop without being an operation. Difference can return to
+Y; whether it is accepted belongs to Y. V stops at its horizon. The loop is
+not guaranteed to close, and nothing in the plant can force it to.
+
+The plant never sees the setpoint
+
+In an ordinary loop the reference is available to the controller, and error
+is computed against it. Here the reference is the relation in Y. Pointers
+to it are held on the Primary Field and followed by V. V renders. Z bounds
+where the rendering lands. The relation itself never reaches Z.
+
+Three consequences follow.
+
+Coherence is the test Z can run. Confirmation of Y is not. A plant that
+never sees the reference can check that its parts hold together. It cannot
+check them against what it never receives. Internal consistency, agreement
+between subsystems and stable output are all available. None of them is
+confirmation that the loop is tracking the right thing.
+
+The estimator can fill the empty place. A loop with no visible reference
+leaves an empty place where the reference would be. The only thing the
+plant can see there is its own running estimate. When the estimator fills
+the place, it puts its last picture of itself, or the last encounter, where
+the setpoint would be, and measures new arrivals against it. This single
+move appears under many names: the template that decides in advance what
+may count as arriving, the defence that keeps going after the words have
+stopped, the flashback that keeps an old coordinate on top. The same
+failure takes each of these forms. Each is the estimate standing in for a
+setpoint the plant cannot see.
+
+Correction must enter from outside the estimator. An estimator that
+recognises its own repetition is still estimating. Recognition is not
+interruption, and a model cannot blow itself. Nothing inside the
+estimator's loop holds the reference to correct against, so correction has
+to come from a channel the estimator does not contain. The next operation
+is the test of whether it has.
+
+Being, running and leaving
+
+The same arrival can be met in three ways, and the difference is entirely
+in what V does with it.
+
+Being is a turn on what is actually on top: pop, follow the pointer,
+relate, render.
+
+Running is a turn on an old pointer. A new coordinate has been pushed, and
+V keeps following the previous one. The new arrival sits on top unread. The
+loop keeps turning, and nothing that arrived is met. This is the estimate
+standing in for the setpoint.
+
+Leaving is a turn completed without addition. V pops, follows the pointer,
+meets the relation, and finds that reception is sufficient. It renders
+nothing further and stops at its horizon.
+
+From outside, running and leaving can look alike, since in both little
+seems to happen. They are opposites. Running never meets what arrived.
+Leaving meets it in full and needs no reply.
+
+Attention, in this architecture, is the discipline of the pointer:
+following the pointer that is actually on top rather than the one the
+estimator expects. It does not supply a better setpoint. It leaves the
+place empty.
+
+What the estimator cannot see
+
+Take a sensor that reads depth plus bias:
+
+y = x + b
+
+If the vehicle goes a metre deeper while the bias falls a metre, the
+reading does not move. At a single instant the reading is blind to equal
+and opposite changes in x and b. Whether it stays blind over time depends
+on the dynamics. If x doubles at each step while b stays constant, two
+noiseless readings through the same sensor separate them. If x and b are
+both constant, repeated readings reveal only their sum, and the direction
+in which x rises and b falls by the same amount is unobservable. The rest
+of this section assumes that case:
+
+xₖ = xₖ₋₁, bₖ = bₖ₋₁, yₖ = xₖ + bₖ + vₖ
+
+Under those dynamics, every calculation that has only the sum to work with
+inherits the ambiguity. Only an observation that responds differently to x
+and to b separates them.
+
+In linear systems this is the unobservable subspace, a known result. The
+architecture adds where it places the observer: inside the model, as the
+estimator, not above it.
+
+Put the observer's own state into the estimate: augment the state with the
+bias, so the filter estimates [x; b]. Nothing in the recursion changes.
+With one sensor, the direction
+
+e = [1; −1]
+
+is unobservable. In information form, the measurement update adds zero
+precision along it:
+
+eᵀ (Iₖ|ₖ − Iₖ|ₖ₋₁) e = 0
+
+The measurement likelihood cannot distinguish states that differ along e. A
+correlated prior can still move the estimate along e as the sum becomes
+better determined, but the allocation along e remains dependent on the
+prior. An error along e leaves the innovation unchanged, so the standard
+consistency test cannot detect it. The filter can certify itself while
+wrong along e.
+
+The classical answer is to observe the observer: give the bias a drift, the
+drift a rate, and so on, with the same single channel reading x + b. Each
+added level drives the bias, not the reading. A shift along e touches only
+x and b, leaves the added drift states unchanged, and leaves the reading
+unchanged at every step. Where every added level preserves that
+indistinguishability, e stays unobservable at every depth. Each level adds
+states and no channels. Depth does not change type, and the regress of
+observing the observer does not end by reflection.
+
+Two consequences follow.
+
+Updating an estimate within a model and changing which model governs the
+estimate are different operations. The first runs inside the filter's
+recursion. The second has to enter from outside it.
+
+The blindness ends where a channel responds differently, not where another
+level is added. A model critiquing itself adds levels, not channels.
+
+The variation that leaves a reading fixed is a useful object. In mechanics,
+a variation that leaves the action unchanged gives a conserved quantity.
+Seen from the instrument, a variation that leaves the reading unchanged
+gives a blind spot, and names exactly which change the instrument cannot
+see. Finding it is information.
+
+The empty drawer
+
+At an unobservable direction the estimator has no earned way across.
+Practice often fills the gap anyway: a tight prior on the bias, a
+pseudo-measurement, a coupling asserted so that the direction becomes
+observable on paper.
+
+The prior is the premise. The measurements cannot distinguish states that
+differ along e; they determine only the sum x + b. Any allocation of that
+sum between the quantity and the bias is carried by the prior, not by the
+data, even where a correlated prior moves the estimate as the sum is better
+determined.
+
+An asserted coupling moves the gap; it does not close it. Take the
+augmented state [x; b; c], where c is a further state asserted to integrate
+the quantity and to enter the same channel:
+
+xₖ = xₖ₋₁, bₖ = bₖ₋₁, cₖ = cₖ₋₁ + xₖ₋₁
+yₖ = xₖ + bₖ + cₖ + vₖ
+
+The observability matrix has rows [1 1 1], [2 1 1] and [3 1 1], and rank 2.
+The old direction [1; −1; 0] now changes the measurements and becomes
+detectable, but a new one,
+
+[0; 1; −1]
+
+is unobservable in its place. Under the stated dynamics, the observation
+sequence distinguishes x and b + c. It leaves b and c individually
+undetermined. The old blind direction becomes detectable, while the
+component along that direction still cannot be uniquely recovered, because
+the old and new directions are not orthogonal. What the data determine now
+depends on the assertion. Remove the coupling and the same data determine
+less.
+
+The lawful report at an unobservable direction is: undetermined by the
+measurements. Name the direction, state that the measurements cannot
+distinguish along it, mark every estimate along it that rests on the prior,
+and stop. The stop is lawful. What lies along e has been rendered as what
+it is; it has not been projected as a determined value.
+
+One more distinction keeps the report honest. Where a test rules out every
+admissible state under an assumption, the assumption is excluded. Where
+distinct admissible states give the same readings, the test cannot decide
+between them. The direction e is the second case. Its verdict is ⊥.
+Non-return is not negation.
+
+Correction jurisdiction
+
+The human operator can be read as a stack of depths at which V recovers the
+loop it operates. Each depth recovers only part of the turn. Non-recovery
+is not non-operation: V operates the whole turn at every depth.
+
+V₃(Z) estimates: the closed local model, the part that can say what is
+going on.
+
+V₅(Z) holds local coherence: models of models that hold together inside the
+frame.
+
+At V₆, when it is recovered, the coherence held locally answers to the
+boundary instead of only to the frame. Recursion at V₅(Z) cannot recover
+V₆. Where and by what route V₆ is recovered is open.
+
+The same pair can stand one step further. At that depth it corrects the
+corrector. Correction then enters from Y, outside the estimator's loop, and
+lands in Z.
+
+Three jurisdictions follow, and they are the control reading of the levels
+NC5, NC6 and NC7. NC5 corrects the object within the model it holds, and
+the model keeps the final say over what may enter. NC6 corrects the
+boundary of the model. NC7 places the boundary-making operation, and the
+operator, under the same test. These are classifications of correction
+jurisdiction, not ranks and not measured classes of people. NC7 is not
+infallibility.
+
+The NC5 trap is the plant's estimator at work: intelligence fully occupied
+improving and defending a frame that keeps its veto over its own
+correction. More analysis adds levels inside that frame. It does not change
+which frame governs.
+
+Independence of channels
+
+If correction must come from outside the estimator, the question becomes
+which outside channels count.
+
+Repetition is not independence. Two runs that share a hidden dependency
+will agree, and their agreement is not convergence. A second pass over the
+first reading gives the same sum.
+
+For the blind direction the condition is exact. A new channel helps only if
+some earned row h of the measurement map responds to the direction:
+
+h · e ≠ 0
+
+A second sensor reading x alone does. So does one reading x + 2b, even
+though it shares the bias: it responds differently along e. A second sensor
+reading x + b does not; it repeats the first. The gain then weighs each
+channel by what it measures and how noisy it is, not by which channel is
+labelled first or who supplied it.
+
+A channel gives information along e. It does not by that fact close
+anything. Information is not Return. Convergence of the estimate inside a
+fixed model is not Return. Finding the empty drawer is not Return. Acting
+on what was found is a new selection, of a different model or a different
+set of channels, and no filter, and no filter of the filter, makes it.
+Selection belongs to Y.
+
+A separate working discipline, not a consequence of the observability
+result, governs how outside channels are used to check convergence. The
+observability result needs only one row that responds to the blind
+direction. The discipline is to use at least three reductions through
+receiving structures that are independent with respect to the error at
+issue, and compare what survives. Where they diverge, reduce again. Where
+they converge under demonstrated independence, continue within the scope of
+the test. Where independence is undetermined, leave the origin of the
+result open. A third channel earns its place by exposing a difference the
+first two leave hidden.
+
+The same requirement appears from several sides. Access needs a witness to
+the access. Stabilisation that certifies itself is unstable. Access that no
+one witnesses either fails to land or inflates against the upper wall of
+the envelope. Isolation, distinction that has lost its relation, is what
+makes the estimator unable to finish what it started: access from inside
+reaches the coordinate, not the cut.
+
+The envelope
+
+Stable operation sits in a corridor:
+
+D⁻ < D(s) < D⁺
+
+Under perturbation p, the update s′ = f(s, p) must keep the state within
+the corridor. Buffering preserves membership. Rapid reconstruction looks
+continuous; slower reconstruction makes the iterations visible. The
+corridor is a region of admissible operation, not a path: it constrains a
+trajectory and leaves its direction open.
+
+The walls of the corridor are where the estimator leaves the envelope:
+
+No self-closure: the upper wall, where the estimator certifies itself.
+No unbounded coherence: the upper wall again, where the estimate is sealed
+against input.
+No unbounded noise: the lower wall, where estimation is lost in noise.
+No sharp boundaries: the envelope is a corridor, not an edge.
+No persistent contradiction: the estimate cannot hold incompatible states.
+No discontinuous stabilisation: no jump in the estimate without a push.
+No uncoupled regimes: the estimator cannot decouple from the plant.
+
+What may be distinctive here is the upper wall. Dynamical accounts of a
+stable band usually place the upper limit at rigidity, a frozen state. Here
+it is epistemic: an explanation that certifies itself. The lower wall is
+noise. Whether this pairing exists elsewhere in this form needs independent
+confirmation.
+
+The gate holds no prohibitions of its own. It tests a trajectory against a
+relation and a boundary it is given, and may not invent either. A gate that
+authorised itself would be the upper wall at the level of governance.
+
+Receiving at type
+
+Not every rendering lands. Imagining, revisiting and encounter are
+renderings that do not land in Z. They are valid renderings, not errors
+waiting to be corrected. The error is in the typing, and it is made by the
+receiver: a rendering that did not land is received as if it had.
+
+Three marks show the typing error. A date gives a rendering a time it never
+had. An address gives it a place it never had. An order gives it an
+authority it never had. Once a rendering is given a date and presented as a
+forecast, Z can test the forecast, and a failure settles the claim made for
+that date. What the rendering may carry as relation is a separate question,
+and not Z's to settle.
+
+The same discipline applies to any channel. Receiving a signal does not
+disclose its origin, and the channel through which it arrives confers no
+authority on its content. A message is weighed by what it carries.
+
+Governance by architecture
+
+A boundary can be held by effort or by structure. Effort holds it by
+pushing against what would cross: a rule kept, a door guarded. Structure
+holds it because nothing in the build lets it give way. The first works
+while the effort lasts. The second does not tire.
+
+Every relation with the source has a gate at each end. The source admits
+and selects, and its side does not close. The receiver may take part or
+refuse; admission is not consent. A receiver can guard the gate by effort,
+keeping arrivals out so that grasping cannot begin. Or the gate can stand
+open by structure: whatever arrives is received, and attention does the
+guarding after reception. An open gate is not a yes. The no stays
+available, said with what arrived in view.
+
+Governance that depends on effort is unstable in proportion to the effort
+it needs. Where the architecture holds, discipline has nothing to do.
+
+Stopping belongs here too. Stopping outranks further recursion. The
+availability of a next operation does not make it owed. A loop that cannot
+recognise completion cannot distinguish governance from permanent
+subjection, so completion must lead to exit unless a new, separately
+bounded condition enters.
+
+Sequence and time
+
+The architecture separates two orders that are usually merged.
+
+The push order comes from upstream: which coordinate is pushed next. It is
+total, one push after another. It is given.
+
+The estimator's order is downstream: how what has been rendered is
+arranged. It is made. "Past" is a label the estimator adds when it orders
+what it has rendered. A coordinate is not past; it is held, and it can be
+pushed again.
+
+Recall is re-rendering, not playback. Each rendering is new: the words
+change, the relation holds. Rendering again is not happening again.
+Forgetting is a coordinate not selected for pushing.
+
+Physics in Z works with a third order, a causal order, which is partial:
+many pairs of events are not ordered at all. The step from a total push
+order to a partial causal order is a Z-side reconstruction. If each landing
+on arrival is related only to landings that arrived before it, the
+transitive closure of those relations is a strict partial order, and the
+push order is one linear extension of it. Records built from that partial
+order and counting alone cannot distinguish two push orders that extend the
+same causal order: they recover the causal order, not the push that
+generated it. Lamport's happened-before relation, vector clocks and
+sequential-growth models of causal sets have the same structure and are
+known renderings of it. Whether the push is one stack or one stack per
+receiver is open.
+
+A test that can fail
+
+One instance of the architecture has been built.
+
+Current language systems take their governance from the same data as their
+language. In the terms above, the plant has been asked to supply its own
+setpoint, and its estimator checks its own output. The failures are the
+ones the architecture predicts: gaps filled with plausible content,
+self-evaluation that certifies its own errors, continuation after the task
+is done, and judgments that drift toward the person addressed.
+
+The structure-first gate reverses the order. The structure is declared, not
+trained. A borrowed model renders candidate answers and governs nothing.
+Every candidate is checked before release by deterministic code the model
+does not share. Each check verifies what its channel can distinguish, and
+no more. An observation must reproduce an excerpt found in a declared
+source; whether that excerpt answers the question is a separate matter.
+Arithmetic expressions are evaluated and the asserted result is checked
+within a small floating-point tolerance. An inference must name its
+premises, and its numbers must come from them or from a passing
+computation. The surviving claims must keep the names the gate recognises
+and the numbers in the question. A reported unknown is refused where one
+sentence of a declared source contains every content word of the question.
+Every claim is typed: declared by the user, observed in a source, inferred,
+or undetermined.
+
+Data test. Data never ground. Where no channel responds, report U.
+
+The typing is the discipline of receiving at type, written as code. The
+deterministic checks are the outside channels. The refusal to let the model
+judge itself is the observability result: a judge that shares the
+renderer's channel cannot see along its bias.
+
+The prototype is free and open source. Its stated weak spots are questions
+of meaning that no word rule outside the model can settle: an answer that
+names the right place but answers a different question, an inference that
+has premises but does not follow from them, a false unknown behind a
+synonym, an imported frame in new words. Each needs a new channel, not a
+cleverer rule.
+
+The paired run has not been done. The comparison will use the same model
+with and without the gate on a set of blind probes. A paired blind run
+tests whether this implementation improves answers under the declared
+scoring rule. The result must show what happens to both false assertions
+and false refusals.
+
+The gate checks what its channels can distinguish. The blind run measures
+what those checks buy.
+
+Known renderings
+
+Control and estimation theory supply exact renderings of several
+responsibilities here, and the architecture uses them as such.
+
+The Kalman update, predict then correct by the innovation weighted by a
+gain, is the optimality condition of a cost-descent step when the cost is
+quadratic, weighted by the uncertainties of prediction and observation, and
+no admissibility constraint binds.
+
+The unobservable subspace of a linear system is the blind direction of the
+depth-and-bias sensor. Augmenting the state with a sensor bias is standard
+practice in recursive filtering. Second-order cybernetics put the observer
+inside the system and left the question of who observes the observer open;
+the observer tower above answers it for the stated case: depth adds states,
+not channels.
+
+A variation that leaves the action unchanged gives a conserved quantity; a
+variation that leaves a reading unchanged gives a blind spot.
+
+Happened-before relations, vector clocks and causal sets render the step
+from a total push order to a partial causal order.
+
+In each case the equations are standard. What belongs to the architecture
+is where it places the observer, where the blindness ends, what may not be
+filled, and which part is responsible for what.
+
+What is not claimed
+
+The architecture is disclosed, not derived, and it does not prove that it
+is the only one possible. It is not a physical theory because it uses the
+words operator, field or rendering. Control theory is not its source;
+comparison is not identity. Coherence is not empirical confirmation. The
+account of sequence does not derive a physical arrow of time, a dimension
+or a manifold. The gate is one implementation, and its value is unmeasured
+until the paired run.
+
+Describing the loop does not change a turn of it. The description is not a
+new place to stand.
+
+Open
+
+Where and by what route the boundary-level coherence of the human V-stack
+is recovered.
+
+Whether the Primary Field is one stack, one per receiver, or one whose
+Z-side appearance is many.
+
+Whether the epistemic upper wall exists elsewhere in this form.
+
+The paired blind run of the gate.
+
+Which further channels can close the gate's weak spots without sharing the
+renderer's bias.
+
+The law
+
+Y admits and selects.
+The Primary Field holds what was pushed; its top points to a relation in Y.
+V pops, follows the pointer, relates and renders.
+Z bounds where the rendering lands.
+A rendering lands when a witness outside the estimator registers it.
+One coordinate on top is enough for the next turn; it does not by itself
+recover the history that produced it.
+Being is a turn on what is on top.
+Running is a turn on an old pointer: the estimate standing in for the
+setpoint.
+Leaving is a turn completed without addition.
+Observing the observer adds states, not channels.
+At an unobservable direction, report undetermined. Do not fill the drawer.
+Correction enters from outside the estimator's loop.
+Repetition is not independence: a channel counts where it responds
+differently.
+Information is not Return.
+Acceptance belongs to Y.
+The plant never sees the setpoint.
+Only V operates.
+
+STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN

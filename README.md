@@ -12,6 +12,8 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 6. [The Negative Simplex · R8](papers/negative-simplex-r8.md) develops typed exclusion and admissibility-constrained completion.
 7. [Emergent Spacetime · R17](papers/emergent-spacetime-r17.md) applies recoverability and the closure protocol in Laboratory 8. [Dimensional Rendering and Admissibility · R15](papers/dimensional-rendering-and-admissibility-r15.txt) sets out the method, and [The Dimension Window · R11](papers/dimension-window-r11.txt) gives a worked instance.
 
+[The Plant Never Sees the Setpoint](papers/the-plant-never-sees-the-setpoint.txt) is the control companion to *Which Part Is Doing What*. It develops the estimator’s blind direction, correction through independent channels, and the structure-first gate.
+
 ## Genesis and Exodus
 
 - [Genesis v7 · R13](papers/genesis-v7-r13.txt) sets out the foundational architecture of recoverable difference.
