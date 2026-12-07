@@ -1,0 +1,270 @@
+There Is No Outside
+
+FREMDRIFT
+
+A reading and audit of G. W. F. Hegel
+
+Hegel saw something real. A position is rarely just wrong. It usually holds
+part of what it opposes, and following it through to its own limit teaches
+more than refuting it from outside. He turned that into a machine for
+absorbing every objection.
+
+The test throughout is a single question. Does the model still take
+correction from what it describes, or has it begun to decide what counts?
+
+A model that answers the second way has three moves available. It can
+promote the self, giving the receiver the say over the source. It can shut
+out the world, making the account immune to what arrives. Or it can
+recurse, rendering the same move again under a new name. Hegel makes all
+three into a method.
+
+The catch
+
+Hegel examines each position on its own terms. He lets it make its best
+case, then follows it until it runs into its own limit. Consciousness,
+self-consciousness, reason and spirit are each taken seriously before they
+are left behind.
+
+Some of what he found there stands as description. The struggle for
+recognition between master and servant shows a relation in which each
+position's standing depends on the other's answer. That observation is
+accepted.
+
+The first move: the whole decides
+
+Hegel's examination is not closed to correction. When knowledge fails to
+match its object, consciousness must alter its knowledge, and in doing so
+the object alters for it too: the standard of the examination changes when
+what it was to measure fails the test (Phenomenology, Introduction,
+§§84–86). A contradiction can force a stage to give way.
+
+What is never examined is the succession. Hegel puts particular positions
+at risk. He never puts at risk the claim that each stage had to follow the
+last. He says where that necessity comes from. The new object arises behind
+the back of consciousness, and the way of looking that turns the
+experiences into a necessary sequence is "our doing, what we contribute"
+(§87). Consciousness does not see the necessity. The observer supplies the
+exposition and claims to see it. Hegel gives no way to tell a transition
+the failure requires from a transition the exposition supplies. The
+observer examines every shape of consciousness and is never examined. The
+examiner is exempt from the mirror.
+
+Then the end of the series certifies the series. "The true is the whole.
+But the whole is only the essence completing itself through its
+development. Of the absolute it must be said that it is essentially result"
+(Phenomenology, Preface, §20). What stands at the end is absolute knowing:
+spirit knowing itself as spirit. There the observer who ordered the
+sequence and the sequence that was ordered become one. The knowing that
+supplied the necessity is the knowing that, at the finish, knows it as true.
+
+That is the receiver promoted to the end of the line. Descartes put the
+self at the start, as the ground. Hegel puts self-knowing at the finish, as
+the result. The order is the same: what knows itself decides what was true.
+It is also a local closure, reached by recursion. Each stage was the
+previous stage rendered again, and the last stage is the series rendering
+itself.
+
+So the precise claim is this. A contradiction can topple a stage. The next
+stage is supplied by the system. The critic can bring down positions. The
+critic cannot change the path. No part can correct the whole, where the
+whole is the succession and its necessity.
+
+The exposition supplies the route, then takes the arrival as confirmation
+that the route was necessary. A bounded rendering cannot manufacture the
+ground of its own possibility and then cite that manufacture as proof of
+the ground.
+
+The second move: the world is shut out by definition
+
+"What is rational is actual; and what is actual is rational" (Philosophy of
+Right, Preface).
+
+Actuality is not mere existence, and the distinction has a critical use: it
+lets Hegel say that an existing institution fails to realise the freedom it
+claims. But Hegel gives no criterion for calling something merely existent
+that can be applied before we know whether the case suits the system. So
+the term decides which facts count. An objection from the world is
+reclassified before it arrives.
+
+Hegel makes the same move where nature fails to fit the concept. He calls
+it the impotence of nature: nature cannot hold to the strictness of the
+concept (Encyclopaedia, §250 and Remark; Science of Logic, "The Concept in
+General"). When the world does not match the account, the fault is assigned
+to the world, and the system decides after the fact which failures are
+nature's.
+
+The third move: the critic is employed
+
+The engine of the system is sublation, Aufhebung: a contradiction is
+cancelled, preserved and raised into a higher moment. The Logic begins this
+way. Pure being and pure nothing turn out to be the same, and their truth
+is becoming (Science of Logic, Book One, Chapter One).
+
+This is where Hegel goes further than anyone else audited in this series.
+Heidegger, when logic objected, used the claim under review to decide how
+much the objection counted. The critic was demoted. Hegel does not demote
+the critic. He hires the critic. Every contradiction becomes a moment of
+the system, so every objection does work for what it objects to.
+
+Recursion here is not a lapse. It is the method. The dialectic renders each
+position again at a higher level, under a new name, and the renderings are
+called development.
+
+Following the distinction to the relation
+
+There is no relation without boundary and distinction. A relation needs
+distinct positions and a boundary that gives each its responsibility. So
+the first question about any contradiction is: which relation does this
+mismatch belong to?
+
+Hegel's contradictions have an address. In the Introduction, the mismatch
+is between what consciousness takes to be true and the object it measures
+it against: knower and known, with a boundary between them. His negation is
+determinate: "this new object contains the nothingness of the first" (§86).
+That is better than a Nothing that nothings. Here the "no" has an address.
+
+What matters is where the correction is sent. A mismatch in a relation is
+returned to the position that can correct it, and in Hegel it is:
+consciousness revises its knowledge and its criterion. Then Hegel gives the
+mismatch a second job. It must yield the next stage of the whole. The first
+job does not establish the second.
+
+Recognition shows the move most clearly. A asks B for recognition. B can
+give it or refuse it. A and B are already in relation when A asks. B's
+answer can change their standing within that relation. It does not
+establish what either of them is. The relation makes the answer possible.
+The answer does not make the relation possible.
+
+Hegel makes recognition a condition of self-consciousness in and for
+itself: it "is only by being acknowledged or 'recognized'" (§178). Each is
+"the mediating term to the other, through which each mediates and unites
+itself with itself" (§184). But the answer already depends on A and B being
+distinct positions in relation. Recognition can change what each is for the
+other. It cannot supply the prior relation that makes recognition possible.
+Read without that relation, each is mediated only through the other, and
+the account goes round in a circle. If each is made the ground of the
+other, we have Münchhausen in pairs. Each pulls the other up by the hair,
+and nothing holds either. Mutual dependence is not the fault. Circular
+grounding is. A relation upstream of two distinct models is what stops the
+circle, in the same way that a disclosed ground has to be upstream of what
+it grounds.
+
+Master and servant are such positions, each with a boundary and a
+responsibility: the servant's work, the master's dependence on it. That is
+why the description holds.
+
+Then Hegel calls the movement spirit knowing itself. Follow the relation
+through the change of name. A still makes the claim. B still gives or
+refuses recognition. Who does the knowing now? To say that spirit knows
+itself gives the whole an operation that was carried by distinct positions.
+Does the name describe what A and B have done, or is it given the authority
+to decide what B's refusal means for the whole? The first recovers the
+relation. The second closes over it.
+
+The test is B's refusal. Can it change the terms between A and B, and force
+the exposition to revise what it says must come next? If the refusal can
+only be read as spirit taking another step toward knowing itself, then B
+can still say no, but the whole has already decided what the no means.
+
+That is the seal. The whole becomes the ground when its account of what B's
+refusal means takes precedence over what B does and says in the relation.
+B's answer belongs to B. Calling the exchange spirit gives the whole an
+authority over that answer which the relation never granted. Even a correct
+reading of the refusal would not confer that authority. Correctness is not
+jurisdiction.
+
+So the distinctions are real, and Hegel draws them more exactly than
+Heidegger did. But each one is followed past its relation and into the
+whole. The boundary gives the contradiction its address. The letter reaches
+its address. Then Hegel forwards the mail. Nothing authorised the
+forwarding but the exposition.
+
+That is what the title means. The other position does not disappear. B
+remains, and B can still refuse. What disappears is the refusal's power to
+correct the account that claims to include it.
+
+The owl of Minerva
+
+Philosophy, Hegel says, comes only after the event. It paints its grey in
+grey when a form of life has grown old, and the owl of Minerva spreads its
+wings only with the falling of dusk (Philosophy of Right, Preface).
+
+A retrospective account can show that a transition was contingent. What it
+cannot do is infer from the sequence alone that the transition was
+necessary. Hegel reads the necessity off the sequence, and gives nothing
+that could make a step read as contingent.
+
+What would count against this reading
+
+A model can let an outside case count against it. Hume proposed that simple
+ideas derive from corresponding impressions, then imagined someone
+supplying a shade of blue they had never seen. He accepted it as an
+exception and kept the general maxim. The principle did not get to
+disqualify the case.
+
+An objection need not be left untouched to count. It can earn its place by
+forcing a claim to be abandoned. So this reading fails if Hegel identifies
+a case that would make him give up a claimed transition, or give up the
+claim that the transition is necessary.
+
+Hegel's strongest defenders offer a related reply. On non-metaphysical
+readings, the system is a logic of concepts, not a claim about what exists,
+and its completion is a demand on thought, not a seal on the world. If that
+reading holds, the second move weakens. The first and third do not. Nothing
+in it counts against a claimed transition, or against its necessity.
+
+The verdict
+
+Hegel saw that a position follows through to its own limit, and that what
+opposes a position often belongs to it. That observation survives, and so
+does the description of recognition.
+
+The system lets correction reach each position and keeps for itself the
+authority to decide what follows. Positions fall. The succession stands,
+because the exposition supplies it and the end of the series certifies it.
+The world is denied actuality where it fails to fit. The other position
+remains, and its refusal has already been interpreted.
+
+Heidegger demoted the critic. Hegel hires the critic, and keeps the account
+of what comes next for himself.
+
+Hegel rendered a real observation through a necessity the exposition claims
+to see.
+
+The observation survived.
+
+The necessity was never put at risk.
+
+The close
+
+Hegel heard something in the way positions turn into one another that many
+readers had missed. It let him see how a position meets its limit. It
+taught him to absorb every objection into the turning.
+
+At every point the test is the same: state the relation, distinguish the
+responsibilities, and show what could count against the account. B has a
+voice in the encounter. B has no voice in the account that claims to speak
+for it.
+
+Outside, in this essay, means a position from which the account itself can
+be corrected. Hegel's system gives the refusal a place. It gives the
+refusal no say in the route.
+
+References
+
+Hegel, G. W. F. (1807). Phenomenology of Spirit. Trans. A. V. Miller.
+Oxford: Oxford University Press, 1977. Cited by paragraph (§). The
+quotations at §§86–87, §178 and §184 follow J. B. Baillie's translation,
+The Phenomenology of Mind (London: Allen & Unwin, 1910).
+
+Hegel, G. W. F. (1812–16). Science of Logic. Trans. A. V. Miller. London:
+George Allen & Unwin, 1969.
+
+Hegel, G. W. F. (1820). Elements of the Philosophy of Right. Ed. A. W.
+Wood, trans. H. B. Nisbet. Cambridge: Cambridge University Press, 1991.
+
+Hegel, G. W. F. (1830). Philosophy of Nature: Part Two of the Encyclopaedia
+of the Philosophical Sciences. Trans. A. V. Miller. Oxford: Oxford
+University Press, 1970. Cited by section (§).
+
+Hume, D. (1748). An Enquiry Concerning Human Understanding. Section II.

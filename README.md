@@ -67,6 +67,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [The Nothing Got a Job](papers/the-nothing-got-a-job.txt) reads Martin Heidegger against a structural test of what each part does and what gives it the right to do it.
 
+[There Is No Outside](papers/there-is-no-outside.txt) audits G. W. F. Hegel’s account of recognition and asks whether an objection can change the route of the exposition.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
