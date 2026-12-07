@@ -2,6 +2,8 @@
 
 Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of Less* come from the 24 November 2026 PROJECT transfer snapshot.
 
+[FREMDRIFT on Substack](https://madshaugbro.substack.com/)
+
 ## Reading path
 
 1. [Which Part Is Doing What](papers/which-part-is-doing-what.md) introduces dependency order and shows how it informs the structure-first gate.
