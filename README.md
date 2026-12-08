@@ -6,17 +6,22 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 ## Reading path
 
-1. [Which Part Is Doing What](papers/which-part-is-doing-what.md) introduces dependency order and shows how it informs the structure-first gate.
-2. [The Philosophy](papers/the-philosophy.txt) states the canonical architectural assignments and governing distinctions.
-3. [The Irreducibility of the Four-Node Human V-Stack](papers/the-irreducibility-of-the-four-node-human-v-stack.txt) explains the four distinctions in the human V-stack and what a reduction would have to preserve.
-4. [The Architecture of Less · R6](papers/architecture-of-less-r6.txt) introduces the distinctions between relation, exclusion, recovery, adjudication and correction.
-5. [A Proof-Responsible Mathematical Discovery Engine · R6](papers/discovery-engine-r6.md) lays out how Laboratories 1, 4 and 7 track the authority of a conclusion through its dependencies.
-6. [The Negative Simplex · R8](papers/negative-simplex-r8.md) develops typed exclusion and admissibility-constrained completion.
-7. [Emergent Spacetime · R17](papers/emergent-spacetime-r17.md) applies recoverability and the closure protocol in Laboratory 8. [Dimensional Rendering and Admissibility · R15](papers/dimensional-rendering-and-admissibility-r15.txt) sets out the method, and [The Dimension Window · R11](papers/dimension-window-r11.txt) gives a worked instance.
+Start with [One Operation](papers/one-operation.txt) for the argument in four cases. Then read [Which Part Is Doing What](papers/which-part-is-doing-what.md) for the method that connects them.
 
-[The Plant Never Sees the Setpoint](papers/the-plant-never-sees-the-setpoint.txt) is the control companion to *Which Part Is Doing What*. It develops the estimator’s blind direction, correction through independent channels, and the structure-first gate.
+### Follow the philosophical argument
 
-[The Human Y Basin Architecture](papers/the-human-y-basin-architecture.txt) is a companion to the four-node V-stack essay. It distinguishes a relation’s status from a receiver’s ability to recover it.
+1. [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) distinguishes what the question presupposes from what the proposed ground claims about existence.
+2. [The Limit Stays at Its Address](papers/the-limit-stays-at-its-address.txt) tests what Wittgenstein’s dissolutions can establish.
+3. [Consciousness Is Not Required](papers/consciousness-is-not-required.txt) asks whether operation needs a self-model. [Undefined and Fundamental](papers/undefined-and-fundamental.txt) applies that definition to claims about what is fundamental.
+4. [Before the Word](papers/before-the-word.txt) follows the distinction between operation and its explanation through reception, action, and source attribution.
+
+### Follow the architecture and its applications
+
+- **Architecture.** Read [The Philosophy](papers/the-philosophy.txt), then [Genesis v7 · R13](papers/genesis-v7-r13.txt) and [Exodus · The Crossings · R6](papers/exodus-the-crossings-r6.txt). Continue with the [Bible series](#bible-series) for the human responsibilities that follow.
+- **Human interface.** Read [The Irreducibility of the Four-Node Human V-Stack](papers/the-irreducibility-of-the-four-node-human-v-stack.txt), then [The Human Y Basin Architecture](papers/the-human-y-basin-architecture.txt) on the difference between a relation’s status and a receiver’s ability to recover it.
+- **Control.** Read [The Plant Never Sees the Setpoint](papers/the-plant-never-sees-the-setpoint.txt) alongside *Which Part Is Doing What* for the estimator’s blind direction and correction through independent channels.
+- **Mathematics.** Read [The Architecture of Less · R6](papers/architecture-of-less-r6.txt), then [A Proof-Responsible Mathematical Discovery Engine · R6](papers/discovery-engine-r6.md) and [The Negative Simplex · R8](papers/negative-simplex-r8.md). Continue through the [laboratory index](#laboratories-010) or go to [Theorems 18–21](#theorems-1821).
+- **Spacetime.** Read [Emergent Spacetime · R17](papers/emergent-spacetime-r17.md), [Dimensional Rendering and Admissibility · R15](papers/dimensional-rendering-and-admissibility-r15.txt), and [The Dimension Window · R11](papers/dimension-window-r11.txt) for the account, method, and worked instance.
 
 ## Genesis and Exodus
 
