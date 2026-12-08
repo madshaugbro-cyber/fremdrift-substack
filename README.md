@@ -8,6 +8,8 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 Start with [One Operation](papers/one-operation.txt) for the argument in four cases. Then read [Which Part Is Doing What](papers/which-part-is-doing-what.md) for the method that connects them.
 
+[A Record of the Work](papers/a-record-of-the-work.txt) traces how the architecture was put into words and how it was applied across philosophy, mathematics, ethics, and theology.
+
 ### Follow the philosophical argument
 
 1. [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) distinguishes what the question presupposes from what the proposed ground claims about existence.
