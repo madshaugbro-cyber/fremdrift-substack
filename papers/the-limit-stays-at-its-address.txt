@@ -29,8 +29,8 @@ The early work: the limit is exported
 
 "The limits of my language mean the limits of my world" (Tractatus 5.6).
 
-That is the receiver given the say over the source. The boundary of what
-this language can render is made the boundary of the world. The limit
+That is the rendering given the say over what it renders. The boundary of
+what this language can render is made the boundary of the world. The limit
 leaves its address and becomes a property of everything.
 
 "Whereof one cannot speak, thereof one must be silent" (Tractatus 7).
@@ -46,6 +46,10 @@ him, he says, finally recognizes his propositions as senseless and must
 throw away the ladder after climbing up it (6.54). Who decides that the
 climb succeeded? The book being thrown away. Here the account sets the
 rules of its own review. This is a fault, and it is in the text.
+
+The same move shows in his remark to Russell and Moore at his doctoral
+examination: "Don't worry, I know you'll never understand it." "Never" sets
+a permanent limit on another's understanding from inside one rendering.
 
 The later work: dissolution
 
@@ -63,9 +67,10 @@ representation possible, assign the responsibilities it carried, or
 establish what may lawfully follow. A picture can lose its authority
 without its referent being recovered.
 
-Dissolution is not recovery. Recovery is not return. Dissolution can be
+Dissolution is not recovery. Recovery is not return. A dissolution can be
 complete at its own task without being either. That is a difference of
-scope, not a defect in how the task was done.
+scope, not a defect in the dissolution. The fault in the later work lies
+elsewhere, at bedrock.
 
 He also reached the stop. The real discovery, he wrote, is the one that
 makes him capable of stopping doing philosophy when he wants to (§133). He
@@ -95,16 +100,14 @@ the sensation was recognized right then no longer matters. The check comes
 from outside the report and responds to what the report cannot settle.
 There the external line is not only named but crossed.
 
-His remark to Russell and Moore shows the same asymmetry: "Don't worry, I
-know you'll never understand it." "Never" sets a permanent limit on
-another's understanding from inside one rendering.
+He turned it on his own models as well. A model was to be presented "as
+what it is, as an object of comparison—as, so to speak, a measuring-rod;
+not as a preconceived idea to which reality must correspond" (§131).
 
-He turned part of it on himself. His own model was to be presented "as what
-it is, as an object of comparison—as, so to speak, a measuring-rod; not as
-a preconceived idea to which reality must correspond" (§131). Dissolution
-is checked by returning words to their ordinary use. A check can come
-through language and still bring independent evidence. The question is
-whether it can distinguish the cases the first rendering leaves open.
+Dissolution is checked by returning words to their ordinary use. A check
+can come through language and still bring independent evidence. The
+question is whether it can distinguish the cases the first rendering leaves
+open.
 
 A rendering settles a claim only when the claim takes the same value on
 every case the rendering cannot tell apart. A problem can disappear because
@@ -117,17 +120,16 @@ undetermined. Disappearance is not negation.
 
 The test for each dissolution
 
-The manometer shows that Wittgenstein can keep a check at its address. In
-each dissolution, ask what the check settles. If it settles how the words
-are used, any further claim about what is there needs evidence that can
-distinguish presence from absence.
+In each dissolution, ask what the check settles. If it settles how the
+words are used, any further claim about what is there needs evidence that
+can distinguish presence from absence.
 
-Then release the words. If the receiver can still detect and act on the
-same difference, the words were one way of rendering it. If the response
-disappears too, the result stays open: the words may have generated the
-problem, or the new rendering may have lost a distinction the first one
-carried. A dissolution can settle what the words were doing. What the
-receiver can still respond to has to be checked at its own address.
+Then release the words. If whoever responds to the difference can still
+detect it and act on it, the words were one way of rendering it. If the
+response disappears too, the result stays open: the words may have
+generated the problem, or the new rendering may have lost a distinction the
+first one carried. A dissolution can settle what the words were doing. What
+can still be responded to has to be checked at its own address.
 
 The same line runs through this reading. It is a rendering, and its
 correctness, where it has any, gives it no jurisdiction over Wittgenstein's
@@ -142,36 +144,39 @@ meaning in use.
 
 The early work exported the limit of the language to the world, turned its
 incapacity into a prohibition, and certified itself by cancelling itself.
-That is a fault.
+That is a fault. The early work and the remark show the three moves by
+which a rendering defends itself, the moves FREMDRIFT assigns to the model
+of the model: the limit promoted, the outside shut out, the work certifying
+itself.
 
-The early work and the remark show the three moves of the model of the
-model: the limit promoted, the outside shut out, the work certifying itself.
+The later work removes what one language manufactured. A dissolution is
+correction by exclusion: it removes an assignment that was never earned and
+needs no replacement. That much is lawful, and the manometer shows him
+keeping a check at its address.
 
-The later work removes what one language manufactured. A dissolution
-settles what its check can distinguish, and the manometer shows him keeping
-a check at its address. It also shows that a difference can survive a
-change in how it is named. Whether one operation produces traps across
-languages is left open here. Within his own work it recurs, early and late.
-A first test across languages would trace the same operation across two
-renderings.
-
-A dissolution is correction by exclusion: it removes an assignment that was
-never earned and needs no replacement. That much is lawful. The bedrock is
-where he built one. Where justification ran out, he put the practice where
-the ground should be: "This is simply what I do." That ground is not
-independent. The practice already uses distinction and relation, so what
-makes it possible lies upstream of it. He did not reduce that far. Any
-account must disclose a ground somewhere, and no derivation is owed for it.
-The question is only whether it can be reduced further. His can. The
-practice still answers to differences it did not supply, and his own
-manometer shows one: the pressure rises whether or not the sign is used.
-The practice gives the sign its use. The pressure gives the report
+The bedrock is where he built a replacement. Where justification ran out,
+he put the practice where the ground should be: "This is simply what I do."
+That ground is not independent. The practice already uses distinction and
+relation, so what makes it possible lies upstream of it. He did not reduce
+that far. Any account must disclose a ground somewhere, and no derivation
+is owed for it. The question is only whether it can be reduced further. His
+can. The practice still answers to differences it did not supply, and his
+own manometer shows one: the pressure rises whether or not the sign is
+used. The practice gives the sign its use. The pressure gives the report
 something to answer to.
 
 Early and late, he stopped at language, and language is a rendering. The
 early work made its limit the limit of the world. The later work made its
-practice the ground. It is one operation, made twice: the rendering taken
-for what it renders.
+practice the ground. It is one operation, made twice: promotion. The
+rendering is taken for what it renders.
+
+Within his own work the operation recurs, early and late. Whether one
+operation produces traps across languages is left open here. A first test
+across languages would trace the same operation across two renderings.
+
+So, to the opening question. Where he kept a check at its address, his
+account took correction from what it describes. At the limit of language
+and at bedrock, it decided what counts.
 
 Wittgenstein rendered a real observation through the limit of his own
 rendering.
