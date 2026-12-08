@@ -151,8 +151,9 @@ The later work removes what one language manufactured. A dissolution
 settles what its check can distinguish, and the manometer shows him keeping
 a check at its address. It also shows that a difference can survive a
 change in how it is named. Whether one operation produces traps across
-languages is left open here. A first test would trace the same operation
-across two renderings.
+languages is left open here. Within his own work it recurs, early and late.
+A first test across languages would trace the same operation across two
+renderings.
 
 A dissolution is correction by exclusion: it removes an assignment that was
 never earned and needs no replacement. That much is lawful. The bedrock is
@@ -167,8 +168,10 @@ manometer shows one: the pressure rises whether or not the sign is used.
 The practice gives the sign its use. The pressure gives the report
 something to answer to.
 
-The early work sent the limit out into the world. The later work brought it
-home and took home for the ground.
+Early and late, he stopped at language, and language is a rendering. The
+early work made its limit the limit of the world. The later work made its
+practice the ground. It is one operation, made twice: the rendering taken
+for what it renders.
 
 Wittgenstein rendered a real observation through the limit of his own
 rendering.
