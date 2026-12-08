@@ -75,6 +75,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [The Limit Stays at Its Address](papers/the-limit-stays-at-its-address.txt) audits Ludwig Wittgenstein and asks what a dissolution can establish about language and what it describes.
 
+[Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) examines what the question presupposes and proposes a ground in asymmetric distinction and relational structural coherence.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
