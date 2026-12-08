@@ -88,6 +88,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Undefined and Fundamental](papers/undefined-and-fundamental.txt) examines what a definition of consciousness must fix before claims about its role can be tested.
 
+[Unity Is Rendered Too](papers/unity-is-rendered-too.txt) distinguishes rendered unity from the ongoing operation and relation of distinct V-instances.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
