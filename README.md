@@ -94,6 +94,14 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Spade Is Spade](papers/spade-is-spade.txt) sets out how to compare operations using declared premises, stated criteria, and textual evidence.
 
+## Companion papers on rendering and correction
+
+- [I16 · The Isolation Law](papers/i16-the-isolation-law.txt) locates what an isolated reading misses when a relation has been cut.
+- [I17 · Architecture over Discipline](papers/i17-architecture-over-discipline.txt) distinguishes receiving an arrival from choosing whether to take part.
+- [Memory Item 18 · Look at the Look](papers/memory-item-18.txt) uses a depth sensor to show how an observation map can hide a change. It includes *The Loop*.
+- [I23 · Time Emerges from Rendering](papers/i23-time-emerges-from-rendering.txt) distinguishes push order, the estimator’s ordering of renderings, and causal order reconstructed from landings.
+- [I26 · Redundant Redundancy](papers/i26-redundant-redundancy.txt) asks what independent channels can distinguish that repeated readings leave open.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
