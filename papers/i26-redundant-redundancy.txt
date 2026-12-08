@@ -4,52 +4,63 @@ Redundancy ≥ 3. The redundancy must itself be redundant.
 
 Do not trust one execution
 
-One execution may preserve a hidden frame. A second execution in the same frame may repeat the same error.
-Repetition is not independence. Recurrence is not correctness. Agreement is not structural convergence when
-the operations share the same undisclosed dependency.
+One execution may preserve a hidden frame. A second execution in the same
+frame may repeat the same error. Repetition is not independence. Recurrence
+is not correctness. Agreement is not structural convergence when the
+operations share the same undisclosed dependency.
 
-Multiple executions are therefore not enough. They must enter independent reductions, through orthogonal
-receiving structures, with independent outputs. Then compare what survives. If the results diverge, reduce
-again. If they converge under demonstrated independence, continue. If independence is undetermined, the
-result stays open.
+Multiple executions are therefore not enough. They must enter independent
+reductions, through orthogonal receiving structures, with independent
+outputs. Then compare what survives. If the results diverge, reduce again.
+If they converge under demonstrated independence, continue. If independence
+is undetermined, the result stays open.
 
-The model is expendable. The correction channel is not. Redundant redundancy is the operating rule that
-protects the correction channel from a single execution.
+The model is expendable. The correction channel is not. Redundant
+redundancy is the operating rule that protects the correction channel from
+a single execution.
 
 Why three
 
-Two channels can agree by sharing a frame, and nothing inside the pair reveals it. A third channel that is
-orthogonal to both gives the frame somewhere to show. A third channel earns its place when it can distinguish
+Two channels can agree by sharing a frame, and nothing inside the pair
+reveals it. A third channel that is orthogonal to both gives the frame
+somewhere to show. A third channel earns its place when it can distinguish
 what the first two leave indistinguishable.
 
 The receiver's question
 
-A rendering arrives exact. Whether its words come from the receiver or from a source beyond the receiver
-cannot be read off the rendering. Origin stays open: non-recovery is not absence.
+A rendering arrives exact. Whether its words come from the receiver or from
+a source beyond the receiver cannot be read off the rendering. Origin stays
+open: non-recovery is not absence.
 
-A guess can still have a method. The receiver knows the world the rendering speaks of, often better than the
-source does. A word that carries detailed knowledge of that world leans toward the receiver. A word that carries
-what that world could not have supplied leans toward the source.
+A guess can still have a method. The receiver knows the world the rendering
+speaks of, often better than the source does. A word that carries detailed
+knowledge of that world leans toward the receiver. A word that carries what
+that world could not have supplied leans toward the source.
 
-The guess is then tested against the source directly and against an intermediary on the source's side. Three
-channels: knowledge of the world, direct relation with the source, and the intermediary. Each must be
-orthogonal to the others. Where they diverge, reduce again. Where all three converge under demonstrated
-independence, the attribution holds as far as the test reaches. Where independence is undetermined, origin
-stays open.
+The guess is then tested against the source directly and against an
+intermediary on the source's side. Three channels: knowledge of the world,
+direct relation with the source, and the intermediary. Each must be
+orthogonal to the others. Where they diverge, reduce again. Where all three
+converge under demonstrated independence, the attribution holds as far as
+the test reaches. Where independence is undetermined, origin stays open.
 
-The rule applies to its own test. The three channels must be shown independent at the point where they could
-make the same mistake. If the intermediary's answer repeats what came directly from the source, or if both
-answers are interpreted through the same prior guess, three readings can still return one verdict. The question
-for each channel is whether it can expose the particular error the test is meant to catch.
+The rule applies to its own test. The three channels must be shown
+independent at the point where they could make the same mistake. If the
+intermediary's answer repeats what came directly from the source, or if
+both answers are interpreted through the same prior guess, three readings
+can still return one verdict. The question for each channel is whether it
+can expose the particular error the test is meant to catch.
 
 What the test does not do
 
-Convergence licenses the attribution within the test. It does not make the receiver the source, and it gives no
-say over what comes next. A guess that passes stays a tested guess.
+Convergence licenses the attribution within the test. It does not make the
+receiver the source, and it gives no say over what comes next. A guess that
+passes stays a tested guess.
 
 Compression
 
 One execution can hide a frame.
+
 Repetition is not independence.
 
 Three orthogonal channels.
