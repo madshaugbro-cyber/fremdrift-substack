@@ -81,6 +81,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [One Operation](papers/one-operation.txt) brings together the essays on existence, Wittgenstein, consciousness, and explanation to show how a rendering can claim to supply a condition it already depends on.
 
+[Undefined and Fundamental](papers/undefined-and-fundamental.txt) examines what a definition of consciousness must fix before claims about its role can be tested.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
