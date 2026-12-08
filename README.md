@@ -111,3 +111,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
+
+## Closing essay
+
+[One Question, Kept](papers/one-question-kept.txt) returns to the question that runs through the corpus and applies it to the work itself.
