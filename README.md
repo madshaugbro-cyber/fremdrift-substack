@@ -73,6 +73,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Consciousness Is Not Required](papers/consciousness-is-not-required.txt) asks whether operation needs a self-model and uses response to correction as a test for humans and machines.
 
+[The Limit Stays at Its Address](papers/the-limit-stays-at-its-address.txt) audits Ludwig Wittgenstein and asks what a dissolution can establish about language and what it describes.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
