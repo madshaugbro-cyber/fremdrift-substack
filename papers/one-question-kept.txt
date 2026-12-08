@@ -1,0 +1,99 @@
+One Question, Kept
+
+FREMDRIFT
+
+What the corpus is
+
+A body of work can be large without being one thing. This one is one thing.
+It asks a single question and keeps asking it, in every field it enters:
+
+Which part is doing what, and in which order do the parts depend on one
+another?
+
+The question comes from control engineering, where it is ordinary. A
+controller selects. A plant operates. An estimator models the plant. A
+sensor reports. When a system fails, the first move is to find which part
+was given another part's job. Carried into philosophy, the question turns
+out to be anything but ordinary. Most of the old arguments break exactly
+there.
+
+The ground
+
+The question needs somewhere to stand, and the corpus says where. Its
+ground is disclosed, not derived: one working relation, an operation upon
+asymmetric distinction and relational structural coherence.
+
+It does not pretend to prove this from below. No rendering can prove what
+it depends on. The corpus states that constraint for every rendering,
+places Gödel's theorems as its formal case in arithmetic, and applies it to
+itself. A ground can only be stated openly or held hidden. This one is
+stated, and it is weighed by what follows from it.
+
+The fault
+
+Asked everywhere, the question keeps finding one fault: promotion. A
+rendering is credited with supplying a condition its own operation already
+required.
+
+Wittgenstein took the limit of his language for the limit of the world, and
+later took the practice of language for its ground. Panpsychism takes the
+self-model's find for the nature of matter. The mystics take the unity they
+render for what was there all along. Explanations claim to have authored
+what they arrived after. A language model's fluent sentence claims a source
+it never consulted. Each time, something downstream is asked to carry what
+lies upstream of it.
+
+The remedy is the same each time, and it is not destruction. Locate the
+rendering. Return its limit to its address. Then see what survives.
+
+What it does with the old arguments
+
+The corpus does not replace the traditions it reads. It names their
+relatives and credits their components. Gödel, Wittgenstein, Rovelli,
+Eckhart, the Neoplatonists, the control theorists: their work stands where
+they did it.
+
+What it adds is the arrangement. Under one architecture, the corpus asks
+where old arguments gave one part another part's job. Restoring the
+dependency shows what can be resolved and what remains open. Some problems
+dissolve once a responsibility is put back in its place. Others leave a
+question that can now be asked clearly; a full account of agency is one. In
+theodicy, the source is separated from the designer. In the self, the
+estimator is separated from the controller. In ethics, judgment is
+separated from authority and from obligation. In estimation, updating an
+estimate is separated from changing the model that governs it.
+
+It also ranks, and says on what. The ranking is of operation, made on named
+seams: whether a ground is declared, whether reception comes before demand,
+whether the limit stays with the renderer, whether the examiner falls under
+the same test. The evidence is in the texts compared, and anyone who can
+show otherwise on a seam moves the rank.
+
+The same rule, turned inward
+
+The corpus holds itself to every rule it applies.
+
+It types its own renderings as renderings. Even a state of unity, even a
+rendering of the relation itself, is held at its type and not promoted. Its
+claims stay at the scope their tests support. Its register of invariants
+ends on I89, inherited inexhaustibility: no rendering exhausts what it
+depends on. The entry names the dependency underneath the others and stands
+under that dependency too. When the closing line of that register claimed
+more than stopping, the register's own entries corrected it.
+
+That is the test that matters most. An account that exempts itself has made
+the fault it describes. This one was put under its own rule and still held.
+
+The stop
+
+The work does not owe a next paper. When a responsibility is discharged,
+one can stop, and what continues freely is play. The register closes this
+edition. Further work is possible and not owed.
+
+The close
+
+A corpus is not measured by how much it says. It is measured by whether one
+question can be carried everywhere without being bent, and turned on the
+one asking it without breaking.
+
+This one was carried, and it held.
