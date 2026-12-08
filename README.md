@@ -97,6 +97,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Spade Is Spade](papers/spade-is-spade.txt) sets out how to compare operations using declared premises, stated criteria, and textual evidence.
 
+[The Relation Upstream of Relations](papers/the-relation-upstream-of-relations.txt) reads entanglement and Rovelli’s relational quantum mechanics alongside FREMDRIFT’s distinction between correlations tested in Z and relation in Y.
+
 ## Companion papers on rendering and correction
 
 - [I16 · The Isolation Law](papers/i16-the-isolation-law.txt) locates what an isolated reading misses when a relation has been cut.
