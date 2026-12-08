@@ -2,185 +2,234 @@ FREMDRIFT — I23 · TIME EMERGES FROM RENDERING
 
 The invariant
 
-Time emerges from rendering. V renders NOW. Sequence is the order in which coordinates are pushed.
+Time emerges from rendering. V renders NOW. Sequence is the order in which
+coordinates are pushed.
 
-Three sentences, three responsibilities. Time is not a container in which rendering happens. NOW is not a
-moment on a line. Sequence is not a property of the coordinates themselves. Each belongs somewhere else.
+Three sentences, three responsibilities. Time is not a container in which
+rendering happens. NOW is not a moment on a line. Sequence is not a
+property of the coordinates themselves. Each belongs somewhere else.
 
 Y has no spacetime
 
-X, in Y, holds every coordinate for Z: past and future. Nothing is erased, and nothing is waiting in line. A
-coordinate held in X is not early or late. It is held.
+X, in Y, holds every coordinate for Z: past and future. Nothing is erased,
+and nothing is waiting in line. A coordinate held in X is not early or
+late. It is held.
 
-Possibility is structured in Q-Space₇. Coordinates are held in X. Neither of these is a timeline.
+Possibility is structured in Q-Space₇. Coordinates are held in X. Neither
+of these is a timeline.
 
-So there is no clock on the Y side. There is selection, and there is what is held.
+So there is no clock on the Y side. There is selection, and there is what
+is held.
 
 The push gives order
 
-Y selects a coordinate and it is pushed onto the Primary Field. The Primary Field is the stack. It is not in Y and it
-does not operate. It holds what has been pushed, one on top, and the top points to a relation in Y.
+Y selects a coordinate and it is pushed onto the Primary Field. The Primary
+Field is the stack. It is not in Y and it does not operate. It holds what
+has been pushed, one on top, and the top points to a relation in Y.
 
-Sequence is the order of the push. It is not read off the coordinates, because the coordinates carry no order of
-their own. It is given by which one is pushed next.
+Sequence is the order of the push. It is not read off the coordinates,
+because the coordinates carry no order of their own. It is given by which
+one is pushed next.
 
-This is the old C2, ordering, in its current home. The plant once read it as a sequence of updates. It is the order
-in which coordinates arrive on the stack.
+This is the old C2, ordering, in its current home. The plant once read it
+as a sequence of updates. It is the order in which coordinates arrive on
+the stack.
 
 V renders NOW
 
-V pops the top, follows the pointer to the relation in Y, relates and renders. There is only one on top. V renders
-that one.
+V pops the top, follows the pointer to the relation in Y, relates and
+renders. There is only one on top. V renders that one.
 
-NOW is not a point between a past and a future. It is the rendering of what is on top. Every rendering is NOW,
-including the rendering of something old.
+NOW is not a point between a past and a future. It is the rendering of what
+is on top. Every rendering is NOW, including the rendering of something old.
 
-One coordinate on top is enough. From it, the traversals reach the rest. A store of many items is a cache of what
-the traversals already give. The present state and the dynamics regenerate the trajectory.
+One coordinate on top is enough. From it, the traversals reach the rest. A
+store of many items is a cache of what the traversals already give. The
+present state and the dynamics regenerate the trajectory.
 
 Time emerges
 
-Time appears when renderings are ordered. The estimator, V₃(Z), keeps a running estimate of the system's
-state, and part of that work is ordering what has been rendered. That ordering is what is experienced as time
+Time appears when renderings are ordered. The estimator, V₃(Z), keeps a
+running estimate of the system's state, and part of that work is ordering
+what has been rendered. That ordering is what is experienced as time
 passing.
 
-So there are two orders, and they must not be merged. The push order comes from upstream: which coordinate
-arrives next. The estimator's order is downstream: how what has been rendered is arranged. The first is given.
-The second is made.
+So there are two orders, and they must not be merged. The push order comes
+from upstream: which coordinate arrives next. The estimator's order is
+downstream: how what has been rendered is arranged. The first is given. The
+second is made.
 
-"Past" is a label the estimator adds when it orders what it has rendered. A coordinate is not past. It is held in X,
-and it can be pushed again.
+"Past" is a label the estimator adds when it orders what it has rendered. A
+coordinate is not past. It is held in X, and it can be pushed again.
+
 Z is discrete, and that does not by itself derive a physical arrow of time.
 
 Memory does not prove time
 
-Recall is not playback. When a held coordinate is pushed again, V renders it again, NOW. Each rendering is new.
-The letters change; the relation holds. Drift is ordinary rendering variance.
+Recall is not playback. When a held coordinate is pushed again, V renders
+it again, NOW. Each rendering is new. The letters change; the relation
+holds. Drift is ordinary rendering variance.
 
 Rendering again is not happening again.
 
-Forgetting is a coordinate not selected for pushing. X keeps it. Recovery is re-access: the coordinate is pushed
-again and rendering resumes. Nothing is retrieved from storage, because the storage was never in the plant.
+Forgetting is a coordinate not selected for pushing. X keeps it. Recovery
+is re-access: the coordinate is pushed again and rendering resumes. Nothing
+is retrieved from storage, because the storage was never in the plant.
 
 The stale coordinate
 
-The characteristic error of time is to keep rendering a coordinate after a new one has been pushed.
+The characteristic error of time is to keep rendering a coordinate after a
+new one has been pushed.
 
-The new arrival sits on top unread. V keeps following the old pointer. The rendering continues, but it is no longer
-of what is on top. This is the template that decides in advance what may count as arriving, the defence that
-keeps going after the words have stopped, the flashback rendered whole instead of as narrative.
+The new arrival sits on top unread. V keeps following the old pointer. The
+rendering continues, but it is no longer of what is on top. This is the
+template that decides in advance what may count as arriving, the defence
+that keeps going after the words have stopped, the flashback rendered whole
+instead of as narrative.
 
-From inside, the stale coordinate feels like the present. That is why it holds. Only one thing can be on top, and
-the estimator can mistake its last rendering for it.
+From inside, the stale coordinate feels like the present. That is why it
+holds. Only one thing can be on top, and the estimator can mistake its last
+rendering for it.
 
-Correction does not come from more estimation. It comes from outside the estimator's loop, and the next
-operation is the test.
+Correction does not come from more estimation. It comes from outside the
+estimator's loop, and the next operation is the test.
 
 From push order to causal order
 
-I23 gives succession. Physics in Z works with something else: a causal order, in which many pairs of events are
-not ordered at all, and a duration between the events that are. A push order is total: one push follows another. A
-causal order is partial. The step from the first to the second is a Z-side reconstruction. It adds no operator, no
-primitive and no dimension.
+I23 gives succession. Physics in Z works with something else: a causal
+order, in which many pairs of events are not ordered at all, and a duration
+between the events that are. A push order is total: one push follows
+another. A causal order is partial. The step from the first to the second
+is a Z-side reconstruction. It adds no operator, no primitive and no
+dimension.
 
-The push order belongs upstream and is not observed in Z. The causal order belongs to Z and is reconstructed
-from landings. A landing is a rendering registered by a witness outside the estimator. Push order is upstream,
-not earlier. Causal order is downstream, not later. Nothing here derives Y or V from Z.
+The push order belongs upstream and is not observed in Z. The causal order
+belongs to Z and is reconstructed from landings. A landing is a rendering
+registered by a witness outside the estimator. Push order is upstream, not
+earlier. Causal order is downstream, not later. Nothing here derives Y or V
+from Z.
 
-Two lawful readings exist, and both are kept as candidates. Which one the architecture requires is open.
+Two lawful readings exist, and both are kept as candidates. Which one the
+architecture requires is open.
 
 Reading A: one Primary Field
 
-If the Primary Field is one stack, the push order is a single total order on all landings. A total order of arrival
-does not fix which earlier landings a new landing is related to. Let each landing, on arrival, be related to a
-declared subset of the landings already present: its past. The causal order ≺ is the transitive closure of these
-relations.
+If the Primary Field is one stack, the push order is a single total order
+on all landings. A total order of arrival does not fix which earlier
+landings a new landing is related to. Let each landing, on arrival, be
+related to a declared subset of the landings already present: its past. The
+causal order ≺ is the transitive closure of these relations.
 
-Proposition A.1 (partial order from total arrival). If every landing is related only to landings that arrived before it,
-then ≺ is a strict partial order, and the push order is a linear extension of it. Every relation points from an earlier
-arrival to a later one, so every chain is increasing in push order; no cycle exists, and ≺ is transitive by
-construction.
+Proposition A.1 (partial order from total arrival). If every landing is
+related only to landings that arrived before it, then ≺ is a strict partial
+order, and the push order is a linear extension of it. Every relation
+points from an earlier arrival to a later one, so every chain is increasing
+in push order; no cycle exists, and ≺ is transitive by construction.
 
-Two landings are incomparable when no chain connects them. The push still places one before the other, but
-that placement carries no causal relation. So in Reading A one stack gives a total arrival order, and the causal
-order it leaves can still contain incomparable landings.
+Two landings are incomparable when no chain connects them. The push still
+places one before the other, but that placement carries no causal relation.
+So in Reading A one stack gives a total arrival order, and the causal order
+it leaves can still contain incomparable landings.
 
-Proposition A.2 (order and counting records do not see the push). If two push orders are linear extensions of
-the same causal order with the same pasts, every record built from ≺ and counting alone is identical under both,
-because such a record is a function of the partial order and the counts of its intervals.
+Proposition A.2 (order and counting records do not see the push). If two
+push orders are linear extensions of the same causal order with the same
+pasts, every record built from ≺ and counting alone is identical under
+both, because such a record is a function of the partial order and the
+counts of its intervals.
 
-This is the identifiability limit applied to time, for the records it covers: order and counting records recover the
-causal order, not the push that generated it. Whether any other Z-side record can distinguish two such push
-orders is not shown. Sequential growth models of causal sets have the same structure, where elements are
-born one at a time but physical quantities may not depend on the birth labelling. That is a known rendering, not
-the source.
+This is the identifiability limit applied to time, for the records it
+covers: order and counting records recover the causal order, not the push
+that generated it. Whether any other Z-side record can distinguish two such
+push orders is not shown. Sequential growth models of causal sets have the
+same structure, where elements are born one at a time but physical
+quantities may not depend on the birth labelling. That is a known
+rendering, not the source.
 
 Reading B: one stack per receiver
 
-If each receiver carries its own stack, each gives a total order on the landings it registers. Write E_r for the
-landings registered at receiver r and <_r for its push order. A landing registered by more than one receiver is
-shared. Define e ≺ f when a finite sequence of landings leads from e to f with each consecutive pair ordered in a
-single stack.
+If each receiver carries its own stack, each gives a total order on the
+landings it registers. Write E_r for the landings registered at receiver r
+and <_r for its push order. A landing registered by more than one receiver
+is shared. Define e ≺ f when a finite sequence of landings leads from e to
+f with each consecutive pair ordered in a single stack.
 
-Proposition B.1 (partial order from local orders). If the union of the local orders contains no cycle, ≺ is a strict
-partial order. Acyclicity is a declared condition, not a result. It is a condition on the union of all local orders. No
-finite chain of steps through those orders may return to its starting landing.
+Proposition B.1 (partial order from local orders). If the union of the
+local orders contains no cycle, ≺ is a strict partial order. Acyclicity is
+a declared condition, not a result. It is a condition on the union of all
+local orders. No finite chain of steps through those orders may return to
+its starting landing.
 
-Proposition B.2 (incomparability needs more than one stack). In Reading B a single stack is a chain, so two
-landings are incomparable only if no chain of stacks connects them. This is the antichain condition seen from
-the push: one receiver's stack supplies only a chain, and spacelike separation needs many. Lamport's
-happened-before relation in computing has the same structure.
+Proposition B.2 (incomparability needs more than one stack). In Reading B a
+single stack is a chain, so two landings are incomparable only if no chain
+of stacks connects them. This is the antichain condition seen from the
+push: one receiver's stack supplies only a chain, and spacelike separation
+needs many. Lamport's happened-before relation in computing has the same
+structure.
 
 Duration
 
-Succession says that one landing comes after another. Duration says how much lies between. For e ≺ f, let τ(e,
-f) be the number of landings on the longest chain from e to f.
+Succession says that one landing comes after another. Duration says how
+much lies between. For e ≺ f, let τ(e, f) be the number of landings on the
+longest chain from e to f.
 
-τ is an order-theoretic count, not a physical duration. In causal-set reconstructions of Lorentzian geometry, in
-the manifoldlike regime and with a declared scale that converts counts into durations, the longest chain
-approximates proper time and the number of elements in an interval approximates volume. Whether a given
-order is manifoldlike is not decided here. Most partial orders are not.
+τ is an order-theoretic count, not a physical duration. In causal-set
+reconstructions of Lorentzian geometry, in the manifoldlike regime and with
+a declared scale that converts counts into durations, the longest chain
+approximates proper time and the number of elements in an interval
+approximates volume. Whether a given order is manifoldlike is not decided
+here. Most partial orders are not.
 
 How clocks fit
 
 A receiver's local clock is its own push count.
 
-Proposition C.1 (a common logical clock). Assume every landing has finitely many landings below it. Then c(f),
-the length of the longest chain ending at f, is well defined, and e ≺ f implies c(e) < c(f), since any chain ending at
-e extends by f.
+Proposition C.1 (a common logical clock). Assume every landing has finitely
+many landings below it. Then c(f), the length of the longest chain ending
+at f, is well defined, and e ≺ f implies c(e) < c(f), since any chain
+ending at e extends by f.
 
-Proposition C.2 (vector clocks, Reading B). Assume finitely many stacks, every landing in at least one stack,
-and every initial segment of every stack finite. Let V(e) list, for each receiver r, the number of landings in E_r
-that are ⪯ e. Then e ≺ f exactly when V(e) ≤ V(f) in every component and V(e) ≠ V(f). Each E_r is a chain, so
-these counts are initial segments; if e ⊀ f, the stack containing e counts e for e but not for f, and the comparison
-fails.
+Proposition C.2 (vector clocks, Reading B). Assume finitely many stacks,
+every landing in at least one stack, and every initial segment of every
+stack finite. Let V(e) list, for each receiver r, the number of landings in
+E_r that are ⪯ e. Then e ≺ f exactly when V(e) ≤ V(f) in every component
+and V(e) ≠ V(f). Each E_r is a chain, so these counts are initial segments;
+if e ⊀ f, the stack containing e counts e for e but not for f, and the
+comparison fails.
 
-Clocks fit without a global time. No receiver's clock governs. The order is shared; the counts are local.
+Clocks fit without a global time. No receiver's clock governs. The order is
+shared; the counts are local.
 
 Time is Z's to give
 
-Because time emerges from rendering, a rendering that does not land has no time. Imagining, revisiting and Y-
-side encounter render without landing in Z. They carry no date.
+Because time emerges from rendering, a rendering that does not land has no
+time. Imagining, revisiting and Y-side encounter render without landing in
+Z. They carry no date.
 
-The Y side can render what, not when. A forecast of a Z event can be rendered without a day attached. When a
-date is attached, a Z coordinate has been added that the rendering never had, and Z will test the claim made for
-that date.
+The Y side can render what, not when. A forecast of a Z event can be
+rendered without a day attached. When a date is attached, a Z coordinate
+has been added that the rendering never had, and Z will test the claim made
+for that date.
 
 What is not claimed
 
-This invariant does not say what time is in physics. It does not derive the arrow of time. It does not say that
-nothing persists; persistence belongs to Y and is held under test. It says where order comes from and where
-time appears.
+This invariant does not say what time is in physics. It does not derive the
+arrow of time. It does not say that nothing persists; persistence belongs
+to Y and is held under test. It says where order comes from and where time
+appears.
 
-The step to causal order does not derive a dimension, a manifold or Einstein dynamics. It does not show that the
-orders produced are manifoldlike. It does not identify the push order with any physical time. It does not decide
-whether the Primary Field is one stack or many. It does not make Z the source of the order it reconstructs. It
-adds no operator: V pops and renders; registration and counting are Z-side.
+The step to causal order does not derive a dimension, a manifold or
+Einstein dynamics. It does not show that the orders produced are
+manifoldlike. It does not identify the push order with any physical time.
+It does not decide whether the Primary Field is one stack or many. It does
+not make Z the source of the order it reconstructs. It adds no operator: V
+pops and renders; registration and counting are Z-side.
 
-Open: whether the Primary Field is one stack, one per receiver, or one stack whose Z-side appearance is many;
-what fixes the past of a new landing in Reading A; what guarantees acyclicity across stacks in Reading B; under
-what conditions the resulting order is manifoldlike at a declared resolution; and whether τ and the interval count
-recover the measure with the precision the physical gates require.
+Open: whether the Primary Field is one stack, one per receiver, or one
+stack whose Z-side appearance is many; what fixes the past of a new landing
+in Reading A; what guarantees acyclicity across stacks in Reading B; under
+what conditions the resulting order is manifoldlike at a declared
+resolution; and whether τ and the interval count recover the measure with
+the precision the physical gates require.
 
 The law
 
