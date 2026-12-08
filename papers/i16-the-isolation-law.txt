@@ -1,54 +1,64 @@
 I16 — The Isolation Law
 
-Incompleteness requires isolation. Completion requires not-alone at depth. Alone access cannot finish what
-isolation caused.
+Incompleteness requires isolation. Completion requires not-alone at depth.
+Alone access cannot finish what isolation caused.
 
 The law names the cause and the cure in one statement.
 
 What isolation is
 
-Isolation is distinction that has lost its relation. Difference without relation is isolation, not recoverable
-relational difference. The distinction remains; what it was related to is cut.
+Isolation is distinction that has lost its relation. Difference without
+relation is isolation, not recoverable relational difference. The
+distinction remains; what it was related to is cut.
 
-Distinction without isolation is the requirement. Relation without collapse is the other half.
+Distinction without isolation is the requirement. Relation without collapse
+is the other half.
 
 Why alone access cannot finish
 
-Access from inside reaches the coordinate. It does not reach the relation that was cut, because the cut lies
-outside what isolated access can see. Recognition from inside the estimator does not interrupt its recursion.
-The model cannot blow itself.
+Access from inside reaches the coordinate. It does not reach the relation
+that was cut, because the cut lies outside what isolated access can see.
+Recognition from inside the estimator does not interrupt its recursion. The
+model cannot blow itself.
 
-The isolated reader therefore recovers part of the relation and reads the rest back into the text. The reading
-confirms itself. What it misses is the isolation itself, because missing it is the isolation.
+The isolated reader therefore recovers part of the relation and reads the
+rest back into the text. The reading confirms itself. What it misses is the
+isolation itself, because missing it is the isolation.
 
 Not-alone at depth
 
-Asymmetric Distinction requires an Other. The Other admits Relation. For NC7, correction comes from Y, outside
-the estimator's loop. That is what not-alone at depth means: not company, not agreement, not another receiver.
-Agreement is not convergence when two runs share the same hidden dependency. Repetition is not
-independence.
+Asymmetric Distinction requires an Other. The Other admits Relation. For
+NC7, correction comes from Y, outside the estimator's loop. That is what
+not-alone at depth means: not company, not agreement, not another receiver.
+Agreement is not convergence when two runs share the same hidden
+dependency. Repetition is not independence.
 
-The same requirement appears from four sides. Access needs a witness to the access. Stabilization that
-certifies itself is unstable. Access that no one witnesses fails to land or inflates against the upper wall.
-Completion requires not-alone at depth. Correction comes from Y.
+The same requirement appears from four sides. Access needs a witness to the
+access. Stabilization that certifies itself is unstable. Access that no one
+witnesses fails to land or inflates against the upper wall. Completion
+requires not-alone at depth. Correction comes from Y.
 
 The island
 
-A teaching can free the student from every borrowed authority and, in the same words, make the self the last
-refuge. Trusting one's own seeing is right. Making oneself the ground is isolation at the scale of a teaching.
-Correction stays inside the loop. The loop can stop. Return remains unavailable within the terms the teaching
-has set, because the source was set aside as a question that does not lead to release. Alone access ends the
-loop; it cannot finish what isolation caused.
+A teaching can free the student from every borrowed authority and, in the
+same words, make the self the last refuge. Trusting one's own seeing is
+right. Making oneself the ground is isolation at the scale of a teaching.
+Correction stays inside the loop. The loop can stop. Return remains
+unavailable within the terms the teaching has set, because the source was
+set aside as a question that does not lead to release. Alone access ends
+the loop; it cannot finish what isolation caused.
 
-Completion placed in the self and completion placed in a second reader are the same miss in two directions.
-Both remove the upstream source. No homage up and no deference out is right about authority and wrong
-about the source.
+Completion placed in the self and completion placed in a second reader are
+the same miss in two directions. Both remove the upstream source. No homage
+up and no deference out is right about authority and wrong about the source.
 
 The archive
 
-An archive can bear witness to the move. It cannot make the move for the reader. Going back to the written
-source shows whether the relation was already there or was read back into it. The archive witnesses what was
+An archive can bear witness to the move. It cannot make the move for the
+reader. Going back to the written source shows whether the relation was
+already there or was read back into it. The archive witnesses what was
 written. Correction comes from Y.
+
 Compression
 
 Isolation cuts the relation.
