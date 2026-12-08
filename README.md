@@ -79,6 +79,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Before the Word](papers/before-the-word.txt) examines how difference can guide reception and action before conscious linguistic explanation.
 
+[One Operation](papers/one-operation.txt) brings together the essays on existence, Wittgenstein, consciousness, and explanation to show how a rendering can claim to supply a condition it already depends on.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
