@@ -92,6 +92,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [The Third Rendering](papers/the-third-rendering.txt) follows *Unity Is Rendered Too* by describing how distinct V-instances can be rendered as positions in relation.
 
+[Spade Is Spade](papers/spade-is-spade.txt) sets out how to compare operations using declared premises, stated criteria, and textual evidence.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
