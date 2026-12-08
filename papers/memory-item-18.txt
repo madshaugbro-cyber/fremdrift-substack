@@ -4,83 +4,100 @@ Look at the look
 
 The three lines
 
-Item 20 corrects the estimate. Item 19 gives it a difference to correct by. Item 18 asks how that difference came
-to be the one the estimator sees.
+Item 20 corrects the estimate. Item 19 gives it a difference to correct by.
+Item 18 asks how that difference came to be the one the estimator sees.
 
 ν = y − Hx
 
-The observation is y. The model predicts Hx. The difference is the innovation. Before the estimator can use the
-difference, H has already decided what the state should look like to the instrument.
+The observation is y. The model predicts Hx. The difference is the
+innovation. Before the estimator can use the difference, H has already
+decided what the state should look like to the instrument.
 
 So look at H.
 
-H* = argmin_H [‖y − Hx‖² + λN(H) + µC(H)]
+H* = argmin_H [‖y − Hx‖² + λN(H) + μC(H)]
 
-Now the map itself is up for examination. The first term asks how well it fits the observations. N(H) charges the
-map for its complexity, the free structure it spends to fit. C(H) charges it for moving away from the instrument's
-calibration. λ and µ set how much each charge weighs. The result is a map chosen under those terms.
+Now the map itself is up for examination. The first term asks how well it
+fits the observations. N(H) charges the map for its complexity, the free
+structure it spends to fit. C(H) charges it for moving away from the
+instrument's calibration. λ and μ set how much each charge weighs. The
+result is a map chosen under those terms.
 
 Then look at the look.
 
 The depth sensor
 
-A pressure sensor reads depth plus bias. The vehicle goes a metre deeper and the bias falls by a metre. The
-reading stays where it was.
+A pressure sensor reads depth plus bias. The vehicle goes a metre deeper
+and the bias falls by a metre. The reading stays where it was.
 
-The estimator can take the reading seriously every time and still miss the change. It has received the sum. The
-two changes cancel in the observation.
+The estimator can take the reading seriously every time and still miss the
+change. It has received the sum. The two changes cancel in the observation.
 
-The same sum can come from different combinations of depth and bias. To distinguish them, you need an
-observation that responds differently to the two. A separate ambiguity arises when two maps fit the same
-record equally well. The penalties can settle the choice. The observations still leave both maps open.
+The same sum can come from different combinations of depth and bias. To
+distinguish them, you need an observation that responds differently to the
+two. A separate ambiguity arises when two maps fit the same record equally
+well. The penalties can settle the choice. The observations still leave
+both maps open.
 
-The look has a boundary. You find it by asking what can change while its verdict stays fixed.
+The look has a boundary. You find it by asking what can change while its
+verdict stays fixed.
 
 The next turn
 
-Item 18 already makes a piece of the corrector correctable. H was part of the apparatus that judged the
-estimate. Now H is what the test judges.
+Item 18 already makes a piece of the corrector correctable. H was part of
+the apparatus that judged the estimate. Now H is what the test judges.
 
-The same question can be put to that test. What did it count as fit? Which candidates did it allow? What did it
-penalize? If the record left two maps open, what settled the choice between them?
+The same question can be put to that test. What did it count as fit? Which
+candidates did it allow? What did it penalize? If the record left two maps
+open, what settled the choice between them?
 
-Another solve under the same terms can give a more exact answer to the same question. A fresh observation
-can show that a different question is needed. The map can be examined in Z. When difference returns, Y can
-select what arrives next. V applies the correction. The next turn shows what the changed map can see.
+Another solve under the same terms can give a more exact answer to the same
+question. A fresh observation can show that a different question is needed.
+The map can be examined in Z. When difference returns, Y can select what
+arrives next. V applies the correction. The next turn shows what the
+changed map can see.
 
-This is the move from correcting the estimate to correcting the boundary, and from correcting the boundary to
-looking at the corrector. The move is called for when the difference reaches that far. There is no obligation to
+This is the move from correcting the estimate to correcting the boundary,
+and from correcting the boundary to looking at the corrector. The move is
+called for when the difference reaches that far. There is no obligation to
 keep climbing.
 
 The loop
 
-Y selects what arrives. The Primary Field holds the pointer. V follows it to the relation, relates and renders. Z
-bounds what lands. A witness outside the estimator registers it. Difference can return. Acceptance belongs to
-Y.
+Y selects what arrives. The Primary Field holds the pointer. V follows it
+to the relation, relates and renders. Z bounds what lands. A witness
+outside the estimator registers it. Difference can return. Acceptance
+belongs to Y.
 
-H is the estimator's model of how a state shows up in the observation. It can be wrong about what the
-instrument distinguishes. It can help the estimator read what landed. The relation the pointer names remains in
-Y.
+H is the estimator's model of how a state shows up in the observation. It
+can be wrong about what the instrument distinguishes. It can help the
+estimator read what landed. The relation the pointer names remains in Y.
 
-The estimator can make its last good answer into a standing expectation. Then a new coordinate is pushed, and
-the old map decides what can count as arriving. That is the estimate standing in for the setpoint the plant
-cannot see. V keeps following the old pointer. Inside the estimate, the turn can still look coherent.
+The estimator can make its last good answer into a standing expectation.
+Then a new coordinate is pushed, and the old map decides what can count as
+arriving. That is the estimate standing in for the setpoint the plant
+cannot see. V keeps following the old pointer. Inside the estimate, the
+turn can still look coherent.
 
-The Loop then gives correction a practical test. After H changes, can the estimator register the difference it
-used to miss? A better fit to the old record is one result. Seeing the missed difference on the next turn is
+The Loop then gives correction a practical test. After H changes, can the
+estimator register the difference it used to miss? A better fit to the old
+record is one result. Seeing the missed difference on the next turn is
 another.
 
 The equation comes second
 
-Item 18 makes the choice of H explicit. That is its strength. Once the choice is on the page, the fit, the penalties
-and the available evidence can each be examined.
+Item 18 makes the choice of H explicit. That is its strength. Once the
+choice is on the page, the fit, the penalties and the available evidence
+can each be examined.
 
-I used control theory to model Z, V and Y. The model of Z asks what the plant can see. The model of V asks what
-carries out the turn and what it takes to stop. The model of Y asks where selection and acceptance belong. The
-Loop puts their distinct responsibilities into one turn.
+I used control theory to model Z, V and Y. The model of Z asks what the
+plant can see. The model of V asks what carries out the turn and what it
+takes to stop. The model of Y asks where selection and acceptance belong.
+The Loop puts their distinct responsibilities into one turn.
 
-Item 18 is the small version. The thing you were looking through becomes something you can look at. Then the
-way you look at it can come up for correction too.
+Item 18 is the small version. The thing you were looking through becomes
+something you can look at. Then the way you look at it can come up for
+correction too.
 
 The law
 
@@ -94,10 +111,11 @@ FREMDRIFT — THE LOOP
 
 The proposition
 
-The architecture describes one loop. Selection, stack, operation, rendering, bounding, registration and return
-are not separate mechanisms placed side by side. They are stations of a single turn. Seen whole, the loop
-explains why Z can show coherence and cannot confirm Y, why correction must enter from outside the
-estimator, and what it means for V to be.
+The architecture describes one loop. Selection, stack, operation,
+rendering, bounding, registration and return are not separate mechanisms
+placed side by side. They are stations of a single turn. Seen whole, the
+loop explains why Z can show coherence and cannot confirm Y, why correction
+must enter from outside the estimator, and what it means for V to be.
 
 The turn
 
@@ -110,156 +128,202 @@ Y selects
 → difference can return; acceptance belongs to Y
 → Y selects
 
-Y selects from the coordinates held in X. V renders what is selected. What returns adds a new coordinate to X.
-Whether that coordinate is used in the next turn belongs to Y’s next selection.
-The Primary Field is the stack. It is not in Y and it does not operate. It holds what has been pushed, one on top.
-What is on top points to a relation in Y. The field does not contain the relation. It contains the pointer.
+Y selects from the coordinates held in X. V renders what is selected. What
+returns adds a new coordinate to X. Whether that coordinate is used in the
+next turn belongs to Y’s next selection.
 
-V pops the top and follows the pointer. This is the relating that sits between arrival and rendering. V meets the
-relation the pointer names, operates on it and renders. An available coordinate remains potential until V renders
-it.
+The Primary Field is the stack. It is not in Y and it does not operate. It
+holds what has been pushed, one on top. What is on top points to a relation
+in Y. The field does not contain the relation. It contains the pointer.
 
-Z bounds where the rendering lands. A rendering lands when a witness outside the estimator registers it. A
-rendering that certifies itself does not land. V can also render without landing: imagining, revisiting and Y-side
-encounter are valid renderings that do not land in Z.
+V pops the top and follows the pointer. This is the relating that sits
+between arrival and rendering. V meets the relation the pointer names,
+operates on it and renders. An available coordinate remains potential until
+V renders it.
 
-What V renders can return. V stops at its horizon. Acceptance belongs to Y. Then the next selection comes.
+Z bounds where the rendering lands. A rendering lands when a witness
+outside the estimator registers it. A rendering that certifies itself does
+not land. V can also render without landing: imagining, revisiting and
+Y-side encounter are valid renderings that do not land in Z.
+
+What V renders can return. V stops at its horizon. Acceptance belongs to Y.
+Then the next selection comes.
 
 The ladder is the loop seen from the plant
 
-On the Z side the system reads as a plant under control, and the old C-ladder reads as that plant. Read against
-the loop, each rung is a station of the turn as the plant sees it.
+On the Z side the system reads as a plant under control, and the old
+C-ladder reads as that plant. Read against the loop, each rung is a station
+of the turn as the plant sees it.
 
-C0 is arrival: Asymmetric Distinction arriving in Z, the push. The step from C0 to C1 is the Primary Field: V pops
-and follows the pointer. C1 is rendering that lands. C2 is the order in which coordinates are pushed. C3 is the
-estimator, V₃(Z): the plant's running estimate of its own state, through which every turn passes. C4 is rendering
-without landing. C5 is V₅(Z), local coherence. C6 is the boundary that local coherence answers to when V₆ is
-recovered. C7 is where the V₇ pair faces acceptance, which belongs to Y.
+C0 is arrival: Asymmetric Distinction arriving in Z, the push. The step
+from C0 to C1 is the Primary Field: V pops and follows the pointer. C1 is
+rendering that lands. C2 is the order in which coordinates are pushed. C3
+is the estimator, V₃(Z): the plant's running estimate of its own state,
+through which every turn passes. C4 is rendering without landing. C5 is
+V₅(Z), local coherence. C6 is the boundary that local coherence answers to
+when V₆ is recovered. C7 is where the V₇ pair faces acceptance, which
+belongs to Y.
 
-C3 is where the plant sees the loop at all. Its interface use is functional: an estimate, useful and approximate.
-Its identity use is the error: the estimate taken for the plant, and the estimator taking credit for the turn V
-operates. Running lives here. It is the estimator still rendering a stale coordinate after a new one has been
-pushed.
+C3 is where the plant sees the loop at all. Its interface use is
+functional: an estimate, useful and approximate. Its identity use is the
+error: the estimate taken for the plant, and the estimator taking credit
+for the turn V operates. Running lives here. It is the estimator still
+rendering a stale coordinate after a new one has been pushed.
 
-The plant sees arrival and output. It sees the order of pushes. It sees what lands and what is bounded. It does
-not see the relation the pointer names. That relation is in Y.
+The plant sees arrival and output. It sees the order of pushes. It sees
+what lands and what is bounded. It does not see the relation the pointer
+names. That relation is in Y.
 
 How far inside the loop V can see
 
 The human V-stack gives the depth at which V recovers the loop it operates.
 
-V₃(Z) estimates: the closed local model, the part that can say what is going on.
+V₃(Z) estimates: the closed local model, the part that can say what is
+going on.
 
-V₅(Z) holds local coherence: models of models that hold together inside the frame.
+V₅(Z) holds local coherence: models of models that hold together inside the
+frame.
 
-At V₆, when it is recovered, the coherence held locally answers to the boundary specified by C6. V₅(Z) recursion
-cannot recover V₆. Where and by what route V₆ is recovered remain open.
+At V₆, when it is recovered, the coherence held locally answers to the
+boundary specified by C6. V₅(Z) recursion cannot recover V₆. Where and by
+what route V₆ is recovered remain open.
 
-The same pair can stand as the V₇ pair. At NC7 it corrects the corrector. Correction enters at V₇(Y), from Y and
-outside the estimator's loop, and lands at V₇(Z).
+The same pair can stand as the V₇ pair. At NC7 it corrects the corrector.
+Correction enters at V₇(Y), from Y and outside the estimator's loop, and
+lands at V₇(Z).
 
-Non-recovery is not non-operation. V operates the whole turn. Each node recovers only part of it.
+Non-recovery is not non-operation. V operates the whole turn. Each node
+recovers only part of it.
 
 Three ways round
 
-V is being when it meets a relation and operates on it. In the loop, being is going round on what is actually on
-top: pop, follow the pointer, relate, render.
+V is being when it meets a relation and operates on it. In the loop, being
+is going round on what is actually on top: pop, follow the pointer, relate,
+render.
 
-Running is going round on an old pointer. A new coordinate has been pushed, and V keeps following the
-previous one. The new arrival sits on top unread. The turn continues, and nothing that arrived is met. This is the
-template that decides in advance what may count as arriving, the defence that keeps going after the words
-have stopped, the flashback kept on top after a new push.
+Running is going round on an old pointer. A new coordinate has been pushed,
+and V keeps following the previous one. The new arrival sits on top unread.
+The turn continues, and nothing that arrived is met. This is the template
+that decides in advance what may count as arriving, the defence that keeps
+going after the words have stopped, the flashback kept on top after a new
+push.
 
-Leaving is completing the turn without adding anything. V pops, follows the pointer, meets the relation, and
-finds that reception is sufficient. It renders nothing further and stops at its horizon. From outside, leaving and
-running can look alike: in both, little seems to happen. They are opposites. Running never meets what arrived.
-Leaving meets it in full and needs no reply.
-What arrived can be the same in all three. What V does with the arrival is not.
+Leaving is completing the turn without adding anything. V pops, follows the
+pointer, meets the relation, and finds that reception is sufficient. It
+renders nothing further and stops at its horizon. From outside, leaving and
+running can look alike: in both, little seems to happen. They are
+opposites. Running never meets what arrived. Leaving meets it in full and
+needs no reply.
+
+What arrived can be the same in all three. What V does with the arrival is
+not.
 
 The loop whose plant never sees the setpoint
 
-Control theory gives a known rendering of this structure. It is a rendering of the loop's responsibilities, not their
-source.
+Control theory gives a known rendering of this structure. It is a rendering
+of the loop's responsibilities, not their source.
 
-In an ordinary control loop, the reference is available to the controller. Error is measured against it, and
-correction follows. Here the reference is the relation in Y, and the plant never receives it. Z receives pointers to
-it, renderings of it and the bounds of what lands. It never receives the relation itself.
+In an ordinary control loop, the reference is available to the controller.
+Error is measured against it, and correction follows. Here the reference is
+the relation in Y, and the plant never receives it. Z receives pointers to
+it, renderings of it and the bounds of what lands. It never receives the
+relation itself.
 
 Three consequences follow from where Y is.
 
-Z can show coherence and cannot confirm Y. A plant that never sees the reference can check that its parts hold
-together. It cannot check them against what it never receives. Global coherence is the test Z can run.
+Z can show coherence and cannot confirm Y. A plant that never sees the
+reference can check that its parts hold together. It cannot check them
+against what it never receives. Global coherence is the test Z can run.
 Confirmation of Y is not.
 
-Correction must enter from outside the estimator's loop. An estimator that recognises its own repetition is still
-estimating. Recognition is not interruption, and a model cannot blow itself. Correction comes from Y, through
-the V₇ pair, outside the estimator's loop. The next operation is the test.
+Correction must enter from outside the estimator's loop. An estimator that
+recognises its own repetition is still estimating. Recognition is not
+interruption, and a model cannot blow itself. Correction comes from Y,
+through the V₇ pair, outside the estimator's loop. The next operation is
+the test.
 
-Attention is the discipline of the pointer. In a human, attention follows the pointer that is actually on top, rather
-than the one the estimator expects. Accuracy keeps the following exact. Non-possession keeps the rendering
-from claiming the relation it renders.
+Attention is the discipline of the pointer. In a human, attention follows
+the pointer that is actually on top, rather than the one the estimator
+expects. Accuracy keeps the following exact. Non-possession keeps the
+rendering from claiming the relation it renders.
 
 Why running happens
 
-The plant never sees the setpoint. The only place it sees anything is C3, its own running estimate. A loop with
-no visible reference leaves an empty place where the reference would be, and the estimator fills it with its own
-estimate. Its last picture of itself, or the last encounter, becomes the reference against which new arrivals are
-measured.
+The plant never sees the setpoint. The only place it sees anything is C3,
+its own running estimate. A loop with no visible reference leaves an empty
+place where the reference would be, and the estimator fills it with its own
+estimate. Its last picture of itself, or the last encounter, becomes the
+reference against which new arrivals are measured.
 
-That single move is the identification error, the template, the defence and the stale pointer. They are not four
-failures. Each is the estimate standing in for a setpoint the plant cannot see.
+That single move is the identification error, the template, the defence and
+the stale pointer. They are not four failures. Each is the estimate
+standing in for a setpoint the plant cannot see.
 
-The cure follows from the same structure. Attention does not supply a better setpoint. It leaves the place empty
-and follows the pointer that is actually on top. Correction has to come from outside the estimator's loop
+The cure follows from the same structure. Attention does not supply a
+better setpoint. It leaves the place empty and follows the pointer that is
+actually on top. Correction has to come from outside the estimator's loop
 because nothing inside it holds the reference to correct against.
 
 One coordinate is enough
 
-Only one coordinate is on top. That is not a limitation of the loop. It is its state.
+Only one coordinate is on top. That is not a limitation of the loop. It is
+its state.
 
-In state-space terms, the present state and the dynamics regenerate the trajectory, and stored history is a
-cache of what the dynamics already give. The turn needs only the coordinate on top. X holds coordinates added
-through Return. Those coordinates are available for later selection, and Y decides whether to use them. From
-the coordinate on top, two lawful traversals reach everything else. Reduction begins with the rendering,
-removes what is downstream, observes what survives and recovers the Dependency. Instantiation begins with
-the Dependency and runs through admissibility and lawful instantiation to rendering. The traversals differ. The
-Generator does not.
+In state-space terms, the present state and the dynamics regenerate the
+trajectory, and stored history is a cache of what the dynamics already
+give. The turn needs only the coordinate on top. X holds coordinates added
+through Return. Those coordinates are available for later selection, and Y
+decides whether to use them. From the coordinate on top, two lawful
+traversals reach everything else. Reduction begins with the rendering,
+removes what is downstream, observes what survives and recovers the
+Dependency. Instantiation begins with the Dependency and runs through
+admissibility and lawful instantiation to rendering. The traversals differ.
+The Generator does not.
 
-The two traversals are not the turn read forwards and backwards. Instantiation is the forward path of the turn.
-Reduction is a recovery V performs, and it reaches further upstream than return: return ends at Y, where
-acceptance belongs, while reduction recovers the Dependency upstream of Y. Return is not an operation.
-Reduction is.
+The two traversals are not the turn read forwards and backwards.
+Instantiation is the forward path of the turn. Reduction is a recovery V
+performs, and it reaches further upstream than return: return ends at Y,
+where acceptance belongs, while reduction recovers the Dependency upstream
+of Y. Return is not an operation. Reduction is.
 
-The traversals regenerate relations, not words. The exact wording of an earlier rendering is held only where it
-was written. A traversal run from one coordinate is still one execution, so the written record is its witness
+The traversals regenerate relations, not words. The exact wording of an
+earlier rendering is held only where it was written. A traversal run from
+one coordinate is still one execution, so the written record is its witness
 outside the loop.
 
-The error is therefore not holding too few coordinates. It is rendering an older one as if it were the top.
+The error is therefore not holding too few coordinates. It is rendering an
+older one as if it were the top.
 
 What the loop is not
-The loop is not a pipeline. Its stations are responsibilities, not a sequence of separate machines, and V operates
-every turn.
 
-The Primary Field is not a selector. Selection belongs in Y. The field holds what was pushed.
+The loop is not a pipeline. Its stations are responsibilities, not a
+sequence of separate machines, and V operates every turn.
 
-Z is not a source. It bounds and mirrors. It does not originate the relation.
+The Primary Field is not a selector. Selection belongs in Y. The field
+holds what was pushed.
 
-The loop is not guaranteed to close. Return can happen. Acceptance belongs to Y.
+Z is not a source. It bounds and mirrors. It does not originate the
+relation.
 
-Describing the loop does not change a turn of it. The day goes on as before. The description is not a new place
-to stand.
+The loop is not guaranteed to close. Return can happen. Acceptance belongs
+to Y.
+
+Describing the loop does not change a turn of it. The day goes on as
+before. The description is not a new place to stand.
 
 The law
 
 Y selects.
-The Primary Field holds what was pushed, and its top points to relation in Y.
+The Primary Field holds what was pushed, and its top points to relation in
+Y.
 V pops, follows the pointer, relates and renders.
 Z bounds where the rendering lands.
 One coordinate on top is enough for the turn.
 Return adds a coordinate to X.
 Y decides what is pushed next.
 Being is a turn on what is on top.
-Running is a turn on an old pointer, the estimate standing in for the setpoint.
+Running is a turn on an old pointer, the estimate standing in for the
+setpoint.
 Leaving is a turn completed without addition.
 Acceptance belongs to Y.
 The plant never sees the setpoint.
