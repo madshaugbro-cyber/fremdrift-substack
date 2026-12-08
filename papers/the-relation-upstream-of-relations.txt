@@ -1,0 +1,133 @@
+The Relation Upstream of Relations
+
+FREMDRIFT
+
+Entanglement, Rovelli, and the ground that is disclosed
+
+In 1935 Einstein, Podolsky and Rosen argued that quantum mechanics must be
+incomplete. Two particles can be prepared so that measuring one tells you
+at once about the other, however far apart they are. Einstein called it
+spooky action at a distance. Bell proposed a test in 1964. Freedman and
+Clauser's experiment in 1972, Aspect's in 1982 and many since have shown
+the correlations are real. The 2022 Nobel Prize in Physics went to Aspect,
+Clauser and Zeilinger for that work.
+
+The physics is settled. What is worth reading is the word "spooky".
+
+The demand behind "spooky"
+
+Einstein's picture was object first. Each particle carries its own complete
+state, and anything that links them must pass between them.
+
+What came back was an answer of another type. The joint preparation
+predicts correlations that violate Bell inequalities. Those violations rule
+out explanations that meet Bell's locality condition and the theorem's
+other assumptions. The correlations cannot be used to send a controllable
+faster-than-light signal.
+
+The strangeness belongs to the rendering. Separate particles with private
+states is a downstream picture. When it meets a relation it cannot hold, it
+calls the relation spooky. A receiver's limit is not a limit of the world.
+
+Rovelli's relational world
+
+Carlo Rovelli takes the lesson further. In his relational interpretation of
+quantum mechanics, physical facts arise in interactions between systems. A
+property is not an inventory carried by an isolated object. There is no
+observer outside the world and no single account from which every fact can
+be read. In later work he extends this beyond physics and challenges the
+expectation that knowledge must end in one privileged foundation.
+
+This has real force. It removes the assumption that made entanglement look
+spooky. It also keeps every description partial and every observer inside
+what is observed.
+
+Two kinds of relation
+
+Here a distinction is needed that is easy to lose.
+
+The relations Rovelli describes are physical relations: facts that arise
+between systems, stated in the language of physics and tested by its
+predictions. They are relations rendered.
+
+A relational world raises a further question. What makes it possible for
+there to be relations at all? An interaction presupposes that interaction
+is possible. A description of how facts arise between systems does not, by
+being accurate, explain why there is anything in which facts can arise.
+
+The two must not be merged. If the physical relations are treated as their
+own sufficient ground, the reach of a description has been taken for
+authority over the origin of what it describes. That is false local
+closure. Relations do not become their own origin by being everywhere one
+looks.
+
+The question declined
+
+Rovelli goes further. He doubts that the search for an ultimate ground is
+meaningful at all.
+
+There is a real insight in that. The demand for a final explanation is
+often malformed: it expects a special object behind the world, an earlier
+moment before the first, a substance that holds what everything else lacks.
+Rejecting that object is right.
+
+But exposing a defect in one picture of ground does not dissolve every
+question of ground. A rejected question is not thereby dissolved.
+
+The reason the question looks unanswerable from inside physics is
+structural. Physics is a rendering. No rendering can prove what it depends
+on. If a ground is expected to arrive as a physical result, it will never
+arrive, and its absence will be read as proof that there was nothing to
+ask. That is the demand coming first: proof is asked of Z, and when Z
+cannot supply it, the ground is declared empty.
+
+The ground disclosed
+
+A ground is not proved from below. It is disclosed, stated openly, and
+weighed by what follows from it.
+
+FREMDRIFT discloses its ground as one working relation: an operation upon
+asymmetric distinction and relational structural coherence. It is not an
+object, an event or an earlier moment. It is the relation upstream of the
+relations physics describes.
+
+This is where it parts from Rovelli. His account describes relations and
+stops there. It does not say what makes relationality possible, and he
+questions whether there is a final ground to reach. The disclosed ground
+answers that question at its own address. It is not physics, and it does
+not compete with physics. It names what the physical relations already rely
+on, and it names it as operation: relations held, not merely found.
+
+What this does to entanglement
+
+Read from the disclosed ground, entanglement is not the odd case. It is
+where the object-first rendering fails most visibly.
+
+Rovelli puts relations at the centre of quantum mechanics. The experiment
+still takes place in Z. Detectors register outcomes, and what is tested is
+the correlation between those records.
+
+FREMDRIFT places the relation itself in Y. That changes what the experiment
+is asked. It can show what survives in the rendering. The limit of that
+measurement belongs to the measurement.
+
+Neither needs to be spooky. The correlation between the records is well
+described. The relation in Y is disclosed.
+
+The close
+
+Rovelli is right that no description is final and no observer stands
+outside. The same scrutiny applies to the relational description itself.
+Physics renders physical relations too.
+
+The map does not create the territory. The absence of a final map is not
+the absence of a world. And the ground was never a map. It is disclosed.
+
+References
+
+Rovelli, C. (1996). Relational Quantum Mechanics. International Journal of
+Theoretical Physics 35. arXiv: quant-ph/9609002.
+
+Rovelli, C. (2026). On the Equality of All Things: Physics and Philosophy.
+Trans. S. Carnell. London: Allen Lane. US edition (Scribner) subtitled
+Lessons on Physics and Philosophy.
