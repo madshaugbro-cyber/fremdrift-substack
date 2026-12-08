@@ -77,6 +77,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) examines what the question presupposes and proposes a ground in asymmetric distinction and relational structural coherence.
 
+[Before the Word](papers/before-the-word.txt) examines how difference can guide reception and action before conscious linguistic explanation.
+
 ## Further reading
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
