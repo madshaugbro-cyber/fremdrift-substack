@@ -122,3 +122,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 - [Governance by Negative Verdict](papers/governance-by-negative-verdict.txt) proposes a way to enter an independent negative verdict into the decision record while keeping authority and accountability with the decision-maker.
 - [The Seat That Must Be Asked For](papers/the-seat-that-must-be-asked-for.txt) asks what has to happen before a government makes room for an independent negative verdict.
+- [Chapter 257](papers/chapter-257.txt) reads the restraint of the *Tao Te Ching* alongside governance by negative verdict and asks what the record adds.
