@@ -19,7 +19,8 @@ gives the governance. Read together they describe a mind that sees, says
 little, claims nothing and is barely noticed. Read against the architecture
 of governance by negative verdict, they also show what is missing. They
 have no record. A third, chapter 67, shows where the same restraint can
-turn into something else.
+turn into something else. Chapters 18 and 38 show what fills the place when
+the operation is lost, and point to the one virtue that does not fill it.
 
 
 Chapter 2: the operation
@@ -131,6 +132,52 @@ The ground holds, and two of the treasures hold. The ordering and the
 payoff are where the chapter can fail.
 
 
+Chapters 18 and 38: the virtues that fill the place
+
+Chapter 18 runs on from chapter 17. When the great Way declines,
+benevolence and righteousness appear. When cleverness arises, great
+pretence appears. When the family falls out of harmony, filial piety and
+parental care appear. When the state falls into disorder, loyal ministers
+appear.
+
+The virtues show up only once the operation is lost. Naming them renders
+the absence, as chapter 2 said of every distinction. A word for loyalty is
+needed only once disloyalty is there.
+
+The parental care of chapter 18 is the same word as the first treasure of
+chapter 67. Here it appears as a symptom, when the relation has already
+failed.
+
+A control loop gives a precise picture of this. The plant never sees its
+setpoint. The empty place is in its estimator, where the reference would
+be, and the estimator starts using its own estimate as the reference. The
+last picture of how things should be becomes the reference against which
+everything new is measured. The named virtues are such estimates. Each
+stands in for a reference that is no longer followed, and each is kept up
+by repetition after the operation has stopped carrying it.
+
+Chapter 38 makes the cascade explicit. Highest virtue does not act
+virtuous, and so it has virtue. Lower virtue never lets go of virtue, and
+so it has none. When the Way is lost, there is virtue. When virtue is lost,
+benevolence. When benevolence is lost, righteousness. When righteousness is
+lost, ritual, which is the thinning of loyalty and trust and the beginning
+of disorder. Each step is a further estimate filling the place the one
+before it left empty.
+
+Lower virtue holds on to being virtuous, and the holding is the template.
+It is also the trap in trying not to grasp: non-possession made into a task
+becomes an attempt to possess non-possession.
+
+The highest virtue can still be named, once, without becoming an estimate.
+I call that operation attention. Attention does not supply a better
+setpoint. It leaves the place empty and follows what is actually on top.
+Accuracy keeps the following exact. Non-possession keeps the rendering from
+claiming what it renders. Every other virtue in these chapters fills the
+empty place. Attention is the one that does not. The name holds only while
+it does not become a permanent identity of being the one who attends
+correctly. A model of attention is not attention.
+
+
 What chapters 2 and 17 lack
 
 The two chapters describe restraint perfectly. They do not secure it.
@@ -216,6 +263,10 @@ does not watch,
 does not need to be right.
 Because the no is not held, it does not leave.
 
+The named virtues fill the empty place.
+Attention leaves it empty
+and follows what is on top.
+
 Who claims the seat has not understood it.
 Who puts a name down offers service.
 The seat stays empty until it is asked for.
@@ -231,5 +282,7 @@ The number
 Chapters 2, 17 and 257.
 
 2 × 17 × 257 = 8738.
+
+And chapter 67: 43 in base 16, 3G in base 17.
 
 None of it means anything. That is what makes it play.
