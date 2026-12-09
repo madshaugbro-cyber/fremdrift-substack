@@ -117,3 +117,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 [One Question, Kept](papers/one-question-kept.txt) returns to the question that runs through the corpus and applies it to the work itself.
 
 [Untitled](papers/untitled.txt) follows as a closing poem.
+
+## Application
+
+- [Governance by Negative Verdict](papers/governance-by-negative-verdict.txt) proposes a way to enter an independent negative verdict into the decision record while keeping authority and accountability with the decision-maker.
