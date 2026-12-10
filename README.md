@@ -124,3 +124,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Seat That Must Be Asked For](papers/the-seat-that-must-be-asked-for.txt) asks what has to happen before a government makes room for an independent negative verdict.
 - [Chapter 257](papers/chapter-257.txt) reads the restraint of the *Tao Te Ching* alongside governance by negative verdict and asks what the record adds.
 - [Where the One Returns](papers/where-the-one-returns.txt) reads Zhaozhou’s seven-pound shirt as a stop and sets out the roles of constraint and purpose in the return.
+- [What Holds a Plain Sentence](papers/what-holds-a-plain-sentence.txt) uses *Where the One Returns* to show how distinctions developed in longer papers let a short essay stay exact.
