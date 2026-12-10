@@ -127,3 +127,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [What Holds a Plain Sentence](papers/what-holds-a-plain-sentence.txt) uses *Where the One Returns* to show how distinctions developed in longer papers let a short essay stay exact.
 - [Edge and Guard](papers/edge-and-guard.txt) compares what Dennett, Fry, Harris, and Hitchens do at the limits of their accounts.
 - [No One Needed](papers/no-one-needed.txt) reads a Buddhist verse on action without a doer and asks what changes when the watcher is treated as necessary.
+- [Fix the Object First](papers/fix-the-object-first.txt) sets out a method for testing claims without supplying a premise or introducing a condition that decides the result.
