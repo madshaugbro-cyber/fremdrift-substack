@@ -125,3 +125,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Chapter 257](papers/chapter-257.txt) reads the restraint of the *Tao Te Ching* alongside governance by negative verdict and asks what the record adds.
 - [Where the One Returns](papers/where-the-one-returns.txt) reads Zhaozhou’s seven-pound shirt as a stop and sets out the roles of constraint and purpose in the return.
 - [What Holds a Plain Sentence](papers/what-holds-a-plain-sentence.txt) uses *Where the One Returns* to show how distinctions developed in longer papers let a short essay stay exact.
+- [Edge and Guard](papers/edge-and-guard.txt) compares what Dennett, Fry, Harris, and Hitchens do at the limits of their accounts.
