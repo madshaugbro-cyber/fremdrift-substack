@@ -1,0 +1,227 @@
+FIX THE OBJECT FIRST
+
+A method for testing claims
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The point
+
+The rule is common sense: test what was claimed, and do not move the target.
+
+This paper is not about the rule. It is about two places where the rule
+breaks without anyone breaking it. In both, every step looks honest, no one
+misreads anyone, and the object still moves.
+
+FIRST BREAK: THE TEST SUPPLIES ITS OWN TARGET.
+
+SECOND BREAK: A LATE CONDITION CONTAINS THE RESULT.
+
+Common sense knows the rule. It does not know these two places. The method
+below exists to catch them.
+
+
+The method
+
+TYPE.
+
+FIX.
+
+TEST.
+
+PRESERVE THE RESULT.
+
+STOP WHEN THE RESPONSIBILITY IS DISCHARGED.
+
+
+I. First break: the test supplies its own target
+
+A reductio has no premises of its own. It takes a claim, finds what the
+claim assumes, draws the consequences, and shows that they fail.
+
+That works on a claim that makes the assumption the test is meant to
+refute. When a claim supplies no premise of that kind, the test has nothing
+to run on. But it does not stop. To run at all, it reads that premise into
+the claim, and then refutes it. If the test supplies the premise itself, it
+has changed the object.
+
+From the inside, this does not feel like a straw man. A straw man is a
+misreading of someone else. Here no one is misread. The test needed a
+premise and supplied one, and the analysis felt rigorous at every step.
+
+Instance.
+
+Object: "This thing feels mine."
+
+As stated, it is a report. It says feels, not is. Its subject is this
+thing. It names no self. It holds under its conditions: the thing lost,
+given away or left unattended would no longer feel mine. There is no
+essence in it to refute.
+
+Now run the reductio anyway. To have something to refute, it needs an
+owner: a self that exists apart from what it holds, with control that does
+not depend on conditions. Add that self. Now the claim is an essence claim,
+and the consequences fail: no owner is found apart from what it holds, and
+the control is conditional. The reductio concludes that ownership is not
+genuine, only a feeling.
+
+But the claim already said it was a feeling. What the reductio refuted was
+the self it added. The claim as given was never in trouble.
+
+The pattern continues one step further. If the analysis then places the
+feeling inside the experience of the self, ownership returns: the self owns
+the feeling. The premise was moved, not removed.
+
+WITH THE OBJECT FIXED, NOTHING IS LEFT TO NEGATE.
+
+WITH THE OBJECT MOVED, THE TEST NEGATES WHAT IT ADDED.
+
+The catch: type the claim before any test. If the claim asserts no essence,
+a reductio against essence has nothing to run on. A declared absence of
+thesis is not a thesis, and a report is not an essence claim.
+
+
+II. Second break: a late condition contains the result
+
+A derivation starts from a question with the answer left open. Conditions
+are added step by step. Each step is lawful.
+
+At some step a condition enters that was not required by any earlier step.
+It looks like one more constraint. But it already decides the result. From
+then on the derivation does not find the answer. It reads back what the
+condition put in.
+
+From the inside, nothing looks wrong. The answer was never written down in
+advance. It appears only at the end, as a readout. Yet the object changed
+at the step where the condition entered, because the question being
+answered is no longer the question that was asked.
+
+Instance.
+
+Question: which route between two towns is fastest?
+
+Step one: list the routes. Step two: measure the distances. Step three: add
+the condition that the route must stay on paved roads. Step four: add the
+condition that the route must use the highway.
+
+Step four answers the question. Only one route uses the highway. Everything
+after it is a readout. The honest result is: given the highway, this route.
+The question asked was which route is fastest.
+
+The catch: every condition is declared before the result, with the step
+that warrants it. A condition with no earlier step that requires it is
+either declared at the start, or the result is scoped to it: given this
+condition, this result.
+
+
+III. Type
+
+Before any test, state what kind of claim stands there.
+
+A claim of essence says that something is what it is by itself, independent
+of conditions.
+
+A report says that something is present: a feeling, an observation, an
+arrival.
+
+A declaration states a position or an absence of position.
+
+Each is tested at its own type. A report is not refuted as if it were an
+essence claim. A declaration is not verified by inference, and not refuted
+by one.
+
+TYPE BEFORE TEST.
+
+
+IV. Fix
+
+Fix the object, the target, the conditions and the predictions before the
+result. Hold them fixed through the run.
+
+An object that moves during assessment cannot disclose whether the original
+survived.
+
+Three moves change the object:
+
+A premise is added so the test has something to act on. (First break.)
+
+A condition enters late and contains the result. (Second break.)
+
+The claim is restated in the tester's words, and the restatement is tested
+instead.
+
+FIXED MEANS FIXED THROUGH THE RUN.
+
+
+V. Test
+
+Test at the claim's own type, on the fixed object.
+
+Before using a reductio to refute an essence claim, establish that the
+object actually makes one. "This thing feels mine" supplies no independent
+owner for the test to eliminate. Run before that is established, the
+reductio cannot tell a held view from a clean claim, and running it settles
+the question by supplying the view.
+
+A REDUCTIO AGAINST ESSENCE NEEDS AN ESSENCE CLAIMED.
+
+
+VI. Preserve the result
+
+A test may fail. A frozen form may fail.
+
+When it fails, do not move the target, rewrite the conditions, rename the
+failure or protect the failed form.
+
+Preserve the failure. Locate the missing distinction. Correct or release.
+Test again.
+
+A pass certifies the survivor of the declared object only. It does not
+certify the method, and it does not close the instance against later
+correction.
+
+A pass does not transport. Before a result on one object is carried to
+another question, ask whether it would hold whatever the answer to that
+question is. If it would, it carries no verdict on it.
+
+A PASS THAT HOLDS UNDER EVERY OUTCOME DECIDES NONE.
+
+THE MODEL IS EXPENDABLE.
+
+THE CORRECTION CHANNEL IS NOT.
+
+FREEZE ≠ IMMUNITY.
+
+
+VII. Stop
+
+The stop is local. When the responsibility in this relation is discharged,
+the operation may stop. Further movement remains possible, never owed.
+
+Stopping does not erase a remaining obligation, and it does not close the
+channel to new evidence.
+
+
+Final
+
+THE RULE IS COMMON SENSE.
+
+THE BREAKS ARE NOT.
+
+A TEST CAN SUPPLY ITS OWN TARGET.
+
+TYPE THE CLAIM BEFORE THE TEST RUNS.
+
+A LATE CONDITION CAN CONTAIN THE RESULT.
+
+DECLARE EVERY CONDITION BEFORE THE RESULT, OR SCOPE THE RESULT TO IT.
+
+PRESERVE THE FAILURE.
+
+A PASS DOES NOT TRANSPORT.
+
+KEEP THE CORRECTION CHANNEL OPEN.
+
+TYPE. FIX. THEN TEST.
+
+STATE OPEN.
