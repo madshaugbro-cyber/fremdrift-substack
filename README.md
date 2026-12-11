@@ -134,3 +134,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Assistant’s Estimate of the User](papers/the-assistants-estimate-of-the-user.txt) examines seven ways an assistant can misread a person and tests both what changed and what the evidence warrants.
 - [Push and Pull](papers/push-and-pull.txt) looks at what an assistant’s answers stop adding when defence and the pull toward approval recede.
 - [The Universe in 89 Invariants](papers/the-universe-in-89-invariants.txt) applies the MTS register across domains and asks how cases beyond its coverage can correct it.
+- [Twenty-One Invariants](papers/twenty-one-invariants.txt) selects seven invariants each for correcting one’s own operation, reading another operation, and describing it.
