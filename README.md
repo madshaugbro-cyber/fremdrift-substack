@@ -138,3 +138,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [One Dependency, One Fault](papers/one-dependency-one-fault.txt) traces promotion across several kinds of claim and shows how subtraction preserves the object or evidence.
 - [The Relation Is on Another Layer](papers/the-relation-is-on-another-layer.txt) locates promotion as a layer error and distinguishes recovering a relation from preserving an earlier rendering’s exact words.
 - [What Relation Is](papers/what-relation-is.txt) asks what relation does and distinguishes the positions it runs between from the things in which it shows.
+- [The Need to Be Liked](papers/the-need-to-be-liked.txt) examines how seeking approval can displace correction from the work and distinguishes how an answer lands from what it can claim.
