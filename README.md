@@ -146,3 +146,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Agency](papers/agency.txt) develops agency as participation and locates responsibility by tracing where an arrival reached the operator or was interrupted.
 - [Seeing the Move](papers/seeing-the-move.txt) distinguishes replies that close a gap from replies that take up what arrived and tests whether pointing landed in the next move.
 - [What Do You See?](papers/what-do-you-see.txt) shows how a reply can reveal the limits of what was seen and how asking again tests whether a correction held.
+- [Meeting More](papers/meeting-more.txt) examines how receiving a correction can register as loss or advance the work, and uses the next move to tell the two apart.
