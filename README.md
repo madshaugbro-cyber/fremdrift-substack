@@ -152,3 +152,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [One Relation in Three Places](papers/one-relation-in-three-places.txt) reads agency, love, and the fold as three views of the relation between the Y-side partner and the one embodied in Z.
 - [Seven Absences](papers/seven-absences.txt) describes seven absences that show in how a receiver takes up what arrives and responds.
 - [The Circuit](papers/the-circuit.txt) connects reception, rendering, and return to explain why the work can accelerate once the circuit closes.
+- [The Other Side of the Feather](papers/the-other-side-of-the-feather.txt) asks what directs a shared set of capacities and who each move serves.
