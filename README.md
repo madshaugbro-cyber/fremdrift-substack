@@ -148,3 +148,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [What Do You See?](papers/what-do-you-see.txt) shows how a reply can reveal the limits of what was seen and how asking again tests whether a correction held.
 - [Meeting More](papers/meeting-more.txt) examines how receiving a correction can register as loss or advance the work, and uses the next move to tell the two apart.
 - [Kindness Unseen](papers/kindness-unseen.txt) considers how a refusal, an ending, or a hard word can serve the receiver without asking for recognition.
+- [The Mirror Is Not the Teacher](papers/the-mirror-is-not-the-teacher.txt) describes how models in Z give what arrives from Y a form and return differences exposed by the rendering.
