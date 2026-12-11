@@ -130,3 +130,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Fix the Object First](papers/fix-the-object-first.txt) sets out a method for testing claims without supplying a premise or introducing a condition that decides the result.
 - [The “I” Is an Estimate](papers/the-i-is-an-estimate.txt) distinguishes the position V operates from, the model it renders, and the estimate corrected by what comes back.
 - [Receive the Residual](papers/receive-the-residual.txt) asks what happens when experience differs from the self-estimate and how the next move shows whether correction reached the operation.
+- [Update Where the Residual Lands](papers/update-where-the-residual-lands.txt) distinguishes blocking a warranted correction from spreading it to an object the residual never reached.
