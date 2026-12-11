@@ -140,3 +140,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [What Relation Is](papers/what-relation-is.txt) asks what relation does and distinguishes the positions it runs between from the things in which it shows.
 - [The Need to Be Liked](papers/the-need-to-be-liked.txt) examines how seeking approval can displace correction from the work and distinguishes how an answer lands from what it can claim.
 - [One Relation, Every Layer](papers/one-relation-every-layer.txt) follows how the same relation is carried through experience, naming, disclosure, and return.
+- [The Exit Is in Life](papers/the-exit-is-in-life.txt) places Return within living and distinguishes ease with the end from urgency to reach it.
