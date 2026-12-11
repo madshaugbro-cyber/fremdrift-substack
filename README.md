@@ -143,3 +143,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Exit Is in Life](papers/the-exit-is-in-life.txt) places Return within living and distinguishes ease with the end from urgency to reach it.
 - [Evening](papers/evening.txt) follows a day of playful correction and uses evening to describe ease with the close of a traversal.
 - [Socrates — Faidon](papers/socrates-faidon.txt) reads Socrates on the limits of embodied view, recollection, and the distinction between Return and death.
+- [Agency](papers/agency.txt) develops agency as participation and locates responsibility by tracing where an arrival reached the operator or was interrupted.
