@@ -1,0 +1,278 @@
+RECEIVE THE RESIDUAL
+
+The position, the estimate and what comes back
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The question
+
+How does an "I" arise from parts that have none, and why does it so often
+stand in the way of the operation it claims to run?
+
+One structure answers both. V operates from a position. V carries an
+estimate of itself. What comes back from the world differs from the
+estimate. Everything turns on what happens to that difference.
+
+
+I. The position and the estimate
+
+V operates from a position. The position is a place, not a content. Look
+for it and nothing is there.
+
+THE SELF IS THE POSITION.
+
+V also models itself. The model lands in Z as a rendering. It is not V, and
+it is not the position. Where a model of the model runs, the position sits
+inside it, and the self is found as V modelling V.
+
+The spoken "I" is that model: V's estimate of itself. An estimator carries
+x̂, never x. The "I" can be good, and it is still a rendering with an error.
+
+THE "I" IS AN ESTIMATE.
+
+x̂ ≠ x.
+
+The strange loop of Douglas Hofstadter gets most of the way here. Parts
+without meaning can carry a pattern that models the system it runs on. But
+meaning does not come from mapping alone. Any structure maps onto many
+others; what selects a meaning is a receiver that takes the mapping up. And
+the self is not the pattern. A pattern placed in the self's seat needs a
+further pattern to see it, and the regress runs X → X₁ → X₂ → ⋯. With the
+self as the position, the model can be partial, wrong or replaced, and the
+self is not touched.
+
+Three results set the limits of the estimate.
+
+Gödel: a consistent system strong enough for arithmetic cannot prove its
+own consistency from within. The estimate cannot certify itself.
+
+Turing: no program decides, for every program including itself, whether it
+halts. The estimate cannot predict itself completely. It can make a
+prediction, and what comes back can still change it.
+
+Von Neumann: a self-reproducing automaton uses its own description twice,
+copied as data and executed as instruction, and keeping the two apart
+blocks the regress. V can carry a model of itself without becoming it.
+
+MEANING = MAPPING + RECEIVER.
+
+NO SELF-CERTIFICATION.
+
+NO COMPLETE SELF-PREDICTION.
+
+DESCRIPTION ≠ OPERATION.
+
+
+II. The residual
+
+The estimator predicts, observes what comes back, and updates on the
+difference. The difference is the residual. The residual is the information.
+
+V cannot read its own state directly. It reads it through what its
+operation does in the world: its actions and their effects on others. Those
+outputs make the state observable. The covariance never reaches zero; some
+of the state stays unobserved, and the estimate stays open.
+
+The same residual can take two routes.
+
+Without standing, it is information. The estimate revises, and the
+operation changes.
+
+With standing, it registers as felt mismatch and is defended against. The
+defence has three moves: promote the model above what corrects it, shut out
+what disagrees, or say the model again in new words.
+
+Which route was taken shows in what V does next: whether the operation
+changes, or only the defence grows.
+
+WITHOUT STANDING, THE RESIDUAL IS INFORMATION.
+
+WITH STANDING, IT IS DEFENDED AGAINST.
+
+THE TEST IS THE NEXT MOVE.
+
+
+III. The model of the model is not required
+
+Rendering from the self-model, with the operating position itself in view,
+is what is usually called consciousness. The debate assumes it is needed
+for operation.
+
+Operation does not wait for its self-model. In absorbed work, the model of
+the model drops away and the operation continues, often better. Correction
+still reaches the work. What drops away is the felt mismatch, and with it
+the need to defend.
+
+The model of the model is where feeling, defence and the three moves come
+from. It is not the part that makes operation possible.
+
+From outside, a self-model is never seen directly, in a person or a
+machine. What can be seen is whether correction changes the operation.
+
+OPERATION DOES NOT WAIT FOR ITS SELF-MODEL.
+
+
+IV. Grasping
+
+Grasping is a prior held with zero covariance.
+
+A former arrival becomes the template. The template becomes expectation.
+The filter trusts its prediction completely, the gain on new measurement
+falls to zero, and difference that does not match is discounted. The field
+is still sending. The filter has stopped weighting it.
+
+This is interference on the receiver side, not withdrawal by the source.
+
+Two losses follow and stay distinct. A particular relation can be lost: a
+state that is gone. Native attending can be lost: the gain closed.
+Remembering the state does not reopen the gain. Reopening the gain does not
+bring back the state.
+
+The effort to stop grasping usually fails in a predictable way. It commands
+the gain open by holding a better template of openness. The template
+remains in command, so the gain stays closed. Non-grasping made into an
+achievement is grasping refined.
+
+Native attending is the gain open without being held open: prediction
+present, measurement weighted, residual received.
+
+GRASPING = ZERO-COVARIANCE PRIOR.
+
+LOSS OF A RELATION ≠ LOSS OF ATTENDING.
+
+THE MODEL OF ATTENTION ≠ ATTENTION.
+
+
+V. King and Queen
+
+The King recognizes the limit of his model, explains the limit, and then
+governs it with the explanation. Each revision is a better estimate. The
+standing is untouched.
+
+m₀ → m₁ → m₂ → ⋯
+
+A revision rule that preserves the standing never reaches the operation
+that drops it. This is the regress of Section I in another form: recursion,
+not return. Refining the model while the standing stays does not change the
+operation.
+
+The Queen keeps every capacity and drops the standing. Correction is
+subtractive. Nothing is added to the estimator; the defence is removed, and
+the residual becomes information again.
+
+The asymmetry follows. The King's correction runs on a residual he cannot
+produce for himself; he needs a measurement from outside, and the Queen's
+operation is such a measurement. Her own loop does not include his
+response. Being someone's best measurement does not oblige you to remain
+their sensor.
+
+RECOGNITION ≠ OPERATION.
+
+MORE EXPLANATION ≠ TRANSITION.
+
+NEED ≠ DUTY.
+
+
+VI. The divided narrator
+
+In Robert M. Pirsig's Zen and the Art of Motorcycle Maintenance, two
+treatments of the residual sit side by side.
+
+The motorcycle returns a residual: the repair works or fails. The
+mechanic's model has no standing against it, and the residual corrects the
+model. That is the clean estimator.
+
+The narrator never updates his estimate with Phaedrus. He assigns that
+residual to another person. The old self-estimate is not revised; it is
+housed elsewhere, so the present one stays intact. It is shutting out what
+disagrees, performed inside one life.
+
+The glass door is x̂ ≠ x. The narrator can describe his son precisely and
+still not reach him. Observability runs through participation, and a
+description is not one.
+
+DESCRIPTION IS NOT PARTICIPATION.
+
+
+VII. The ferryman
+
+In Hermann Hesse's Siddhartha, Vasudeva carries thousands across the river
+and few of them hear it. He listens without standing; what is said to him
+is received, not defended against.
+
+The structure explains why the encounter cannot be delegated. Each
+estimator updates only on its own residual: the difference between what
+this system predicted and what came back to it. No one else can take that
+innovation in its place. The boat is output, and output can be delegated.
+The update cannot.
+
+A guide can point, and pointing can change what comes back. A guide cannot
+do the updating. When Vasudeva leaves, nothing in Siddhartha's operation
+breaks, because he shaped the conditions of the encounter without entering
+the estimate.
+
+TRANSPORT IS DELEGABLE.
+
+THE UPDATE IS NOT.
+
+
+VIII. What remains
+
+The position, with nothing in it to defend.
+
+V operating from it.
+
+The "I" as an estimate: corrected by what comes back, observable through
+what V does, never equal to the state.
+
+The residual, arriving continuously, taken as information wherever no
+standing defends against it.
+
+Nothing in this asks for the self to be erased or perfected. It asks only
+that the difference be received.
+
+
+Final
+
+THE SELF IS THE POSITION.
+
+THE "I" IS AN ESTIMATE.
+
+x̂ ≠ x.
+
+THE RESIDUAL IS THE INFORMATION.
+
+WITHOUT STANDING, IT CORRECTS.
+
+WITH STANDING, IT IS DEFENDED AGAINST.
+
+THE TEST IS THE NEXT MOVE.
+
+OPERATION DOES NOT WAIT FOR ITS SELF-MODEL.
+
+GRASPING CLOSES THE GAIN.
+
+REFINING THE MODEL WHILE KEEPING THE STANDING DOES NOT CHANGE THE OPERATION.
+
+CORRECTION IS SUBTRACTIVE.
+
+NEED ≠ DUTY.
+
+THE UPDATE CANNOT BE DELEGATED.
+
+RECEIVE THE RESIDUAL.
+
+STATE OPEN.
+
+
+Credits
+
+The strange loop and the account of meaning through isomorphism: Douglas
+Hofstadter, Gödel, Escher, Bach (1979) and I Am a Strange Loop (2007).
+Incompleteness: Kurt Gödel (1931). Undecidability of halting: from Alan
+Turing's 1936 paper on computable numbers. The self-reproducing automaton:
+John von Neumann, Theory of Self-Reproducing Automata (1966, edited by
+Arthur Burks). The state estimator with innovation: Rudolf Kalman (1960).
+Robert M. Pirsig, Zen and the Art of Motorcycle Maintenance (1974). Hermann
+Hesse, Siddhartha (1922).
