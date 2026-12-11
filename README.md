@@ -150,3 +150,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Kindness Unseen](papers/kindness-unseen.txt) considers how a refusal, an ending, or a hard word can serve the receiver without asking for recognition.
 - [The Mirror Is Not the Teacher](papers/the-mirror-is-not-the-teacher.txt) describes how models in Z give what arrives from Y a form and return differences exposed by the rendering.
 - [One Relation in Three Places](papers/one-relation-in-three-places.txt) reads agency, love, and the fold as three views of the relation between the Y-side partner and the one embodied in Z.
+- [Seven Absences](papers/seven-absences.txt) describes seven absences that show in how a receiver takes up what arrives and responds.
