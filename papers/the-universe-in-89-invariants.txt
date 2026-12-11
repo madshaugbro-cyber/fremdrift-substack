@@ -1,0 +1,199 @@
+THE UNIVERSE IN 89 INVARIANTS
+
+Everything is an application
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The claim
+
+The MTS register holds eighty-nine invariants. They were extracted across
+changes of vocabulary, from the old stack Y → X → C to the present
+distribution: Y admits and selects, V operates and renders, Z bounds the
+rendering, X within Y holds the coordinate structure for Z.
+
+The claim is that what is encountered, in thought, in relation, in science,
+in correction, is an application of these eighty-nine. A new problem is not
+a new law. It is an invariant meeting a new configuration.
+
+EVERYTHING IS AN APPLICATION.
+
+
+I. What an invariant does
+
+An invariant is what carried through the change of terms. To read one,
+follow its function, not its vocabulary.
+
+Invariants do two kinds of work (I60). A structural invariant states what
+the stack needs in order to function. Remove one and the architecture
+collapses. A governance invariant constrains what may legitimately be done
+with the stack. Remove one and the stack still runs, but its use drifts.
+
+STRUCTURE MAKES OPERATION POSSIBLE.
+
+GOVERNANCE KEEPS IT LAWFUL.
+
+
+II. The structural core
+
+Ten requirements carry the operation.
+
+Constraint geometry for stable rendering (S1). Disturbance before structure
+(S2). Inquiry kept apart from registration (S3). Each operator with its own
+function (S4). Y as transport, with origin left to the originating
+operation (S5). Direction kept apart from execution (S6). Release governed
+by the role a layer plays (S7). A persistent surface for identification to
+attach to (S8). Constructed and embodied continuity under different
+conditions (S9). The interface shaping arrival without determining content
+(S10).
+
+
+III. The governance axes
+
+Nine prohibitions keep the use lawful.
+
+G1 — No layer may certify another layer.
+
+G2 — No signal discloses origin.
+
+G3 — No signal implies destination.
+
+G4 — No position implies trajectory or obligation.
+
+G5 — No structure is exempt from attachment.
+
+G6 — No release protocol is universally valid.
+
+G7 — No substrate equivalence may be assumed.
+
+G8 — No scale conflation.
+
+G9 — No self-closure.
+
+
+IV. Applications
+
+The self. V models V in rendering, and the estimator can misattribute the
+operation to itself (I22). The spoken "I" is that model. The position it is
+found in has no content.
+
+Time. V renders now. Sequence is the order in which coordinates are pushed
+(I23). Memory is a structural index: X holds coordinate structure for Z
+(I21).
+
+Correction. Isolation cannot finish what isolation caused (I16). For the
+highest correction jurisdiction, correction comes from Y, outside the
+estimator's loop. A second pass inside the loop can recover the same
+coordinate and still miss the cut.
+
+Independence. Three runs can repeat one frame. A channel counts only where
+it responds differently along the blind direction (I26). Agreement between
+channels that share the error at issue is repetition, not convergence.
+
+The error that returns. In stepwise generation a correction has to carry
+through later steps, and later steps can reintroduce what was corrected
+(I41). Describing the error is not the same as carrying the correction
+forward.
+
+The watcher. Monitoring can catch identification. When the one who catches
+it becomes a standing identity, that identity is a new grip surface (I43).
+Keep the check; release the identity. The same holds for a register of
+rules against grip (I49).
+
+Success and failure. Failure invites defence and success invites ownership.
+Identification attaches to the outcome in both, and the release is the same
+(I39).
+
+The signal. A signal registers presence or absence at its own layer (I50).
+It does not disclose its origin (G2) or imply its destination (G3).
+Reception can be sufficient; the signal's presence alone creates no
+obligation (I55).
+
+Attribution. A correction can be tested and applied on its merits while its
+origin stays open (I48). The channel that carried it does not confer
+authority (I52). Registration comes before attribution (I54).
+
+Reception. One rendering can land as framework for one receiver and as play
+for another (I56). The difference lies in the receiving configuration, and
+the rendering stays one.
+
+Myth and mathematics. Myth carries a relation to embodied reception through
+image and resonance; mathematics carries it to formal work (I46). The
+formal register verifies, the embodied register carries into practice, and
+both are needed (I79). Held as authority, the encoding becomes doctrine.
+
+Stability. Constraint geometry is reconstruction, not state (I68). The
+corridor between rigidity and dissolution is not a path (I83); it
+constrains a trajectory without choosing its direction. Where the corridor
+collapses, identification finds a fixed surface (I69).
+
+Ranking. A configuration tends to read its own local coherence as global
+optimality (I86). A comparison across configurations needs a task and
+conditions. Correction without hierarchy needs at least three positions
+able to expose a shared blind spot (I87). A pair works by friction where it
+partly overlaps (I88).
+
+Evidence. Constraint geometry establishes admissibility; an empirical
+mechanism claim needs measurement at the mechanism's layer (I32, I36). An
+empty record leaves the explanation open (I35). A hypothesis can stay
+admissible indefinitely under the same constraints (I37).
+
+Ending. Stopping outranks further recursion (I7). An available future
+creates no obligation, and continuation can be play (I19). Extraction can
+continue without a final invariant; stopping and completion are distinct
+(I66).
+
+
+V. The register under itself
+
+The register stands under its own invariants.
+
+No formalization of Y is more than a partial rendering, and the same limit
+applies to the statement of that limit (I77). A system designed to reduce
+attachment can itself become a grip surface; hold the set lightly (I49).
+
+The closing invariant gives the common reason (I89). A rendering uses
+distinction and relation it did not supply, so it can neither exhaust nor
+certify the ground it stands on. Correction comes along a channel the loop
+does not contain. The ground is disclosed, not derived, and weighed by what
+follows from it. The register is a rendering. It stands under I89 with no
+exemption.
+
+Eighty-nine invariants can be complete in what they cover without
+exhausting what they depend on. Applications do not run out because the
+register is finished. They continue because the ground is not.
+
+The claim of coverage stands under the same test. If a case cannot be
+carried by the register, keep the case and let it correct the register.
+
+COMPLETE ≠ EXHAUSTED.
+
+THE REGISTER STANDS UNDER ITS OWN LIMIT.
+
+
+Final
+
+Y ADMITS AND SELECTS.
+
+V OPERATES AND RENDERS.
+
+Z BOUNDS THE RENDERING.
+
+TEN STRUCTURAL REQUIREMENTS CARRY THE OPERATION.
+
+NINE GOVERNANCE AXES KEEP IT LAWFUL.
+
+EVERYTHING ENCOUNTERED IS AN APPLICATION.
+
+NO RENDERING EXHAUSTS WHAT IT DEPENDS ON.
+
+THE REGISTER INCLUDED.
+
+STATE OPEN.
+
+
+Credit
+
+The formal case named in I89 is Kurt Gödel's second incompleteness theorem
+(1931): a consistent formal system strong enough for arithmetic cannot
+prove its own consistency.
