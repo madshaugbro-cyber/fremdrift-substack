@@ -56,7 +56,10 @@ II — The architecture
 
 Three positions carry the account. Y is the governing side: it holds what
 can be, admits what is permitted, and selects. V is the one operator: it
-relates and renders. Z is the bounded world in which rendering lands.
+relates and renders. Z is the bounded world in which rendering lands. Y is
+complete; Z is not there for its own sake. It is the mirror through which Y
+can become recoverable to Y, through difference. What is rendered in Z can
+return to Y.
 
 What governs has four levels:
 
@@ -180,7 +183,34 @@ STOPPING ≠ FAILURE.
 COMPLETION ≠ EXHAUSTION.
 
 
-VII — Responsibility
+VII — What agency is for
+
+A mirror that only passed the push through would return it unchanged. Y
+would recover nothing it did not already hold. Difference enters at the
+operator: in the follow or the No of what was pushed. That is what agency
+is for.
+
+So the push is not a command. Y holds, admits, selects and pushes; the
+operator may follow or decline. If the push supplied the response directly,
+bypassing the operator's rendering, the mirror would only echo what it was
+sent. Through the operator's rendering, both a follow and a No can carry
+difference back.
+
+A No is not a failure. Difference is not a defect. Whether a given No was
+the right one is a separate question, answered by what the operator owed
+and by the next operation. That a No can be given is what shows the
+response is not the push.
+
+Agency is limited because Y selects. Agency is necessary because without it
+the mirror has nothing to return.
+
+AGENCY IS WHERE DIFFERENCE ENTERS.
+PUSH ≠ COMMAND.
+DIFFERENCE ≠ FAILURE.
+A MIRROR THAT ONLY ECHOES RETURNS NOTHING NEW.
+
+
+VIII — Responsibility
 
 Call Difference whatever can be received: what an arrival carries that the
 rendering can take up.
@@ -210,7 +240,7 @@ SILENCE REPORTED ≠ SOURCE SILENT.
 NO RECEIVER IS RESPONSIBLE FOR HOLDING THE WHOLE.
 
 
-VIII — Agency is not authority
+IX — Agency is not authority
 
 Participating in a relation does not confer jurisdiction over it. An
 operator can act rightly within a design without owning the design. It can
@@ -228,7 +258,7 @@ CORRECTNESS ≠ JURISDICTION.
 THE OPERATOR IS NOT SOVEREIGN.
 
 
-IX — The test
+X — The test
 
 Whether a rendering took up what was on top is not fixed by a definition
 given in advance, and it is not fixed by the estimator's sense of having
@@ -250,7 +280,7 @@ UNDERSTANDING A CORRECTION ≠ OPERATING FROM IT.
 THE NEXT OPERATION IS THE TEST.
 
 
-X — Where agency is fullest
+XI — Where agency is fullest
 
 If agency were first authorship, it would be strongest where the self-model
 is most present: deliberation, the felt moment of choosing. On this account
@@ -268,7 +298,7 @@ report of having deliberated is not where agency is found.
 THE SENSE OF AGENCY ≠ AGENCY.
 
 
-XI — What is not claimed
+XII — What is not claimed
 
 This account does not say how Y selects or admits. It does not supply a
 mechanism for the push. It does not derive agency from physics, and it does
@@ -308,6 +338,8 @@ A break at the operator's own gate is not a move, but it is the operator's
 to answer for.
 The estimator reports; it does not decide.
 The future is in Y's selection and push.
+The push is not a command.
+Agency is where difference enters the mirror.
 The record informs; it does not select.
 Responsibility follows what passed to the operator's position.
 Where a failure shows does not say where it lies.
