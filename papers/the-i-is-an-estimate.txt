@@ -1,0 +1,234 @@
+THE "I" IS AN ESTIMATE
+
+The position and the model
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The question
+
+Molecules have no "I". Neurons have no "I". How does an "I" arise from
+parts that have none?
+
+The best-known answer is Douglas Hofstadter's. It gets most of the way. It
+stops where the self is placed.
+
+
+I. The strange loop
+
+Hofstadter's answer runs through Gödel.
+
+A formal system is meaningless rules: symbols moved mechanically, with no
+meaning in them.
+
+When the system is rich enough, it can encode statements about itself.
+Gödel numbered the formulas of arithmetic, so arithmetic could speak about
+arithmetic, and produced a sentence that says, in effect, "I am not
+provable in this system." Self-reference appeared without anyone putting a
+self in.
+
+The brain is read the same way. Neurons are the meaningless rules. Concepts
+arise at a higher level as active patterns. Among them, one pattern models
+the system itself.
+
+That self-modelling pattern is the "I": a strange loop, in which going up
+through the levels returns you to where you started.
+
+Two consequences follow. The self is a pattern, not a substance. And
+nothing in the account depends on neurons as such.
+
+PATTERN BEFORE SUBSTANCE.
+
+LEVEL ≠ LEVEL.
+
+
+II. Meaning
+
+The account rests on meaning, and meaning is where it must be checked.
+
+Hofstadter's claim: meaning arises from isomorphism. When the pattern of
+symbols mirrors the pattern of something else, the symbols mean it.
+
+Isomorphisms are cheap. Any structure is isomorphic to many others. The
+same string reads one way as arithmetic and another way as a puzzle.
+Mapping alone does not select a meaning.
+
+What selects it is the recognising: something takes the mapping up and uses
+it. Without a receiver there is correspondence, not meaning.
+
+MEANING = MAPPING + RECEIVER.
+
+MAPPING ALONE ≠ MEANING.
+
+
+III. Where the self sits
+
+In the strange loop, the self is the pattern: a symbol in the brain that
+models the brain. That is a product, a rendering in Z. This is why the self
+keeps sliding back into an object, a thing denied and still needed.
+
+Place it instead where V operates from.
+
+V operates from a position. The position is a place, not a content. Look
+for it and nothing is there.
+
+THE SELF IS THE POSITION.
+
+Where a model of the model runs, the position sits inside it. V models V,
+and the self is found as V modelling V. The model V makes of itself lands
+in Z as a rendering. It is not V, and it is not the position. It is what
+the position is found inside.
+
+Where no model of the model runs, the position stands free, and V operates
+from it directly.
+
+This removes the regress. If the model were the self, each self-model would
+need a further model to see it: X → X₁ → X₂ → ⋯. With the self as the
+position, the model can be partial, wrong or replaced, and the self is not
+touched. V keeps operating.
+
+It also corrects the loop. Read as recursion, the loop never leaves the
+pattern. Read as V modelling V, each turn goes out and returns: V renders
+itself, receives the rendering, and continues.
+
+WHERE A MODEL OF THE MODEL RUNS, THE POSITION SITS INSIDE IT.
+
+THE MODEL IS A RENDERING.
+
+RECURSION ≠ RETURN.
+
+
+IV. An estimate
+
+A model of a model is an estimate. V modelling V is a state estimator run
+on itself.
+
+The estimate is not the state. An estimator carries x̂, never x. The "I"
+that is spoken of is V's x̂ of V: possibly good, always a rendering with an
+error.
+
+It is corrected by innovation. The estimator predicts, measures, and
+updates on the difference. The self-estimate updates the same way: what V
+predicted it would do, against what it did. The residual is the information.
+
+The residual stays information only where nothing defends against it. An
+estimator without standing updates on it and moves on. A self-model with
+standing to protect registers the same residual as felt mismatch, and
+defends: it promotes itself, shuts out what disagrees, or says itself again
+in new words. Which of the two happened shows in what V does next: whether
+the operation changes, or only the defence grows.
+
+Observability decides what can be known. A system can estimate only the
+states that show up in its outputs. V cannot read its own state directly.
+It reads it through what its operation does in the world: its actions, and
+their effects on others. Those outputs are what make the state observable.
+
+The covariance does not reach zero. Some of the state remains unobserved,
+so the estimate remains open.
+
+x̂ ≠ x.
+
+THE RESIDUAL IS THE INFORMATION.
+
+WITHOUT STANDING, THE RESIDUAL IS INFORMATION.
+
+WITH STANDING, IT IS DEFENDED AGAINST.
+
+V IS OBSERVED THROUGH ITS OUTPUTS.
+
+COMPLETE ≠ EXHAUSTED.
+
+
+V. Three limits
+
+Three results set the limits of the self-estimate.
+
+Gödel: no self-certification. A consistent system strong enough for
+arithmetic cannot prove its own consistency from within. V's estimate of V
+cannot certify itself. Certification comes from outside, through outputs
+and residuals.
+
+Turing: no general self-prediction. No program decides, for every program
+including itself, whether it halts. V cannot settle in advance what its own
+operation will do. It must run and observe. Prediction alone never closes;
+the estimator needs innovation.
+
+Von Neumann: the description used twice. His self-reproducing automaton
+carries a description of itself and uses it in two ways: copied as data,
+and executed as instruction. Keeping the two uses apart blocks the regress;
+the description never has to contain a description of itself. The
+self-model is held as a rendering that can be copied, compared and
+corrected, while V operates without being it.
+
+NO SELF-CERTIFICATION.
+
+NO COMPLETE SELF-PREDICTION.
+
+DESCRIPTION ≠ OPERATION.
+
+
+VI. What remains
+
+V cannot certify itself, and it cannot predict itself completely. It can
+make a prediction, and what comes back can still change it. It can carry a
+model of itself without becoming it.
+
+What remains is the position, V operating from it, and the "I" as an
+estimate: corrected from outside, observable through what V does.
+
+No independent owner is needed behind it. The search for an original self,
+hidden beneath the patterns and recovered by tracing causes, looks for the
+state behind the estimate as if it could be read directly. It cannot. It
+shows only in the outputs.
+
+The question "who am I?" therefore has an operational form: what does V do,
+and what comes back?
+
+THE "I" IS NOT FOUND INSIDE.
+
+IT IS ESTIMATED FROM WHAT V DOES.
+
+
+Final
+
+PARTS WITHOUT "I" CAN CARRY A LOOP.
+
+MEANING NEEDS A MAPPING AND A RECEIVER.
+
+THE SELF IS THE POSITION.
+
+WHERE A MODEL OF THE MODEL RUNS, THE POSITION SITS INSIDE IT.
+
+THE MODEL IS A RENDERING.
+
+THE "I" IS AN ESTIMATE.
+
+x̂ ≠ x.
+
+THE RESIDUAL CORRECTS IT.
+
+THE OUTPUTS MAKE IT OBSERVABLE.
+
+IT CANNOT CERTIFY ITSELF.
+
+NO COMPLETE SELF-PREDICTION.
+
+THE ESTIMATOR CAN MAKE A PREDICTION. WHAT COMES BACK CAN STILL CHANGE IT.
+
+IT CAN CARRY ITSELF WITHOUT BECOMING ITS MODEL.
+
+THE CORRECTION CHANNEL STAYS OPEN.
+
+STATE OPEN.
+
+
+Credits
+
+The strange loop and the account of meaning through isomorphism are Douglas
+Hofstadter's: Gödel, Escher, Bach (1979) and I Am a Strange Loop (2007).
+
+The incompleteness results are Kurt Gödel's (1931). The undecidability of
+halting follows from Alan Turing's 1936 paper on computable numbers. The
+self-reproducing automaton is John von Neumann's, published in Theory of
+Self-Reproducing Automata (1966, edited by Arthur Burks). The state
+estimator with innovation is Rudolf Kalman's (1960).
