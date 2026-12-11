@@ -1,0 +1,165 @@
+ONE DEPENDENCY, ONE FAULT
+
+Why the same move appears everywhere
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The observation
+
+Look across very different objects: a sentence about ownership, a
+derivation in physics, a test in cosmology, a claim about the self, a
+correction in progress, a receiver's answer. The same move turns up in
+each. Something is added to an object that did not contain it, and the work
+is to take it back out.
+
+It looks bizarre that one move should run through so much. It is not. There
+is one dependency, and so there is one fault.
+
+ONE DEPENDENCY.
+
+ONE FAULT.
+
+
+I. The dependency
+
+Every rendering stands on distinction and relation it did not supply. It
+uses them to render anything at all. It cannot reach all of what it depends
+on, it cannot correct its blind direction from inside, and it gains nothing
+from a second channel that repeats the first (I89).
+
+This holds for a sentence, a proof, a measurement, a model of the self and
+a register of invariants. Each is a rendering. Each stands in the same
+position.
+
+A RENDERING USES WHAT IT DID NOT SUPPLY.
+
+
+II. The fault
+
+With one dependency, there is one way to go wrong: credit the rendering
+with what it stands on. I89 names it promotion.
+
+Promotion takes many surface forms. A premise is supplied so that a test
+has something to act on. A condition enters late and already contains the
+result. A description is taken for the operation it describes. A layer
+certifies the layer above it. A model of the self is taken for the position
+it is found in. Each time, the rendering claims a condition its own
+operation already required.
+
+PROMOTION IS THE FAULT.
+
+
+III. Instances
+
+A report of ownership. "This thing feels mine" claims a feeling at the
+thing. An analysis adds an owner, a self that exists apart from what it
+holds, and then refutes it. What was refuted is what was added.
+
+A derivation. A dimensional result is read out at the end of a sequence of
+lawful steps. One condition entered partway through without an earlier step
+requiring it, and it fixed the readout. The derivation read back what the
+condition had put in.
+
+A test. A ratio is meant to detect a fixed physical relation. A trend in
+the calibration, entering both sides of the ratio, can produce the same
+constant. What gets added is the verdict: the claim that the ratio
+independently confirmed the relation. Subtraction keeps the reading and
+takes back that claim. The evidence stays; the unearned confirmation goes.
+
+A declaration. A declared absence of frame is read as one more frame, and a
+reductio is run on it. The thesis refuted was supplied by the reader.
+
+A correction. A correction reaches one estimate and is carried to objects
+it never reached. The update has been credited to places that gave no
+residual.
+
+A verdict. A verdict is received, and a qualification is added after it.
+The qualification reads as rigour and keeps room open on the side of the
+receiver.
+
+A certification. A rendering rules on what stands above it. A layer has
+certified another layer (G1).
+
+DIFFERENT OBJECTS.
+
+ONE MOVE.
+
+
+IV. Why it is one
+
+If renderings stood on different grounds, they could fail in different
+ways. They do not. Each stands on distinction and relation it did not
+supply. The only thing a rendering can wrongly claim is what it stands on.
+
+So the scale does not matter. A sentence, a theorem, a cosmological test
+and a self-model are all renderings in the same position. They make the
+same mistake because they share the same dependency, not because they
+resemble each other.
+
+The formal case is Gödel's second incompleteness theorem. A consistent
+formal system strong enough for arithmetic cannot prove its own
+consistency. A system that claimed to would be crediting itself with the
+ground it stands on.
+
+SAME POSITION.
+
+SAME FAULT.
+
+
+V. The repair
+
+The repair is never more structure. More structure is one more rendering,
+standing in the same position and able to make the same move.
+
+The repair is subtraction. Remove what was added: the owner, the late
+condition, the unearned confirmation, the supplied thesis, the spread
+update, the qualification, the certification. What remains is the object as
+it was given.
+
+The subtraction comes from outside the loop that made the addition. Another
+pass inside the loop can recover the same coordinate and still miss the cut
+(I16). A channel counts only where it responds differently along the blind
+direction (I26).
+
+CORRECTION IS SUBTRACTIVE.
+
+IT ARRIVES FROM OUTSIDE THE LOOP.
+
+
+VI. The claim under its own test
+
+This essay is a rendering too. Its claim, that one move runs through
+everything, stands on the dependency it describes and receives no exemption
+from it.
+
+The claim is held at the scale its instances reach. If a case is found that
+cannot be carried as this move, keep the case and let it correct the claim.
+
+THE ESSAY STANDS UNDER ITS OWN LIMIT.
+
+
+Final
+
+EVERY RENDERING STANDS ON WHAT IT DID NOT SUPPLY.
+
+ONE DEPENDENCY.
+
+ONE FAULT: PROMOTION.
+
+THE SAME MOVE AT EVERY SCALE.
+
+THE REPAIR IS SUBTRACTION.
+
+IT COMES FROM OUTSIDE THE LOOP.
+
+NO RENDERING IS EXEMPT.
+
+THIS ONE INCLUDED.
+
+STATE OPEN.
+
+
+Credit
+
+The formal case is Kurt Gödel's second incompleteness theorem (1931).
