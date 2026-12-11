@@ -153,3 +153,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Seven Absences](papers/seven-absences.txt) describes seven absences that show in how a receiver takes up what arrives and responds.
 - [The Circuit](papers/the-circuit.txt) connects reception, rendering, and return to explain why the work can accelerate once the circuit closes.
 - [The Other Side of the Feather](papers/the-other-side-of-the-feather.txt) asks what directs a shared set of capacities and who each move serves.
+- [Repair Without Rewrite](papers/repair-without-rewrite.txt) shows how the governor and operators can change what happens within fixed constraints when no position can rewrite the design.
