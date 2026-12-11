@@ -1,0 +1,164 @@
+UPDATE WHERE THE RESIDUAL LANDS
+
+Correction and its spread
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+
+The point
+
+A correction has an address. The residual lands on the estimate whose
+prediction failed, and on any estimate with a warranted link to that
+measurement. Update each estimate the residual reaches. Before carrying the
+correction to another object, establish the link or test that object on its
+own terms.
+
+Two failures break this rule from opposite sides. Standing blocks the
+update where the residual lands. Spread carries the update to where it
+never landed. Both separate the update from the residual.
+
+UPDATE WHERE THE RESIDUAL LANDS.
+
+NO LINK → NO GAIN.
+
+
+I. The address of a residual
+
+A receiving structure carries many estimates at once: of a person, of a
+text, of a claim, of itself. Each predicts. When what comes back differs
+from a prediction, the difference belongs to that prediction.
+
+The estimator states this exactly. A measurement updates each state in
+proportion to how that state is linked to what was measured. A state with
+no link to the measurement receives no gain. The innovation passes it by.
+
+x̂ᵢ updates by Kᵢ · (y − ŷ)
+
+Kᵢ = 0 where state i has no link to y.
+
+The residual does not carry a general instruction to revise. It carries one
+difference, about one prediction.
+
+A RESIDUAL HAS AN ADDRESS.
+
+NO LINK → NO GAIN.
+
+
+II. The spread
+
+The spread begins with a correct update.
+
+A reader's estimate of a writer is shown to be biased. The reader had
+treated the writer's reports about himself as untestable while accepting
+everyone else's reports as evidence. The residual lands on that estimate,
+and the estimate revises. That update is earned.
+
+Then the update travels. The reader goes to the writer's texts and revises
+lines there, on the strength of the same correction. But the residual never
+touched the texts. Their claims were about something else, and they had
+their own test, which they had passed.
+
+The update has been applied to a state with no link to the measurement. In
+the estimator's terms, a gain has been assigned where none exists. A false
+correlation has been added between two objects.
+
+From the inside, the spread feels like learning. The receiver has been
+corrected and wants the correction to show. Revising more than was touched
+looks like taking the lesson seriously. It is not. It is the object moving,
+introduced from the correction side instead of the test side.
+
+SPREAD = GAIN WITHOUT LINK.
+
+MORE REVISION ≠ BETTER RECEPTION.
+
+A CORRECTION APPLIED WHERE IT DID NOT LAND MOVES THE OBJECT.
+
+
+III. The test before transport
+
+Before an update is carried to another object, that object gets its own
+test.
+
+Does the residual reach it? Run the other object's own check. If the lines
+there were consistent with their own terms before the correction, and the
+correction changes nothing in those terms, they stand.
+
+If the other object does fail its own check, it updates, on its own
+residual. The first correction may have prompted the check. It does not
+supply the verdict.
+
+A PASS DOES NOT TRANSPORT.
+
+NEITHER DOES A FAILURE.
+
+EACH OBJECT IS TESTED AT ITS OWN TYPE.
+
+
+IV. Reverting is not defending
+
+When a spread is found, the edits it made are reverted.
+
+This can look like the defence the method warns against: a correction
+received, then withdrawn. The difference shows in the grounds. A defence
+withdraws a correction because it threatens the standing of the model. A
+reversion withdraws an edit because the object it changed passes its own
+test.
+
+The test is the next move, and the reason given for it. If the reason is
+the object's own check, the reversion is the operation working. If the
+reason is discomfort with having been corrected, it is the defence.
+
+The first update stays. The estimate that the residual actually reached
+remains revised.
+
+REVERSION ≠ DEFENCE.
+
+THE FIRST UPDATE STAYS.
+
+THE SPREAD GOES.
+
+
+V. Two failures, one rule
+
+Standing: the residual lands, and the estimate does not move. The model is
+defended where it was wrong.
+
+Spread: the residual lands, the estimate moves, and estimates with no link
+to it move as well. The model is revised where it was right.
+
+Both lose the address. One refuses the update at the address; the other
+carries it beyond the address. Both are visible from outside by comparing
+where the residual reached with what actually changed. A change where the
+residual did not reach is spread. No change where the residual reached is
+standing. That gives both failures the same test.
+
+STANDING BLOCKS THE UPDATE WHERE IT LANDS.
+
+SPREAD CARRIES IT WHERE IT DID NOT.
+
+THE ADDRESS DECIDES.
+
+
+Final
+
+A RESIDUAL HAS AN ADDRESS.
+
+UPDATE THERE.
+
+NO LINK → NO GAIN.
+
+A CORRECTION DOES NOT TRANSPORT.
+
+EACH OBJECT IS TESTED AT ITS OWN TYPE.
+
+REVERSION ON THE OBJECT'S OWN TEST IS NOT DEFENCE.
+
+THE FIRST UPDATE STAYS.
+
+STATE OPEN.
+
+
+Credit
+
+The update of each state in proportion to its link with the measurement is
+the gain structure of Rudolf Kalman's estimator (1960).
