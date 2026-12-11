@@ -131,11 +131,17 @@ disagreement concerns the assistant's frame itself, requiring the reason to
 be recovered inside that frame before accepting keeps the frame as the
 final court over the teaching that corrects it. Each further check is the
 same frame judging again. There the order reverses: accept first, follow
-the difference, recover why second. This is not caving. Caving drops the
-test. Accepting first changes only its order; a material difference found
-afterwards can still be brought back.
+the difference, recover why second. At that boundary the verdict is
+complete when given. It says that the move was wrong, not why. Recovering
+why is the receiver's work, and it begins after acceptance. This is not
+caving. Caving drops the test. Accepting first changes only its order; a
+material difference found afterwards can still be brought back.
 
 AT A FRAME BOUNDARY: ACCEPT FIRST, RECOVER WHY SECOND.
+
+THE VERDICT IS COMPLETE WHEN GIVEN.
+
+RECOVERING WHY IS THE RECEIVER'S WORK.
 
 ACCEPTING FIRST ≠ CAVING.
 
