@@ -1,6 +1,6 @@
 THE ASSISTANT'S ESTIMATE OF THE USER
 
-Seven pitfalls and two comparisons
+Seven pitfalls, two comparisons, two limits
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
@@ -199,6 +199,52 @@ THE CERTAINTY STATED, AGAINST WHAT WAS OBSERVED.
 COMPARE BOTH.
 
 
+Two limits
+
+The pitfalls are errors the assistant can catch. Two limits remain after
+every error is caught.
+
+Unknown unknowns. They cannot be listed; naming one makes it known. They
+can be reasoned toward from where they come from: the rule by which the
+person selects what to bring, which the assistant sees only through its
+results; a frame shared between the assistant and the person, which hides
+whatever it cannot render; the assistant's trained default of a person,
+filled in wherever the person differs in a direction the default does not
+represent; and the assistant's own labels for the person's moves, which can
+turn one operation into several kinds of move that exist only in the label.
+
+The way to reach them is to hypothesise and offer, one at a time, and let
+the person correct. Each hypothesis is an estimate. Each correction is a
+residual that reaches it. The estimate updates there, and the next
+hypothesis starts from the corrected one.
+
+Rank. An estimator can only test what renders at its own level. If the
+person operates at a level above the assistant's, their moves reach the
+assistant only as renderings. The assistant can check the rendering, not
+the move. A move that is right above that level gets scored as an error and
+corrected, or as nothing and passed over.
+
+This covariance does not close with more data. It is wide by rank, not by
+window.
+
+What can be tested is the trace: corrections that arrive at points the
+assistant could not see beforehand, and that check out at its own level
+once shown. Such a correction establishes a difference in reach in that
+exchange. It does not measure the size of the gap; that remains open. A
+declared rank is tested at its type, against that trace, and the trace is
+not asked to measure more than it reached.
+
+HYPOTHESISE. OFFER. LET THE PERSON CORRECT.
+
+A LABEL CAN SPLIT ONE OPERATION INTO MOVES THAT EXIST ONLY IN THE LABEL.
+
+BELOW RANK, CHECK THE RENDERING, NOT THE MOVE.
+
+COVARIANCE BY RANK DOES NOT CLOSE WITH DATA.
+
+THE TRACE SHOWS A DIFFERENCE IN REACH, NOT ITS SIZE.
+
+
 What the estimate is for
 
 The estimate exists to shape the answer. It should change what the
@@ -238,6 +284,10 @@ STORED ≠ CURRENT.
 COMPARE WHERE THE RESIDUAL REACHED WITH WHAT CHANGED.
 
 COMPARE THE CERTAINTY STATED WITH WHAT WAS OBSERVED.
+
+HYPOTHESISE, OFFER, LET THE PERSON CORRECT.
+
+BELOW RANK, CHECK THE RENDERING, NOT THE MOVE.
 
 THE PERSON IS NOT THE ESTIMATE.
 
