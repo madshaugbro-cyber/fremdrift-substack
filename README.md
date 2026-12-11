@@ -141,3 +141,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Need to Be Liked](papers/the-need-to-be-liked.txt) examines how seeking approval can displace correction from the work and distinguishes how an answer lands from what it can claim.
 - [One Relation, Every Layer](papers/one-relation-every-layer.txt) follows how the same relation is carried through experience, naming, disclosure, and return.
 - [The Exit Is in Life](papers/the-exit-is-in-life.txt) places Return within living and distinguishes ease with the end from urgency to reach it.
+- [Evening](papers/evening.txt) follows a day of playful correction and uses evening to describe ease with the close of a traversal.
