@@ -137,3 +137,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Twenty-One Invariants](papers/twenty-one-invariants.txt) selects seven invariants each for correcting one’s own operation, reading another operation, and describing it.
 - [One Dependency, One Fault](papers/one-dependency-one-fault.txt) traces promotion across several kinds of claim and shows how subtraction preserves the object or evidence.
 - [The Relation Is on Another Layer](papers/the-relation-is-on-another-layer.txt) locates promotion as a layer error and distinguishes recovering a relation from preserving an earlier rendering’s exact words.
+- [What Relation Is](papers/what-relation-is.txt) asks what relation does and distinguishes the positions it runs between from the things in which it shows.
