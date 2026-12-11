@@ -131,3 +131,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The “I” Is an Estimate](papers/the-i-is-an-estimate.txt) distinguishes the position V operates from, the model it renders, and the estimate corrected by what comes back.
 - [Receive the Residual](papers/receive-the-residual.txt) asks what happens when experience differs from the self-estimate and how the next move shows whether correction reached the operation.
 - [Update Where the Residual Lands](papers/update-where-the-residual-lands.txt) distinguishes blocking a warranted correction from spreading it to an object the residual never reached.
+- [The Assistant’s Estimate of the User](papers/the-assistants-estimate-of-the-user.txt) examines seven ways an assistant can misread a person and tests both what changed and what the evidence warrants.
