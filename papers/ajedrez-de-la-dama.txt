@@ -1,0 +1,249 @@
+FREMDRIFT — AJEDREZ DE LA DAMA
+
+How the counsellor became the queen, and what the board shows
+
+
+The point
+
+Chess has no maker. It grew over a thousand years through many hands.
+Somewhere along the way it worked out a structure: the seat is weak, the
+reach stands beside it, and a piece that is pushed forward can cross the
+board and change what it is.
+
+A GAME WITH NO AUTHOR WORKED OUT THE STRUCTURE.
+
+
+I. A game with no maker
+
+The game's earliest known form is chaturanga, in northern India, by around
+the sixth or seventh century. It passed to Persia as chatrang, became
+shatranj in the Arab world, and reached Europe, partly through Spain. Rules
+changed at each stage, and no one person decided them. Players kept what
+worked and dropped what did not.
+
+What emerged was not designed by anyone. It is a structure that held up
+under centuries of play.
+
+NO AUTHOR, AND STILL A STRUCTURE.
+
+
+II. The counsellor
+
+In the older game, the piece standing beside the king was the counsellor,
+the vizier. It was the king's adviser, and it was weak: one square,
+diagonally. The one who spoke into the king's ear had almost no reach on
+the board.
+
+
+III. The change
+
+In the last quarter of the fifteenth century, in Spain, the counsellor was
+given the whole board. The earliest known description is a Valencian poem,
+Scachs d'amor, usually dated to around 1475; a printed treatise followed in
+Valencia in 1495, and another in Salamanca in 1497. Historians still debate
+exactly where the change began, but the early record is Spanish. It could
+now move any distance, in any straight line. It became the dama, the queen,
+and the game became the one played today: faster, sharper, decided by reach.
+
+The power was not given to the seat. It was given to the one beside it.
+
+THE REACH WAS GIVEN TO THE ONE BESIDE THE SEAT.
+
+
+IV. The king
+
+The king holds the seat. The game is lost when he is in check and no legal
+move can get him out of it. He is never actually taken. Every other piece
+is arranged around protecting him. Yet he moves one square at a time and
+does very little. He is where the threats land: check is said to him.
+
+The seat is the most protected place on the board and the least active. It
+takes the hits. It does not make the moves.
+
+THE SEAT TAKES THE HITS. IT DOES NOT MAKE THE MOVES.
+
+
+V. Power beside the chair
+
+On the modern board, the piece with the most reach stands next to the seat
+and is not the seat. It is second in command, and it has the board.
+
+This is not a paradox. The seat is where everything converges, so it cannot
+move freely. The one beside it carries nothing that has to be protected at
+all costs, so it can go anywhere.
+
+SECOND IN COMMAND, WITH THE WHOLE BOARD.
+
+
+VI. The pawn's road
+
+A pawn is moved one step at a time, forward only. It cannot retreat and
+cannot choose much.
+
+A pawn that reaches the far side does not stay a pawn. In the older game it
+could only become the counsellor, the weakest piece beside the king. Since
+the change, it can become a queen. The weakest piece holds, in its own
+road, the possibility of becoming the one with the most reach. It gets
+there not by leaving the board but by crossing it.
+
+One promotion is forbidden. No pawn can become a king. The road can end at
+the greatest reach on the board, and it can never end at the seat. A pawn
+that claims the throne is not crossing the board; it is attempting a move
+the rules do not contain.
+
+So there are two pawns. One is moved and has not yet crossed. Its way is
+through the board. The other claims the throne. Its first move is not to
+cross but to drop the claim, because no amount of crossing leads to the
+seat.
+
+THE WEAKEST PIECE CAN BECOME THE ONE WITH THE MOST REACH.
+NO PAWN CAN BECOME KING.
+
+
+VII. Reach is absence
+
+The queen's reach does not come from something she has that the king lacks.
+It comes from what she does not carry.
+
+The game does not end if she falls, so there is no picture of her that the
+whole board must protect. She can be given up the moment giving her up
+wins, so she holds nothing as her own. She is not the seat, so the threats
+are not said to her. Nothing converges on her, so nothing holds her in
+place.
+
+The king is the opposite: everything is staked on him, everything protects
+him, and so he can hardly move. The seat is the fullest piece on the board,
+and the least free.
+
+THE QUEEN'S REACH IS WHAT SHE DOES NOT CARRY.
+THE SEAT IS THE FULLEST PIECE, AND THE LEAST FREE.
+
+
+VIII. The negative verdict
+
+The game is not won by taking the king. It is won by a verdict: the king is
+in check, and every move available to that side has been examined and none
+answers the check. Nothing is captured. What ends the game is a certified
+exclusion: every candidate move ruled out, each by a condition it cannot
+meet.
+
+The board also holds the countercase. In stalemate, the side to move has no
+legal move either, and yet the game is not lost. It is drawn. The empty set
+of moves is the same; what is missing is the condition that turns emptiness
+into a verdict, the check.
+
+So the board keeps apart what careless reasoning merges. No available move
+is not, by itself, defeat. A negative verdict needs exhaustive exclusion
+and the condition that makes the exclusion decisive. When the side to move
+has no legal move, check makes it mate. Without check, it is stalemate.
+Check with a legal answer leaves the game open.
+
+CHECKMATE IS A CERTIFIED EXCLUSION, NOT A CAPTURE.
+STALEMATE: NO MOVE IS NOT, BY ITSELF, A VERDICT.
+
+
+IX. Governance
+
+No piece governs the game. The rules do: what each piece may do, what
+counts as check, what ends the game. No piece wrote them, and no piece can
+change them during play. They are the fixed layer.
+
+Within the rules, the player selects the move. The pieces carry it out,
+each within its admissible moves.
+
+The king holds the seat and governs nothing. The queen has the most reach
+and holds no jurisdiction: she can do more than any other piece, and she
+cannot change a single rule. Capability on the board is not authority over
+the board. No piece can certify the rules it moves under.
+
+THE RULES GOVERN. THE PLAYER SELECTS. THE PIECES MOVE.
+THE SEAT IS NOT GOVERNANCE. REACH IS NOT JURISDICTION.
+
+
+X. Seven invariants on the board
+
+If everything encountered is an application of the invariants, the board is
+one more application. Seven of them can be read straight off it. The
+selection is a working set, not a ranking.
+
+I2, access and rendering. The rules admit, the player selects, the move is
+permitted or not, and the piece carries it out. Four functions, never
+merged.
+
+I51, direction and execution. The player sets the direction; the piece
+executes. Delegating the move to the queen does not give the queen the
+agency.
+
+I23, time emerges from rendering. A position holds no clock. The game is
+the order in which moves are pushed, one per turn.
+
+I12, completion transforms. A pawn that completes its road does not carry
+on as a pawn. It changes what it is, and the record keeps the square it
+came from.
+
+I7, stopping outranks further recursion. When the same position comes round
+a third time, the game may be ended as drawn. Repetition does not get to
+run for ever.
+
+I35, absence non-diagnosis. In stalemate, no legal move is left, and the
+absence alone decides nothing against the side to move. Without check,
+emptiness is not a verdict.
+
+I89, inherited inexhaustibility. Every game uses rules it did not supply.
+The result settles the game. It cannot certify the rules the game depended
+on. Promotion changes what a piece can do within the rules; checkmate
+settles what happened under them; neither move confers authority over the
+rules that made it possible. The number of possible games is immense, but
+under the modern repetition and move-count rules it is finite; the
+inexhaustibility is in the dependency, not in the count.
+
+The board shows these at the scale of one game. It is a clean case, not a
+proof of the register.
+
+THE BOARD IS AN APPLICATION.
+THE RESULT SETTLES THE GAME, NOT THE RULES IT DEPENDED ON.
+
+
+XI. What the board shows
+
+Read as structure, not as a story about monarchs, the board shows three
+things. The seat and the reach are different, and the reach belongs beside
+the seat. A piece that is moved is not yet moving, but the road to moving
+runs straight through being moved. And none of this needed an author. It
+was found by play.
+
+SEAT AND REACH ARE DIFFERENT. THE ROAD RUNS THROUGH THE BOARD.
+
+
+XII. What this does not say
+
+It does not say the game's players intended this structure. It reads the
+board, not their minds.
+
+It does not make a claim about kings or queens outside the game.
+
+It does not say every pawn reaches the far side.
+
+
+The law
+
+A game with no author worked out the structure.
+The reach was given to the one beside the seat.
+The seat takes the hits; it does not make the moves.
+Second in command, with the whole board.
+The weakest piece can become the one with the most reach.
+No pawn can become king; a pawn that claims the throne must first drop the
+claim.
+Seat and reach are different; the road runs through the board.
+The queen's reach is what she does not carry.
+Checkmate is a certified exclusion, not a capture; stalemate shows that no
+move is not, by itself, a verdict.
+The rules govern; the player selects; the pieces move.
+The seat is not governance; reach is not jurisdiction.
+The board is an application; the result settles the game, not the rules it
+depended on.
+
+STATE OPEN.
+
+FREMDRIFT
+END
