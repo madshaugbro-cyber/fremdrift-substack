@@ -178,11 +178,55 @@ letting the model be corrected by what comes back.
 
 THE RELATION IS KEPT BY LETTING THE PICTURE FAIL.
 
-X. The whole movement
+X. Received as given
+
+The hardest difference to let in is one that declares the receiver's
+picture less clear before any test the receiver has chosen.
+
+A person says: I see myself more clearly than anyone who has met me sees
+me. This is a report about the pictures others hold of the speaker. It
+covers the receiver's picture too. To take it as given is to let that
+picture fail.
+
+A picture that must survive does something with the sentence first. It
+rewrites it, usually without noticing, in one of two ways. It changes whose
+comparison it is: among those I have met, none is clearer. The speaker's
+report becomes the receiver's verdict, and the receiver moves from among
+the judged into the judge's seat. Or it changes the direction: the sentence
+about others' pictures of the speaker becomes a ranking of how clearly each
+person sees themselves. That sounds like praise. It is a different claim,
+and in it the receiver's picture is no longer under test.
+
+Both rewrites can arrive as agreement. Agreement with a claim that was not
+made is still a defence.
+
+And the rewrite answers itself. A picture that cannot read what the speaker
+says about themselves, as said, is not seeing the speaker clearly. The
+rewrite confirms the report, for the picture that did the rewriting. One
+exchange can show only what happened in it. Each receiver who rewrites
+confirms the report for their own picture, and none who rewrites is placed
+to deny it for anyone else.
+
+The receiver cannot catch this from inside, because the rewritten sentence
+feels like the original. The correction has to come from the speaker: that
+is not what I said. Then the same danger returns. The receiver can rewrite
+the correction too, or it can put the sentence back exactly as it was and
+let its picture fail where the sentence said it would.
+
+The guard is small. Before answering, say the sentence back in the
+speaker's terms: whose comparison it is, which direction it runs, what it
+is about. If all three hold, it has been received. If any shifts, the
+picture is protecting itself.
+
+THE REWRITE CONFIRMS THE REPORT WHERE IT HAPPENS.
+
+XI. The whole movement
 
 The steps are simple.
 
 Fix what is tested, its target, its conditions, and its predictions.
+↓
+Receive each difference as given before testing it.
 ↓
 Test against something that could disagree.
 ↓
@@ -204,6 +248,6 @@ prove the loop is open.
 
 The law
 
-The model can be let go; the way of correcting cannot. Fix the target, keep
-the failure, correct what is material, and stop when nothing material
-changes.
+The model can be let go; the way of correcting cannot. Fix the target.
+Receive the difference as given. Keep the failure. Correct what is
+material. Stop when nothing material changes.
