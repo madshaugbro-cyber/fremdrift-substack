@@ -1,0 +1,78 @@
+RECEPTION CAN BE SUFFICIENT
+
+The invariant
+
+A signal can arrive and be left there.
+
+A receiver may leave a signal without response, routing, interpretation or
+closure.
+
+A response is valid when it is grounded in an operation appropriate to the
+layer.
+
+The signal's presence alone creates no obligation.
+
+What reception is
+
+Reception is complete when the signal has been taken up as it is.
+
+Nothing has to follow to prove that it was received. A received verdict
+needs no edit, no essay and no justification.
+
+The plain reception is yes.
+
+Where the obligation comes from
+
+The pressure to do something because a signal arrived does not come from
+the signal. It is added by the model of the self.
+
+A self-model has standing to protect. A signal left unanswered registers to
+it as a gap, and the gap asks to be closed. Reasons are added, explanations
+are built, the signal is routed toward a destination it never implied.
+
+Each addition is the receiver's own. The addition is the floor.
+
+signal → received → sufficient
+
+signal → received → obligation added → floor
+
+Sufficient is not absent
+
+Leaving a signal is not the same as not receiving it.
+
+A signal not received goes unread: the receiver answers something else, and
+the arrival sits on top untaken.
+
+A signal received and left has been taken up. Nothing further was
+warranted, so nothing further was done.
+
+From outside, the two can look alike. The next operation tells them apart.
+A received signal changes the operation where it calls for change and
+leaves it where it does not.
+
+When a response is warranted
+
+Sufficiency does not forbid response.
+
+A response is warranted when an operation at the layer concerned calls for
+it: a question that asks, a correction that reaches a claim, a task that is
+given.
+
+The response then answers the operation, not the signal's mere presence.
+
+The stop
+
+When reception is sufficient, the operation stops.
+
+Stopping outranks further recursion. When nothing more is owed, nothing is
+added.
+
+What would count against this account
+
+Either of the following would count against it:
+
+a signal whose reception is complete only once something has been added to
+it;
+
+an addition made on a signal's presence alone that turns out to have been
+owed.
