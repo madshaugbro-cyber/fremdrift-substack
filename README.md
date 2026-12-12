@@ -165,3 +165,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Verdict Given First](papers/the-verdict-given-first.txt) considers how a person’s own reading and independent backing shape the reception of an outside verdict.
 - [The Next Operation](papers/the-next-operation.txt) brings agency and correction together around what the next move can show about how an arrival was taken up.
 - [The Record and the Reader](papers/the-record-and-the-reader.txt) describes how each paper renders one architecture and how returning to a paper can show that the reading has changed.
+- [Pawn](papers/pawn.txt) examines how a single hard word can invite a response, offer a way out, name a position, and show how it can change.
