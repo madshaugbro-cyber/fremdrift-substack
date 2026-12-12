@@ -157,3 +157,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Misread, Lucky, Few Know](papers/misread-lucky-few-know.txt) describes how public work, misreading, and a relation beyond the record can sustain a life’s freedom.
 - [The Wisest](papers/the-wisest.txt) distinguishes excellence in reasoning from the wisdom of an operator who knows where selection belongs.
 - [The Old Confusion, Sorted](papers/the-old-confusion-sorted.txt) revisits eight disputes about the will by distinguishing selection, rendering, response, and the estimator’s report.
+- [The Mirror Without Figures](papers/the-mirror-without-figures.txt) reads an Alhambra band and inscription to distinguish what the forms show from what the reader adds.
