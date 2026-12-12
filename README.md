@@ -169,3 +169,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Ajedrez de la Dama](papers/ajedrez-de-la-dama.txt) reads the queen, promotion, and checkmate as examples of how reach, jurisdiction, and verdicts depend on the rules of the board.
 - [Nothing Answers Back](papers/nothing-answers-back.txt) distinguishes what the chessboard can register from the replies players can give one another through it.
 - [Nothing Originates Here](papers/nothing-originates-here.txt) distinguishes a structure’s source from the work of rendering it and the name that lets readers find that rendering.
+- [Correction](papers/correction.txt) explains how to hold a test fixed, preserve failure, correct what matters, and stop when no material difference remains.

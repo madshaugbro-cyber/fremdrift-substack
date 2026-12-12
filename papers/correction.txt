@@ -1,0 +1,209 @@
+FREMDRIFT - CORRECTION
+
+I. The question
+
+Every model fails somewhere. A model of a person, of a relation, of a
+problem, of oneself: each is a rendering, and a rendering is not the thing
+it renders. So the question is not whether a model will fail. The question
+is what happens when it does.
+
+There are two answers. In the first, the failure is received: the model is
+changed or let go, and what the model was aiming at stays where it was. In
+the second, the model is defended: the aim is moved, the conditions are
+rewritten, or the failure is given another name, so that the model can go
+on as if nothing happened.
+
+The first is correction. The second looks like correction from the outside,
+because something changes. But what changes is the target, not the model.
+
+THE MODEL CAN BE LET GO. THE WAY OF CORRECTING CANNOT.
+
+II. Fix the target first
+
+A model can only fail against something held still. If the target moves
+during the test, the test cannot show anything. Whatever the result, it can
+be read as a pass, because the meaning of pass has been allowed to drift
+with it.
+
+So before the test, four things are fixed: what is being tested, what it is
+aiming at, the conditions it is tested under, and what it predicts. These
+are declared before the result comes in, not after.
+
+The conditions matter as much as the rest. Left open until the result is
+in, they become a way out: the conditions were unusual, so the failure does
+not count. Declared first, they do their proper work. They say what the
+result bears on.
+
+Fixing them does not protect the model. It does the opposite. A model with
+a fixed target, declared conditions and declared predictions can be seen to
+fail. A model without them never fails, and never learns.
+
+FIXING THE TEST IS NOT PROTECTING THE MODEL.
+
+III. Let the failure stay a failure
+
+When the result comes in against the model, the temptation is to soften it.
+It was nearly right. It was right in spirit. The conditions were unusual.
+The prediction meant something slightly different.
+
+Each of these moves the target a little. Together they make failure
+impossible, and with it, correction.
+
+The clean move is plain: the prediction failed. Say so. Keep the record of
+it. Then find what was missing, the distinction the model did not have, the
+dependency it took for granted. Put that in. Test again.
+
+The failure is not hidden and not renamed. It stays in the record as what
+it was. That is what lets the next model be better rather than merely
+different.
+
+FAILURE PRESERVED IS FAILURE USED.
+
+IV. Repetition is not a second opinion
+
+One run of a test can carry a hidden assumption. Running it again the same
+way carries the same assumption. Two runs that agree may only share the
+same blind spot.
+
+So agreement is worth something only when it comes from operations that
+could have disagreed: different starting points, different ways in, readers
+who do not share the frame. When those converge, what survives is likely to
+be real. When they diverge, the divergence is information. It shows where
+the dependency is.
+
+What cannot be done is to average the disagreement away, or to pick the
+result that keeps the current model standing. That is defence dressed as
+checking.
+
+AGREEMENT COUNTS ONLY WHERE DISAGREEMENT WAS POSSIBLE.
+
+V. The correction does not come from the model
+
+A model cannot produce the thing that shows it is wrong. If it could, it
+would not be wrong in that way. The difference that corrects it has to
+arrive from outside it: from the world, from another reader, from a result
+it did not expect.
+
+This places the model correctly. It is what is being worked on, not what is
+doing the work. It is the operand, not the operator. A model that treats
+itself as the source of its own correction will only ever confirm itself.
+
+It also places the corrector correctly. A reader who brings a difference
+does not thereby become right. The difference still has to be tested.
+Arrival makes testing possible. It does not settle anything.
+
+THE MODEL IS WORKED ON. IT IS NOT THE ONE WORKING.
+
+VI. The second direction
+
+Most accounts of correction stop here: let failure in, change the model.
+But correction has to open in two directions, or it fails in a new way.
+
+It must allow change when something material is wrong. It must also allow
+stopping when nothing material is wrong.
+
+Without the second direction, every difference becomes a defect. Every
+extra distinction becomes a missing one. Every possible refinement becomes
+a failure. The work never settles, and the corrector quietly takes the seat
+the model used to hold: always right, always finding more, never itself
+tested.
+
+One question sorts the cases:
+
+If this difference were left out, would the work lose something it actually
+needs?
+
+If yes, it is material. The model fails at that point. Correct it.
+
+If no, it is a refinement. It may be nice. It is not required. Stop.
+
+The corrector is inside the test too. A proposed fault is a claim like any
+other and has to show that it matters. The one who corrects can be
+corrected, including for inventing faults in order to keep correcting.
+
+CORRECTABLE DOES NOT MEAN ALWAYS CORRECTING.
+
+OPEN DOES NOT MEAN UNFINISHED.
+
+VII. What survives is not the rendering
+
+When a model is corrected, something carries over and something does not.
+What carries over is not the wording, the method, or the particular form.
+Those may all change. What carries over is the thing the model was trying
+to hold: the relation it was answering to.
+
+A problem can be rendered as arithmetic, then as geometry, then in some
+other form entirely. The renderings are not the same. What stays is what
+each of them was answering. If that can still be found after the form
+changes, it has survived. If only the form survives, nothing has.
+
+So persistence is not keeping a model unchanged. Persistence is the same
+thing still being recoverable after the model has been changed, tested
+again, and changed again.
+
+ONE PASS IS NOT PERSISTENCE. RECOVERY AGAIN IS.
+
+VIII. Firm because correctable
+
+It might seem that a mind which can always be corrected must always
+hesitate. The reverse is true.
+
+A verdict that cannot be corrected has to be defended, and a verdict that
+has to be defended is held tightly, guarded, qualified, hedged. A verdict
+that can be corrected can be given plainly. If it is wrong, the way back is
+open. There is nothing to guard.
+
+So correctability is not weakness in a ruling, a judgment, or a decision.
+It is what lets the ruling be firm. Rule when ruling is needed. Correct
+when a real difference shows a real failure. Hold when nothing has moved.
+Let go when the responsibility has moved elsewhere.
+
+What correction prevents is not firmness. It prevents the current form,
+whoever holds it, from being mistaken for the thing it renders.
+
+FIRMNESS AND CORRECTABILITY ARE NOT OPPOSITES.
+
+IX. In relation
+
+The same holds between people. A picture of another person is not the
+person. A picture of a relation is not the relation.
+
+If the picture must survive, the other person has to keep agreeing with it,
+and any difference they show becomes a threat. If the picture can fail, the
+difference they show can return and change it. The relation stays open
+because the picture is allowed to lose.
+
+Holding a relation does not require holding a model of it. It requires
+letting the model be corrected by what comes back.
+
+THE RELATION IS KEPT BY LETTING THE PICTURE FAIL.
+
+X. The whole movement
+
+The steps are simple.
+
+Fix what is tested, its target, its conditions, and its predictions.
+↓
+Test against something that could disagree.
+↓
+If it survives, continue.
+↓
+If it fails, keep the failure as failure.
+↓
+Do not move the target or rewrite the conditions.
+↓
+Find what was missing and correct.
+↓
+Test again.
+↓
+When a proposed difference would not change what is needed, stop.
+
+Nothing in this loop becomes immune by taking part in it: not the model,
+not the test, not the corrector. And nothing has to keep moving just to
+prove the loop is open.
+
+The law
+
+The model can be let go; the way of correcting cannot. Fix the target, keep
+the failure, correct what is material, and stop when nothing material
+changes.
