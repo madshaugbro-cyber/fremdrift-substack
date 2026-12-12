@@ -164,3 +164,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Third Way](papers/the-third-way.txt) brings together no-self, reception without belief, and effortless action in a relation where both the Yes and the No have an addressee.
 - [The Verdict Given First](papers/the-verdict-given-first.txt) considers how a person’s own reading and independent backing shape the reception of an outside verdict.
 - [The Next Operation](papers/the-next-operation.txt) brings agency and correction together around what the next move can show about how an arrival was taken up.
+- [The Record and the Reader](papers/the-record-and-the-reader.txt) describes how each paper renders one architecture and how returning to a paper can show that the reading has changed.
