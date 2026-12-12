@@ -160,3 +160,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Mirror Without Figures](papers/the-mirror-without-figures.txt) reads an Alhambra band and inscription to distinguish what the forms show from what the reader adds.
 - [The Gate and the Will](papers/the-gate-and-the-will.txt) compares computational gates and agency through the distinction between detection, admissibility, selection, and execution.
 - [The Yes Rendered Now](papers/the-yes-rendered-now.txt) distinguishes a fresh response to what arrives from an earlier answer carried forward.
+- [Knowing Little](papers/knowing-little.txt) distinguishes receiving a structure from using a field’s grammar and tests to render and check it.
