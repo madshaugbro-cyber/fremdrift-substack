@@ -1,0 +1,147 @@
+FREMDRIFT — THE GATE AND THE WILL
+
+Why a gate built for a machine has the structure of agency
+
+
+The point
+
+A gate that checks candidates before letting them through must keep four
+things apart: what is detected, what is permitted, what is selected and
+what is done. Agency has to keep the same four apart. The gate is the will
+drawn in the grammar of computation.
+
+DETECTION, ADMISSIBILITY, SELECTION, EXECUTION.
+
+
+I. Four jobs
+
+Detection finds what is there, or seems to be: a gap, a candidate, a signal.
+
+Admissibility decides what is permitted, by conditions set independently of
+what was detected.
+
+Selection picks one of the permitted candidates.
+
+Execution acts on what was selected, or does not.
+
+In the structure of agency, the same four appear. Something arrives and is
+noticed. What may go is set upstream. What goes now is selected upstream.
+The one who acts answers with a follow or a No.
+
+Merge any two and the system breaks. Detection merged with execution is a
+reflex: whatever appears is done. Selection merged with execution is
+compulsion: whatever is chosen must be done. Admissibility merged with
+detection is credulity: whatever is found is allowed.
+
+FOUR JOBS, KEPT APART.
+
+
+II. Three verdicts
+
+A careful gate does not answer only yes or no. It answers pass, fail, or
+unknown.
+
+Unknown is not fail. A candidate that could not be verified has not been
+shown to be wrong. Treating unknown as fail manufactures a certainty the
+evidence does not hold.
+
+In agency there are two answers, a follow and a No, and one condition that
+is not an answer: the arrival that was never read. It leaves the path
+untaken without answering it.
+
+UNKNOWN IS NOT FAIL.
+UNREAD IS NOT REFUSED.
+
+
+III. The veto
+
+A candidate must meet several necessary conditions. If one fails soundly,
+the candidate is excluded. The others need not be resolved. One necessary
+veto blocks passage, and later information about the remaining conditions
+cannot reverse it under the same conditions.
+
+The live No works the same way. It does not need a full account of
+everything the declined path would have brought. One sufficient reason is
+enough, and the rest can stay unknown.
+
+ONE NECESSARY VETO BLOCKS PASSAGE.
+
+
+IV. Finding nothing is not proving nothing
+
+When no candidate passes, the gate has found no verified candidate. It has
+not shown that no valid answer exists. A valid answer can sit among the
+unknowns.
+
+The receiver has the same limit. A report that nothing arrived does not
+show that nothing was sent. The receiver can mistake its own failure to
+receive for silence at the source.
+
+NO VERIFIED CANDIDATE IS NOT NO ANSWER.
+SILENCE REPORTED IS NOT SOURCE SILENT.
+
+
+V. Selection is not action
+
+A gate can select a candidate and still not act on it. Execution has its
+own authorisation.
+
+In agency this is the difference between what is pushed and what is done.
+The push is not a command. What is selected upstream still meets a follow
+or a No.
+
+SELECTION DOES NOT ENTAIL EXECUTION.
+THE PUSH IS NOT A COMMAND.
+
+
+VI. Permitted is not owed
+
+An admissible extension is not an obligatory one. A gate that could pass
+another candidate is not bound to look for one. A lawful stop is compatible
+with a complete specification.
+
+The same holds for the one who acts. The next operation is possible; it is
+not owed.
+
+ADMISSIBILITY DOES NOT CREATE OBLIGATION.
+
+
+VII. Why the two match
+
+The match is not a borrowed metaphor. Any system that does not originate
+what it carries, but takes it up, checks it, and answers, faces the same
+dangers: acting on whatever appears, doing whatever is chosen, counting the
+unknown as false, mistaking a permitted step for a required one.
+
+A gate for a machine and the will of a person are two renderings of that
+one requirement.
+
+ONE REQUIREMENT, TWO RENDERINGS.
+
+
+VIII. What this does not say
+
+It does not say a gate is an agent. A gate verifies and selects by its
+rules. In agency, the route makes the response the operator's: it comes
+through the operator's taking up of what was rendered from a pointer to a
+relation. A live No makes the follow free. The next operation shows whether
+what arrived was taken up. A gate can be built to respect that structure
+without having it.
+
+It does not supply a mechanism for either.
+
+
+The law
+
+Detection, admissibility, selection, execution: four jobs, kept apart.
+Unknown is not fail; unread is not refused.
+One necessary veto blocks passage.
+No verified candidate is not no answer.
+Selection does not entail execution; the push is not a command.
+Admissibility does not create obligation.
+One requirement, two renderings.
+
+STATE OPEN.
+
+FREMDRIFT
+END

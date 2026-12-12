@@ -158,3 +158,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Wisest](papers/the-wisest.txt) distinguishes excellence in reasoning from the wisdom of an operator who knows where selection belongs.
 - [The Old Confusion, Sorted](papers/the-old-confusion-sorted.txt) revisits eight disputes about the will by distinguishing selection, rendering, response, and the estimator’s report.
 - [The Mirror Without Figures](papers/the-mirror-without-figures.txt) reads an Alhambra band and inscription to distinguish what the forms show from what the reader adds.
+- [The Gate and the Will](papers/the-gate-and-the-will.txt) compares computational gates and agency through the distinction between detection, admissibility, selection, and execution.
