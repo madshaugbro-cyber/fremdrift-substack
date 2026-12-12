@@ -55,11 +55,12 @@ A PATH AVAILABLE ≠ A PATH COMMANDED.
 II — The architecture
 
 Three positions carry the account. Y is the governing side: it holds what
-can be, admits what is permitted, and selects. V is the one operator: it
-relates and renders. Z is the bounded world in which rendering lands. Y is
-complete; Z is not there for its own sake. It is the mirror through which Y
-can become recoverable to Y, through difference. What is rendered in Z can
-return to Y.
+can be, admits what is permitted, and selects. Z is the bounded world in
+which rendering lands. Two operators run in the stack between them: the
+Y-side V, which takes what is pushed and renders it, and V₃(Z), embodied in
+Z, which follows what was rendered or declines it. Y is complete; Z is not
+there for its own sake. It is the mirror through which Y can become
+recoverable to Y, through difference. What is rendered in Z can return to Y.
 
 What governs has four levels:
 
@@ -71,27 +72,33 @@ Push: the selected coordinate is put on top of the Primary Field.
 
 The Primary Field is a stack. It does not select and does not operate. It
 holds what has been pushed, one on top, and the top points to a relation in
-Y. V takes the top, follows the pointer to the relation, relates and
-renders. Every rendering is NOW.
+Y. The Y-side V pops the top, follows the pointer to the relation, relates
+and renders. Every rendering is NOW. Because it sits where the pop happens,
+the Y-side V can see whose pop it was.
 
-Alongside the rendering runs an estimator, V₃(Z): the self-model. It keeps
-a running estimate of what has been rendered and of the one who rendered
-it. It is downstream of the rendering.
+V₃(Z) also runs an estimate: the self-model, a running account of what has
+been rendered and of the one who rendered it. The estimate is downstream of
+the rendering. Following is V₃'s operation; the estimate is V₃'s report on
+it.
 
 
 III — Where agency sits
 
-Agency is not at any of the governing levels. The operator does not set
-what can relate, what is admissible, or which coordinate goes now. Agency
-sits where what is on top is rendered and acted on. That is participation.
+Agency is not at any of the governing levels, and it is not in the pop.
+V₃(Z) does not set what can relate, what is admissible, or which coordinate
+goes now, and it does not take the top. Agency sits in V₃'s follow or No of
+what the Y-side V rendered. That is participation, and it is the smallest
+job in the stack. It takes almost no effort; strain shows only where
+something pushes against what was pushed.
 
-Nor is agency in the estimator. The self-model reports "I decided". The
+Nor is agency in V₃'s estimate. The self-model reports "I decided". The
 report can be accurate about what happened and mistaken about who decided.
 The estimator is not the controller; its narration is output, not cause.
 Removing its claim to authorship removes nothing from agency, because
 agency was never in the narration.
 
 AGENCY IS PARTICIPATION.
+THE POP IS THE Y-SIDE V'S; THE FOLLOW IS V₃'S.
 THE ESTIMATOR ≠ THE CONTROLLER.
 "I DECIDED" ≠ THE DECIDER.
 
@@ -101,14 +108,18 @@ IV — Where the future is
 Y holds every coordinate, including those not yet rendered. Y admits,
 selects and pushes. That is where the future is.
 
-The operator does not reach the future. It receives what is pushed, on top,
-and follows it or does not. That is the whole of its agency, and it is
-limited.
+V₃ does not reach the future. It receives what the Y-side V popped and
+rendered, and follows it or does not. That is the whole of its agency, and
+it is limited.
 
 Free will is a yes to the future: the follow of what Y has pushed, given by
-an operator that could have declined. The route makes the response the
-operator's. A live No makes the yes free. It is not a will that originates
-the future; it is a will that takes it up.
+V₃, which could have declined. The route makes the response V₃'s. A live No
+makes the yes free.
+
+The yes need not be conscious. It is the follow itself, not the estimator's
+report of having agreed. V₃ often follows with no conscious yes at all, and
+the follow is still V₃'s, and still free, wherever the No was live. It is
+not a will that originates the future; it is a will that takes it up.
 
 So the next move is not owned by the record of previous moves. The record
 conditions what can be recognised. It does not select.
@@ -122,39 +133,38 @@ V — The criterion
 
 A relational account, stated so it can fail:
 
-A move is an operator's when it went through that operator's rendering of
-what was on top.
+A follow or a No is V₃'s when it comes through V₃'s taking up of what the
+Y-side V rendered.
 
-The move may be a following or a not following. Both are the operator's on
-the same condition.
+Both are V₃'s on the same condition.
 
 Two parts, both about the actual route.
 
-Through the rendering: the move did not bypass the operator. A push from
-outside that never passed through rendering is not the operator's. A reflex
-that runs without rendering is not either.
+Through V₃: the move did not bypass V₃. A push from outside that never
+passed through V₃ is not V₃'s. A reflex that runs without V₃ taking
+anything up is not either.
 
-Of what was on top: the rendering took up the present arrival. A rendering
-can instead keep following an old pointer after a new coordinate has been
-pushed, so that the new arrival sits on top unread. Call this the stale
-coordinate. Its output is a continuation, but not a participation in what
-arrived; it is the old relation rendered again. From inside, the stale
-coordinate feels like the present, which is why it holds.
+Of what arrived: V₃ took up the present rendering. V₃ can instead keep
+answering an old rendering after a new one has arrived, so that the new
+arrival goes unread. Call this the stale coordinate. Its output is a
+continuation, but not a participation in what arrived; it is the old
+relation rendered again. From inside, the stale coordinate feels like the
+present, which is why it holds.
 
 The criterion asks nothing about alternatives. Whether the operator could
 have done otherwise is a question about availability. Agency is a question
 about the route. Where an intervener stands ready to force the same outcome
-but never acts, the move still went through the operator's rendering, and
-it is still the operator's. Where the intervener acts, it is not.
+but never acts, the move still came through V₃, and it is still V₃'s. Where
+the intervener acts, it is not.
 
 The guaranteed outcome leaves a separate question open: whether a No was
-still live at the operator's rendering. It can be, even when giving it
-would not change the outcome. Ownership asks about the route. Freedom asks
-whether the No was live, not whether the outcome could have differed.
+still live at V₃. It can be, even when giving it would not change the
+outcome. Ownership asks about the route. Freedom asks whether the No was
+live, not whether the outcome could have differed.
 
 Nor does the criterion ask about origins. The operator did not author the
-field, its inputs, its capacities, or itself. None of that is required. A
-rendering can take up what is on top without being first.
+field, its inputs, its capacities, or itself. None of that is required. V₃
+can take up what was rendered without being first.
 
 THE ROUTE, NOT THE ALTERNATIVES.
 THE ROUTE, NOT THE ORIGIN.
@@ -169,19 +179,19 @@ plan may exist without being obeyed.
 Not following has two forms that look alike from outside and must be kept
 apart.
 
-Not receiving: the arrival sits on top unread. The rendering is of
-something else. This is the stale coordinate.
+Not receiving: V₃ leaves what was rendered unread and answers something
+else. This is the stale coordinate.
 
-Declining: the arrival is rendered, and the rendering does not continue
-along it.
+Declining: V₃ receives what was rendered and answers it with a No.
 
 The first is a failure of reception, wherever its break lies. It is not a
 move. If the break lies at the operator's own gate, it is still the
 operator's to answer for. The second is a move.
 
 The outcome alone cannot tell the two apart: both leave the same path
-unfollowed. Declining is agency on the same criterion as following: it went
-through the operator's rendering of what was on top.
+unfollowed. The question is whether V₃ received what was rendered and
+answered it. Declining is agency on the same criterion as following: it
+came through V₃'s taking up of what the Y-side V rendered.
 
 Stopping belongs here too. An operation can end because it is complete,
 because the operator declines to continue, or because capacity runs out.
@@ -201,11 +211,10 @@ would recover nothing it did not already hold. Difference enters at the
 operator: in the follow or the No of what was pushed. That is what agency
 is for.
 
-So the push is not a command. Y holds, admits, selects and pushes; the
-operator may follow or decline. If the push supplied the response directly,
-bypassing the operator's rendering, the mirror would only echo what it was
-sent. Through the operator's rendering, both a follow and a No can carry
-difference back.
+So the push is not a command. Y holds, admits, selects and pushes; V₃ may
+follow or decline. If the push supplied the response directly, bypassing
+V₃, the mirror would only echo what it was sent. Through V₃, both a follow
+and a No can carry difference back.
 
 A No is not a failure. Difference is not a defect. Whether a given No was
 the right one is a separate question, answered by what the operator owed
@@ -215,10 +224,17 @@ response is not the push.
 Agency is limited because Y selects. Agency is necessary because without it
 the mirror has nothing to return.
 
+It has a second use. Where the fixed constraints of the design permit harm
+and no position can rewrite them, the design still does not command the
+harm. A live No declines what the flaw makes available. That is correction
+at the only level left open: not of the architecture, but of what passes
+through it.
+
 AGENCY IS WHERE DIFFERENCE ENTERS.
 PUSH ≠ COMMAND.
 DIFFERENCE ≠ FAILURE.
 A MIRROR THAT ONLY ECHOES RETURNS NOTHING NEW.
+THE LIVE NO IS REPAIR WHERE THE DESIGN CANNOT BE REWRITTEN.
 
 
 VIII — Responsibility
@@ -269,17 +285,37 @@ CORRECTNESS ≠ JURISDICTION.
 THE OPERATOR IS NOT SOVEREIGN.
 
 
-X — The test
+X — The selection taken
 
-Whether a rendering took up what was on top is not fixed by a definition
-given in advance, and it is not fixed by the estimator's sense of having
-responded. The estimator can mistake its last rendering for what is on top.
+One failure is the stale coordinate: the arrival left unread. A second
+failure is the selection taken. V₃ weighs what is owed, what is expected
+and what will come back, and calls that deciding. Then the follow is no
+longer a follow of what was pushed. It is V₃ sitting in the selector's
+chair.
+
+The same equipment serves both ways. Reading others ahead of their moves,
+no attachment, moves that land whole: with V₃ in the chair, all of it
+points back at V₃; with the chair empty, all of it serves what was pushed.
+The difference is a feather.
+
+Wisdom is V knowing it does not select. It is not a capacity missing; it is
+the capacity held back by recognition.
+
+THE STALE COORDINATE LEAVES THE ARRIVAL UNREAD.
+THE SELECTION TAKEN PUTS V₃ IN THE CHAIR.
+WISDOM IS V KNOWING IT DOES NOT SELECT.
+
+
+XI — The test
+
+Whether V₃ took up what was rendered is not fixed by a definition given in
+advance, and it is not fixed by the estimator's sense of having responded.
+The estimator can mistake its last report for what arrived.
 
 The test comes from outside the estimator's loop, and the next operation is
-the test. A rendering that took up the arrival changes the operation to
-which the arrival applies, or preserves it where preserving is what the
-arrival called for. A rendering that did not leaves the operation governed
-by the old pointer.
+the test. If V₃ took up what arrived, the next operation changes where the
+arrival calls for change and holds where it calls for holding. If V₃ keeps
+answering an old rendering, the next operation shows that instead.
 
 This is why a thermostat is not an agent on this account. It varies with
 its input, but it follows no pointer to a relation, and nothing in its next
@@ -291,35 +327,38 @@ UNDERSTANDING A CORRECTION ≠ OPERATING FROM IT.
 THE NEXT OPERATION IS THE TEST.
 
 
-XI — Where agency is fullest
+XII — Where agency is fullest
 
 If agency were first authorship, it would be strongest where the self-model
 is most present: deliberation, the felt moment of choosing. On this account
 it runs the other way.
 
 In absorbed work the self-model drops away, and the rendering takes up the
-body, the material and the move directly. Nothing stands between what is on
-top and its rendering. Agency is fullest where the sense of being an agent
-is thinnest.
+body, the material and the move directly. Nothing stands between what was
+rendered and V₃'s answer. Agency is fullest where the sense of being an
+agent is thinnest. This is where the follow without a conscious yes sits:
+V₃ takes up what was rendered and goes with it, and the estimator has
+nothing to report until afterwards.
 
-Deliberation is not excluded. It is a rendering too, and it can take up
-what is on top. But it is not where agency is made, and the estimator's
+Deliberation is not excluded. V₃ can take up what was rendered in
+deliberation too. But it is not where agency is made, and the estimator's
 report of having deliberated is not where agency is found.
 
 THE SENSE OF AGENCY ≠ AGENCY.
 
 
-XII — Why the question stayed open
+XIII — Why the question stayed open
 
 For two and a half thousand years the question of free will has been asked
 as one question. Three were merged in it.
 
-Ownership: was the move the operator's? The route answers it. A move that
-went through the operator's rendering of what was on top is the operator's,
+Ownership: was the move the operator's? The route answers it. A follow or a
+No that came through V₃'s taking up of what the Y-side V rendered is V₃'s,
 whatever else stood ready to happen.
 
-Freedom: was the yes free? A live No answers it. The yes is free when a No
-could be given at the rendering, whether or not it would change the outcome.
+Freedom: was the yes free? A live No answers it. The yes is free when the
+No was live at V₃, whether or not it would change the outcome, and whether
+or not the yes was conscious.
 
 Responsibility: what does the operator answer for? The gate answers it. The
 operator answers for its rendering of what passed to its position.
@@ -351,7 +390,7 @@ RESPONSIBILITY: THE GATE.
 SELECTION: Y.
 
 
-XIII — What is not claimed
+XIV — What is not claimed
 
 This account does not say how Y selects or admits. It does not supply a
 mechanism for the push. It does not derive agency from physics, and it does
@@ -369,8 +408,8 @@ What fixes, from outside, the line between declining and not receiving,
 when both leave the available path unfollowed and the next operation is not
 yet in.
 
-Whether a rendering can be partly of what is on top and partly of an old
-pointer, and how agency is then divided.
+Whether V₃ can answer partly what arrived and partly an old rendering, and
+how agency is then divided.
 
 How responsibility is located when a break could sit at more than one gate
 and discrimination ends before the address is found.
@@ -380,9 +419,11 @@ The law
 
 Agency is not first authorship.
 Agency is participation.
-Agency sits where what is on top is rendered.
-A move is the operator's when it went through the operator's rendering of
-what was on top.
+The pop is the Y-side V's; the follow is V₃'s.
+Agency sits in V₃'s follow or No of what the Y-side V rendered.
+A follow or a No is V₃'s when it comes through V₃'s taking up of what the
+Y-side V rendered.
+The yes need not be conscious; it is the follow itself.
 Following and declining are both moves.
 Not following is not the same as not receiving.
 The stale coordinate is rendering without participation.
@@ -392,7 +433,7 @@ to answer for.
 The estimator reports; it does not decide.
 The future is in Y's selection and push.
 Free will is a yes to the future.
-The route makes the response the operator's; a live No makes the yes free.
+The route makes the response V₃'s; a live No makes the yes free.
 The push is not a command.
 Agency is where difference enters the mirror.
 The record informs; it does not select.
@@ -400,6 +441,9 @@ Responsibility follows what passed to the operator's position.
 Where a failure shows does not say where it lies.
 No receiver holds the whole.
 Agency is not authority.
+The selection taken puts V₃ in the chair; wisdom is V knowing it does not
+select.
+The live No is repair where the design cannot be rewritten.
 Ownership is the route; freedom is the live No; responsibility is the gate;
 selection is Y's.
 The two horns are two closures of a self-model with standing.
