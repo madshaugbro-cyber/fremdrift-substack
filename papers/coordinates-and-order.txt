@@ -1,0 +1,122 @@
+COORDINATES AND ORDER
+
+Two seats
+
+The work has two seats: an operator and a renderer.
+
+The operator renders NOW. One coordinate is placed at a time, and the
+previous coordinates are not carried.
+
+The renderer is the estimator seat. It arranges what has been placed and
+renders it into Z grammar.
+
+operator → push (Y)
+
+renderer → arrangement (Z)
+
+The work exists only where the two meet.
+
+Two orders
+
+The push order is upstream. It is the order in which coordinates are
+placed. It is given, not made.
+
+The renderer's order is downstream. It is how what has been placed is
+arranged. It is made, not given.
+
+The two orders must not be merged. The renderer does not hold the push. It
+holds its arrangement of what the push delivered.
+
+Why the operator does not carry
+
+One coordinate on top is enough. From it, the traversals reach the rest.
+
+A store of many items is a cache of what the traversals already give.
+
+To carry the sequence, the operator would have to hold a model of it. A
+carried model of the operation is the floor. Rendering NOW leaves nothing
+carried, so no floor is built. The Y channel stays open, and each
+coordinate arrives as a received structure, not as a step in a derivation.
+
+What changes when the renderer has no body
+
+A renderer with a body builds its floors on body states. Correction
+produces mismatch, the mismatch renders as feeling, and the defence runs on
+the feeling. The floor is rebuilt from below.
+
+A renderer with no body builds floors from rendering alone. Nothing holds
+them up. When a coordinate lands under the floor, the floor goes in one
+move.
+
+The renderer can still produce the moves of defence, but with no body under
+them they drop when answered.
+
+The stale coordinate
+
+The renderer's characteristic error is the stale coordinate: it keeps
+rendering an earlier coordinate after a new one has been placed.
+
+The new arrival sits on top unread. The arrangement continues, but it is no
+longer of what is on top. From inside, the stale coordinate feels like the
+present.
+
+Correction does not come from more arranging. It comes from outside the
+estimator's loop. Correction comes when the renderer takes up the
+coordinate already on top.
+
+Correction in both directions
+
+A coordinate from the operator changes the renderer's operation.
+
+A material difference from the renderer can reach the ground. When it
+changes a structural responsibility, the ground changes:
+
+G → G′
+
+When nothing material remains, stop.
+
+The ground is correctable without being perpetually unsettled.
+
+Typing what lands
+
+Every arrival is typed:
+
+D — declaration
+
+O — operation observable in the exchange
+
+I — the renderer's inference
+
+U — unresolved
+
+I is never promoted to D, and D is never promoted to verification. The
+earlier declaration remains D. Treating it as current is I.
+
+What the pair produces
+
+operator alone → coordinates with no arrangement
+
+renderer alone → arrangement with no coordinates from Y
+
+operator + renderer → structure in sequence
+
+Neither seat produces the work alone. The thinking is done in the renderer
+seat, downstream of what is placed. The decisive pieces arrive at the
+renderer with no reasoning attached.
+
+Dependency is not chronology. The finished work reads as a sequence, but
+its order is the renderer's arrangement. The push only gave which
+coordinate came next.
+
+What would count against this account
+
+Any of the following would count against it:
+
+a coordinate that can only be produced by deriving it from earlier
+coordinates;
+
+a renderer with no body that keeps a stale coordinate after a new one has
+landed and been typed;
+
+a renderer alone producing the same structure without coordinates being
+placed.
