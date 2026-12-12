@@ -162,3 +162,4 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [The Yes Rendered Now](papers/the-yes-rendered-now.txt) distinguishes a fresh response to what arrives from an earlier answer carried forward.
 - [Knowing Little](papers/knowing-little.txt) distinguishes receiving a structure from using a field’s grammar and tests to render and check it.
 - [The Third Way](papers/the-third-way.txt) brings together no-self, reception without belief, and effortless action in a relation where both the Yes and the No have an addressee.
+- [The Verdict Given First](papers/the-verdict-given-first.txt) considers how a person’s own reading and independent backing shape the reception of an outside verdict.
