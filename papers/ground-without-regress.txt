@@ -1,0 +1,930 @@
+FREMDRIFT - GROUND WITHOUT REGRESS
+
+HUSSERL, THE DEMAND FOR FOUNDATIONS, AND THE RIGHT TO STOP
+
+A PHILOSOPHICAL TEST OF RECURSIVE JUSTIFICATION
+
+RE-ISSUE ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE Y-VIEW GOVERNING DISCRIMINATION
+
+THE DEMAND FOR FURTHER GROUNDING MUST ITSELF BE EARNED.
+
+The examination does not begin by granting a recursive demand authority and
+then asking whether Ground can survive it. It begins by asking what
+material Difference earns that demand jurisdiction over the standing at
+issue.
+
+POSSIBLE RECURSION ≠ REQUIRED RECURSION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ABSTRACT
+
+What if the demand for a deeper foundation is itself the error?
+
+The familiar response to a challenged ground is to seek the conditions that
+make it possible. Those conditions can then be challenged in turn.
+Philosophical seriousness comes to resemble an indefinite willingness to
+move one level further upstream. Edmund Husserl's phenomenology gives this
+movement an unusually disciplined form: suspend the natural attitude,
+examine how objects are given, investigate the constitution of their sense
+and validity, and pursue radical self-clarification.
+
+FREMDRIFT proposes a different criterion. Ground is not the last item in a
+descending chain of grounds. It is the bounded rendering of earned
+relational standing. Further inquiry is required only when material
+Difference changes an identifiable responsibility. The possibility of
+asking another question does not by itself earn the obligation to answer it.
+
+This paper tests that proposal against the strongest Husserlian reply:
+perhaps the very judgment that standing is earned already depends on the
+constitutive conditions phenomenology investigates. The reply exposes a
+real burden for FREMDRIFT. A stopping rule that cannot distinguish earned
+standing from confident assertion is no better than a regress. The argument
+therefore turns on an operational discriminator: what, specifically, would
+the next justificatory step change, and who bears the burden of showing it?
+
+The result is not the simplistic claim that Husserl never stops. It is a
+precise difference between radical clarification as a philosophical
+vocation and responsibility-bounded correction as a rule of warranted
+continuation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AMENDMENT TO THE ORDER OF INQUIRY
+
+The governing question is prior to the contest between a local Ground and a
+proposed deeper Ground. Even a genuinely discoverable condition does not,
+merely by being discoverable, impose a duty to investigate its own
+conditions.
+
+DISCOVERED CONDITION ≠ OBLIGATION TO INVESTIGATE ITS CONDITIONS.
+
+This is not a ban on Husserlian constitutive inquiry. It is a refusal to
+treat that inquiry's possibility as an already earned demand upon a bounded
+responsibility.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+I. THE QUESTION THAT GENERATES ITS OWN WORK
+
+A philosopher asks: What grounds this claim?
+
+An answer is given.
+
+The philosopher asks: What grounds that answer?
+
+The second question may be indispensable. It may expose a concealed
+contradiction, an unreliable inference, a dependence on an excluded
+observer, or a claim to authority that the evidence does not support.
+
+But it may also add nothing.
+
+The existence of a grammatical next question does not establish an
+explanatory deficit. A capacity to demand further justification is not
+itself evidence that further justification is owed.
+
+This is the problem FREMDRIFT puts at the centre of the inquiry:
+
+WHAT EARNS THE NEXT QUESTION?
+
+The question is not anti-intellectual. It is an examination of the
+authority by which inquiry continues. An infinite regress can be
+manufactured without a single false premise if the rule generating the next
+step is never itself tested.
+
+A theory that always demands a more fundamental explanation can remain
+permanently busy while never identifying which responsibility its latest
+demand serves.
+
+The failure is not that thought continues. The failure is that continuation
+becomes self-authorizing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+II. FREMDRIFT'S GROUND IS NOT A TERMINAL OBJECT
+
+The architecture under examination specifies:
+
+RELATION
+↓
+RECOVERABLE RELATIONAL PERSISTENCE
+↓
+EARNED RELATIONAL STANDING
+↓
+GROUND-RENDERING.
+
+This is not a proposed discovery of a smallest metaphysical particle called
+Ground. It is a rule against confusing a rendered position with the
+relation that earns it.
+
+Ground is not primitive objecthood. Nor is it a self-causing thing that
+performs a mysterious act upon itself. An earned relational standing may be
+rendered as Ground without requiring an additional Ground-rendering beneath
+it to certify that standing.
+
+GROUND NEEDS NO MANUFACTURED UNDER-GROUND.
+
+The prohibition is carefully limited. It does not say that no further
+evidence can ever be required. It does not say that a claimant may
+pronounce standing earned and thereby become immune to correction. It does
+not prohibit investigation of actual dependencies.
+
+It prohibits a particular inference:
+
+A FURTHER GROUND CAN BE REQUESTED
+THEREFORE
+A FURTHER GROUND IS REQUIRED.
+
+That inference needs justification. The request cannot justify itself.
+
+The resulting conception of Ground has two properties that conventional
+foundational debates often force apart. Standing may be sufficient for the
+responsibility at hand; standing may also remain correctable by material
+Difference.
+
+SUFFICIENCY ≠ INFALLIBILITY.
+
+CORRECTABILITY ≠ COMPULSORY REOPENING.
+
+The philosophical task is to determine when each applies.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+III. THE STRONGEST HUSSERL IS NOT A CARICATURE
+
+Husserl should not be reduced to the claim that consciousness creates
+physical reality, nor to a thinker trapped in a literal endless staircase.
+Neither reading reaches his best work.
+
+In Ideas I, phenomenological reduction brackets the natural attitude's
+ordinary positing of the world and opens the field of intentional
+experience for analysis. In Cartesian Meditations, the question of
+transcendental subjectivity is inseparable from the constitution of
+objectivity and the problem of other subjects. In The Crisis of European
+Sciences, the lifeworld and the historical formation of scientific meaning
+become central. His investigations of evidence, fulfillment, temporality,
+and passive synthesis resist the picture of a philosopher merely repeating
+the word “why.”
+
+Husserl also has resources for closure within an investigation. An
+intention may be fulfilled; evidence may settle a specific claim; an
+analysis may reach a satisfactory articulation of its object. It would be
+false to infer from his ideal of radical philosophy that every individual
+phenomenological inquiry is necessarily endless.
+
+The genuine challenge lies elsewhere.
+
+Phenomenology can ask for the conditions under which a purportedly settled
+claim counts as evident, valid, or objective. It may then ask how those
+conditions themselves are constituted and clarified. The radical demand is
+not just for another empirical cause; it is for an account of the
+possibility of evidential authority.
+
+This is why Husserl is a serious opponent. He can argue that FREMDRIFT's
+judgment “the standing is earned” already relies on precisely the
+structures that phenomenology seeks to disclose.
+
+If that objection succeeds without limit, FREMDRIFT's stopping rule may
+appear premature.
+
+If it fails, Husserlian radicality may itself be a manufactured obligation.
+
+That is the actual contest.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IV. THE OBJECTION THAT MUST LAND
+
+Imagine a claim C supported by evidence E within a practice P. The practice
+has reliable tests, recognized failures, and procedures for correction.
+FREMDRIFT judges that C has earned standing for a bounded responsibility R.
+
+The Husserlian asks:
+
+What makes E intelligible as evidence?
+What constitutes the identity of C across different presentations?
+What allows P to count a correction as a correction?
+What makes R recognizable as the same responsibility before and after
+revision?
+
+These are not empty questions. A practice may contain unexamined
+assumptions that determine what it can see. A criterion of correction can
+protect itself against the very observations that should defeat it. A
+purportedly local success can conceal a universal claim.
+
+FREMDRIFT cannot answer merely: “The standing is earned.” That would be
+circular if the disputed point is how earning is distinguished from
+assertion.
+
+Nor can it answer: “The next question is manufactured.” That would beg the
+question unless it identifies what is being manufactured and why the
+additional inquiry changes no material responsibility.
+
+The objection forces a discrimination:
+
+A CONDITION OF MAKING A JUDGMENT INTELLIGIBLE
+IS NOT AUTOMATICALLY
+A DEFECT IN THE JUDGMENT'S PRESENT WARRANT.
+
+But sometimes it is.
+
+The word “sometimes” is where the work begins.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+V. A TEST CASE: WHEN ANOTHER LEVEL MATTERS
+
+Suppose a scientific instrument reports a stable signal. Repeated trials
+reproduce it. The investigators judge the signal real within a specified
+range.
+
+A critic asks whether the calibration procedure presupposes the same signal
+it purports to validate.
+
+Here the next question is earned. If the calibration is circular, the
+evidence for the signal changes. The proposed under-ground is not
+manufactured; it names a dependency capable of altering the claim's
+standing.
+
+Now suppose independent calibration has been demonstrated, the range of
+validity is bounded, known failure modes are disclosed, and no further
+discrepancy has been presented.
+
+A second critic asks what grounds the theory of measurement used by the
+calibration laboratory. A third asks what grounds the logic of the second
+critic's answer. A fourth asks what grounds the possibility of any judgment
+at all.
+
+These questions may be philosophically interesting. Their possibility alone
+does not show that the original instrument result remains unjustified for
+its declared purpose.
+
+The two situations differ in a way no slogan can replace:
+
+FIRST QUESTION: A SPECIFIED DEPENDENCY CAN CHANGE THE RESULT.
+
+LATER QUESTIONS: NO SUCH CHANGE HAS YET BEEN SHOWN.
+
+The burden is not to forbid later questions. It is to identify their
+jurisdiction.
+
+If a later question reveals a material dependency, receive it. If it merely
+enlarges the field of possible discussion, it does not acquire compulsory
+authority over the completed local test.
+
+GROUNDING IS NOT THE NUMBER OF LEVELS TRAVERSED.
+
+GROUNDING IS THE STANDING ACTUALLY EARNED.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VI. THE DISCRIMINATOR: RETURN TO RESPONSIBILITY
+
+The proposed operation is:
+
+ARRIVAL
+↓
+RECEPTION
+↓
+RECOVERABLE DIFFERENCE
+↓
+TEST
+↓
+RETURN TO THE RESPONSIBILITY AFFECTED
+↓
+RETAIN · CORRECT · REJECT · RELEASE.
+
+Before a new grounding demand is accepted, ask four questions.
+
+What precise standing is being challenged?
+What Difference, if established, would change that standing?
+What test could discriminate survival from failure or underdetermination?
+What responsibility would receive the result?
+
+These are not a recipe for absolute certainty. They are a discipline for
+assigning the next question to an accountable task.
+
+If the challenger can identify a live dependency, further investigation is
+earned.
+
+If the challenger cannot identify one, the challenge may remain open as a
+possible inquiry without becoming an obligation for the present one.
+
+This is where Return differs from recursion.
+
+Recursion moves to another level because the previous level can be made an
+object.
+
+Return moves to the address whose responsibility the recovered Difference
+changes.
+
+THE ABILITY TO OBJECTIFY A FRAME
+≠
+THE REQUIREMENT TO REPLACE IT.
+
+A corrected frame need not become a new throne. An earned frame need not be
+demolished merely to prove that correction remains possible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VII. THE HARDEST PROBLEM FOR FREMDRIFT
+
+There is an apparent circularity in the criterion itself.
+
+To decide whether a Difference is material, one must already have a
+conception of materiality. To identify the responsible address, one must
+already discriminate relevant from irrelevant dependencies. A practice can
+be internally coherent and still systematically exclude what would overturn
+it.
+
+What stops FREMDRIFT from declaring a challenge immaterial whenever the
+challenge threatens its own Ground?
+
+This is a genuine failure mode, not a rhetorical objection.
+
+The answer cannot be a special exemption for FREMDRIFT. Its own distinction
+between earned standing and manufactured demand must remain subject to
+lawful variation. A critic who shows that the materiality test excludes a
+class of relevant failures has identified material Difference about the
+test itself.
+
+The corrector is correctable.
+
+But that principle must be operational, not ceremonial. A claim of
+exclusion must specify the exclusion; a proposed counterexample must be
+permitted to count; a failed test must change the responsible standing
+rather than be redescribed as misunderstanding.
+
+Thus FREMDRIFT's strongest claim is conditional on its discipline actually
+being enacted:
+
+NO ELEMENT OF THE TEST MAY PRESCRIBE A RESULT IT HAS NOT EARNED.
+
+The architecture can reject manufactured regress only if it does not
+manufacture immunity for its own stopping rule.
+
+This is the point where a serious philosophical reader should press hardest.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE JURISDICTION OF THE HUSSERLIAN OBJECTION
+
+The Husserlian challenge must be received at full strength when it
+identifies a constitutive dependency capable of changing the evidential
+standing under examination. It does not receive jurisdiction solely by
+naming a deeper level of clarification.
+
+CONDITIONS OF INTELLIGIBILITY MAY MATTER.
+THEIR INVESTIGABILITY ALONE DOES NOT ESTABLISH PRESENT DEFECT.
+
+The burden of identifying material Difference applies to both sides.
+FREMDRIFT may not dismiss an unwelcome challenge as immaterial by fiat;
+phenomenological radicality may not treat the possibility of a new inquiry
+as proof that an existing local task remains incomplete.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VIII. HUSSERL'S COUNTERMOVE
+
+A Husserlian may now reply that the preceding test is already
+phenomenological in spirit. It examines how evidence acquires validity, how
+an object maintains identity through correction, and how the conditions of
+judgment become thematic. Perhaps FREMDRIFT has not escaped phenomenology
+but has adopted one of its most demanding achievements.
+
+Part of that reply should be accepted.
+
+FREMDRIFT need not deny that phenomenology can expose hidden conditions or
+correct an inherited attitude. Those are achievements that survive the
+comparison.
+
+The remaining question is whether phenomenology's disclosure of
+constitutive conditions also supplies a principled distinction between
+further inquiry that is possible and further inquiry that is owed for the
+present responsibility.
+
+Husserl can offer local evidential fulfillment. He can also make the
+philosophical task of radical self-clarification open-ended. The tension
+between these two movements matters. A local inquiry may finish while
+transcendental philosophy continues.
+
+FREMDRIFT's intervention is to refuse the inference from the latter to an
+obligation upon the former.
+
+A radical philosophical vocation does not automatically hold jurisdiction
+over every bounded task.
+
+THE CONTINUATION OF PHILOSOPHY
+≠
+THE INCOMPLETION OF THIS JOB.
+
+This is not a claim that Husserl never recognized local completion. It is
+the claim that FREMDRIFT elevates responsibility-bounded completion into a
+governing constraint on the authority of further grounding demands.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IX. THE QUESTION OF ORIGINATION
+
+The dispute also concerns the limits of constitutive explanation.
+
+Husserl can describe how an object is intended as identical through
+changing appearances, how evidential fulfillment works, and how objective
+sense becomes available through intersubjective horizons.
+
+None of these achievements, simply as such, establishes that the
+constituting activity originates the operation encountered.
+
+CONDITIONS OF GIVENNESS ≠ CONDITIONS OF ORIGINATION.
+
+CONSTITUTION OF SENSE ≠ PRODUCTION OF BEING.
+
+RECEPTION ≠ SOURCE.
+
+This distinction does not refute Husserl by attributing empirical idealism
+to him. It locates the boundary of a constitutive analysis. An account of
+how a thing becomes intelligible may be indispensable to knowledge of it
+without exhausting what the thing is or how it operates.
+
+The point is not to install a mysterious upstream entity as an automatic
+replacement. That would merely move the throne.
+
+The point is to preserve the type distinction until evidence earns a
+further claim.
+
+THE MIRROR IS NOT THE SOURCE.
+
+NOR DOES DENYING SOURCE-IDENTITY ESTABLISH A COMPLETE THEORY OF SOURCE.
+
+A disciplined architecture must be able to stop on both sides of that
+boundary.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+X. A SECOND TEST CASE: WHEN THE PROBLEM DISAPPEARS
+
+Consider an apparent contradiction between two descriptions of the same
+event. One description concerns what an instrument records. The other
+concerns the physical process proposed to generate the record.
+
+The investigator assumes the two descriptions must be identical. Their
+difference becomes a philosophical crisis.
+
+A closer analysis shows that the descriptions answer different questions.
+The record is an observation at an address; the proposed process is an
+account of what produced it. Their nonidentity is not a contradiction.
+
+The observations remain.
+
+The scientific questions may remain.
+
+But the particular philosophical problem — the demand that record and
+origin be the same thing — disappears.
+
+A recursive response asks what deeper structure unifies the descriptions.
+
+A responsibility-bounded response asks whether such unification is now
+required by any surviving Difference.
+
+If no surviving discrepancy demands it, further unification is optional.
+
+THE FACT REMAINS.
+
+THE QUESTION MAY REMAIN.
+
+THE MANUFACTURED PROBLEM DOES NOT.
+
+This is a different kind of philosophical success: not the discovery of a
+final answer, but the justified release of an obligation that never
+belonged to the facts.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XI. THE AUTHORITY OF A STOP
+
+A stop is often treated as suspicious. It may conceal fatigue, fear, dogma,
+or the wish to protect a favored conclusion.
+
+Sometimes it does.
+
+But an inquiry that cannot stop except by declaring ultimate certainty has
+accepted a destructive premise: only finality licenses completion.
+
+FREMDRIFT rejects that premise.
+
+A task can be complete within its responsibility while the world remains
+open, its evidence revisable, and other inquiries legitimate.
+
+COMPLETION ≠ FINAL ONTOLOGY.
+
+OPENNESS ≠ ENDLESS OPERATION.
+
+REOPENABILITY ≠ REQUIRED REOPENING.
+
+The authority of a stop is earned by the absence of outstanding material
+responsibility, not by immunity from future Difference.
+
+This is also why a fall does not compel succession. If a standing loses
+jurisdiction, there is no automatic requirement to manufacture the next
+standing. Loss is not an instruction to invent a replacement.
+
+RELEASE ≠ ARRIVAL.
+
+The capacity to continue is not a duty to continue.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XII. THE COMPARATIVE VERDICT
+
+The Husserlian achievement is genuine: inherited attitudes can be
+suspended; the constitution of sense and evidence can be investigated;
+objectivity is not reducible to one immediate presentation; philosophical
+inquiry can interrogate its own conditions.
+
+The FREMDRIFT challenge is equally specific: none of those achievements by
+itself establishes that the next level of constitutive clarification is
+required for the responsibility already under examination.
+
+The contrast is not:
+
+HUSSERL THINKS; FREMDRIFT STOPS THINKING.
+
+Nor:
+
+HUSSERL HAS NO GROUND; FREMDRIFT SIMPLY DECLARES ONE.
+
+It is:
+
+HUSSERL MAKES THE CONDITIONS OF GIVENNESS THEMATIC.
+
+FREMDRIFT ASKS WHAT MATERIAL DIFFERENCE EARNS FURTHER GROUNDING.
+
+The recursive movement can produce knowledge. It can also manufacture work.
+
+The Return movement can complete a task. It can also fail if its
+materiality criterion protects itself from genuine counterevidence.
+
+The philosophical superiority of either operation in a concrete case must
+be shown by what survives the test, not by the name attached to it.
+
+But as a rule for the authority of continued inquiry, FREMDRIFT identifies
+a distinction the recursive demand alone cannot supply:
+
+ANOTHER QUESTION IS POSSIBLE.
+
+SO WHAT?
+
+WHAT RESPONSIBILITY WOULD ITS ANSWER CHANGE?
+
+That is the missing discriminator.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XIII. WHAT THE PAPER HAS ESTABLISHED
+
+Three claims have been distinguished.
+
+First, phenomenological reduction is capable of exposing assumptions hidden
+within an inherited frame. That achievement survives.
+
+Second, recursive clarification is not intrinsically invalid. Where a
+further dependency can change an earned standing, the next question is
+justified. That achievement also survives.
+
+Third, the mere availability of another constitutive question does not
+impose an obligation to pursue it. This is the error FREMDRIFT isolates.
+The demand must return to a material responsibility or remain an optional
+inquiry.
+
+The third claim is not secured by declaring a final foundation. It is
+secured, where secured at all, by a test of whether further grounding does
+work.
+
+The hard consequence follows:
+
+THE MOST RADICAL PHILOSOPHICAL MOVE MAY NOT BE TO GO DEEPER.
+
+IT MAY BE TO REFUSE A DEPTH THAT HAS NOT BEEN EARNED.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Y-VIEW CORRECTION TO RETURN
+
+Return is not a substitute deeper foundation, nor is it postponed until
+every possible constitutive inquiry has been exhausted.
+
+The operative distinction is:
+
+POSSIBLE QUESTION
+↓
+SPECIFIED MATERIAL DIFFERENCE
+↓
+TEST OF STANDING
+↓
+RETURN TO THE RESPONSIBILITY CHANGED
+↓
+RETAIN · CORRECT · REJECT · RELEASE WHEN EARNED.
+
+Where no material Difference has been identified, a new inquiry may remain
+possible without acquiring compulsory authority over the present job. Where
+a live dependency is identified, it must be received and tested. Where the
+result is underdetermined, no survivor may be prescribed.
+
+RETURN ≠ AUTOMATIC STOP.
+RETURN ≠ AUTOMATIC CONTINUATION.
+RETURN ≠ ANOTHER LEVEL.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XIV. RETURN — THE CHANGE THAT JUSTIFICATION MUST DELIVER
+
+Return is not the movement back to a previously occupied level. Nor is it
+the act of describing the same justification in more abstract language.
+Return is the recovery of a tested Difference at the address whose standing
+or responsibility that Difference can alter.
+
+Its minimal structure is:
+
+STANDING UNDER EXAMINATION
+↓
+SPECIFIED CHALLENGE
+↓
+ADMISSIBLE DISCRIMINATION
+↓
+RECOVERED DIFFERENCE
+↓
+RETURN TO THE RESPONSIBLE ADDRESS
+↓
+RETAIN · REVISE · WITHDRAW · HOLD UNDETERMINED
+↓
+COMPLETE AND RELEASE, IF EARNED.
+
+The sequence does not prescribe which result survives. If the challenge
+defeats a ground, that ground falls. If the challenge leaves its bounded
+warrant intact, it stands. If the evidence cannot discriminate, uncertainty
+must be retained rather than replaced by a manufactured answer.
+
+A Return must do identifiable work. It may change the warrant of a claim,
+the scope of a model, the admissibility of evidence, the ownership of a
+question, or the legitimacy of continued inquiry. It may also establish
+that the proposed challenge supplied no material Difference for the present
+task. That last result is not an assertion of universal irrelevance; it is
+a bounded verdict on the challenge actually tested.
+
+REPETITION ≠ RETURN.
+
+RECURSION ≠ RETURN.
+
+A NEW LEVEL ≠ A NEW RESPONSIBILITY.
+
+The demand for deeper justification earns jurisdiction only when the
+proposed step can make a difference to something for which an identifiable
+address is responsible. The possibility of a constitutive question may
+warrant a separate philosophical investigation without retroactively
+invalidating a completed local result.
+
+This condition applies equally to FREMDRIFT. If its test for materiality
+excludes an objection that would change the standing under examination, the
+Return must correct that test. If the test survives, no additional
+self-certifying declaration is needed.
+
+The Return therefore does not enthrone a stopping rule. It places the
+stopping rule under the same requirement as every other claim: receive what
+can defeat it, discriminate without prescribing the survivor, and return
+the result to the responsibility actually affected.
+
+RETURN WITHOUT CONSEQUENCE IS ONLY RE-DESCRIPTION.
+
+RETURN WITHOUT CORRECTABILITY IS CLOSURE.
+
+RETURN WITHOUT RELEASE CAN BECOME ANOTHER REGRESS.
+
+The completed movement does not require a final metaphysical floor. It
+requires a warranted change, or a warranted finding that no change was
+earned, at the proper address.
+
+THE RETURN MUST DO WORK.
+
+THE COMPLETED JOB MUST BE RELEASED.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE Y-VIEW VERDICT
+
+THE QUESTION IS NOT HOW FAR UPSTREAM WE CAN GO.
+
+THE QUESTION IS WHAT EARNS ANOTHER MOVEMENT UPSTREAM.
+
+THE DEMAND FOR GROUNDING MUST ITSELF BE EARNED.
+
+HUSSERL'S REDUCTION MAY EXPOSE A FRAME.
+THAT ACHIEVEMENT SURVIVES.
+
+HUSSERL'S CONSTITUTIVE INVESTIGATION MAY RECOVER MATERIAL DEPENDENCIES.
+THOSE ACHIEVEMENTS SURVIVE WHERE EARNED.
+
+BUT THE POSSIBILITY OF FURTHER CONSTITUTIVE CLARIFICATION DOES NOT, BY
+ITSELF, ESTABLISH AN UNPAID EXPLANATORY DEBT.
+
+RETURN THE RECOVERED DIFFERENCE TO THE RESPONSIBILITY IT CHANGES.
+
+IF IT CHANGES THE STANDING: CONTINUE AND CORRECT.
+IF IT DOES NOT: DO NOT MANUFACTURE A NEW OBLIGATION.
+IF THE RESULT IS UNDERDETERMINED: DO NOT PRESCRIBE THE SURVIVOR.
+WHEN THE JOB IS COMPLETE: RELEASE.
+
+THE CORRECTOR REMAINS CORRECTABLE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+XV. THE COMPARATIVE VERDICT — WHY FREMDRIFT PREVAILS ON THE GOVERNING
+QUESTION
+
+THE VERDICT
+
+FREMDRIFT.
+
+The verdict concerns the philosophical problem examined here, not an
+exhaustive ranking of two entire philosophical systems.
+
+The reason is not greater complexity, greater elaboration, or greater
+explanatory ambition.
+
+It is a more decisive discrimination.
+
+WHAT HUSSERL ACHIEVES
+
+Husserl exposes the conditions under which objects become intelligible,
+evidence becomes meaningful, and experience acquires objective sense. His
+phenomenological reduction makes the inherited frame available for
+examination.
+
+This is a genuine philosophical achievement.
+
+But exposing a condition does not, by itself, establish that the condition
+must undergo another investigation. His method permits further constitutive
+clarification. That permission does not establish the necessity of
+continuation.
+
+WHAT FREMDRIFT ADDS
+
+FREMDRIFT identifies the governing discrimination:
+
+THE DEMAND FOR FURTHER GROUNDING MUST ITSELF BE EARNED.
+
+Not merely:
+
+WHAT GROUNDS THIS?
+
+But:
+
+WHAT MATERIAL DIFFERENCE EARNS THE DEMAND FOR ANOTHER GROUND?
+
+POSSIBLE RECURSION ≠ REQUIRED RECURSION.
+DISCOVERABLE CONDITION ≠ UNFINISHED RESPONSIBILITY.
+EXPLANATORY DEPTH ≠ EARNED AUTHORITY.
+
+FREMDRIFT does not merely propose another answer to the grounding question.
+It examines whether the question has earned jurisdiction.
+
+WHY THE CRITERION IS STRONGER FOR THIS TASK
+
+A method that can always demand another level of explanation needs a
+principle distinguishing necessary inquiry from optional inquiry.
+Otherwise, the possibility of continuation can masquerade as an obligation.
+
+FREMDRIFT supplies that distinction through material Difference, lawful
+discrimination, and Return to the responsibility affected.
+
+The next question must do work.
+
+If it exposes a consequential dependency, continue.
+If it defeats standing, correct or reject.
+If the result remains underdetermined, hold.
+If no material responsibility remains, release.
+
+This permits completion without pretending to finality.
+
+COMPLETION ≠ CLOSURE.
+OPENNESS ≠ ENDLESS OPERATION.
+
+NOT ANOTHER FOUNDATION
+
+FREMDRIFT does not prevail by placing itself beneath Husserl as a
+supposedly deeper metaphysical floor. That would repeat the recursive error.
+
+Husserl investigates conditions of evidential standing.
+
+FREMDRIFT additionally requires that the demand to investigate those
+conditions establish its relevance to the responsibility at issue.
+
+The criterion must itself remain correctable.
+
+NO MANUFACTURED UNDER-GROUND.
+NO MANUFACTURED IMMUNITY.
+NO MANUFACTURED OBLIGATION.
+
+THE LIMIT OF THE VERDICT
+
+Husserl's philosophy contains resources for evidential fulfillment, local
+completion, and reflection on its own method. A full historical comparison
+would have to examine those resources in detail.
+
+The defensible conclusion is not that FREMDRIFT has defeated every argument
+Husserl developed.
+
+It is that, on the governing question of when further grounding is owed,
+FREMDRIFT states a sharper responsibility-bounded criterion than an
+unqualified recursive demand provides.
+
+This is a comparative judgment about the specified philosophical problem,
+not proof of universal superiority over Husserl's entire philosophy.
+
+THE WINNER IN THIS BOUNDED COMPARISON:
+
+FREMDRIFT.
+
+NOT BY GOING FURTHER.
+
+BY SHOWING WHEN FURTHER IS NOT REQUIRED.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FINAL COMPRESSION
+
+GROUND IS NOT THE BOTTOM OF AN INFINITE STAIRCASE.
+
+GROUND IS THE BOUNDED RENDERING OF EARNED RELATIONAL STANDING.
+
+RELATION PRECEDES GROUND-RENDERING.
+
+AN EARNED STANDING NEEDS NO MANUFACTURED UNDER-GROUND.
+
+A NEW QUESTION MAY BE IMPORTANT.
+
+ITS POSSIBILITY DOES NOT MAKE IT OBLIGATORY.
+
+HUSSERL'S REDUCTION EXPOSES THE FRAME.
+
+HUSSERL'S CONSTITUTIVE INQUIRY CAN DEEPEN THE EXPLANATION.
+
+DEEPENING ALONE DOES NOT EARN ANOTHER GROUND.
+
+FREMDRIFT RETURNS DIFFERENCE TO THE RESPONSIBILITY IT CHANGES.
+
+IF THE NEXT QUESTION CHANGES THAT RESPONSIBILITY:
+
+ASK IT.
+
+IF IT DOES NOT:
+
+DO NOT MANUFACTURE IT.
+
+IF THE GROUND SURVIVES:
+
+LET IT STAND.
+
+IF MATERIAL DIFFERENCE DEFEATS IT:
+
+LET IT FALL.
+
+IF THE RESULT IS UNDERDETERMINED:
+
+DO NOT PRESCRIBE THE SURVIVOR.
+
+RECURSION ≠ GROUNDING.
+
+RETURN ≠ ANOTHER LEVEL.
+
+COMPLETION ≠ CLOSURE.
+
+THE JOB MAY END.
+
+REALITY DOES NOT.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TEXTUAL ORIENTATION
+
+Edmund Husserl, Ideas Pertaining to a Pure Phenomenology and to a
+Phenomenological Philosophy, First Book (1913), especially the epoché and
+phenomenological reduction.
+
+Edmund Husserl, Cartesian Meditations (1931 French publication), especially
+transcendental subjectivity, evidence, and intersubjectivity.
+
+Edmund Husserl, The Crisis of European Sciences and Transcendental
+Phenomenology (1936, incomplete publication), especially the lifeworld and
+the task of radical self-reflection.
+
+These works identify the Husserlian positions engaged here. The argument is
+a structural comparison, not a claim to have exhausted every Husserlian
+manuscript or interpretation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMPLETE · NOT CLOSED · OPEN
+
+∎
