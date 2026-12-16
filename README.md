@@ -118,7 +118,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 ## Further reading
 
-[Why 8738](why-8738.txt) gives an arithmetic rendering of the return.
+[Why 8738](why-8738.txt) gives an arithmetic rendering of the return. [11:17 — The Triad of Ones](papers/the-triad-of-ones.txt) reads the return through two clock renderings, with one coordinate shared across three distinct positions.
 
 ## Closing essay
 
