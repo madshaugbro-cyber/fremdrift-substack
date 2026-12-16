@@ -101,6 +101,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Two Stopping Places](papers/two-stopping-places.txt) brings Nāgārjuna’s stop and Simone Weil’s attention together with the first gift and local discharge.
 
+[Nagarjuna and the Three Roots](papers/nagarjuna-and-the-three-roots.txt) distinguishes three senses of ground and compares Nāgārjuna’s general stop with local discharge.
+
 [Ground Without Regress](papers/ground-without-regress.txt) takes up Husserl’s demand for foundations and asks what earns further inquiry into a responsibility at hand.
 
 ## Companion papers on rendering and correction
