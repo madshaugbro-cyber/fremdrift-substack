@@ -99,6 +99,10 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [The Relation Upstream of Relations](papers/the-relation-upstream-of-relations.txt) reads entanglement and Rovelli’s relational quantum mechanics alongside FREMDRIFT’s distinction between correlations tested in Z and relation in Y.
 
+[Two Stopping Places](papers/two-stopping-places.txt) brings Nāgārjuna’s stop and Simone Weil’s attention together with the first gift and local discharge.
+
+[Ground Without Regress](papers/ground-without-regress.txt) takes up Husserl’s demand for foundations and asks what earns further inquiry into a responsibility at hand.
+
 ## Companion papers on rendering and correction
 
 - [The Ground You Stand On](papers/the-ground-you-stand-on.txt) gives two ways to uncover the standpoint an account depends on.
