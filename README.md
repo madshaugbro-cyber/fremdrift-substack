@@ -103,6 +103,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Nagarjuna and the Three Roots](papers/nagarjuna-and-the-three-roots.txt) distinguishes three senses of ground and compares Nāgārjuna’s general stop with local discharge.
 
+[The Five Divine Presences · R3](papers/the-five-divine-presences.txt) compares Ibn ʿArabī’s tradition with FREMDRIFT’s assignments for knowledge, imagination, embodiment, and Return.
+
 [Ground Without Regress](papers/ground-without-regress.txt) takes up Husserl’s demand for foundations and asks what earns further inquiry into a responsibility at hand.
 
 ## Companion papers on rendering and correction
