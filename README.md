@@ -58,6 +58,10 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 | 9 | [The Universal Architecture of Exclusion](papers/laboratory-09-r21.md) | R21 |
 | 10 | [The Mathematics of Relation Without Primitive Identity](papers/laboratory-10-r15.md) | R15 |
 
+### Laboratory 4 companion reading
+
+[The Will of the Future · R1](papers/the-will-of-the-future.md) formalizes availability and non-compulsory passage, then states the open agency reconstruction problem. [Agency](papers/agency.txt) develops the operator’s response separately from selection.
+
 ### Laboratory 6 companion reading
 
 [V · NC7 Operational Architecture · NC × LX × BA-LX](papers/nc7-operational-architecture.txt) develops reception, correction, and passage. The essay is the 9 October 2026 reception amendment.
