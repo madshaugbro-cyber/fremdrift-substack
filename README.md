@@ -130,6 +130,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Why 8738](why-8738.txt) gives an arithmetic rendering of the return. [11:17 — The Triad of Ones](papers/the-triad-of-ones.txt) reads the return through two clock renderings, with one coordinate shared across three distinct positions.
 
+[11:13 (17.12.2026)](papers/11-13-2026-12-17.txt) records the stop at R13 of *The Verdict That Travels* and includes the full text of *11:17 — The Triad of Ones*.
+
 ## Closing essay
 
 [One Question, Kept](papers/one-question-kept.txt) returns to the question that runs through the corpus and applies it to the work itself.
