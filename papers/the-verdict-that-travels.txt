@@ -1,0 +1,876 @@
+FREMDRIFT - THE VERDICT THAT TRAVELS
+
+Relational access, the live No, and the cost of a binding judgment
+
+A philosophical paper based on the FREMDRIFT writings of Mads Haugbro
+Amended R13 · 17 December 2026
+Structural · Non-ontological · Correctable · Open
+
+
+ABSTRACT
+
+An account can be sincerely held, faithfully repeated, and institutionally
+binding while remaining false. The verdict can travel intact while the
+evidence, inference, or relation needed to show the error is lost. This
+paper follows the route from an unchosen first account to a decision that
+someone else must bear. Its positive question is how a difference from
+another position can become recoverable and change what comes next. It
+distinguishes three failures. A relevant difference may be unavailable to
+the receiver. A governing model may invert the check and make its own
+verdict the test of what it receives. An institution may recover the
+difference accurately and still deny it authority to alter a decision. For
+the specified difference and decision the test is binary. The receiver
+either recovered the difference or did not. A recovered difference either
+had a route to change the verdict if warranted or it did not. Each failure
+requires its own correction. FREMDRIFT’s account of agency distinguishes a
+live refusal from an arrival that went unread. Its design for an
+unalterable record of dissent distinguishes preserving a No from recovering
+its ground or preventing harm. Under power, a correction route must be
+tested for what it can recover, what it changes, and whether it acts in
+time. Repair of a particular decision and change to the rule governing
+future decisions are distinct results. Primary comparisons are drawn from
+Epictetus, Frankfurt, Peirce, and Fricker.
+
+
+THE POSITIVE MOVEMENT
+
+Across the Seventeen places differentiation and Return before the rules
+that protect them. In the declared FREMDRIFT architecture, the movement is
+Y → differentiation → Y. A difference can become recoverable through a
+bounded rendering without the rendering becoming its source. This paper
+examines what that distinction requires in conversation and public
+decisions. A person affected by a verdict occupies a position from which
+they can bring a difference that the verdict did not contain. A correction
+channel protects the route by which that difference can reach the receiver.
+Recording it, hearing it, and acting on it each have their own work. [16,
+21, §§I–II, V–VII]
+
+PART I — WHAT REACHES THE RECEIVER
+
+
+1. THE FIRST ACCOUNT ARRIVES UNCHOSEN
+
+Someone says, “You missed what I meant.” Before the sentence is examined,
+another sentence is already there. “They always do this to me.” It may
+arrive as words or as the immediate sense that one’s standing is under
+attack. The arrival precedes the decision to examine it. Its occurrence
+tells us that an account has formed. Its truth still depends on what
+happened.
+
+The self-model has legitimate work. It keeps track of a body, a position, a
+promise, or a previous move. “I promised to call” can locate a
+responsibility. “I corrected the sentence” can report who acted. The first
+person is sufficient for both jobs. A continuous narrator adds no
+requirement to either. In FREMDRIFT terms, V operates and can render a
+model of its operation. The model is answerable to what it represents. [1]
+
+Epictetus begins from a related distinction. In Discourses II.18 he
+describes the vivid impression that comes suddenly and counsels giving it
+time to be tested. His example belongs to a practice of training one’s
+response to impressions. The question here extends to what happens when
+another person’s testimony is the material of the test and the receiver has
+the power to settle what that testimony means. [7]
+
+
+2. ACCESS BEFORE JUDGMENT
+
+A receiver can reproduce a message faithfully and still fail to recover
+what gives it meaning in the case at hand. Consider “You missed what I
+meant.” The words may come through clearly while the referent of “what I
+meant” remains unavailable. The speaker may know which distinction was
+missed. The listener may supply a plausible one. A good account of the
+words cannot settle whether the two participants recovered the same
+relation. [14]
+
+Relational Access separates what a source knows, what a transmission makes
+available, and what a particular receiver recovers. A missing distinction
+can originate at any of those positions. Sometimes the receiver sees the
+gap. Sometimes the receiver has no distinction with which to register that
+anything is missing. In the latter case, adding detail within the
+receiver’s existing categories can make the account more coherent without
+making the missing relation available. This is a limit of access that extra
+intelligence alone cannot remove. [14]
+
+Availability, capacity, actual recovery, and governing authority are
+distinct. For a specified difference at a specified receiving position, ask
+four questions. Was it available there? Did the receiver have the capacity
+to recover it? Did the receiver actually recover it on this occasion? If
+recovered, did it have a route by which it could change the verdict if
+warranted? Capacity alone settles no question about what the receiver
+actually did. An available distinction can go unread even by someone fully
+able to recover it. [3, 6, 14]
+
+The structural test is binary at the specified point. The difference was
+recovered or it was not. The route to change the verdict was open or
+closed. An open route admits the difference as evidence and allows it to
+change the decision when it warrants change. It also allows a judgment to
+stand when the evidence supports it. A closed route preserves the verdict
+even when the difference warrants revision. The outcome alone cannot tell
+these operations apart. [4–6, 12, 14]
+
+The Seventeen Propositions distinguishes the operation from the verdict of
+an inquiry into it. For a declared test, PASS means every required
+condition was established. FAIL means a required condition was established
+to fail. UNKNOWN means a required condition remains unresolved and none has
+been established to fail. UNKNOWN concerns what the auditor can establish.
+The receiver did or did not recover the specified difference. An incomplete
+record leaves the auditor without grounds to say which. It supplies no
+permission for an operation that depends on the unresolved condition. [19,
+propositions 12 and 14]
+
+This gives a practical discriminator. If a receiver gains the missing
+distinction from another source and can then explain why the earlier
+inference changes, the new recovery helps locate the earlier limit. If the
+receiver already had the distinction and applied a rule that prevented it
+from counting, the problem lies in what governs. If the available record
+cannot tell those cases apart, it is enough to preserve that uncertainty.
+An original carrier may be released even when a successor’s independent
+recovery remains unproven. An archive’s continued availability settles
+neither the carrier’s necessity nor the receiver’s access. [14]
+
+
+3. AGENCY AT THE POINT OF RECEPTION
+
+The will has several jobs that ordinary language bundles into “choice.” A
+continuation can be available, required, selected, or actualized. A further
+question asks whose operation made a particular response. A field with a
+single available successor fixes where passage can lead if passage occurs.
+Compulsory passage requires a further condition. A field with several
+successors establishes room in its representation. It leaves open whether
+anyone has access to, or the capacity to take, those paths. [2]
+
+FREMDRIFT gives selection to Y and rendering to V. The embodied operator,
+V₃ in Agency, can follow or decline what arrives through the current
+rendering. The account assigns ownership to the route, freedom to the live
+No, and responsibility to the gate. Ownership asks whether the response
+passed through the operator’s uptake of the current arrival. Freedom asks
+whether refusal was live there. Responsibility asks what reached that
+position and what the operator did with it, including a failure at its own
+gate. The person need not have authored what arrived in order to answer for
+a response. [3]
+
+Wisdom names what it takes to hold that boundary in operation. Selection
+belongs to Y. V renders, and the embodied operator retains the live follow
+or No. V has the capacity to weigh, plan, and try to take over the
+selection. Wisdom is recognizing where that capacity has jurisdiction and
+acting within it. A statement of the distinction has no evidentiary force
+by itself. The operation shows whether it was preserved. [18, 19,
+propositions 7–9]
+
+The proposed act can remain undone after a live refusal, after an available
+arrival goes unread, or when the governing distinction was unavailable at
+the gate. An operator can also answer an older account in place of the
+present arrival. Silence or apparent refusal can look the same across these
+routes. Accountability requires asking what was available to receive before
+judging what the operator did with it. Failure at the operator’s own gate
+and an upstream failure can leave the same observable trace. [3, 14]
+
+Frankfurt’s case of Black and Jones makes the importance of the actual
+route visible. Black stands ready to intervene to secure an action. Jones
+performs it for his own reasons, so Black never intervenes. Frankfurt uses
+the case to challenge the principle that moral responsibility requires the
+ability to do otherwise. FREMDRIFT adds a distinct question about freedom
+at the receiving position. A No can be live even when a backup mechanism
+would secure the same external result. If that mechanism bypasses the
+operator, the resulting act has a different route. A fixed result leaves
+the ownership of the route and the freedom of the response as separate
+questions. [3, 8]
+
+
+PART II — HOW A JUDGMENT BECOMES BINDING
+
+
+4. THE INVERTED CHECK
+
+A model can register a mismatch and let it count against its own account.
+The governing self-model reverses that dependency at its limit. Consider a
+verdict whose preservation has become the final criterion. A genuine
+correction would require the verdict to change. Such a correction cannot
+prevail under the criterion that the verdict must survive. Within the
+governing check, the contrary evidence will be kept out, discounted, or
+recoded as a failing of the person, event, or instrument that brought it.
+The inversion follows from the arrangement of the test. No further
+intention to deceive is required. Missing access alone does not establish
+this inversion. To locate it, show how preserving the verdict determines
+what happens to a relevant difference. [4, 5, 14]
+
+Three operations are distinguishable. Inversion makes the world answer to
+an account that should answer to the world. Projection presents the
+judgment produced by that reversal as a property of what was received.
+Protection holds the verdict in place by controlling which differences
+count. If someone’s objection is registered as proof of their hostility,
+“they were hostile” can then be reported as an observation. The move from
+objection to hostility has disappeared from the account.
+
+Feelings Are the Culprit calls the felt demand to preserve what is marked
+as mine the first human manifestation of this governing error. In that
+defined use, a feeling is a signal to inspect the defended boundary. Bodily
+pain, fatigue, and other sensations retain their own evidential role. The
+signal of identification supplies no warrant to defend the verdict. An
+institution can preserve the same priority through an incentive or
+reporting rule after the original feeling has dropped out of the operation.
+[22, §§I, VII-C, VII-E]
+
+Three questions locate the institutional version. Criterion capture decides
+which results count as success. Test capture gives the institution under
+review control over whether its performance counts as a successful
+correction. Continuation inversion makes the preservation of the
+institution the purpose against which its service is judged. The criterion,
+control of the test, and the purpose served each have to be examined. A
+correction begun inside the institution can be genuine. The binary question
+is whether the former rule still has final authority over a result that
+warrants changing it. [19, 22, §§VII-A–VII-C]
+
+At the limit where preserving the verdict has final authority, the check
+will invert. A difference that warrants changing the verdict is denied the
+authority to change it. That is the structural consequence of making
+preservation the final criterion. If a difference can displace the verdict
+on its merits, preservation has lost that jurisdiction. The test concerns
+what governs the decision. Confidence, sincerity, and the fact that a
+verdict stood cannot settle it. [4–6]
+
+The Verdict and Its Cost gives the receiver two honest reports: “I cannot
+read this” and “I have not read it yet.” The first reports the limit
+reached by the receiver. The second reports an unfinished operation. Both
+leave the matter received open. “This person is dangerous” makes a claim
+about the person and requires evidence about them. Failure to understand
+what arrived supplies no such evidence on its own. The inversion begins
+when a report about reception is made to do the work of a verdict about
+someone else. [11]
+
+You Have the Virus examines how a claim of goodness can take control of
+that check. An institution can sincerely believe it is protecting someone.
+When the claim of protection governs what counts as evidence, an objection
+to the intervention is recoded as a failure to care about the person
+protected. The objection then confirms the verdict it challenged. The
+actual move still requires its own grounds, including the facts, the
+authority to act, and the consequences for those affected. A declaration of
+structural coherence supplies no exemption from the same test. [6, 15]
+
+The essay’s accusation is itself a test case. A rule that treats laughter
+as immunity and disagreement as infection makes the accusation
+self-confirming. Section VIII locates the test in the operation that
+follows. Laughter, anger, agreement, and rejection each leave open what
+governed the next move. A person can object because an error needs
+correcting, or laugh in order to preserve a claim of superiority. At the
+specified point, preserving the identification either has final authority
+over the move or it does not. Where it has final authority, the check will
+invert. The author, reader, and classifier all stand under that test. [4,
+15]
+
+The link to agency lies in the route. A person can refuse what the other
+actually said. The same outward refusal can issue from an earlier verdict
+that already supplied the meaning of the other person’s words. The live No
+belongs to the first operation. The second may still contain an
+attributable act with real consequences. As a response to the current
+arrival, however, the route is broken. An assertion of sincerity cannot
+settle which route was taken.
+
+
+5. HOW A FALSEHOOD TRAVELS
+
+Consider a hypothetical handoff. A supervisor hears a worker object to a
+schedule change and writes that the worker threatened a colleague. A second
+office records a safety concern based on the supervisor’s report. A third
+office cites the report and the safety entry as corroboration. The record
+now appears to contain two sources. Both entries depend on one
+classification. The evidentiary question is still whether the worker
+threatened anyone, and the worker’s words and the circumstances of their
+utterance are what can help settle it.
+
+Three claims can travel under nearly identical wording. A threat occurred.
+A supervisor concluded that a threat occurred. A record states that a
+threat occurred. The second and third can be true while the first is false.
+Copying a record preserves the existence of the judgment. It adds no
+independent evidence for the event the judgment describes. A later copy can
+faithfully carry a false assertion. It can also accurately preserve a
+judgment while losing the distinction between the evidence and the judgment
+it produced. In the worker’s case, the later reviewer may need the words,
+who they were addressed to, and what was happening when they were spoken. A
+complete copy of the classification cannot supply those dependencies by
+itself. [6, 14]
+
+“Lies passed as truths” names the severity of that result. Deliberate false
+assertion is one possible source. Sincere misclassification is another. The
+distinction matters because a remedy aimed solely at dishonest intent
+leaves the second route intact. Everyone downstream can speak in good faith
+while the person classified bears the full consequence. The crucial
+omission may be invisible downstream. A receiving office can judge its
+record complete because every required field is filled, while the form has
+no place to distinguish direct observation from an earlier office’s
+inference. That is a loss of the means of noticing a loss. It can coexist
+with deliberate exclusion, but the missing field alone does not identify
+where or why the distinction first disappeared. [6, 14]
+
+A further loop begins when the classification changes the situation it
+describes. The worker is suspended and protests. If protest is
+automatically entered as further evidence of dangerousness, the institution
+has helped produce the very behaviour it now cites in support of its
+initial inference. The protest may be real. Its evidential meaning still
+depends on what elicited it and what conclusions it supports. A consequence
+of a decision requires particular care when it is offered as evidence for
+the decision that produced it. [6]
+
+
+6. THE SAME STRUCTURE AT DIFFERENT SCALES
+
+In conversation, the protected verdict may be “I understood you.” In a
+group, loyalty may determine whose account can count against a shared
+story. In an institution, the protected object may be a classification, a
+decision, or the authority of a procedure. The common structure is that a
+judgment governs admission of the evidence by which that judgment may be
+corrected. An institution can sustain this arrangement through rules,
+incentives, software, or dependencies among records. It requires no
+collective inner narrator. Evidence of the arrangement must be recovered
+separately at each scale. [4–6]
+
+Peirce distinguishes the individual method of tenacity from the social
+method of authority. His alternative makes inquiry answerable to something
+independent of what people want to believe. This paper takes up a narrower
+problem inside that larger project. Once a conclusion travels, the
+dependence of later records on the first receiving judgment can be hard to
+see. A room full of agreeing reviewers offers little additional
+discrimination if all of them read the same reconstruction and none can
+inspect its source. [9]
+
+Fricker identifies a wrong to a speaker as a knower when prejudice causes a
+credibility deficit. That account helps identify what is lost when the
+affected person’s testimony is discounted. The mechanism examined here also
+permits a credibility deficit produced by the classification itself. The
+person is treated as unreliable because the record classifies them that
+way, and the record remains uncorrected because their testimony is treated
+as unreliable. Identity prejudice can reinforce the loop. Shared procedures
+or dependence on an upstream report can sustain it in cases where identity
+prejudice has not been established. The source of the credibility deficit
+remains a question for inquiry. [6, 10]
+
+The Civilization That Cannot Exit makes the standing of the Other part of
+the test. A description can be accurate where it applies. When it governs
+in advance what the described person can possibly say, the person’s
+testimony loses its independent evidential place. In the worker’s case, an
+account of why the worker objected must be able to enter as testimony about
+the event. If it can enter only as an instance of supposedly threatening
+behaviour, the institution has reproduced the classification in its act of
+hearing. Distinct responsibilities allow the parties to be related without
+giving either party ownership of the other’s account. [6, 20, §§II–III,
+XII; 21, §II]
+
+The analogies have limits. A school and a court can exhibit the same
+dependency while differing in evidence, jurisdiction, and consequences. A
+correct classification can also be used under an unjust rule. That is a
+problem of the rule and requires its own argument. Receiver responsibility
+locates a route through which an error becomes authoritative. It leaves the
+other sources of institutional harm available for examination. [6]
+
+
+The Civilization That Mistook Its Blindness for Vision locates a further
+danger in genuine success. An institution can improve every measure it has
+chosen and then cite those improvements as proof that it chose the right
+measures. The standard measures the result. The result is used to authorize
+the standard. A precise result establishes what the measure captured.
+Whether it captured the object at issue is a separate test. [17]
+
+Return to the worker’s case. Restoring the worker’s shifts repairs part of
+the consequence. Correcting the unsupported threat finding repairs the
+particular verdict. Changing the rule that treats copied reports as
+independent corroboration changes what the institution can do in the next
+case. An emergency measure that limits harm while the rule persists can
+also be warranted. Each result has its own object. The number of reviews,
+the cost of intervention, and the quality of the dashboard cannot settle
+which relation moved. A causal claim about repeated interventions requires
+evidence that the same dependency kept producing their need. [6, 11, 17]
+
+
+7. WHEN ENOUGH CANNOT GOVERN
+
+The Civilization That Cannot Say Enough takes the inverted check into
+economic governance. A firm can recognize that its present scale meets its
+obligations and provides something people value. It can also measure costs
+that further expansion would impose elsewhere. Both findings can be
+accurate. If preserving the expansion target is the final condition for
+acting on either finding, the findings can enter the record while having no
+authority over that target. In this case the evidence survives in the
+account. The route from the account to the decision is what closes. [12]
+
+The distinction matters for locating the failure. A misleading report calls
+for recovering the observations and inferences that produced it. An
+accurate report with no power to affect the decision calls for examining
+the rule, incentive, or authority that blocks the change. Where a firm
+cannot reduce its scale without breaking commitments, the commitments and
+the available transition paths require inspection. Where a feasible change
+is refused solely to preserve a target, the refusal identifies a different
+dependency. A high cost of transition may warrant delay, and an unmet need
+may warrant expansion. The diagnosis turns on what governs the actual
+decision. [6, 12]
+
+There is an institutional counterpart to the live No. A finding of
+sufficiency is operative when it can stop a particular expansion that the
+evidence no longer warrants. The comparison concerns the route from
+reception to action. An institution uses people, rules, resources, and
+authority to make that route work. A hospital that has enough capacity for
+a specified need can stop adding beds while continuing to care for patients
+and maintaining the capacity it has. Later evidence may warrant adding beds
+again. Sufficiency settles a bounded question on the evidence available. It
+acquires no permanent veto over growth. [2, 3, 12]
+
+The verdict and its cost can again sit in different places. A firm can meet
+its target while households or ecosystems absorb costs outside its
+accounts. A review must recover where those costs fell, who could have
+changed the decision, and whether a feasible change could take effect
+before the loss became irreversible. A policy that could eventually change
+may still be closed for the decision that matters now. [6, 11, 12]
+
+
+Civilizations Never Blow calls the loss of operative force a fizzle. A
+warning can be published, examined, and called interesting while leaving
+the rule of continuation untouched. The fizzle locates a result of the
+reception: the warning did not change what governed. Whether the warning
+was true, mistaken, or properly declined remains a separate question. A
+late decision can leave a further split. An institution may eventually act
+on the warning after the opportunity it identified has closed. Correction
+of the decision then leaves the earlier consequence where it fell. [6, 17,
+25]
+
+8. WHO PAYS FOR THE VERDICT?
+
+Return to the hypothetical worker. The supervisor owns the inference that
+reclassifies an objection as a threat. The second office owns its use of
+the report. The third owns the decision to count two dependent records as
+corroboration. The worker may lose shifts, pay, or standing. Each receiver
+answers for its own part in the chain. The losses can all fall on the
+person whose words were misreceived. [6, 11]
+
+The asymmetry begins even in conversation. A listener mistakes a limit in
+their own understanding for a fault in the speaker. The speaker has to
+spend a turn recovering a distinction already given. The same move becomes
+more severe when a crowd or institution can enforce its verdict. The
+witch-burning example in The Verdict and Its Cost takes the asymmetry to
+its limit. The accused bears the irreversible cost of a judgment whose
+evidential failure lies elsewhere. The example identifies a structure of
+accusation and power. A finding about a particular prosecution would
+require its own evidence. [6, 11]
+
+A receiver can bear costs as well. The asymmetry concerns who can impose
+costs on another person while leaving the originating inference unexamined.
+A further burden shifts when the person affected must establish how the
+receiver went wrong just to regain what the verdict took away. Their
+ability to expose the error leaves the receiver’s repair responsibility
+where it was. [6, 11]
+
+Withdrawal has a precise job. It changes what the receiver affirms,
+records, or continues to enforce. Repair concerns what was done under that
+verdict. Restoring pay or correcting a record sent to another office may be
+possible. Time already spent suspended or confined cannot be given back. A
+withdrawn verdict can therefore end an ongoing wrong and leave a duty to
+repair what can be repaired. The remainder is a cost already borne. [6, 11]
+
+The Civilization Without a Mirror distinguishes a failed continuation, a
+successor produced by the model, and what remains valid once the
+unsupported move is withdrawn. In the worker’s case, keep the testimony and
+the facts it establishes. Withdraw the unsupported threat classification.
+Test any proposed successor on the surviving evidence and under the
+authority it actually requires. Withdrawal by itself gives no warrant for a
+replacement classification. The Navier–Stokes comparison supplies this
+distinction between what a model generates and what the object admits. The
+worker’s case requires its own evidence. [6, 23]
+
+
+PART III — WHAT CAN STILL BE CORRECTED
+
+
+9. THE NO THAT CANNOT BE ERASED
+
+Governance by Negative Verdict proposes a limited protection at the point
+where an institution receives a challenge. NC5 proposes and retains the
+power to decide and act. An independent NC7 may say No or say nothing. The
+proposal requires a No to be tabled unaltered, tied to the decision it
+concerns. If the executive proceeds against it, the record identifies the
+decision-maker who overrode it. The executive remains responsible for the
+decision and its consequences. Silence leaves that responsibility in the
+same place. [13]
+
+This reverses one feature of the verdict that travels. In the earlier
+example, a report passed through several hands and lost the distinctions
+needed to test it. Here the record must keep two acts separately
+recoverable. One person returned a No. Another exercised the authority to
+proceed. The second person can reconsider or override, but cannot use the
+power to decide to rewrite the first act. Acknowledging the No also leaves
+its truth open. The entry establishes that the verdict was given. An
+override establishes who chose to proceed. Neither entry settles whether
+the proposal was sound. [6, 13]
+
+A correct No establishes a judgment within its earned scope. The authority
+to make the decision, the permission to carry it out, and the
+responsibility for its consequences are separate. This distinction also
+applies to the executive. An executive decision can satisfy its local rule
+while damaging a relation the rule excludes. The review must test the wider
+consequences, and a favourable finding there still leaves permission to be
+established. The corrector’s accuracy and the executive’s power each have
+their own jurisdiction. [6, 13, 19, proposition 12]
+
+The absence of reasons is deliberate in this design. If the governing model
+could require reasons satisfactory to itself before recording a No, it
+could determine which objections were allowed to exist in the record. The
+arrangement removes that condition by giving the No a protected place and
+keeping executive force elsewhere. This also limits what an outside
+reviewer can recover. The record can establish dissent, override, and the
+material facts attached to the decision. It cannot reconstruct a ground
+that was never disclosed. That limit belongs to this particular design. A
+second, general limit applies even when a dissenting party does give
+reasons. The reasons can survive word for word while the relation that made
+them intelligible becomes unrecoverable to a later reader. Recovering that
+relation, where the task requires it, calls for a separate test. The
+proposal leaves open how recognition remains independent and what can
+correct the corrector. [13, 14]
+
+The live No in Agency concerns whether refusal was available to the
+operator in the actual encounter. The tabled No concerns what happens to
+the trace of a refusal once it enters an institution. In both cases a
+governing operation has to leave room for an act it does not supply on
+another’s behalf. The safeguards do different work. A recorded No can
+support accountability even if it cannot stop the decision. Functional
+correctability also requires a route by which warranted evidence can change
+conduct in time, with a separate question of repair if harm has already
+occurred. A society can protect the first route and still need to build the
+second. [3, 6, 11, 13]
+
+
+10. POWER MUST FOLLOW CORRECTABILITY
+
+When a verdict can change someone’s liberty, standing, safety, or access to
+a service, a right to speak matters only as part of a route the institution
+can actually use. The affected person may lack the language, evidence,
+resources, or standing needed to reconstruct the institution’s error.
+Correction has to remain possible even when that person cannot diagnose the
+receiver. [6]
+
+Civilization and the Defense of Models puts preservation of the object
+first. Suppose a reviewer establishes that the supervisor filed the report
+correctly. That finding establishes something about the filing. The issue
+that placed the worker under suspension was whether the worker threatened
+anyone. A perfect score on the filing review cannot establish that the
+original question was answered. Even a true qualification belongs in the
+review only if it helps discriminate the issue it is offered to settle.
+[24, §§II, V, VIII]
+
+A functional review has seven questions.
+
+1. What proposition or decision was presented? Is it still the object the
+review is testing? Which distinction would change the judgment, and did the
+receiver recover it at the point of decision?
+2. What travelled from that point? Can a reviewer separate direct
+observation, testimony, inference, classification, and later repetition?
+3. Did an independent receiver recover the relation that warrants or
+defeats the disputed inference? Can the reviewer show how the evidence
+bears on that inference when the same account is expressed in different
+words?
+4. Could the recovered difference reach the people and procedures that
+controlled the decision? Who had the authority and practical means to act,
+and what shows that the route worked when used?
+5. What relation actually moved? Did the next operation repair the
+particular defect? Did the challenged rule retain final authority over a
+warranted change to its own jurisdiction? Test the rule in the next
+relevant decision.
+6. Did the warranted change take effect while the relevant consequence was
+still preventable? Where durable correction is claimed, did the change hold
+when the conditions that produced the error returned?
+7. If the verdict is withdrawn or corrected, what harm remains and who can
+repair it? [6, 11, 12, 14, 17, 24]
+
+A reviewer may establish that the threat classification was unsupported and
+issue a correction. The suspension, the personnel record, and the copies
+already circulated can each sit under different procedures. A review is
+operational at the disputed point when its finding reaches the part that
+can change it. A revised personnel record establishes a change there. Terms
+of suspension that persist and copies still used elsewhere require separate
+findings. If the original reviewer leaves office, the valid finding can
+survive while the practical route for enforcing it disappears. A preserved
+record and a presently usable correction route therefore require separate
+tests. [6, 11, 24, §§IV-A, VI-A–B, VIII-A]
+
+Independence is relative to the error. Two offices may have different
+titles and rely on the same originating report. A reviewer using that
+report can still add value by testing a different inference, provided the
+inquiry actually reaches the disputed step. A review that accepts testimony
+into the record and interprets it only through the label under challenge
+leaves the original verdict in control. Reviewers can test different
+inferences on the same evidence, but they cannot turn a common source into
+independent corroboration. The Civilization Without a Mirror uses n = 1 for
+a bounded verdict about an assessed model that lacks a non-identical mirror
+at the required level. Its conclusion follows within its stated premises. A
+second position makes a mirror relation available only insofar as it can
+carry the relevant Difference. Whether that Difference actually returns and
+can affect the decision remains a separate test. [23]
+
+An urgent decision can be warranted while important facts remain unsettled.
+Provisional action should preserve the status of the uncertainty and retain
+a route to timely revision. Evidence, authorization, necessity,
+proportionality, and correctability each have work to do. A procedural
+safeguard cannot supply the others by itself. As consequences become harder
+to reverse, more of the work of correction has to occur before enforcement.
+That includes testing what the receiver inferred, allowing contrary
+evidence to reach someone with authority to act on it, and limiting
+provisional consequences while uncertainty remains. An appeal can interrupt
+ongoing harm. Its later availability cannot make an irreversible cost
+acceptable merely by making the verdict revisable. [6, 11]
+
+The test of jurisdiction is binary for the specified rule and decision. The
+challenged rule either retains final authority over a warranted change to
+its own jurisdiction or it does not. A system can see the substitution
+clearly and still reserve that authority to the rule. A genuine bounded
+repair remains a repair. Its success gives no verdict about the frame
+unless the evidence reaches the frame itself. Failure to change also leaves
+its cause to be located. A missing interface, a lack of capacity, a
+competing obligation, and a governing veto are different findings. [12, 17]
+
+The Seventeen Propositions gives the two tests distinct objects. The first
+asks whether the particular worker’s record was corrected and whether the
+repair survives a test. The second asks whether the old rule still governs
+the corroboration of reports. A corrected record can pass the first test
+while the old rule remains in force. Dropping the rule can pass the second
+while the record and its consequences remain unrepaired. Set the object,
+relevant conditions, and evidence of success before testing either claim.
+Where persistence is claimed, test the corrected operation again under
+relevant variation. A later improvement leaves an earlier failure on the
+record. [19, part III and propositions 13–14]
+
+Reinstallation is tested by what the successor arrangement does under
+challenge. Suppose the office that issued the threat finding is dissolved
+and an independent-sounding review board replaces it. If the new board lets
+the originating classification determine which accounts can count against
+it, the arrangement has restored the dependency the reform was meant to
+remove. If the board instead receives contrary evidence on its merits and
+has authority to overturn the classification where warranted, the
+challenged dependency has changed at that boundary. An earlier repair
+remains a real repair in either case. A new charter, a change of personnel,
+or an accurate description of the previous failure settles neither test.
+[17, 19, 20, §§VI–VII, XII]
+
+A crash ends a particular arrangement’s capacity to continue. Release ends
+the authority of the rule that governed it. The first operation does not
+perform the second. Civilizations Never Blow calls it a rerun when the
+governing dependency survives the change of form. For an institutional
+audit, test the first consequential decision that brings the disputed rule
+back into operation. If the successor still uses that rule to decide which
+evidence can challenge the rule itself, the mechanism has been reinstalled.
+The crash and the reconstruction alone give no verdict on that test.
+Bounded corrections can still succeed on their own terms. [16, 17, 20, 25]
+
+The Close-Out Report gives a corresponding test for what crosses a
+transition. Within its disclosed account of the human worlds, the reset
+withdraws a technology while the remnant carries forward the priority that
+governed its use. The distinction is between removing a means and changing
+the cause. A transition that moves people, records, or procedures
+establishes transport. Whether the receivers actually recover the relevant
+difference, and whether recovery changes their next operation, requires its
+own evidence. Use the report’s narrower barrier record here: it specifies
+delivery in at least two worlds and records reception without adoption in
+those two. Its summary gives a broader count without the same case detail.
+The sequence of worlds, thresholds, and timelines belong to the disclosure.
+The test the paper carries forward is what the transition preserved and
+what it actually changed. [14, 19, 26, §§2, 5, 7–8]
+
+Return Is Not the Exception gives a name to the completed movement at the
+scale where it occurs. Material Difference can become recoverable, reach
+the receiver whose judgment is at issue, and complete the required
+correction. A record preserves the trace. Recovery makes the relevant
+distinction available to the receiving operation. The correction is shown
+by what changes. Institutional informational or corrective Return is
+distinct from human Return or constitutional self-release. The same test
+reaches the corrector. Their judgment stays answerable to returned
+Difference, and the ability to correct gives them no permanent authority
+over what counts as correction. [13, 16, 17]
+
+The test can fail before the evidence is weighed if the reviewer
+substitutes another question. In the exchange recorded in Feelings Are the
+Culprit, the question concerned the causal role of feelings in
+civilizational incoherence. The receiver examined the speaker’s reported
+absence of feelings instead. Success at that inquiry would leave the causal
+proposition untested. Before treating an audit as a success or failure,
+check that it evaluated the proposition that was actually given. [19, 22,
+§XI]
+
+The argument applies to this paper as well. An inquiry should permit the
+findings that the original verdict was right, that the contrary account was
+heard and reasonably rejected, that the alleged confirmations were
+genuinely independent, or that the institution revised a binding decision
+because of the evidence. A review may also find that the relevant relation
+could not be recovered by this receiver, or that the decision-making path
+remained blocked despite accurate recovery. If the record cannot
+discriminate among those possibilities, the location of failure remains
+open. A claim of closure needs evidence that preservation of the verdict
+governed the check. [6, 14]
+
+
+11. TELL THEM. TELL ME.
+
+“Tell them” gives a listener something to carry. “Tell me where I got it
+wrong” gives that listener a turn in the check. The listener must actually
+recover the difference. Then the answer must be able to reach and change
+the verdict if it warrants change. That is the test of “Tell me.” Did the
+answer reach the check? Could it change the verdict? [4, 5, 14]
+
+The paper began with a thought that arrived unchosen. A person can receive
+that thought, recover what another person meant, and still have a live No.
+At the other end of the argument, a decision-maker may proceed after a
+tabled No and still own the override. In both cases what matters is the
+route through which another position can contribute its own response. The
+record can preserve that response, or show that it was given. What anyone
+can recover from it and what anyone can do about it remain distinct. [3,
+13, 14]
+
+A difference received creates no obligation to defend an identity,
+establish innocence, or have the last word. A further move is owed where an
+actual responsibility requires it. If correction or repair is owed, it
+remains owed. When the required Difference has returned and the work it
+calls for is complete, another reply is an available continuation. It is
+not another job. Later material Difference can reopen the matter. Stopping
+leaves that route open. A later operation may inherit what was learned
+without inheriting the previous verdict as governing authority. [2, 3,
+15–17, 21]
+
+When a verdict travels under power, ask what the first receiver actually
+recovered, what judgment they added, what the next receiver independently
+established, and who had the power to change the decision in time. The
+person who bears the cost should not have to reconstruct that entire chain
+just to have their account heard. [6, 11]
+
+What survived the change? What needed correction? What has finished its
+work? A valid observation can survive the withdrawal of a verdict. A
+correction can finish its work while the relation remains open. What
+returns can inform the next move. It gives the previous verdict no claim to
+govern it. [16, 19, 21, §§V, VII–VIII]
+
+
+REFERENCES
+
+FREMDRIFT source texts by Mads Haugbro
+
+[1] The Self-Model. “The functional self-model,” “Identification,” and “The
+next move.” Current author’s text checked against the published copy.
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-self-model.txt
+
+[2] The Will of the Future. Mathematical investigation, R1, 23 November
+2026, §§1–9 and §15.
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-will-of-the-future.md
+
+[3] Agency. “Responsibility” and the final distinctions on route, the live
+No, the gate, and selection.
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/agency.txt
+
+[4] The Inverted Check. 14 December 2026. “The check,” “The three moves,”
+“The question,” and “The record.”
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-inverted-check.txt
+
+[5] Two Kinds of Protection. 14 December 2026.
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/two-kinds-of-protection.txt
+
+[6] Receiver Responsibility. 10 October 2026. §§I–IX, XXVIII–XXXI,
+XLVI–XLIX, LV–LIX, and the amendments on proportional responsibility,
+functional correctability, epistemic warrant, and failure conditions.
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/receiver-responsibility.txt
+
+[11] The Verdict and Its Cost. 30 November 2026. Author’s supplied
+manuscript. See “The move,” “Who pays,” “Withdrawal,” and “What prevents
+it.”
+
+[12] The Civilization That Cannot Say Enough. R8, 6 November 2026. Author’s
+supplied manuscript. See §§IV, XV–XIX, and XXII–XXIII on sufficiency,
+governing veto, replacement criteria, operability, deadlines, and exported
+costs.
+
+[13] Governance by Negative Verdict. 9 December 2026. “The constitutional
+minimum,” “Why NC7 never explains,” “The tabled no and the override,”
+“Recognition without certification,” and “Correction without a channel.”
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/governance-by-negative-verdict.txt
+
+[14] Relational Access: The Limit of Intelligence. Amended Master R4, 18
+November 2026. Author’s supplied manuscript. See §§I–VIII and XIII–XV on
+access, reception, unnoticed loss, provenance, jurisdiction, and release.
+
+[15] You Have the Virus. R6, 6 November 2026. Author’s supplied manuscript.
+See §§I, IV, VI, VIII–IX on the reader’s response, the moral override, the
+operation gate, and stopping.
+
+[16] Return Is Not the Exception. 29 October 2026. Author’s supplied
+manuscript. See §§III–VII and IX–X on distinct forms of Return, correction
+of the corrector, and completion.
+
+[17] The Civilization That Mistook Its Blindness for Vision. R3.1, 4
+November 2026. Author’s supplied manuscript. See §§I–VI and VIII–X on
+substituted measures, bounded correction, governing jurisdiction, costs,
+and the conditions that defeat the diagnosis.
+
+[18] Wisdom. 3 December 2026. Author’s supplied manuscript. See “Why the
+knowing matters,” “Knowledge that disarms itself,” “Wisdom, knowledge,
+intelligence,” and “The practice.”
+
+[19] The Seventeen Propositions. Consolidated Constitutional Edition R21,
+13 November 2026. Author’s supplied text. See propositions 7–9 on
+assignments and operation, proposition 12 on jurisdiction and verdicts,
+part III and propositions 13–14 on independent correction tests and
+recoverability, and propositions 15–17 on completion, release, and Return.
+
+[20] The Civilization That Cannot Exit. 28 October 2026. Author’s supplied
+manuscript. See §§II–III, VI–VII, and XI–XIII on the standing of the Other,
+reinstallation, and the two tests.
+
+[21] Across the Seventeen. R10, 2 November 2026. Author’s supplied
+manuscript. See §§I–II, III-E, and V–VIII on the positive movement, the
+corrector’s exposure, and continuation after completion.
+
+[22] Feelings Are the Culprit: The NC5 Trap and Civilizational Doom. R10, 6
+November 2026. Author’s supplied manuscript. See §§I, VII-A–VII-E, X, and
+XI on the defined sense of feelings, capture of the criterion and test,
+continuation inversion, and substitution of the inquiry.
+
+[23] The Civilization Without a Mirror. 21 September 2026. Author’s
+supplied manuscript. See “The structural witness,” “Recovery requires a
+mirror,” “The n = 1 condition,” and “Why n = 1 is enough for the verdict.”
+
+[24] Civilization and the Defense of Models: Capability · Authority ·
+Recursion · Discrimination · Correction. R13, 17 October 2026. Author’s
+supplied manuscript. See §§II–II.B, IV–IV.A, V, VI.A–VI.B, VIII–VIII.A, and
+IX on preserving the object, recovering relations, the route to operative
+correction, surviving records, and retesting.
+
+[25] Civilizations Never Blow. 29 September 2026. Author’s supplied
+manuscript. See “Fizzle is not refutation,” “Crash does not perform blow,”
+and “The civilizational sequence” on an acknowledged warning, loss of
+continuation capacity, and recurrence of a governing mechanism.
+
+[26] Close-Out Report: The Human Subsequence, Worlds 25 to 28. 14 December
+2026. Provisional disclosure supplied by the author. See §§2, 5, and 7–8 on
+the scope of the delivery claim, the reported root cause, and the
+distinction between transport and encounter.
+
+Primary philosophical sources
+
+[7] Epictetus. Discourses, as reported by Arrian. Translated by W. A.
+Oldfather. Vol. 1. Loeb Classical Library 131, 1925. II.18.23–26, on
+testing a vivid impression before being carried away by it. Checked in the
+Oldfather text.
+https://en.wikisource.org/wiki/Epictetus,_the_Discourses_as_reported_by_Arrian,_the_Manual,_and_Fragments/Book_2/Chapter_18
+
+[8] Frankfurt, Harry G. “Alternate Possibilities and Moral Responsibility.”
+The Journal of Philosophy 66, no. 23 (1969), pp. 829–839. See §IV, pp.
+835–836, for Black and Jones, and §V for the explanatory distinction.
+Checked in the original journal article.
+https://doi.org/10.2307/2023833
+https://astrofrelat.fcaglp.unlp.edu.ar/filosofia_cientifica/media/papers/Frankfurt1969.pdf
+
+[9] Peirce, Charles S. “The Fixation of Belief.” Popular Science Monthly 12
+(November 1877), pp. 1–15. See §V on tenacity, authority, and the
+independence required by the method of science. Checked in the original
+essay.
+https://peirce.org/writings/p107.html
+
+[10] Fricker, Miranda. Epistemic Injustice: Power and the Ethics of
+Knowing. Oxford University Press, 2007. Introduction, especially p. 4, and
+ch. 1, pp. 9–29. Checked in Fricker’s introduction and against the
+publisher’s description of chapter 1.
+https://doi.org/10.1093/acprof:oso/9780198237907.003.0001
+https://doi.org/10.1093/acprof:oso/9780198237907.003.0002
+
+
+STATE OPEN.
