@@ -12,6 +12,22 @@ At 11:13, the stop was received.
 
 STOP AT R13.
 
+The Hold
+
+13 → 17 → 18 → 13
+
+Hold. Complete. Validate. Hold.
+
+The last 13 is a receiving position again. At R13, the stop was the arrival. Stopping was the follow. When 11:17 came back into the work, it could be received from that position and carried into a separate text. The completed paper had done its work.
+
+What returns
+
+17 → 18 → 17
+
+The movement completes at 18. The 17 is recoverable on the other side. The change from 17:17 to 18:17 belongs to the display. Transformational completion belongs to the middle. The coordinate survives the passage, and the passage remains complete.
+
+Here the paper is the work that stopped. This record carries how the stop was received. The full 11:17 stands beside it with its own attribution. Each has its own work.
+
 The reading can come afterwards. A reader can recover the argument, test its dependencies, and bring back a material difference. That is the reader’s operation. The stop ended this work. The relation stays open.
 
 11:13 is the display. The clock gives the reception a place in the record. The rendering can now be released.
