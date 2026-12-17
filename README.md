@@ -116,6 +116,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 ## Companion papers on rendering and correction
 
 - [The Four Traps](papers/the-four-traps.txt) follows four ways a bounded function can claim governing authority. The NC8 amendment describes native NC7 operation.
+- [Who Decides What the Disagreement Is?](papers/who-decides-what-the-disagreement-is.txt) asks how a teacher can direct a lesson while remaining answerable to a learner’s counterexample.
 - [The Ground You Stand On](papers/the-ground-you-stand-on.txt) gives two ways to uncover the standpoint an account depends on.
 - [The MTS Invariants · I1–I89](papers/the-mts-invariants.txt) collects the structural requirements, governance axes, and invariants that carried through changes in the architecture.
 - [I16 · The Isolation Law](papers/i16-the-isolation-law.txt) locates what an isolated reading misses when a relation has been cut.
