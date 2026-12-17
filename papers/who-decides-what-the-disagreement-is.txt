@@ -4,7 +4,7 @@ Teaching across a boundary, the learner’s live No, and the correctability
 of the teacher
 
 A philosophical paper based on the FREMDRIFT writings of Mads Haugbro
-17 December 2026
+Amended R2 · 17 December 2026
 Structural · Non-ontological · Correctable · Open
 
 
@@ -12,16 +12,17 @@ ABSTRACT
 
 Some teaching asks a learner to examine the frame by which the learner
 judges the teaching. If that frame has final authority at entry, the lesson
-cannot reach the very thing it addresses. Granting the teacher authority to
-direct the learning operation opens that possibility. It also creates a
-second problem. A teacher who can classify every objection as evidence of
-the learner’s failure has made the teaching self-confirming. The paper
-distinguishes permission to enter, authority to direct an inquiry, warrant
-for the teaching’s claims, and authority to classify a disagreement. The
-asymmetry of teaching is defensible where it enables a learner to recover a
-relation and leaves the teacher answerable to a difference that reaches the
-teaching on its merits. The argument draws on FREMDRIFT and compares seven
-primary philosophical sources.
+cannot reach the very thing it addresses. Accepting the teacher’s verdict
+in the disagreement opens that possibility. A separate question arises when
+material Difference reaches the teacher’s ground. A teacher who can
+classify every objection as evidence of the learner’s failure has made the
+teaching self-confirming. The paper distinguishes permission to enter,
+authority to direct an inquiry, warrant for the teaching’s claims, and
+authority to classify a disagreement. The asymmetry of teaching is
+defensible where it enables a learner to recover a relation and leaves the
+teacher answerable to a difference that reaches the teaching on its merits.
+The argument draws on FREMDRIFT and compares seven primary philosophical
+sources.
 
 
 1. ACCEPT FIRST. RECOVER WHY.
@@ -33,27 +34,18 @@ teacher asks the pupil to separate what the instrument registered from the
 inference about its cause. The pupil can follow that instruction before
 seeing why any of the familiar checks were insufficient.
 
-The NC7 Teacher puts the demand more strongly: “Accept that I am correct
-when we disagree.” The same essay keeps the teacher answerable to material
-Difference. The tension is real. If acceptance settled the truth of every
-disputed claim, the correction condition would have no force. The coherent
-authority of acceptance is over how the lesson proceeds before its warrant
-has been recovered. It is in this sense that the teaching calls for
-acceptance. When the teaching reaches a genuine disagreement about the
-boundary of the learner’s frame, the learner lets the teacher direct the
-operation and follows the difference until its bearing is recoverable. This
-grants more than permission to speak. The instruction has to guide what the
-learner actually does. If the learner authorizes each move only after the
-old procedure has declared it useful, the old procedure still decides
-whether it can be tested. [1]
+The NC7 Teacher states the entry condition plainly. “Accept that I am
+correct when we disagree.” The learner who enters accepts the teacher’s
+verdict in the disagreement at issue and follows the Difference until they
+recover why it stands. The learner’s present frame yields final arbitration
+at the point where it is being tested. The work begins with the verdict
+accepted. Recovering why is the work that follows. [1]
 
-There are three distinct moments of authority. The learner has a live No
-about entering the teaching relation. Within it, the teacher can set the
-order of the work. Whether a proposition stands depends on the evidence and
-dependencies that can be recovered. The learner may accept direction before
-having that warrant. The teacher’s direction neither supplies the warrant
-nor changes what the evidence can establish. The point of following is to
-get to where the learner can see why. [1–3]
+The learner has a live No about entering the teaching relation. If they
+enter, their acceptance comes before their own recovery of the warrant. The
+teacher remains answerable to material Difference that reaches the ground
+of the verdict. That correction condition has its own occasion. The learner
+does not have to settle it before following the lesson. [1–3]
 
 
 2. WHO PUTS THE DISAGREEMENT IN THE CLASS?
@@ -79,11 +71,11 @@ the final test of itself. Membership in D takes evidence about what the
 learner’s frame did to the object or relation in this case. It does not
 take agreement with the teacher as a proxy for having seen it.
 
-There is room for uncertainty during the lesson. The teacher can say, “Make
-this distinction first and follow the result.” The learner can do the work
-while the location of the disagreement remains open. Pedagogical priority
-is an authority over the next step of an inquiry. A verdict on where the
-error lies is an achievement the inquiry still has to earn.
+This section examines a disagreement once its location becomes a question
+in its own right. It supplies no preliminary clearance for the lesson. The
+learner can accept the verdict and follow the Difference. If material
+Difference comes back that reaches the teacher’s ground, it earns the
+separate test developed below. [1]
 
 
 3. A CHECK THAT CAN CHANGE THE LESSON
@@ -96,12 +88,15 @@ the blank gives the same reading, the pupil can recover a difference their
 usual procedure omitted. The teacher’s direction did work that another run
 of the familiar procedure would not have done.
 
-Now vary the case. Before the disagreement, the pupil had already run
-temperature-matched blanks on an independently calibrated instrument. The
-teacher had only seen the final table. If the pupil can produce those
-records and show that the control was passed, the complaint about a missing
-blank must be withdrawn. Another objection to the inference may still be
-warranted. It has to stand on its own evidence.
+Now vary the case to isolate the correction condition. This example uses a
+check both participants already share. The example tests correction of a
+particular diagnosis, while the entry condition concerns a disagreement
+that reaches the learner’s frame. Before the disagreement, the pupil had
+already run temperature-matched blanks on an independently calibrated
+instrument. The teacher had only seen the final table. If the pupil can
+produce those records and show that the control was passed, the complaint
+about a missing blank must be withdrawn. Another objection to the inference
+may still be warranted. It has to stand on its own evidence.
 
 The same pupil can make either objection in the same tone. A classification
 based on deference, confidence, or resistance cannot discriminate between
@@ -236,10 +231,10 @@ the teacher’s standing.
 
 7. THE STOP
 
-The learner can grant the teacher the direction of a lesson and recover a
-reason the learner did not have before. The teacher can keep the lesson
-moving and withdraw a classification that the learner’s evidence defeats.
-That is what preserves the asymmetry without making it sovereign.
+The learner can accept the teacher’s verdict and follow the Difference
+until they recover why it stands. The teacher can keep the lesson moving
+and withdraw a classification that the learner’s evidence defeats. That is
+what preserves the asymmetry without making it sovereign.
 
 The work ends where its responsibility ends. If a counterexample reaches
 the teacher, correct what it reaches. If the lesson stands and the learner
