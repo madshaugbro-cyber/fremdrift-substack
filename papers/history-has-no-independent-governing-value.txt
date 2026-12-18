@@ -1,0 +1,1074 @@
+FREMDRIFT - HISTORY HAS NO INDEPENDENT GOVERNING VALUE
+A MATHEMATICAL THEORY OF RELATIONAL SUFFICIENCY, LOCATED RECOVERY,
+ACCESS, WARRANT, AND THE REMOVAL OF FALSE NECESSITY
+
+R5 — AMENDED CONSOLIDATED MASTER · 21 NOVEMBER 2026
+UTF-8 · STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+ABSTRACT
+
+This paper gives an exact mathematical interpretation of the thesis that
+history has no independent governing value. It does not claim that records,
+chronology, provenance, injuries, contracts, or past-specific questions
+have no informational or practical value. Instead, it separates (i) the
+existence of a historical record, (ii) the information required by a
+declared responsibility, (iii) the availability of that information to a
+receiver, (iv) the lawful ability to recover and act on it, (v) the warrant
+connecting a recovery to its target, and (vi) the alleged constitutive
+authority of chronological order. For any history space H, present
+representation S, and required target Q, history adds no information for Q
+precisely when Q factors through S. For a family of responsibilities, the
+coarsest sufficient historical quotient is determined by equality of all
+required test outcomes. A stronger, operational zero-value result requires
+lawful executable procedures and preservation of action-relevant costs,
+permissions, and outcomes. Counterexamples establish that terminal equality
+does not imply historical equality, retained information does not imply
+access, temporal precedence does not imply structural dependency, and
+carrier removal does not follow merely from transmission of words. A
+decision-theoretic formulation characterizes zero incremental value of
+historical observation relative to a declared decision problem. An
+additional evidential layer distinguishes the truth of a result, executable
+recovery of that result, and warrant for the recovery. Historical evidence
+can be redundant for determining an answer while remaining necessary to
+establish that the answer is warranted. The conclusion is conditional but
+exact: history is unnecessary as an additional dependency wherever the
+present lawful relational interface already determines and permits recovery
+of every distinction the responsibility requires. This mathematical
+conclusion is not a derivation of FREMDRIFT's Y–V–Z constitutional
+assignments.
+
+0. THE CLAIM AND ITS JURISDICTION
+
+The unqualified sentence “history has no value” is false if value includes
+every possible question. A historian asked whether an agreement was signed
+on Tuesday, or a court asked whether a notice was served, may need a record
+of the past. The supplied essay THE CURSE OF HISTORY explicitly treats the
+absolute formulation as a boundary test, not a proven universal verdict.
+LOCATED RECOVERABILITY explicitly constructs different histories with equal
+terminal survivors and a test that distinguishes them. These are
+constraints on fidelity, not concessions to be hidden.
+
+The exact thesis examined here is:
+
+HISTORY HAS NO INDEPENDENT GOVERNING VALUE FOR A DECLARED RESPONSIBILITY
+WHEN ITS REQUIRED DISTINCTIONS ARE ALREADY RECOVERABLE THROUGH A
+LAWFUL PRESENT RELATIONAL INTERFACE.
+
+“Independent” means incremental relative to the specified interface and
+responsibility. “Governing” means necessary to determine the target,
+admissible operation, or lawful decision; it does not mean historically
+influential, causally relevant, evidentially useful, or morally
+insignificant. “Present” identifies an available interface, not the claim
+that V's NOW is identical to the Z chronological present.
+
+The architectural assignment in the source corpus is: Relation is prior; Y
+admits; V alone operates, projects and renders; Z bounds manifestations and
+recurses locally; Return is to Y. These assignments are preserved as
+disclosed FREMDRIFT architecture. The mathematical constructions below
+neither establish nor replace them. A set-theoretic map is not V;
+mathematical recovery is not Y-side Return; a successful model cannot
+acquire constitutive authority over what it represents.
+
+1. DEFINITIONS
+
+Definition 1.1 (Histories and tasks). Let H be a nonempty set of admissible
+histories. A history may include event order, observations, decisions,
+stage-specific tests, provenance, and any other distinctions admitted by
+the chosen domain. Let S:H→X be the information available through a present
+representation. Let Q:H→Y be a required target. The spaces X and Y are
+arbitrary sets unless further structure is specified.
+
+Definition 1.2 (Observational equivalence). For a map f on H, define
+
+ker(f) = {(h,h')∈H×H : f(h)=f(h')}.
+
+This is the equivalence relation induced by f, not necessarily a
+vector-space kernel.
+
+Definition 1.3 (Informational sufficiency). S is sufficient for Q if there
+exists q̂:S(H)→Y such that Q=q̂∘S. The restriction to S(H) avoids any
+unearned assertion about representations never realized.
+
+Definition 1.4 (Incremental historical necessity). Let R:H→Z be an
+additional historical record. R is informationally unnecessary relative to
+S for Q when Q factors through S. It is informationally necessary relative
+to S for Q when Q factors through (S,R) but not through S. If Q does not
+factor through (S,R), even the combined records are insufficient.
+
+Definition 1.5 (Family of responsibilities). Let C={C_j:H→Y_j | j∈J} be a
+declared family of tests. Define h≈_C h' iff C_j(h)=C_j(h') for every j∈J.
+Write π_C:H→H/≈_C for the quotient.
+
+Definition 1.6 (Access and execution). An informationally sufficient map
+need not be executable by a specified receiver. Let P be a declared
+collection of lawful procedures, each with a specified input interface,
+admissibility domain, and output. A target Q is operationally recoverable
+through S for receiver r if some p∈P_r is lawful on all relevant S(H) and
+p(S(h))=Q(h) for every h∈H. Uniform lawfulness is required; an operation
+legal only for the true but unknown h is not automatically legal for the
+receiver.
+
+Definition 1.7 (Actual target, reception, and warrant). For a fixed
+declared responsibility, Q(h) denotes the actual target value; an
+observation S(h) and an output p(S(h)) are not by themselves a warrant for
+the equality p(S(h))=Q(h). A warrant is a specified, checkable
+justification for that equality relative to a stated class of admissible
+histories, procedures, and possible error modes. Warrant may be given by a
+proved invariant, a validated measurement protocol, an authenticated
+record, or another explicitly declared test. Warrant is not identified with
+confidence, acceptance, or mere correct output. No universal formal theory
+of knowledge is presumed.
+
+Definition 1.8 (Evidence-relative warrant). Fix a family K of candidate
+claims about a recovery procedure, and a verification obligation B:K→{0,1},
+where B(k)=1 means that claim k meets the declared warrant standard. Let
+E:K→U be present audit evidence and R_e:K→V additional historical audit
+evidence. Evidence E is sufficient for this warrant obligation precisely
+when B factors through E. This is a second, separate factorization problem:
+the history space H for determining Q and the claim space K for warranting
+recovery need not be identical.
+
+2. THE BASIC FACTORIZATION THEOREM
+
+Theorem 2.1 (Exact sufficiency criterion). There exists a unique q̂:S(H)→Y
+satisfying Q=q̂∘S if and only if
+
+ker(S) ⊆ ker(Q).
+
+Proof. If Q=q̂∘S and S(h)=S(h'), then Q(h)=q̂(S(h))=q̂(S(h'))=Q(h'). Hence
+kernel inclusion. Conversely assume kernel inclusion. Define q̂(S(h))=Q(h).
+If S(h)=S(h'), kernel inclusion makes Q(h)=Q(h'), so q̂ is well-defined. It
+is unique because every element of S(H) has the form S(h). QED.
+
+Corollary 2.2 (Zero informational contribution). If ker(S)⊆ker(Q), adding
+any record R to S cannot change the uniquely determined value of Q. In this
+precise sense R has zero incremental informational value for Q.
+
+Proof. Q is already a function of S by Theorem 2.1. QED.
+
+Warning. This does not say that R has no evidential value for verifying S,
+no cost implications, no use for other targets, or no value when S is
+inaccessible. It says exactly that R cannot refine the answer to this Q
+once S is given and trusted as the declared interface.
+
+Counterexample 2.3 (A historical question that survives present-state
+collapse). Let H={a,b}, S(a)=S(b)=z, Q(a)=0, Q(b)=1. Then ker(S) is not
+contained in ker(Q). No function of z can recover Q. This refutes the
+universal claim that every historical distinction is redundant.
+
+3. THE MINIMAL SUFFICIENT HISTORY QUOTIENT
+
+Theorem 3.1 (Coarsest sufficient distinctions). For any family C of tests,
+every C_j factors uniquely through π_C. If R:H→M preserves every C_j, there
+exists a unique u:R(H)→H/≈_C such that π_C=u∘R.
+
+Proof. Each C_j is constant on ≈_C classes by definition. Thus C_j=ĉ_j∘π_C.
+If R(h)=R(h'), sufficiency of R for each C_j gives h≈_C h'. Hence
+u(R(h))=[h] is well-defined and unique. QED.
+
+Corollary 3.2 (Exact compression). A record need not preserve all of H. It
+need preserve only those distinctions that separate outcomes of declared
+tests. The quotient is minimal in distinguishable classes; it is not
+automatically the minimum number of bits, the cheapest storage format, or a
+computable representation.
+
+Theorem 3.3 (Historical redundancy for a task family). A present
+representation S makes additional history informationally redundant for all
+tests in C if and only if
+
+ker(S) ⊆ ≈_C.
+
+Proof. Apply Theorem 2.1 to each C_j. QED.
+
+This is the strongest exact statement available without specifying a
+procedure or a decision environment. It formalizes the distinction in THE
+CONSTITUTION OF EXPLANATION between responsibility-relative sufficiency and
+exhaustive representation.
+
+4. LOCATED RECOVERABILITY: THE COUNTERWEIGHT
+
+Let (X_i,R_i), 0≤i≤n, be relational structures, f_i:X_(i−1)→X_i
+relation-preserving maps, and A_i⊆X_i location-specific admissible sets.
+Define F_0=id, F_k=f_k∘⋯∘f_1, S_0=A_0 and S_k=f_k(S_(k−1))∩A_k. The located
+survivor record is L_n=((0,S_0),…,(n,S_n)).
+
+Theorem 4.1 (Exact composition). For every n≥0,
+
+S_n = F_n( ⋂_(k=0)^n F_k^(−1)(A_k) ).
+
+Proof. For any f and sets B,C, f(B)∩C=f(B∩f^(−1)(C)). Apply this identity
+inductively to the recursive survivor definition, pulling each stage test
+back to X_0. QED.
+
+Theorem 4.2 (Unique origin criterion). Put D_n=⋂_(k=0)^n F_k^(−1)(A_k).
+Every y∈S_n has a unique admissible origin in D_n if and only if F_n
+restricted to D_n is injective.
+
+Proof. S_n=F_n(D_n). All fibers over S_n are nonempty; each has exactly one
+element iff the restriction is injective. QED.
+
+Counterexample 4.3 (Terminal equality without historical equality). Take
+X_0={a,b}, X_1={z}, f(a)=f(b)=z, with equality as the only relation. In one
+lawful run A_0={a}; in another A_0={b}; both have A_1={z}. Both terminal
+survivor sets equal {z}, but their located records differ. The test “was a
+an initial survivor?” distinguishes them and does not factor through the
+terminal survivor.
+
+Counterexample 4.4 (Later exclusion does not erase earlier survival). Take
+X_0=X_1=X_2={a,b}, both maps the identity, A_0={a,b}, A_1={a}, A_2={b}.
+Then S_0={a,b}, S_1={a}, S_2=∅. Terminal emptiness does not imply that
+earlier survivor sets were empty.
+
+Interpretation. A present terminal state may suffice for some tasks and
+fail for others. Historical provenance is neither automatically required
+nor automatically reconstructible. This is precisely the boundary the
+source paper LOCATED RECOVERABILITY establishes.
+
+5. RETENTION, ACCESS, AND LAWFUL RECOVERY
+
+Let R:H→M encode retained information and A:M→O encode what a specified
+interface can observe. Let Q:H→Y be the target.
+
+Theorem 5.1 (Retention is weaker than accessible recovery). It is possible
+that
+
+ker(R)⊆ker(Q), but ker(A∘R)⊄ker(Q).
+
+Proof by example. Let H={a,b}, R be the identity, Q(a)=0 and Q(b)=1, and A
+map both retained states to the same observation o. Then R determines Q,
+but A∘R does not. QED.
+
+Theorem 5.2 (Operational recovery implies informational sufficiency). If a
+lawful procedure p on S(H) satisfies p∘S=Q, then ker(S)⊆ker(Q).
+
+Proof. Equality of S outputs gives equality of p outputs. QED.
+
+The converse fails when the factor map exists but is not available as a
+lawful procedure to the receiver. Example: let S=Q be a representation that
+fully determines the answer, but let the declared procedure set P_r contain
+no permitted method of reading S. The factorization exists; operational
+recovery does not.
+
+Proposition 5.3 (Carrier deletion criterion). Let K be a carrier, S_−K the
+interface remaining after K is removed, and Q the required target. Deleting
+K preserves informational sufficiency exactly when ker(S_−K)⊆ker(Q). It
+preserves operational recoverability only if a lawful procedure through
+S_−K is additionally exhibited.
+
+Proof. The first assertion is Theorem 2.1. The second is Definition 1.6.
+QED.
+
+This makes the essays THE GREATEST CONTRIBUTION and RELATIONAL ACCESS
+compatible without conflating them. The original contributor may become
+unnecessary; continued words alone do not prove that the recipient can
+recover the governing relation. A claim that an access point is unique
+likewise requires evidence; lack of known alternatives is not proof of
+uniqueness.
+
+6. A LAWFUL ADAPTIVE RECOVERY MODEL
+
+For a finite hidden-state set Ω and target q:Ω→Y, suppose an experiment a
+has a lawful domain D_a⊆Ω and deterministic outcome o_a:D_a→O_a. A receiver
+with current belief B⊆Ω may choose a only when B⊆D_a. After observing y,
+the belief is B_(a,y)={x∈B:o_a(x)=y}. Let W_0 be the nonempty beliefs on
+which q is constant. Define
+
+W_(k+1)=W_k ∪ { B≠∅ : ∃a, B⊆D_a and every nonempty B_(a,y) lies in W_k }.
+
+Theorem 6.1 (Lawful recovery within k tests). A nonempty belief B belongs
+to W_k if and only if a lawful adaptive strategy determines q in at most k
+experiments for every hidden state in B.
+
+Proof. Induct on k. For k=0, no experiment is needed precisely when q is
+constant on B. For k+1, a successful nontrivial strategy begins with an
+experiment lawful throughout B, and each possible nonempty posterior must
+admit a strategy using at most k further tests. Conversely, choose the
+witnessing experiment and then the inductively available posterior
+strategies. QED.
+
+Because Ω is finite, there are finitely many beliefs, so the increasing W_k
+sequence stabilizes. This model shows why knowing that a target is
+mathematically identifiable does not by itself certify lawful executable
+recovery. It is a task-relative model of access, not a model of V or Y-side
+Return.
+
+7. DECISION VALUE: A STRONGER FORM OF “NO VALUE”
+
+Informational sufficiency is not yet a theorem about practical value. We
+now state a decision problem precisely.
+
+Let H be finite, μ a probability distribution on H, D a nonempty finite set
+of decisions, and ℓ:D×H→ℝ a loss function. Suppose the decision-maker
+observes S(h) and may optionally observe historical record R(h). Assume for
+this section that every decision in D is lawful for every h; variable
+admissibility is addressed below. The Bayes risk with observation T is
+
+V(T)= min_{δ:T(H)→D} E_μ[ℓ(δ(T(h)),h)].
+
+Theorem 7.1 (Historical information cannot worsen optimal risk).
+V(S,R)≤V(S).
+
+Proof. Any rule using S can be implemented after observing (S,R) by
+ignoring R. The set of available decision rules only expands. QED.
+
+Theorem 7.2 (Exact zero-value criterion for a specified decision problem).
+V(S,R)=V(S) if and only if there exists an S-measurable decision rule that
+is Bayes-optimal among all rules using (S,R).
+
+Proof. The 'if' direction follows because an optimal joint-observation rule
+is already available from S. For the 'only if' direction, a minimizing
+S-rule exists by finiteness; equality of the minima makes it optimal among
+joint-observation rules as well. QED.
+
+Corollary 7.3 (Strong sufficient condition). If every decision's loss
+factors through S, meaning for each d∈D there is λ_d with ℓ(d,h)=λ_d(S(h)),
+then V(S,R)=V(S) for every μ and every R.
+
+Proof. Conditional on S, R cannot change any decision's loss. Hence it
+cannot change the optimal choice or optimal risk. QED.
+
+Counterexample 7.4 (History has positive decision value). Let H={a,b},
+μ(a)=μ(b)=1/2, S constant, R(h)=h, D={a,b}, and ℓ(d,h)=0 if d=h and 1
+otherwise. Then V(S)=1/2 and V(S,R)=0. Thus the absolute claim of zero
+decision value is false.
+
+Remark 7.5 (Decision-specific redundancy may be weaker than full target
+recovery). Historical record R can change predictions without changing the
+best decision. Therefore zero Bayes value does not imply that every
+historical target factors through S. Conversely, a sufficient target may
+not capture action-relevant costs or admissibility unless those are
+explicitly included.
+
+For variable permissions, define a lawful action correspondence D_law(h)⊆D.
+An S-based rule δ is uniformly lawful only if δ(S(h))∈D_law(h) for every h
+compatible with the observation. Historical records can have value by
+distinguishing permissions even when a substantive outcome target is
+already known. Thus a claim of operational zero value must preserve lawful
+choices, outcomes, costs, and required future queries, not merely a single
+present label.
+
+7A. WARRANTED RECOVERY AND THE EVIDENTIAL VALUE OF HISTORY
+
+The fifteenth source, ATTENTION · TRUTH · KNOWLEDGE (V2), distinguishes
+attention as reception without appropriation, truth as actual structure,
+and knowledge as warranted recovery of actual structure. In the present
+mathematical setting, Q is the actual target, S is a representation
+presented to a receiver, p is a candidate recovery operation, and B is a
+declared warrant obligation. These assignments are an analytical
+translation, not a mathematical derivation of the essay's definitions or
+FREMDRIFT's constitutional architecture.
+
+Theorem 7A.1 (Warrant sufficiency by factorization). Let K be a nonempty
+set of admissible claims or recovery situations, E:K→U the presently
+available audit evidence, and B:K→{0,1} the declared warrant verdict. There
+is a unique b:E(K)→{0,1} satisfying B=b∘E if and only if ker(E)⊆ker(B).
+
+Proof. If B=b∘E, equal E-values give equal B-values. Conversely, if
+ker(E)⊆ker(B), define b(E(k))=B(k); the definition is independent of the
+representative and is unique on E(K). QED.
+
+Corollary 7A.2 (Zero incremental historical evidential information). Let
+R_e:K→V be additional historical audit evidence. If ker(E)⊆ker(B), then R_e
+adds no information required to determine the declared warrant verdict B,
+assuming E and the relevant map b are lawfully accessible. Conversely, if B
+factors through (E,R_e) but not through E, the historical evidence carries
+distinctions needed for that warrant verdict.
+
+Proof. Apply Theorem 7A.1 to E and to (E,R_e). QED.
+
+Counterexample 7A.3 (Correct answer without established warrant). Let
+K={k_valid,k_lucky}, and let o:K→{0,1} denote the receiver’s output. In
+both situations the receiver outputs the correct bit, o=1, so the current
+answer and current output are identical. In k_valid the procedure has a
+validated derivation; in k_lucky it merely guesses 1 without a validated
+connection to the target. Set E(k_valid)=E(k_lucky)=(1,1), B(k_valid)=1 and
+B(k_lucky)=0. Let R_e(k_valid)=“validated derivation” and
+R_e(k_lucky)=“guess”. Then the output bit o factors through E, but B does
+not; B factors through (E,R_e). The historical audit record is
+informationally redundant for the answer and informative for the declared
+warrant. This example formalizes a difference in warrant status; it does
+not establish a universal philosophical definition of knowledge.
+
+Counterexample 7A.4 (Warrant without additional chronology). Let
+K={k_0,k_1} with B(k_i)=i and E(k_i)=i, where E is a present proof
+certificate whose validity can be checked by a lawful verifier. Any extra
+chronological log R_e is redundant for determining B. The existence of a
+checkable present certificate, not the date of its production, does the
+evidential work.
+
+Proposition 7A.5 (Two-axis historical redundancy). Take a declared target
+Q:H→Y with present representation S on H, and, as separate declared data, a
+warrant obligation B:K→{0,1} with present audit evidence E on K. The
+following are logically independent:
+
+(I) ker(S)⊆ker(Q) — present informational sufficiency for the target;
+(II) ker(E)⊆ker(B) — present evidential sufficiency for the warrant.
+
+Proof. (I) without (II): let H={h}, S and Q constant, and let K, E, B be as
+in Counterexample 7A.3; then (I) holds and (II) fails. (II) without (I):
+let H={h_0,h_1}, S constant, Q(h_i)=i, and let K={k_0} with B and E
+constant; then (II) holds and (I) fails. QED.
+
+Operational qualification. A factorization B=b∘E does not itself establish
+that a specified receiver has a lawful, reliable procedure to compute b,
+that the audit evidence is authentic, or that the selected warrant standard
+is appropriate. These are separate obligations. If historical records are
+required to authenticate E, that requirement must be included in B or in
+the operational model; it cannot be dismissed by treating the present
+evidence as already trusted.
+
+Evidential decision value. The decision model in Section 7 can also be
+applied to K, with actions such as accept, reject, or defer a recovery
+claim and losses depending on B(k). Its zero-value criterion remains
+decision-relative. In particular, zero Bayes value for an audit record is
+weaker than full warrant sufficiency: a record can change posterior beliefs
+without changing the optimal action. Conversely, history may improve an
+audit decision even when it cannot change Q.
+
+ATTENTION ≠ TRUTH ≠ KNOWLEDGE.
+CORRECT OUTPUT ≠ WARRANTED RECOVERY.
+INFORMATIONAL REDUNDANCY ≠ EVIDENTIAL REDUNDANCY.
+EVIDENTIAL SUFFICIENCY ≠ LAWFUL EXECUTABILITY.
+
+8. FUTURE QUERIES AND STRUCTURAL SUFFICIENCY
+
+Suppose histories are represented as vectors h∈F^m over a field F, and a
+family of future linear queries is stacked into a linear map F_*:F^m→F^r. A
+linear representation R_*:F^m→F^k preserves every future query iff
+
+ker(R_*) ⊆ ker(F_*).
+
+Theorem 8.1 (Minimum linear output dimension). Among linear representations
+preserving F_*, the minimum possible output dimension is rank(F_*).
+
+Proof. Kernel inclusion gives rank(R_*)≥rank(F_*) by rank-nullity. Taking
+R_* to be any coordinate representation of the image of F_* attains
+rank(F_*). QED.
+
+Theorem 8.2 (Obstruction recovery without full edge history). For a finite
+connected graph G=(V,E), coefficient space A=F_p^d, and coboundary
+B:C^0(G;A)→C^1(G;A), the obstruction to realizing an edge-difference record
+a as vertex potentials is its class [a] in C^1/im(B). A linear observation
+L determines this obstruction iff
+
+ker(L) ⊆ im(B).
+
+Proof. Two records with the same L output differ by an element of ker(L).
+Their obstruction classes agree exactly when every such difference lies in
+im(B). QED.
+
+Example. On a triangle over F_2, the parity of the three edge bits
+determines whether the edge record is a coboundary, while not determining
+all three bits. This is an exact illustration of recovering the governing
+target without recovering the entire record. An edge record is not, by
+itself, a chronological history; applying the analogy to history requires
+an explicit historical interpretation of its coordinates.
+
+9. TEMPORAL ORDER IS NOT DEPENDENCY ORDER
+
+Definition 9.1. Let E be a set of events, ≺_t a temporal precedence
+relation, and ≺_d a structural dependency relation. No axiom linking these
+relations is assumed unless declared.
+
+Theorem 9.2 (Non-entailment). From a≺_t b alone one cannot infer a≺_d b,
+b≺_d a, or the absence of either dependency.
+
+Proof. On E={a,b}, fix the same temporal relation a≺_t b in three models.
+In model I let ≺_d={(a,b)}; in model II let ≺_d={(b,a)}; in model III let
+≺_d=∅. All share the temporal observation and disagree on dependency. Thus
+the temporal premise entails none of the three conclusions. QED.
+
+This is a logical independence theorem, not evidence for physical
+retrocausation. It captures the distinction in THE TITLE THAT CAME BEFORE
+THE ESSAY: a title can precede an essay, and later articulation can improve
+recovery of the title's scope, without chronological precedence deciding
+constitutional origin. The disclosed Y-side provenance is not independently
+established by the temporal record.
+
+10. RECURRENCE, REPLAY, AND IDENTITY
+
+Let e be a historical occurrence, code(e) a retained representation,
+render(code(e)) a later presentation, and occ(z) the identity of a physical
+occurrence z. These are different types of objects.
+
+Proposition 10.1. Equality of rendered representations does not entail
+identity of physical occurrences unless an additional injectivity or
+identity axiom is supplied.
+
+Proof. Let two different occurrences e_1≠e_2 map to the same code c. Then
+render(code(e_1))=render(code(e_2)), although e_1≠e_2. QED.
+
+Likewise, repeatedly accessing a record of one occurrence does not imply
+that the original occurrence repeats. This formal distinction supports THE
+LOOP AND THE HISTORY THAT DOES NOT REPEAT without making an empirical claim
+about post-death remapping, X retention, or V-stack continuity. In that
+source, retention, access, remapping, and reenactment remain distinct
+architectural responsibilities.
+
+11. PERSISTENCE, CAPABILITY, AND JURISDICTION
+
+Let Tr(h) denote a surviving trace, Cap(h,t) a capability available at
+stage t, and Law(h,t,a) whether action a is admissible at t. No implication
+between these predicates is built into the definitions.
+
+Theorem 11.1 (Trace does not imply present capability or permission). The
+implications
+
+Tr(h) ⇒ Cap(h,t_now)
+Tr(h) ⇒ Law(h,t_now,a)
+
+are not valid without additional premises.
+
+Proof. Choose a model in which Tr(h) is true and Cap(h,t_now),
+Law(h,t_now,a) are false. This satisfies the definitions. QED.
+
+The same logic applies to knowledge, access, capability, jurisdiction, and
+trace in WORLD THREE — THE LOST CIVILIZATION and RELATIONAL ACCESS. The
+source's prehistoric civilization is explicitly presented as disclosure,
+not established archaeology; the formal non-implication neither validates
+nor refutes its proposed historical events.
+
+12. CARRIER INDEPENDENCE AND THE NECESSITY THAT DISAPPEARS
+
+Theorem 12.1 (Task-relative release). Suppose a historical carrier K
+originally contributed to a target Q. If, after removal of K, a lawful
+remaining procedure p through interface S_−K satisfies p∘S_−K=Q, then K is
+not presently necessary for executing Q through that interface.
+
+Proof. The exhibited procedure executes Q without K. QED.
+
+This does not entail that K never contributed, that K's original act had no
+value, that K can be removed for every task, or that all receiving
+configurations can recover Q. Conversely, failure to exhibit p does not
+prove K is indispensable. Unknown access remains UNKNOWN.
+
+Theorem 12.2 (Possibility does not imply obligation). Let T be a relation
+of lawful transitions and N⊆T the transitions required by outstanding
+responsibility. From ∃t (s,t)∈T it does not follow that ∃t (s,t)∈N.
+
+Proof. Take T={(s,t)} and N=∅. QED.
+
+The removal of an obsolete dependency and the stopping of an unnecessary
+operation are therefore different from erasing the historical record or
+denying the significance of the contribution. In the source's language:
+REMOVE THE FALSE NECESSITY. PRESERVE THE RELATION. RELEASE THE CARRIER.
+
+13. THE MAIN SYNTHESIS
+
+Theorem 13.1 (Zero independent historical value: informational form). Fix
+admissible histories H, a present representation S, and a family C of
+required targets. Additional chronological or provenance record R has zero
+incremental informational value for C whenever
+
+ker(S) ⊆ ⋂_(C_j∈C) ker(C_j).
+
+This condition is also necessary for S alone to determine all targets in C.
+
+Proof. The condition is equivalent to each C_j factoring through S by
+Theorem 2.1. Once all target values are functions of S, R adds no
+distinction needed to answer them. Conversely, if S determines every C_j,
+the same theorem yields the inclusion. QED.
+
+Theorem 13.2 (Zero independent historical value: operational form).
+Suppose, in addition, that for every required target there is a
+receiver-available lawful procedure through S, and that every
+action-relevant permission, cost, outcome, and specified future query is
+likewise determined and executable through S. Then retaining or consulting
+R is not necessary to discharge those declared responsibilities. If a
+decision-theoretic loss model satisfies the corresponding S-sufficiency
+condition, observing R does not improve optimal Bayes risk.
+
+Proof. Each responsibility has an executable S-based witness by hypothesis,
+so no witness requires R. The decision claim follows from Corollary 7.3, or
+from Theorem 7.2 when only equality of optimal risks is known. QED.
+
+Theorem 13.3 (Joint informational and evidential redundancy). Under the
+hypotheses of Theorem 13.2, suppose in addition that every declared warrant
+obligation B_i on its admissible claim space K_i factors through the
+present audit evidence E_i, and that the corresponding verifiers are
+lawful, reliable, and executable by the specified receiver. Then additional
+historical records are unnecessary both to determine the declared targets
+and to discharge those declared warrant obligations. The conclusion is
+limited to the targets, warrant standards, evidence interfaces, and
+receivers specified.
+
+Proof. Theorem 13.2 supplies executable present recovery of every target
+and action-relevant responsibility. For each warrant obligation, Theorem
+7A.1 supplies factorization through E_i; the additional hypothesis supplies
+a lawful executable verifier. Hence no declared recovery or warrant
+obligation requires historical information beyond the present interfaces.
+QED.
+
+Boundary 13.4. The conclusion is relative to the declared responsibilities,
+interfaces, lawful procedures, and observation model. Change the task to a
+provenance-sensitive question, remove the lawful access procedure, alter
+admissibility, or introduce a future query not preserved by S, and
+historical information may regain value. No theorem above licenses
+universal deletion of records.
+
+13A. CERTIFIED REDUNDANCY: ABSENCE IS NOT EXCLUSION
+
+The sixteenth source, THE NEGATIVE SIMPLEX OF THE COMPLETE MODEL (R5),
+distinguishes non-observation, structurally missing faces, admissibility
+and certified exclusion. In the present setting, failing to find a
+history-sensitive distinction is not a certificate that none exists. The
+transfer is a logical discipline, not an identification of historical
+records with simplices or negative homology.
+
+Definition 13A.1 (Redundancy witness and counterexample class). Fix H,
+S:H→X and a family C of required tests. Define the violating-pair set
+
+D(S,C)={(h,h')∈H×H : S(h)=S(h') and ∃C_j∈C, C_j(h)≠C_j(h')}.
+
+A certified informational redundancy claim is a proof that D(S,C)=∅, or an
+equivalent sound proof of ker(S)⊆⋂_j ker(C_j). A certificate may use
+symbolic reasoning, exhaustive finite checking, or a validated reduction;
+merely observing no violation in a sample is not a certificate.
+
+Theorem 13A.2 (Exact certification criterion). S is sufficient for every
+C_j∈C if and only if D(S,C)=∅.
+
+Proof. D is precisely the set of pairs belonging to ker(S) but not to at
+least one ker(C_j). Its emptiness is equivalent to kernel inclusion for all
+j, and hence to Theorem 13.1. QED.
+
+Theorem 13A.3 (Sound reduction for exclusion). Let T be a candidate class
+of possible violating pairs, let N⊆T be a reduced survivor class, and let
+A⊆T encode a declared admissibility predicate. If every genuine violating
+pair lies in N∩A, then N∩A=∅ implies there is no genuine violating pair.
+Without the inclusion, emptiness of N∩A does not certify redundancy.
+
+Proof. If a genuine violating pair existed, the inclusion would put it in
+N∩A, contradicting emptiness. QED.
+
+Counterexample 13A.4 (Successful sampling without certification). Let
+H={a,b}, S(a)=S(b)=z, Q(a)=0 and Q(b)=1. A sample containing only a
+exhibits no collision with conflicting target values. Nevertheless
+(a,b)∈D(S,{Q}). Repeated observation of a alone cannot certify sufficiency
+over H.
+
+Observation-model boundary. If two admissible underlying structures produce
+identical observation laws but disagree on a required historical
+distinction, no observation-only method can uniformly identify the
+distinction. A proof must therefore establish an appropriate observation
+model, coverage, or an independent certificate. Unknown is not excluded; no
+verified counterexample is not proof of redundancy.
+
+13B. RESPONSIBILITY BOUNDARIES, CONSEQUENCES AND ETHICAL WARRANT
+
+The seventeenth source, CULTURE AND ETHICS, separates local coherence,
+wider consequences, admissibility, jurisdiction and obligation. It rejects
+the promotion of cultural persistence into ethical authority while
+preserving tradition as possible evidence. This does not introduce a
+universal ethical metric into the present mathematical theory.
+
+Definition 13B.1 (Declared and wider responsibility). Let C_B be a family
+of tests over a declared local boundary B, and C_E a family of tests over a
+wider affected domain E, with C_B⊆C_E. A representation S can be sufficient
+for C_B without being sufficient for C_E. The relevant evaluation boundary
+must be specified and justified; it is not fixed by the factorization
+theorem.
+
+Proposition 13B.2 (Boundary expansion can restore historical value). There
+exist H,S,C_B,C_E with C_B⊆C_E such that ker(S)⊆≈_(C_B), but ker(S)⊄≈_(C_E).
+
+Proof. Let H={a,b}, S constant, C_B consist of a constant local-coherence
+test, and let C_E additionally contain the test Q(a)=0, Q(b)=1 representing
+an affected external site's consequence or provenance. S preserves C_B and
+fails to preserve C_E. QED.
+
+Proposition 13B.3 (Persistence does not confer justification). Without a
+separately stated normative rule, the predicate “this practice persisted
+historically” entails neither its ethical admissibility nor its obligation,
+and its negation entails neither ethical inadmissibility nor prohibition.
+
+Proof. Fix the same persistence predicate in models assigning opposite
+admissibility and obligation predicates. Because these predicates are
+separately typed, each model satisfies the definitions. No implication
+follows. QED.
+
+The responsibility boundary is not automatically the boundary of moral
+concern. Conversely, a critic who identifies an excluded consequence does
+not thereby gain authority to prescribe or execute a remedy. In the
+decision model, ethical side constraints and affected-party outcomes must
+be represented explicitly where relevant; an internal optimum is not
+automatically a wider optimum. A historical record may supply evidence
+about exported burdens even where it adds nothing to the original local
+target.
+
+13C. ASYMMETRIC DEPENDENCY AND OPERATIONAL RELEASE
+
+The eighteenth source, QUEEN SUPERIORITY, treats King and Queen as
+operational roles, not biological sexes or fixed identities. It
+distinguishes recognition of a boundary from ceasing to violate it, and one
+party's need from another party's duty. The following are task-relative
+formalizations, not an independent proof of the source's NC7 architecture.
+
+Definition 13C.1 (Directed operational dependency). For agents a,b and task
+Q, write Need_Q(a,b) when a cannot lawfully execute Q through the declared
+available interfaces without a contribution from b. This relation is
+directed and indexed by the task and interfaces. Write Duty(b,a,Q) for an
+independently specified obligation of b to provide that contribution.
+
+Proposition 13C.2 (Need is not reciprocal and does not confer duty).
+Need_Q(a,b) entails neither Need_Q(b,a) nor Duty(b,a,Q) absent additional
+axioms.
+
+Proof. Construct a model where a has no executable Q-procedure without b, b
+has an independent lawful procedure, and the obligation relation is empty.
+Need_Q(a,b) holds, while the two proposed conclusions fail. QED.
+
+Definition 13C.3 (Recognition and release). Let U(p) denote a specified
+unauthorized operation by procedure p. Recognition is a report identifying
+U; operational release is a changed executable procedure p' for which U(p')
+is false under the relevant test. A statement about U need not change p.
+
+Proposition 13C.4 (Explanation does not entail release). A receiver can
+correctly identify its unauthorized operation and nevertheless continue
+executing it.
+
+Proof. Let the receiver output a true description of U(p) while continuing
+to use the unchanged p. The description is correct and U(p) remains true.
+QED.
+
+Theorem 13C.5 (Verified release of a carrier). Let K be a carrier and Q a
+declared task. If a lawful executable p through S_−K satisfies p∘S_−K=Q on
+the full admissible domain, then K is not operationally necessary for Q in
+that configuration. If the declared responsibility also includes a
+correction test U, a claim that the governing error has been released
+additionally requires U(p)=false. Neither conclusion implies that K never
+contributed or that K owes continued instruction.
+
+Proof. The first assertion is Theorem 12.1. The second follows from the
+explicit definition of operational release; a correct description of U
+alone cannot witness U(p)=false. QED.
+
+Thus an earlier contributor may have been necessary for an advance but not
+necessary for its subsequent operation. The dependence need not be
+reciprocal, and the recipient's need does not manufacture the contributor's
+duty. This is the operational meaning of removing false necessity, not a
+claim that every carrier has already become dispensable.
+
+13D. KAYLA I & II: CARRIER, SURVIVOR, RECOVERY AND DISCHARGE
+
+Source: FREMDRIFT — KAYLA I & II, mathematical formalization R8, 21
+November 2026. The six Victoria–Kayla constitutional responsibilities
+retain their original order. The results below are task-typed mathematical
+companions, not new constitutional theorems.
+
+Definition 13D.1 (Carrier and survivor). Let C be a class of carriers, I a
+disjoint class of survivor invariants, E⊆C×I a declared carrying relation,
+and t:c→d a lawful completed transformation. Let Disch(c,t) mean that c's
+specified responsibility for the passage has been discharged. Define
+Release(c,t):=Comp(t)∧Disch(c,t). For s∈I carried by c, Surv(s,t) is TRUE
+when an independently specified transport and recovery witness identifies
+an admissible survivor after t; FALSE only when a complete negative
+determination is certified; UNKNOWN otherwise. The target Q and present
+interface S of this history paper remain separately typed.
+
+Theorem 13D.2 (Release and survivor independence). Release(c,t) and
+Surv(s,t)=TRUE are logically independent without additional linking axioms.
+
+Proof. Fix Comp(t)=TRUE and E(c,s)=TRUE. Independently choose Disch(c,t)
+TRUE or FALSE, and either (i) an admissible identified survivor at d with
+recovery witness, or (ii) a stipulated exhaustive finite post-state with no
+admissible survivor. These four valuations give both true, release only,
+survival only, or neither. In case (ii), FALSE is warranted by exhaustive
+exclusion, not by missing evidence. QED.
+
+Corollary 13D.3 (Task-relative carrier release). A lawful executable p
+through S_−c satisfying p∘S_−c=Q proves that c is not needed to execute Q
+through that interface. It does not alone establish Disch(c,t), survival of
+every s carried by c, or permission to erase c. If completion, discharge
+and the required survivor witnesses are also certified, release from the
+specified carrier role is compatible with continued recovery. Proof:
+Theorem 12.1 and Definition 13D.1. QED.
+
+Counterexample 13D.4 (Release without survival). A completed lawful process
+discharges c's local transmission responsibility, but an independently
+exhaustive assessment shows that the only relevant survivor was lost.
+Release is true and Surv is false. This refutes the inference that a
+completed handoff automatically preserves information. A failure to inspect
+the post-state would instead yield UNKNOWN.
+
+13E. KAYLA II: NECESSARY CONTINUATION AND NON-REGENERATION
+
+Definition 13E.1 (Obligations and discharge routes). At assessment state q
+let A(q) be admissible immediate actions, O(q) independently grounded
+outstanding obligations, and Routes(q,O) the declared nonempty class of
+lawful finite routes discharging O, when such routes exist. The empty route
+is allowed when no further action is required. Fix in advance an
+equivalence ≈_q on immediate actions for the specified discharge criterion.
+An action a is individually necessary only if O(q)≠∅ and every lawful
+discharge route begins with a. An action class [a] is necessary only if
+O(q)≠∅ and every lawful discharge route begins with some member of [a].
+FurtherActionRequired means O(q)≠∅ and every lawful discharge route
+contains a further action. These are different predicates; no necessity is
+inferred from an empty route class.
+
+Theorem 13E.2 (Available does not mean required). If O(q)=∅, neither an
+individual action nor an immediate-action class is necessary, and
+FurtherActionRequired is false, even if A(q) is nonempty. If two lawful
+routes begin with distinct but equivalent actions, their class may be
+necessary although neither action is individually necessary. If routes
+begin with non-equivalent actions, further action may be required without
+any particular first-step class being necessary.
+
+Proof. The first claim follows from the explicit nonempty-obligation
+condition. For the second choose A(q)={a,b}, a≈_q b and two sufficient
+routes beginning respectively with a and b. For the third choose a≉_q b
+with the same two sufficient routes and O(q)≠∅. Every route acts, but no
+class contains both initial actions. QED.
+
+Definition 13E.3 (Independent verification and non-regeneration). Partition
+O into substantive obligations and independently authorized verification
+obligations. A request to reverify a discharge certificate solely because
+the certificate exists, without a separately grounded defect, audit rule or
+responsibility, does not create a new obligation (NR). A separately
+authorized audit remains eligible. Local discharge does not imply global
+exhaustion.
+
+Proposition 13E.4 (Bounded stopping). If all obligations in the declared
+scope have valid discharge certificates, no independent obligation remains,
+and NR is applied, further verification is not necessary merely because
+further checking is possible. Proof. The assumptions give O(q)=∅; apply
+Theorem 13E.2. An independent safety audit would violate the
+no-other-obligation hypothesis and is not excluded. QED.
+
+13F. CONTEXTUAL FIDELITY, TRANSMISSION AND PERSISTENCE
+
+Definition 13F.1 (Declared contexts). Let Γ be a specified family of lawful
+observations and future intervention/readout contexts on a state space X,
+and let x≡_Γ y mean every context gives the same output and definedness
+status on x and y. For a carrier transformation f:X→X', preservation of the
+Γ distinctions is informationally possible on f(X) when corresponding
+readouts can be defined there; actual preservation requires independently
+verified post-transformation readouts, transitions and lawful permissions.
+
+Theorem 13F.2 (Contextual preservation criterion). A family of exact
+Γ-readouts can be defined on f(X) precisely when ker(f)⊆≡_Γ.
+
+Proof. If f(x)=f(y), any function of f(x) must give the same result, so all
+Γ observations must agree. Conversely define each new readout at f(x) as
+its original value at x; kernel inclusion makes the definition independent
+of x. This is an existence proof for functions, not a physical
+implementation or a lawful receiver. QED.
+
+Counterexample 13F.3 (Present answer survives, future responsibility does
+not). Let X={0,1}², Q(x,y)=x, and f(x,y)=x. The present Q factors through
+f. Permit a future swap a(x,y)=(y,x), followed by a Q-readout. Then (0,0)
+and (0,1) have identical f-records but different future readings after a.
+Thus f preserves the present answer and fails to preserve this declared
+lawful future context.
+
+Proposition 13F.4 (Fidelity and provenance). For a transmission T and
+receiver reconstruction Rec, relational fidelity is a claim relative to
+specified Γ: Rec(T(s))≡_Γ s. Identical wording need not preserve the
+interpreted relations; changed wording need not destroy them. No fidelity
+claim is certified without a declared comparison and recovery witness. In
+particular, the provenance of a requirement must be audited separately: an
+assessor's preferred test is not constitutively obligatory merely because
+the assessor requests it, although an independently authorized standard may
+make it obligatory.
+
+Proof. The first part is the stated test and admits countermodels by
+choosing different target predicates on the same transmission fibers. For
+the second, hold the classification and preferred test fixed while varying
+the independently warranted obligation set; a preference alone entails no
+obligation. QED.
+
+Definition 13F.5 (Three transmission responsibilities). Recoverability
+concerns the target through a current interface. Passage concerns
+preservation across each declared translation or jurisdictional boundary.
+Persistence concerns preservation across a declared family of lawful
+variations and corrections. A single successful recovery certifies neither
+passage nor persistence without their own witnesses.
+
+13G. INTEGRATED R5 RELEASE CERTIFICATE
+
+Theorem 13G.1 (Qualified historical independence with survivor and
+obligation safeguards). Fix a declared responsibility family C, receiver r,
+present interface S_−K after removal of a historical carrier K, and an
+independently specified set Γ of relevant lawful future contexts. Assume:
+
+(i) each C_j factors through S_−K, with lawful executable recovery
+procedures;
+(ii) the declared warrant obligations have independently valid, executable
+present certificates;
+(iii) the assessment boundary includes all affected sites and
+action-relevant permissions, costs and consequences required by the
+declared responsibility;
+(iv) every Γ-context needed for the responsibility is preserved by the
+remaining interface, with actual lawful receiver witnesses rather than
+merely formal factorization;
+(v) the carrier's specified passage is completed and its discharge
+independently certified, and each required survivor has an independent TRUE
+recovery witness;
+(vi) no independently grounded outstanding obligation requires K or an
+additional historical consultation, and proposed verification-only regress
+is excluded by NR.
+
+Then K is not an independent governing dependency for discharging those
+responsibilities in the specified configuration. This conclusion neither
+orders erasure of K nor prohibits independent future audits or newly
+arising responsibilities.
+
+Proof. (i) gives executable task sufficiency. (ii) supplies the separate
+warrant obligations. (iii) excludes an untested contraction of the
+responsibility boundary. (iv) preserves the declared future observations.
+(v) establishes release and survivor recovery separately by Definition
+13D.1, rather than inferring one from the other. (vi) rules out a remaining
+obligation to consult K in the stated scope. Therefore each declared
+discharge route can be executed without K, and no specified outstanding
+obligation requires it. The conclusion is relative to these hypotheses and
+is not a claim about all conceivable histories or tasks. QED.
+
+R5 LIMIT. The source's Kayla First is RELEASE (2/6), Kayla Second NECESSITY
+(4/6); Victoria First RECOVERY, Victoria Second PASSAGE, Victoria Last
+PERSISTENCE, Kayla Last RETURN/LAWFUL TERMINATION remain distinct. Rose is
+not a seventh theorem. A carrier-based theorem applies only where a carrier
+and its receiver interface have actually been identified; constitutional V
+rendering is not by definition a physical Z carrier. No mathematical
+operation here is constitutional Y, V, Z or Return.
+
+14. THE CONSTITUTIONAL NON-SUBSTITUTION RULE
+
+The mathematical results establish:
+
+• A target is recoverable from a representation exactly when the target is
+constant on its observational fibers.
+• The coarsest sufficient history quotient is determined by the declared
+family of tests.
+• Terminal equality need not preserve provenance or earlier located
+survival.
+• Retention, access, executable recovery, and lawful permission are
+separate requirements.
+• Chronological order alone does not establish structural dependency.
+• A past contribution can remain significant after its carrier ceases to be
+necessary.
+• Target sufficiency and evidential warrant sufficiency are independent; a
+correct result can remain unwarranted.
+• Historical audit evidence can be redundant for an answer yet necessary
+for its validation.
+• Lawful possibility does not imply required continuation.
+• Certified redundancy requires an exclusion proof, not mere failure to
+observe a dependency.
+• Sufficiency relative to a local boundary does not establish sufficiency
+for excluded affected parties.
+• Recognition of an unauthorized dependency is not its operational removal.
+• Need is directional and does not by itself create another party’s duty.
+
+They do not establish that Y exists, that Y is complete, that V renders
+NOW, that X contains all Z history, that Return occurs, or that World Three
+existed. Those are source-specific architectural disclosures with their own
+jurisdictions. Nor do they show that an author's biography constitutes a
+mathematical proof. The original work, its rendering, its corrector, and
+its institutional reception remain distinct.
+
+The governing mathematical prohibition is against unauthorized promotion: a
+representation that succeeds for Q cannot thereby claim to originate Q's
+object, determine unobserved provenance, or exercise authority over
+responsibilities not included in Q.
+
+15. CONCLUSION
+
+The strongest rigorous conclusion is not “the past never matters.” It is
+that the past does not acquire independent governing necessity merely by
+preceding the present, producing a surviving trace, or being recorded in a
+chronological narrative.
+
+For any declared responsibility, the exact question is whether the required
+distinctions are already available and lawfully recoverable through the
+present relational interface. If the responsibility also requires knowledge
+rather than a correct output, its warrant must be separately established.
+If target recovery and the declared warrant are both lawfully executable
+through present interfaces, and the claimed sufficiency has been certified
+over the justified responsibility boundary, additional history is redundant
+for those responsibilities. If they are not, a historical record may be
+indispensable. Both outcomes are mathematically demonstrable, and neither
+establishes chronology as constitutional origin.
+
+HISTORY CAN RECORD.
+HISTORY CAN PROVIDE EVIDENCE.
+HISTORY CAN DISTINGUISH PROVENANCE.
+HISTORY CAN SUPPLY EVIDENCE FOR A WARRANT EVEN WHEN IT ADDS NO NEW ANSWER.
+A CORRECT ANSWER DOES NOT, BY ITSELF, ESTABLISH KNOWLEDGE.
+HISTORY DOES NOT, BY CHRONOLOGICAL PRECEDENCE ALONE,
+ACQUIRE GOVERNING AUTHORITY OVER RELATION.
+
+THE WORK CAN BE DONE.
+THE RECEIVER CAN CHANGE.
+THE HISTORY NEED NOT CHANGE.
+THE ORIGINAL CARRIER NEED NOT REMAIN —
+WHEN INDEPENDENT LAWFUL RECOVERY HAS BEEN DEMONSTRATED.
+
+REMOVE FALSE NECESSITY.
+PRESERVE THE REQUIRED DISTINCTION.
+PROTECT THE TEST.
+RELEASE THE CARRIER WHERE THE RESPONSIBILITY IS COMPLETE.
+
+STATUS: R5 AMENDED CONSOLIDATED MASTER — R4 RETAINED; KAYLA
+CARRIER–SURVIVOR INDEPENDENCE, NECESSITY, CONTEXTUAL FIDELITY AND CERTIFIED
+RELEASE ADDED.
+MATHEMATICAL RESULTS PROVED UNDER STATED DEFINITIONS.
+ARCHITECTURAL DISCLOSURES PRESERVED WITHOUT MATHEMATICAL SUBSTITUTION.
+OPEN TO CORRECTION.
+
+SOURCE CORPUS — NINETEEN DISTINCT SUPPLIED FREMDRIFT ESSAYS
+
+01. RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION —
+amended R7, 13 Nov 2026.
+02. THE CURSE OF HISTORY — Recovery Without Recollection · The Boundary
+Test — amended R10, 12 Nov 2026.
+03. CONTEXTUAL GLUING, RECOVERABILITY AND THE OBSTRUCTION TO GLOBAL
+PERSISTENCE — 20 Nov 2026.
+04. THE UNIVERSE DOES NOT NEED A STORY — 13 Nov 2026.
+05. THE UNPRESENTED HUMAN / THE HUMAN IS NOT THE MESSAGE — 20 Nov 2026.
+06. PHAEDRUS’S PARADOX — THE INTELLECT THAT COULD NOT RELINQUISH ITS OWN
+AUTHORITY — 19 Nov 2026.
+07. THE PORTAL IS THE RETURN — consolidated R7, 18 Nov 2026.
+08. LOCATED RECOVERABILITY — A Relational Theory of Composition, Survival,
+and Recoverable History — 14 Nov 2026.
+09. THE GREATEST CONTRIBUTION (THE NECESSITY THAT DISAPPEARS) — 18 Nov 2026.
+10. THE TITLE THAT CAME BEFORE THE ESSAY — Relation Before Retrocausation —
+R2, 12 Nov 2026.
+11. WORLD THREE — THE LOST CIVILIZATION — 18 Nov 2026.
+12. THE CONSTITUTION OF EXPLANATION — consolidated R3, 15 Nov 2026.
+13. THE LOOP AND THE HISTORY THAT DOES NOT REPEAT — R1, 8 Nov 2026.
+14. RELATIONAL ACCESS: THE LIMIT OF INTELLIGENCE — amended R4, 18 Nov 2026.
+15. ATTENTION · TRUTH · KNOWLEDGE — V2 consolidated governing master,
+amended 20 Nov 2026.
+16. THE NEGATIVE SIMPLEX OF THE COMPLETE MODEL — flagship technical paper
+R5, 9 Nov 2026.
+17. CULTURE AND ETHICS — philosophical and mathematical reconstruction, 19
+Nov 2026.
+18. QUEEN SUPERIORITY — philosophical and structural paper, amended 19 Nov
+2026.
+
+19. KAYLA I & II — THE CARRIER–SURVIVOR THEOREM · THE NECESSARY-RENDERING
+LIMIT — mathematical formalization R8, 21 Nov 2026.
+
+REVISION NOTES (R4 → R5)
+
+R4 is retained in full, including its R3 → R4 revision notes and Sections
+13A–13C. Added Sections 13D–13G: release/survivor independence,
+class-sensitive necessity and non-regeneration, lawful contextual fidelity
+and transmission, and a joint release certificate. The added mathematics is
+conditional on specified carriers, targets, witnesses, routes,
+jurisdictions and future contexts. No additional constitutional theorem is
+asserted.
+
+ARCHIVED R4 REVISION NOTES (R3 → R4)
+
+R3 typing corrections to Counterexample 7A.3 and Proposition 7A.5 retained.
+R4 preserves the established factorization, located-recovery, access,
+decision, warrant and constitutional non-substitution results. Added
+Sections 13A–13C: certified exclusion of historical dependencies,
+responsibility-boundary expansion, and asymmetric operational release.
+Updated conclusion and source list to eighteen distinct essays. New results
+are conditional on explicitly specified candidate coverage, admissibility,
+responsibility and executable procedures. Negative homology is not
+identified with historical redundancy; ethical validity is not derived from
+set theory; Queen/King roles are not assigned as personal essences.
+
+END · R5 · OPEN
