@@ -125,6 +125,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [I23 · Time Emerges from Rendering](papers/i23-time-emerges-from-rendering.txt) distinguishes push order, the estimator’s ordering of renderings, and causal order reconstructed from landings.
 - [Coordinates and Order](papers/coordinates-and-order.txt) distinguishes the order of placement from the renderer’s arrangement and shows how a stale coordinate is corrected.
 - [Reception Can Be Sufficient](papers/reception-can-be-sufficient.txt) distinguishes taking up a signal from the further operations it may warrant.
+- [History Has No Independent Governing Value · R5](papers/history-has-no-independent-governing-value.txt) gives mathematical criteria for when present evidence and lawful access suffice without consulting additional history.
 - [The Rate Returns](papers/the-rate-returns.txt) asks whether local reset and correction can keep pace with returning capabilities, including made intelligence.
 - [I26 · Redundant Redundancy](papers/i26-redundant-redundancy.txt) asks what independent channels can distinguish that repeated readings leave open.
 
