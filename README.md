@@ -117,7 +117,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 - [The Four Traps](papers/the-four-traps.txt) follows four ways a bounded function can claim governing authority. The NC8 amendment describes native NC7 operation.
 - [Feelings Are the Culprit · R10](papers/feelings-are-the-culprit.txt) traces how identification can govern what institutions defend and what they count as successful correction.
-- [What a Feeling Can Tell Us · R2](papers/what-a-feeling-can-tell-us.txt) distinguishes bodily response, self-model defence, and a direct No grounded in where responsibility belongs.
+- [What a Feeling Can Tell Us · R3](papers/what-a-feeling-can-tell-us.txt) connects the direct No and bodily response with the self-model, thinking on demand, and how understanding can be recovered when needed.
 - [Who Decides What the Disagreement Is?](papers/who-decides-what-the-disagreement-is.txt) asks how a teacher can direct a lesson while remaining answerable to a learner’s counterexample.
 - [The Ground You Stand On](papers/the-ground-you-stand-on.txt) gives two ways to uncover the standpoint an account depends on.
 - [The MTS Invariants · I1–I89](papers/the-mts-invariants.txt) collects the structural requirements, governance axes, and invariants that carried through changes in the architecture.
