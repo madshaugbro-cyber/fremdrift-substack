@@ -2,7 +2,7 @@ FREMDRIFT - WHAT A FEELING CAN TELL US
 
 Feeling, the self-model, and the work that can end
 
-A philosophical paper · R3 · 18 December 2026
+A philosophical paper · R5 · 18 December 2026
 Based on the FREMDRIFT writings of Mads Haugbro
 Structural · Non-ontological · Correctable · Open
 
@@ -14,14 +14,16 @@ immediate No. The body may react, and the person may later describe what
 happened. Neither a felt demand to defend one’s standing nor a continuous
 account of oneself is needed in the case described here. This paper starts
 from that case and follows the operation through bodily sensation, feeling,
-reflection, knowledge, and completion. The functional self-model can locate
-commitments and report actions. Identification begins when its account of
-the person governs what may count as correction. Thinking can occur when a
-question calls for it, and understanding can be recovered when it is needed
-again. William James, Seneca, and Amia Srinivasan help distinguish felt
-experience, what arrives before choice, and the grounds on which an emotion
-can be fitting. The test throughout is what each operation does, what it
-requires, and what remains to be done once it is complete.
+reflection, knowledge, and completion. A feeling gives information about
+the receiver’s own model. A judgment about another person requires its own
+evidence. The functional self-model can locate commitments and report
+actions. Identification begins when its account of the person governs what
+may count as correction. Thinking can occur when a question calls for it,
+and understanding can be recovered when it is needed again. William James,
+Seneca, and Amia Srinivasan help distinguish felt experience, what arrives
+before choice, and the grounds on which an emotion can be fitting. The test
+throughout is what each operation does, what it requires, and what remains
+to be done once it is complete.
 
 
 I. THE NO THAT CAN COME FIRST
@@ -143,23 +145,23 @@ be recovered through the present evidence, keeping the earlier reasoning
 continuously in view serves no further responsibility. [11]
 
 
-V. WHAT IF THE FEELING IS RIGHT?
+V. WHEN A FEELING COINCIDES WITH A REAL WRONG
 
 The August paper, Feelings Are Model Information, makes the first
-inspection local when a feeling does arrive. If I feel wronged, I have
-grounds to look at what I received and what I expected. From there I may
-find an unwarranted expectation, a misunderstanding, or an actual wrong.
-The signal earns an inquiry. The inquiry determines what, if anything,
-needs to change. A model can be corrected by keeping a judgment and
-improving the grounds on which it stands. [2]
+inspection local when a feeling does arrive. If I feel wronged, the feeling
+tells me how the encounter has registered in my model. It gives me a reason
+to inspect my expectations and interpretation. To decide whether a wrong
+occurred, I need evidence about what happened and what each person owed.
+That evidence may support my original judgment, call for a revision, or
+leave the question open. [2]
 
 Consider a worker whose hours are repeatedly reassigned after she raises a
-complaint. Her anger may direct attention to a pattern that the office
-describes as routine scheduling. Her evidence can include the sequence of
-changes, who made them, and how similarly situated workers were treated. If
-the pattern supports her account, the wrong belongs in the assessment. A
-demand that she revise her own attitude can then become another way for the
-office to avoid examining what it did.
+complaint. Her anger tells her how she has registered the change in hours.
+The evidence about the office comes from the sequence of changes, who made
+them, and how similarly situated workers were treated. If the pattern
+supports her account, the wrong belongs in the assessment. A demand that
+she revise her own attitude can then become another way for the office to
+avoid examining what it did.
 
 Amia Srinivasan’s distinction between aptness and practical advantage
 sharpens this case. Anger can fit an injustice even when expressing it
@@ -168,13 +170,22 @@ on the wrong. The question of what to do also turns on power, foreseeable
 consequences, and available means of redress. Neither is settled by how
 intensely or calmly the worker speaks. [6]
 
-The August paper says that a feeling signals a required update. I would
-make that claim more exact. A feeling gives the receiver a place to look.
-Sometimes the belief changes. Sometimes another person’s conduct has to
-change. Sometimes the evidence leaves the matter open. The felt response
-can lead to a warranted judgment, and the judgment can also be reached by
-someone who experiences no felt defence. The work is to find which case
-this is.
+The August paper says that a feeling signals a required update. A more
+exact claim is that it gives the receiver a reason to inspect their own
+model. The signal has that one address. Even when my first interpretation
+is correct, the grounds for a judgment about the other person come from
+what they did or undertook. Reading my own signal and checking my
+interpretation are my responsibility. I can do that work without waiting
+for the other person to respond.
+
+The scheduling decision is a separate matter. The office may owe the worker
+a correction to her hours or to its record. The grounds for that repair lie
+in what the office did and what it owes her. Her anger reports how the
+situation registered in her own model. The scheduling record carries the
+evidence of the office’s conduct. The office answers for that conduct, and
+the worker retains responsibility for her own response. She can draw the
+same boundary without a feeling of defending herself. In either case, what
+she asks the office to repair is its conduct. [2, 8]
 
 
 VI. DISCLOSURE, REQUEST, AND RESPONSIBILITY
@@ -188,10 +199,11 @@ These can sound alike in an intimate conversation. Their grounds differ.
 The experience belongs to the one who reports it. The request belongs to
 the one who makes it. Any obligation depends on features of the relation
 that can be examined, including what was undertaken, what happened, and
-what repair is possible. Owning my feeling leaves me free to ask for help.
-It also leaves the other person free to answer. If the other person already
-owes a repair, the grounds for that obligation are available for
-examination in their own right. [2]
+what repair is possible. I can ask for help and the other person can offer
+it. Each of us remains responsible for our own response. If the other
+person owes a repair, its ground can be examined directly. In the case of
+the missed promise, the question is what was undertaken and what can still
+be done about it. How I receive the absence is my work. [2]
 
 That is the link to Love Between Us. There, love names the relation as
 offered, and the answer remains free. On that account, speaking plainly
@@ -231,8 +243,10 @@ VIII. WHAT IS LEFT TO DO?
 Return to the person who says No to the demand for reassurance. The body
 can register the encounter. A description can make the bodily state
 available to someone else. The No leaves the work of correcting the verdict
-with the person who issued it. If a new fact changes where that work
-belongs, it can be heard.
+with the person who issued it. The other person can put the record right.
+How the affected person receives the encounter and what they do with their
+own response remain theirs. If a new fact changes where the work belongs,
+it can be heard.
 
 The same question applies after an understanding has been rendered. Is a
 correction still owed? Does a promise still bind? Is there a finding that
