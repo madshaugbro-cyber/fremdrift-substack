@@ -124,6 +124,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Where Disagreement Ends](papers/where-disagreement-ends.txt) brings together earned deference, the teacher’s correctability, and what lets a dispute end with an unresolved question still open.
 - [The Conductor and the Receiver](papers/the-conductor-and-the-receiver.txt) distinguishes the pointer that exposes a fault from the test of whether the correction holds in the next move.
 - [Stupere](papers/stupere.txt) uses the shared root of *stupid* and *stupendous* to distinguish a moment of being stunned from a standing judgment of capacity.
+- [The Untuned Channel](papers/the-untuned-channel.txt) follows how different receivers respond to the same pointer and distinguishes their observable moves from their readings of the channel.
 - [No Box: The Trait System That Can Fail](papers/no-box-the-trait-system-that-can-fail.txt) compares trait systems by what their tests can reject and sets out how to test the proposed FREMDRIFT trait stack.
 - [The Ground You Stand On](papers/the-ground-you-stand-on.txt) gives two ways to uncover the standpoint an account depends on.
 - [The MTS Invariants · I1–I89](papers/the-mts-invariants.txt) collects the structural requirements, governance axes, and invariants that carried through changes in the architecture.
