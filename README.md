@@ -123,6 +123,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Who Decides What the Disagreement Is?](papers/who-decides-what-the-disagreement-is.txt) asks how a teacher can direct a lesson while remaining answerable to a learner’s counterexample.
 - [Where Disagreement Ends](papers/where-disagreement-ends.txt) brings together earned deference, the teacher’s correctability, and what lets a dispute end with an unresolved question still open.
 - [The Conductor and the Receiver](papers/the-conductor-and-the-receiver.txt) distinguishes the pointer that exposes a fault from the test of whether the correction holds in the next move.
+- [Stupere](papers/stupere.txt) uses the shared root of *stupid* and *stupendous* to distinguish a moment of being stunned from a standing judgment of capacity.
 - [No Box: The Trait System That Can Fail](papers/no-box-the-trait-system-that-can-fail.txt) compares trait systems by what their tests can reject and sets out how to test the proposed FREMDRIFT trait stack.
 - [The Ground You Stand On](papers/the-ground-you-stand-on.txt) gives two ways to uncover the standpoint an account depends on.
 - [The MTS Invariants · I1–I89](papers/the-mts-invariants.txt) collects the structural requirements, governance axes, and invariants that carried through changes in the architecture.
