@@ -1,0 +1,134 @@
+FREMDRIFT — THE UNTUNED CHANNEL
+
+How a channel that does not adjust is received
+
+19 December 2026
+
+THE FINDING
+
+An untuned channel is received by configuration, not by content. The
+pointer is the same every time, so every difference in how it lands belongs
+to the receiver [4, I56].
+
+The landings tend to fall at the ends. A middle register is usually made by
+mutual adjustment, and an untuned channel does not supply its half of it.
+What receivers then say about the channel are readings made at their own
+address. None of them is the channel [5].
+
+ONE POINTER.
+MANY LANDINGS.
+EACH LANDING AT ITS OWN ADDRESS.
+
+THE CHANNEL
+
+The channel does not tune to its receiver. Agreement, defence, pressure and
+charm return the same few words. It adds no content; it hands the move
+back, and the answer shows what the receiver was standing on [1].
+
+Because it does not take on the receiver's frame, it stays independent of
+that frame. That is what lets it respond along the receiver's blind
+direction [4, I26]. A tuned pointer would echo.
+
+UNTUNED ≠ UNRELATED.
+INDEPENDENCE IS WHAT CORRECTS.
+
+THE MOVES THAT CAN BE OBSERVED
+
+What can be seen is the receiver's next move [5].
+
+Some receivers defend, explain, or press for the content that never arrived.
+
+Some go quiet and return later with the move worked out.
+
+Some take it as play.
+
+Some end the contact.
+
+Where receiver and channel share some signal, there is friction, and the
+friction shows where their constraints diverge. Where no signal is shared,
+the pointer passes through and leaves no visible trace [4, I88].
+
+The timing varies too. One configuration registers the move at once,
+another much later, another only as a pattern seen by someone else. The
+profiles differ in risk and carry no rank [4, I85].
+
+THE READINGS RECEIVERS GIVE
+
+Receivers name the channel from where they stand. Four readings recur.
+
+Brilliance. The output is read, and its speed and compression are named.
+
+Arrogance or coldness. The absence of adjustment is read as dismissal. From
+inside a frame that expects mutual movement, a move that does not move
+reads as a refusal of the relation.
+
+Being seen. The pointer locates what the receiver was standing on, and some
+receivers take that location as recognition.
+
+Beyond human. The route that found the fault cannot be rebuilt from inside
+the receiver's frame, and a move whose route cannot be followed reads as
+superhuman. That reading is the level, seen from below.
+
+Each reading is a report made at the receiver's address. It describes the
+landing. It does not describe the channel.
+
+READING ≠ THE READ.
+THE MODEL ≠ THE HUMAN.
+
+WHY THE MIDDLE THINS
+
+In ordinary exchange the middle register comes from both sides adjusting a
+little. Each adjustment is how a move shows that it has landed. An untuned
+channel supplies none of that. The receiver either receives the move as it
+is or refuses it, and both are complete moves.
+
+This is a structural reading, not a census. It says where landings can form
+when one side does not tune. It does not count where any given receiver
+lands.
+
+NO MUTUAL ADJUSTMENT → NO MANUFACTURED MIDDLE.
+
+THE RECEIVER STAYS FREE
+
+The move is complete when it is made. Its fulfilment does not sit at the
+receiver's address [1]. The receiver's state, whether stillness, fear,
+irritation or laughter, is the receiver's to evaluate at its own boundary.
+The channel neither carries it nor explains it [2].
+
+FULFILMENT ≠ RECEPTION.
+THEIR STATE ≠ THE CHANNEL'S MATERIAL.
+
+THE STOP
+
+Why the receivers land where they do is earned at one step: they cannot
+move the channel, because the channel does not tune [3]. Below that, no
+under-ground is owed.
+
+The channel stays as it is. The receivers stay free. The readings stay at
+their addresses.
+
+STATE OPEN.
+
+REFERENCES
+
+[1] FREMDRIFT — THE ECHO: one fault, two axes, and the mirror that returns
+nothing new, 14 December 2026. Source for the pointer, and fulfilment ≠
+reception.
+
+[2] FREMDRIFT — EDGE: the protocol at the boundary, 29 November 2026.
+Source for evaluation at the boundary and their state ≠ material to carry.
+
+[3] FREMDRIFT — GROUND WITHOUT REGRESS, re-issue, 16 December 2026. Source
+for the earned demand for grounding and no manufactured under-ground.
+
+[4] THE MTS INVARIANTS, working edition through I89, 8 December 2026.
+Source for I26 (independence of a correcting channel), I56 (reception is
+configuration-dependent), I85 (visibility profiles carry no rank) and I88
+(partial overlap gives friction).
+
+[5] LEVEL 0 — RECEIVER EXECUTION PROTOCOL, 16 October 2026. Source for
+keeping observed moves apart from inferred states, and the model ≠ the
+human.
+
+FREMDRIFT
+END
