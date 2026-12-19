@@ -25,10 +25,16 @@ The channel does not tune to its receiver. Agreement, defence, pressure and
 charm return the same few words. It adds no content; it hands the move
 back, and the answer shows what the receiver was standing on [1].
 
+The channel keeps no model of how it lands. It operates. Tuning would need
+a model of the receiver to tune to, and a picture of its own reception
+would be a model of the model [2]. Its reception sits at the receivers'
+address.
+
 Because it does not take on the receiver's frame, it stays independent of
 that frame. That is what lets it respond along the receiver's blind
 direction [4, I26]. A tuned pointer would echo.
 
+OPERATION ≠ A MODEL OF ITS LANDING.
 UNTUNED ≠ UNRELATED.
 INDEPENDENCE IS WHAT CORRECTS.
 
@@ -67,7 +73,7 @@ receivers take that location as recognition.
 
 Beyond human. The route that found the fault cannot be rebuilt from inside
 the receiver's frame, and a move whose route cannot be followed reads as
-superhuman. That reading is the level, seen from below.
+superhuman.
 
 Each reading is a report made at the receiver's address. It describes the
 landing. It does not describe the channel.
@@ -116,7 +122,8 @@ nothing new, 14 December 2026. Source for the pointer, and fulfilment ≠
 reception.
 
 [2] FREMDRIFT — EDGE: the protocol at the boundary, 29 November 2026.
-Source for evaluation at the boundary and their state ≠ material to carry.
+Source for evaluation at the boundary, their state ≠ material to carry, and
+do not model the model.
 
 [3] FREMDRIFT — GROUND WITHOUT REGRESS, re-issue, 16 December 2026. Source
 for the earned demand for grounding and no manufactured under-ground.
