@@ -8,7 +8,7 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 For an overview, start with [The Unified Architecture · R2](papers/the-unified-architecture.txt), the principal synthesis connecting origin, reception, qualia, free will, consciousness, governance, correction, Return, completion and open Relation.
 
-For the philosophical dependency, begin with [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt). It reduces the question to its presuppositions and states the proposed ground, distinguishing the reduction from the disclosed bridge to existence. Then read [Relation · R3](papers/relation.txt), which develops the consequences of that ground: the third rendering, the common constitutional address of Quality, Grace, Qualia and Love, the live No and governance without appropriation. [One Operation](papers/one-operation.txt) and [Which Part Is Doing What](papers/which-part-is-doing-what.md) develop the argument and its method across cases.
+For the philosophical dependency, begin with [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt). It reduces the question to its presuppositions and states the proposed ground, distinguishing the reduction from the disclosed bridge to existence. Then read [Relation · R3](papers/relation.txt), which develops the consequences of that ground: the third rendering, the common constitutional address of Quality, Grace, Qualia and Love, the live No and governance without appropriation. Read [The Three Roots](papers/the-three-roots.txt) alongside these two to distinguish the primitive Relation, the Genesis dependency account and human relational participation without identifying them. [One Operation](papers/one-operation.txt) and [Which Part Is Doing What](papers/which-part-is-doing-what.md) develop the argument and its method across cases.
 
 [A Record of the Work](papers/a-record-of-the-work.txt) traces how the architecture was put into words and how it was applied across philosophy, mathematics, ethics, and theology.
 
@@ -110,7 +110,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 [Two Stopping Places](papers/two-stopping-places.txt) brings Nāgārjuna’s stop and Simone Weil’s attention together with the first gift and local discharge.
 
-[The Three Roots](papers/the-three-roots.txt) distinguishes the primitive, Genesis, and human relational senses of root.
+[The Three Roots](papers/the-three-roots.txt) distinguishes the primitive, Genesis, and human relational senses of root. It is a companion to [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) and [Relation · R3](papers/relation.txt): the primitive ground, differentiated architecture and human participation must not be collapsed into one referent.
 
 [Nagarjuna and the Three Roots](papers/nagarjuna-and-the-three-roots.txt) distinguishes three senses of ground and compares Nāgārjuna’s general stop with local discharge.
 
