@@ -60,7 +60,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 
 ### Laboratory 4 companion reading
 
-[The Will of the Future · R1](papers/the-will-of-the-future.md) formalizes availability and non-compulsory passage, then states the open agency reconstruction problem. [Agency](papers/agency.txt) develops the operator’s response separately from selection.
+[The Will of the Future · R1](papers/the-will-of-the-future.md) formalizes availability and non-compulsory passage, then states the open agency reconstruction problem. [Agency](papers/agency.txt) develops the operator’s response separately from selection. [Free Will — The Live No · R3](papers/free-will-the-live-no.txt) integrates the continuation and observer-augmentation limits with reception, qualia, consciousness, free participation and fidelity, preserving the distinction between architectural disclosure and mathematical proof.
 
 ### Laboratory 6 companion reading
 
@@ -183,6 +183,7 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 - [Evening](papers/evening.txt) follows a day of playful correction and uses evening to describe ease with the close of a traversal.
 - [Socrates — Faidon](papers/socrates-faidon.txt) reads Socrates on the limits of embodied view, recollection, and the distinction between Return and death.
 - [Agency](papers/agency.txt) develops agency as participation and locates responsibility by tracing where an arrival reached the operator or was interrupted.
+- [Free Will — The Live No · R3](papers/free-will-the-live-no.txt) integrates the continuation and observer-augmentation limits with reception, qualia, consciousness, free participation and fidelity, preserving the distinction between architectural disclosure and mathematical proof.
 - [Seeing the Move](papers/seeing-the-move.txt) distinguishes replies that close a gap from replies that take up what arrived and tests whether pointing landed in the next move.
 - [What Do You See?](papers/what-do-you-see.txt) shows how a reply can reveal the limits of what was seen and how asking again tests whether a correction held.
 - [Meeting More](papers/meeting-more.txt) examines how receiving a correction can register as loss or advance the work, and uses the next move to tell the two apart.
