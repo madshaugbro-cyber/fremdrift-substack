@@ -6,16 +6,19 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 ## Reading path
 
-Start with [The Unified Architecture · R2](papers/the-unified-architecture.txt), the principal synthesis connecting origin, reception, qualia, free will, consciousness, governance, correction, Return, completion and open Relation. Continue with [Relation · R3](papers/relation.txt) for the third rendering and the common constitutional address of Quality, Grace, Qualia and Love, together with the live No and governance without appropriation. Then read [One Operation](papers/one-operation.txt) for the argument in four cases and [Which Part Is Doing What](papers/which-part-is-doing-what.md) for the method that connects them.
+For an overview, start with [The Unified Architecture · R2](papers/the-unified-architecture.txt), the principal synthesis connecting origin, reception, qualia, free will, consciousness, governance, correction, Return, completion and open Relation.
+
+For the philosophical dependency, begin with [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt). It reduces the question to its presuppositions and states the proposed ground, distinguishing the reduction from the disclosed bridge to existence. Then read [Relation · R3](papers/relation.txt), which develops the consequences of that ground: the third rendering, the common constitutional address of Quality, Grace, Qualia and Love, the live No and governance without appropriation. [One Operation](papers/one-operation.txt) and [Which Part Is Doing What](papers/which-part-is-doing-what.md) develop the argument and its method across cases.
 
 [A Record of the Work](papers/a-record-of-the-work.txt) traces how the architecture was put into words and how it was applied across philosophy, mathematics, ethics, and theology.
 
 ### Follow the philosophical argument
 
-1. [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) distinguishes what the question presupposes from what the proposed ground claims about existence.
-2. [The Limit Stays at Its Address](papers/the-limit-stays-at-its-address.txt) tests what Wittgenstein’s dissolutions can establish.
-3. [Consciousness Is Not Required](papers/consciousness-is-not-required.txt) asks whether operation needs a self-model. [Undefined and Fundamental](papers/undefined-and-fundamental.txt) applies that definition to claims about what is fundamental.
-4. [Before the Word](papers/before-the-word.txt) follows the distinction between operation and its explanation through reception, action, and source attribution.
+1. [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) — the ground: distinguishes the question’s presupposed conditions of intelligibility from the disclosed claim about existence.
+2. [Relation · R3](papers/relation.txt) — the philosophical consequences of the ground, retaining distinction without separation and participation without appropriation.
+3. [The Limit Stays at Its Address](papers/the-limit-stays-at-its-address.txt) tests what Wittgenstein’s dissolutions can establish.
+4. [Consciousness Is Not Required](papers/consciousness-is-not-required.txt) asks whether operation needs a self-model. [Undefined and Fundamental](papers/undefined-and-fundamental.txt) applies that definition to claims about what is fundamental.
+5. [Before the Word](papers/before-the-word.txt) follows the distinction between operation and its explanation through reception, action, and source attribution.
 
 ### Follow the architecture and its applications
 
