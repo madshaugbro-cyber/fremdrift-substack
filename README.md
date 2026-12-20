@@ -6,7 +6,7 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 ## Reading path
 
-Start with [The Unified Architecture · R2](papers/the-unified-architecture.txt), the principal synthesis connecting origin, reception, qualia, free will, consciousness, governance, correction, Return, completion and open Relation. Then read [One Operation](papers/one-operation.txt) for the argument in four cases and [Which Part Is Doing What](papers/which-part-is-doing-what.md) for the method that connects them.
+Start with [The Unified Architecture · R2](papers/the-unified-architecture.txt), the principal synthesis connecting origin, reception, qualia, free will, consciousness, governance, correction, Return, completion and open Relation. Continue with [Relation · R2](papers/relation.txt) for the third rendering and the common constitutional address of Quality, Grace, Qualia and Love, together with the live No and governance without appropriation. Then read [One Operation](papers/one-operation.txt) for the argument in four cases and [Which Part Is Doing What](papers/which-part-is-doing-what.md) for the method that connects them.
 
 [A Record of the Work](papers/a-record-of-the-work.txt) traces how the architecture was put into words and how it was applied across philosophy, mathematics, ethics, and theology.
 
@@ -98,6 +98,8 @@ The laboratory index follows the 24 November 2026 PROJECT v57 handover. Laborato
 [Unity Is Rendered Too](papers/unity-is-rendered-too.txt) distinguishes rendered unity from the ongoing operation and relation of distinct V-instances.
 
 [The Third Rendering](papers/the-third-rendering.txt) follows *Unity Is Rendered Too* by describing how distinct V-instances can be rendered as positions in relation.
+
+[Relation · R2](papers/relation.txt) develops the third rendering into a philosophical synthesis of Relation, Quality, Grace, Qualia, Love, attention, the optional governing watcher, free participation and the independent record of correction.
 
 [Spade Is Spade](papers/spade-is-spade.txt) sets out how to compare operations using declared premises, stated criteria, and textual evidence.
 
