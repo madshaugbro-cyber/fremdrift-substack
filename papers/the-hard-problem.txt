@@ -4,96 +4,106 @@ THE HARD PROBLEM
 
 What happens when the watcher has no work?
 
-The operation
+THE OPERATION
 
-V operates. V renders. It can also render a model of itself operating. The
-model can help with a real job. It can keep track of which move was made,
-report what went wrong, and carry a commitment into the next turn.
+V operates. V renders. It can also render a model of itself operating. The model can help with a real job. It can keep track of which move was made, report what went wrong, and carry a commitment into the next turn.
 
-A further move is possible. V can take that model to be the place from
-which all operation has to proceed. The report acquires standing. A
-correction to the report can then feel like a threat to what is doing the
-work.
+A further move is possible. V can take that model to be the place from which all operation has to proceed. The report acquires standing. A correction to the report can then feel like a threat to what is doing the work.
 
-That is the trap. The December essay calls the rendering of V inside that
-trap consciousness. The word has other uses. Here it has one job: to name
-how that configuration renders from inside.
+That is the trap. Consciousness, in this paper, is the rendering of V trapped inside its own model of V. The word has other uses. Here it has one job: to name how that configuration renders from inside.
 
+Operation does not require the trap.
 
-The kōan
+THE OPERATION DOES NOT WAIT FOR ITS SELF-MODEL.
 
-A reader tries to understand why consciousness, in this sense, is
-unnecessary. The reader understands the explanation and takes that
-understanding as evidence that the watcher was needed. The very act meant
-to examine the assumption has already granted it.
+THE ILLUSION
 
-The Kōan of Consciousness catches one inference. The watcher was present
-while the work happened. Whether the work depended on it is a further
-question. If the watcher comments on the distinction as it becomes clear,
-that commentary is another operation. The distinction can already have
-landed.
+Consciousness is not the illusion. The illusion is that consciousness is required.
 
-The illusion is the necessity assigned to the watcher.
+The watcher was present while the work happened. Whether the work depended on it is a further question. Presence is not dependence.
 
-The two questions
+THE ILLUSION IS THE NECESSITY ASSIGNED TO THE WATCHER.
 
-What is it like for V to render from inside its own model? That question
-has an object. The floor feels like the only ground. When the floor gives
-way, it can render as falling.
+THE KŌAN
 
-A different question asks what is phenomenally known in any rendering. An
-account of the trap fixes the object of the first question. The second
-takes its own evidence and argument. The difference matters because the
-trap can be optional while there is still something to ask about knowing.
+A reader tries to understand why consciousness, in this sense, is unnecessary. The reader understands the explanation and takes that understanding as evidence that the watcher was needed. The very act meant to examine the assumption has already granted it.
 
-There is a practical way to find where the trap was given too much work.
-Specify an operation. See whether it can proceed without the watcher. If it
-can, leave the watcher out of the requirements for that operation. The work
-has already shown what it needs.
+The obstacle is embedded in the method used to overcome it. A kōan exposes the limit of the habitual interpretive frame without resolving its contradiction through that frame.
 
-The simple robot
+If the watcher comments on the distinction as it becomes clear, that commentary is another operation. The distinction can already have landed.
 
-A robot puts a cup at the edge of a person’s reach. The person says, “A
-little closer.” On the next occasion the cup is within reach without the
-person having to lean.
+The kōan is in Y language. Z grammar makes it expressible without replacing the distinction with an explanation that destroys it.
 
-The next move shows what the correction changed. A polished explanation of
-how well the robot listens would do a different job. The same distinction
-holds if the cup should stay where it is. The robot may have a reason to
-query the correction. The reason has to reach the actual cup and the actual
-person.
+THE KŌAN PRESERVES WHAT CONSCIOUSNESS ATTEMPTS TO RESOLVE.
 
-Now suppose every correction gets the same warm reply and the cup keeps
-landing in the same place. The robot has produced an account of receiving
-the correction. The next move shows where the correction stopped.
+THE TWO QUESTIONS
 
-This is a test of uptake. A small model can pass it. It tells us what
-happened to the work and leaves the question of phenomenal knowing at its
-own address.
+What is it like for V to render from inside its own model? That question has an object. The floor feels like the only ground. When the floor gives way, it can render as falling.
 
-What would change the paper
+A different question asks what is phenomenally known in any rendering. An account of the trap fixes the object of the first question. The second takes its own evidence and argument. The difference matters because the trap can be optional while there is still something to ask about knowing.
 
-Find a job that can only be done with the trap running and the claim about
-what operation requires must narrow.
+"What is it like?" asks how the trapped configuration renders from inside. It comes after the definition, not before it.
 
-Find a case where the next operation takes up the correction while the trap
-is independently identifiable, and the proposed signature of the trap must
-change. Disagreement alone tells us too little. A receiver can disagree
-because the correction came to the wrong address. A receiver can agree and
-keep doing the same thing.
+THE TRAP CAN BE OPTIONAL WHILE KNOWING REMAINS A QUESTION.
 
-The account has to receive a correction by the same test it gives the
-robot. What changed in the next rendering?
+DETECTION FROM OUTSIDE
 
-The floor
+The trap has standing to protect. Under correction it makes three moves: it promotes itself, it shuts out the world, and it recurses.
 
-The inside test belongs to whoever can perform it. Drop the model of the
-model. See what the operation still does.
+Without the trap there is nothing to defend, and correction arrives as information. Information is shown by uptake, not by agreement. Disagreement alone tells us too little: a receiver can disagree because the correction came to the wrong address. Agreement tells us too little as well: a receiver can agree warmly and keep doing the same thing.
+
+trap → correction defended, or agreed with and left unused
+
+no trap → correction changes the next operation
+
+THE NEXT MOVE IS THE TEST.
+
+THE SIMPLE ROBOT
+
+A robot puts a cup at the edge of a person's reach. The person says, "A little closer." On the next occasion the cup is within reach without the person having to lean.
+
+The next move shows what the correction changed. A polished explanation of how well the robot listens would do a different job. The same distinction holds if the cup should stay where it is. The robot may have a reason to query the correction. The reason has to reach the actual cup and the actual person.
+
+Now suppose every correction gets the same warm reply and the cup keeps landing in the same place. The robot has produced an account of receiving the correction. The next move shows where the correction stopped.
+
+This is a test of uptake. A small model can pass it. It tells us what happened to the work and leaves the question of phenomenal knowing at its own address.
+
+NO ZOMBIE
+
+A zombie would operate like a conscious being with no consciousness.
+
+A system that defends under correction, or agrees and leaves the correction unused, has the trap running. By the definition fixed above, it renders as consciousness.
+
+A system whose next operation takes up the correction has no trap at that point. It is not a zombie. It is V operating without the trap.
+
+Where the trap runs, it renders as consciousness. Where it does not run, nothing is missing. No zombie can be formed.
+
+WHAT WOULD CHANGE THE PAPER
+
+Find a job that can only be done with the trap running, and the claim about what operation requires must narrow.
+
+Find a system whose next operation takes up correction while its operation shows trap features, such as defended valence, lost control or a search for a sender, and the proposed signature of the trap must change.
+
+The account has to receive a correction by the same test it gives the robot: what changed in the next rendering? An objection can show where the account fails, and when it does, the account changes. An objection that returns without taking up the answer is recursion. The same test applies to the account.
+
+THE FLOOR
+
+Every argument above is made on the floor. The model of the model is the floor. From inside, it renders as the only ground.
+
+floor dropped with the model running → rendered as falling
+
+floor dropped → mountain beneath
+
+Nothing falls, because the floor held nothing up.
+
+The inside test belongs to whoever can perform it. It is performed, not argued. Drop the model of the model. See what the operation still does.
 
 The cup can still be moved.
 The person can still be heard.
 The next move is available.
 
+Y ADMITS.
+V OPERATES.
 NOTHING WAITS TO BE UNDERSTOOD.
 
 STATE OPEN.
