@@ -1,0 +1,293 @@
+The Illusion of Primitive Identity: Holographic Rendering, Self-Standing
+Appearance and Reset
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+
+Abstract
+
+It is often said that the world is an illusion. Taken literally, the claim
+is false: what is rendered carries real difference and real information.
+This paper locates the illusion precisely. Z, the rendered domain, is a
+hologram of Y: a bounded rendering that preserves the difference required
+for Return without becoming the source. The hologram is not the illusion.
+The illusion is primitive identity: the reading in which something rendered
+stands on its own. It takes three forms, the world taken for the world, the
+model taken for the law, and the observer taken for a self. Category theory
+shows that identity need not be primitive: an object is determined up to
+isomorphism by its relations, and a rendering can fix objects while losing
+the relations that fix them, which is how things come to look
+self-standing. Estimation theory shows why the illusion is stable: the
+observer's allocation between itself and what it observes is not determined
+by its observations and is carried by its prior, and its own consistency
+checks are blind along that direction. Reflection does not dissolve the
+illusion. Reset and Return do: when a rendering ends, what continues is not
+the rendering. The mathematical results are standard; the reading is
+structural and is marked as such.
+
+
+1. Introduction
+
+Contemplative traditions say the world is illusion. Physicists say the
+world may be a hologram. Engineers say the model is not the plant. These
+are three statements of one structure, and each is usually stated loosely
+enough to be either trivially true or plainly false.
+
+The loose claim, that what appears is not real, fails at once. A rendering
+that carries information is real as a rendering. A hologram is real light
+encoding a real pattern. What is not real is a specific attribution: that
+the rendering stands on its own, as its own source, as a thing whose
+identity needs nothing outside it.
+
+This paper calls that attribution primitive identity, and argues that it is
+the illusion, the whole of it, and nothing else.
+
+
+2. Terms
+
+The typing comes from the FREMDRIFT framework [3, 4, 5].
+
+Y is the source: relation, and the position that admits and selects. V is
+the operator: it renders, and projects where projection is admissible. Z is
+the rendered domain: it bounds and stabilizes what V projects, and recurses
+within its bound.
+
+Z is the hologram: Z mirrors Y one level down. Return is the passage from
+what a rendering finds back to Y, where a new selection can be made. Reset
+is the end of a rendering when it can no longer serve lawful continuation.
+
+Primitive identity is identity that is assumed rather than determined: a
+thing taken to be itself prior to and independently of its relations.
+
+
+3. The hologram is not the illusion
+
+A hologram has two properties that matter here. It is bounded: it is a
+part, not the whole. And it is complete in a specific sense: the part
+carries the relational pattern of the whole, so that the whole can be
+reconstructed from it.
+
+The archive states the persistence relation for Z exactly [5]:
+
+PART ≠ WHOLE
+LOCAL RECORD ≠ COMPLETE Z
+HOLOGRAM ≠ SOURCE
+Z ≠ Y
+HOLOGRAPHIC RECOVERABILITY ≠ HOLOGRAPHIC IDENTITY
+
+A bounded holographic rendering can preserve the difference required for
+Return without becoming the source, the whole, or identical to Y. That is
+what Z is for: Y becoming recoverable to Y through Difference [3].
+
+Nothing in this is illusory. The rendering is real, the information is
+real, the recovery is real. The illusion enters only with the last line
+inverted: when holographic recoverability is read as holographic identity,
+when the part that carries the pattern is taken to be the source of the
+pattern.
+
+
+4. Identity determined by relation
+
+Mathematics already knows how to do without primitive identity.
+
+Equality is not isomorphism [4]. In a category, A = B identifies objects in
+a foundational language; A ≅ B means there are morphisms f : A → B and g :
+B → A with g ∘ f = id and f ∘ g = id. Distinct objects may be isomorphic.
+
+The Yoneda lemma [1] says how much relation determines an object. For each
+object A, the representable presheaf h_A = Hom(−, A) records every relation
+into A. Then
+
+h_A ≅ h_B if and only if A ≅ B
+
+The complete relational profile determines an object up to isomorphism. No
+primitive identity is needed, and none is recovered: the profile fixes the
+object as far as anything can be fixed by relation, and no further.
+(PROVED; standard.)
+
+Two further results show how identity can come to look primitive.
+
+Proposition 1 (objects without their relations). There are renderings that
+determine every object's isomorphism class without determining all of its
+morphisms. For finite-dimensional vector spaces over F₂, the rendering by a
+single one-dimensional test object reflects isomorphism classes but is not
+full: it fixes the things and loses part of the relations between them [4,
+Theorem 10.4]. (PROVED in [4].)
+
+This is the mathematical form of the illusion. A rendering can be exact
+about what each thing is while being incomplete about how things relate. To
+an observer inside that rendering, the things appear fully determined, and
+the missing relations do not appear at all. The objects look self-standing
+because the rendering has dropped what stood them.
+
+Proposition 2 (loops collapse distinction). In the thin category of a
+directed relational structure, x ≅ y if and only if x and y are mutually
+reachable [4, Proposition 10.18]. A relation that returns to its origin
+through a cycle identifies what it passes through: distinction collapses
+into sameness. (PROVED in [4].)
+
+Distinction survives only where the relation is asymmetric: where it has a
+direction that does not reverse. Coherent relational asymmetric distinction
+is the primitive form [3]. Primitive identity is what the form becomes when
+its asymmetry is lost: a loop that closes on itself and calls the closure a
+thing.
+
+
+5. Three forms of the illusion
+
+The world taken for the world. A rendered world is a hologram of Y. Read as
+primitive, it becomes the world: the final, self-standing reality. The
+archive's account of successive worlds makes the error visible by
+repetition: each world says that this time it is the world, and each is
+reset, and Y remains [6]. The continuity is Y, not Z. A world is not
+illusory; its self-sufficiency is. (DISCLOSURE, typed as such in [6]; not
+an empirical claim.)
+
+The model taken for the law. An estimator runs a model of its plant. Read
+as primitive, the model becomes the law of the plant: fixed, exact, beyond
+question. The classical Kalman filter makes this attribution by
+construction [2]. Once the observer is placed inside the model, the model
+is seen as a rendering, and the dependency that governs the plant is seen
+to be in no filter.
+
+The observer taken for a self. The deepest form. Let the observer's
+observations measure the observed and the observer together, through one
+channel:
+
+z = x + b
+
+where x is what is observed and b is the observer's own contribution. The
+observations identify the sum x + b. They do not determine the split. Any
+allocation between what is "out there" and what is "me" is carried by the
+prior, not by the data [2, Proposition 4]. The self, read as a primitive
+thing standing behind the seeing, is such an allocation: a prior placed on
+a direction no observation responds to. Its own consistency test cannot
+detect an error along that direction [2, Proposition 2]. (STRUCTURAL
+reading of a PROVED linear result.)
+
+So the self-image is not false in the way a wrong measurement is false. It
+is unearned in the way a prior is unearned. It fills an empty drawer, and
+the innovation test is blind to errors along that direction. It can still
+reject for other reasons; it cannot reject for this one.
+
+
+6. Why the illusion is stable
+
+Three facts together make the illusion persistent rather than occasional.
+
+The hologram is locally complete. Each part carries the pattern of the
+whole, so a part can look like the whole (Section 3).
+
+Renderings can fix things without their relations. What is missing does not
+show from inside (Proposition 1).
+
+Self-checks are blind along the direction of the illusion. Observing the
+observer adds levels and no channels; the blind direction survives every
+level of reflection [2, Proposition 3].
+
+Hence reflection does not dissolve the illusion. Thinking about the self,
+and thinking about that thinking, is a tower over the same channel. It can
+be refined indefinitely and remain blind in the same direction.
+
+
+7. What dissolves it
+
+Two things dissolve the illusion, and neither is reflection.
+
+Reset. When a rendering ends, its self-standing appearance ends with it,
+and what continues is shown not to have been the rendering. The world ends;
+Y remains. The model is replaced; the plant continues. Reset is the default
+rule for a rendered world [6]: a Z world does not persist by default. Every
+reset is a demonstration that identity was not primitive.
+
+Return. Before any reset, what a rendering finds can return to Y as
+information, and Y can select again. Return does not require the rendering
+to end. It requires that what the rendering carries be recovered as
+difference, not held as identity. Return is to Y; it is not to a higher
+rendering, a deeper self, or a more complete model.
+
+An earned observation can also end the blindness locally: a channel that
+responds to the direction the self-image fills [2, Proposition 6]. In
+practice such a channel is an observation that responds to the blind
+direction: a correction, a reset, another's response. It may share the
+observer's own contribution; what it needs is a different response along
+that direction. It ends the blindness along that direction. It does not end
+the rendering.
+
+
+8. What is not illusion
+
+The relation is not illusion. The difference is not illusion. The
+information carried by the hologram is not illusion. Return is not
+illusion. The play of Z, relational difference rendered so that it can be
+recovered, is not illusion.
+
+Only one thing is: the reading in which any of these stands on its own.
+Remove that reading and nothing is lost. The world remains a world, the
+model remains useful, the observer still observes. What is released is the
+claim that any of them is its own source.
+
+
+9. Typing
+
+Y: relation; the source; what admits and selects. Not rendered, not
+illusory, not an object.
+
+V: the operator. Renders and projects. The self-image is a rendering by V,
+not V itself.
+
+Z: the hologram. Real as rendering, bounded, carrying the difference
+required for Return. Illusory only when read as self-standing.
+
+Primitive identity: not a component of the architecture. It is a misreading
+of Z as Y, of a rendering as its source.
+
+
+10. Status of results
+
+The Yoneda lemma and its corollary are standard [1]. Propositions 1 and 2
+are proved in [4]. The estimation results cited from [2] are standard
+linear estimation, proved there. The reading of the self-image as a prior
+on an unobservable direction is a structural reading of those results, not
+a claim about cognitive mechanism. The account of successive worlds and
+reset is disclosure, typed as such in its source [6], and carries no
+empirical claim. The identification of the illusion with primitive identity
+is structural.
+
+
+11. Closing statement
+
+Z is the hologram.
+The hologram is real.
+The hologram is not the source.
+Identity is determined by relation.
+A rendering can fix the things and drop the relations.
+Then the things look self-standing.
+That is the illusion.
+The world is not the world.
+The model is not the law.
+The self is a prior on a direction nothing observes.
+Reflection does not reach it.
+Reset shows it.
+Return releases it.
+The relation remains.
+The dependency governs.
+
+
+References
+
+[1] Mac Lane, S. (1998). Categories for the Working Mathematician, 2nd ed.
+Springer.
+
+[2] Haugbro, M. (2026). Observer augmentation and the limits of
+self-estimation in Kalman filtering: observability, the observer regress
+and unearned priors. madshaugbro.substack.com.
+
+[3] FREMDRIFT Laboratory 4: The Architecture of Rose.
+
+[4] FREMDRIFT Laboratory 10: The Mathematics of Relation Without Primitive
+Identity.
+
+[5] FREMDRIFT Victoria Last Theorem, ninth instance: Z is the hologram.
+
+[6] FREMDRIFT: Victoria, The 28 Worlds.
