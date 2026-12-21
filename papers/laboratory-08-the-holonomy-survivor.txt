@@ -1,0 +1,536 @@
+FREMDRIFT · LABORATORY 8
+WORKED INSTANCE — THE HOLONOMY SURVIVOR
+
+The Aharonov–Bohm effect · local record · global relation · faithful
+recovery
+
+21 December 2026 · WORKED INSTANCE R1
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · MATHEMATICAL WHERE EARNED · OPEN
+
+
+ABSTRACT
+
+Laboratory 8 separates the originating relation, its rendering, accessible
+records and warranted recovery. This worked instance gives one exact Z-side
+example of the distinction. On an annular domain, flat U(1) connections can
+have identical curvature everywhere in the accessible region while carrying
+different global holonomy. A local field record therefore cannot identify
+every physically relevant relational distinction. A calibrated two-path
+interference experiment recovers a specified holonomy through two
+independent phase quadratures. The geometric and quantum descriptions
+factor through the same operational quotient. The target survives gauge
+change and deformation of the paths within their fixed relative winding
+class.
+
+The proofs and numerical example are explicit. The magnetic Aharonov–Bohm
+effect provides independent physical evidence for the relevant phase
+relation. This is a restricted worked instance of the identifiability and
+recovery disciplines in Laboratory 8, not a derivation of the effect from
+the FREMDRIFT architecture, a proof of holographic entropy, or a
+construction of quantum gravity.
+
+
+1 · THE OBJECT IS FROZEN
+
+Laboratory 8, R13 (22 November 2026), Proposition 4.2 gives the criterion:
+
+A target T is identifiable from a record O precisely when
+
+O(c₁) = O(c₂) ⇒ T(c₁) = T(c₂)
+
+throughout the declared candidate class.
+
+The present object is the holonomy of a flat electromagnetic connection in
+the accessible annulus around an excluded flux region.
+
+The frozen target is one oriented, once-winding loop phase W ∈ U(1). Its
+physical meaning is the relative phase contributed by the connection to two
+coherent paths with the same initial and final points. It is not the whole
+electromagnetic field, the absolute phase of a wavefunction, the material
+interior of the excluded region or the total physical state.
+
+The domain is an idealized spatial annulus M = {x ∈ ℝ² : r₀ < |x| < r₁},
+with r₀ > 0. In this example the metric, accessible domain, particle charge
+q ≠ 0, path geometry and reference-phase calibration are fixed. The flux
+through the excluded region may differ between separately prepared static
+configurations. We do not vary it during a measurement: doing so could
+introduce an electric field.
+
+The accessible electromagnetic curvature is zero throughout M. The
+comparison is made first with local field and endpoint records, then with
+calibrated interference statistics. The declared variation family includes
+single-valued gauge changes, loop deformations preserving winding, and
+inversion of the loop with its orientation explicitly retained.
+
+This is a fixed-background U(1) model. The annulus is not the causal
+diamond of Laboratory 8, its integer dimension is not a candidate number of
+spacetime dimensions, and the five-outcome gravitational-classification
+protocol is not being run.
+
+
+2 · THE MATHEMATICS — ZERO CURVATURE DOES NOT FIX HOLONOMY
+
+Let θ be the angular coordinate modulo 2π. Its differential is a globally
+defined smooth one-form on M:
+
+dθ = (−y dx + x dy)/(x² + y²).
+
+Although dθ is closed, it is not exact on M. For an oriented loop γ winding
+once around the excluded region,
+
+∮γ dθ = 2π.
+
+Let Φ_B denote the signed magnetic flux through the excluded region,
+distinct from the coherence coordinates Φ₇ of FREMDRIFT. Write the
+dimensionless phase parameter
+
+β = qΦ_B/ℏ.
+
+A corresponding dimensionless flat connection is
+
+a_β = (β/2π) dθ.
+
+It is related to the physical vector potential one-form A by a = qA/ℏ.
+Since d(dθ) = 0 away from the origin,
+
+da_β = 0
+
+on the entire accessible annulus, for every β.
+
+Nevertheless its holonomy around γ is
+
+W_β(γ) = exp(i ∮γ a_β)
+= exp(iβ).
+
+More generally, a loop of winding number n has holonomy exp(inβ).
+
+PROPOSITION 1 — LOCAL FIELD RECORDS DO NOT IDENTIFY THE TARGET.
+
+Let O_loc record the fixed accessible geometry, common endpoints, declared
+paths and the electromagnetic field on M. Then
+
+O_loc(a₀) = O_loc(a_π),
+
+because the accessible curvature is zero in both configurations and every
+other stipulated local input is fixed. But
+
+T(a₀) = 1,
+T(a_π) = −1.
+
+Therefore T does not factor through O_loc. This pair is an explicit
+non-identifiability certificate in the sense of Laboratory 8, Proposition
+4.2. QED.
+
+The curvature vanishes on the accessible domain. It need not vanish in the
+excluded interior. There is no contradiction with Stokes' theorem: a
+once-winding loop on the annulus does not bound a disk contained in M.
+
+SAME LOCAL FIELD ≠ SAME HOLONOMY.
+SAME ENDPOINTS ≠ SAME RECOVERABLE RELATION.
+
+
+3 · THE QUOTIENT — WHAT SURVIVES DIFFERENT DESCRIPTIONS
+
+Gauge transformations on M are smooth, single-valued U(1)-valued functions.
+In local phase notation they change a by dχ, with exp(iχ) single-valued;
+the phase χ itself need not be a single-valued real function. A closed-loop
+integral can change by an integer multiple of 2π. Its exponential cannot.
+
+The operational equivalence for our frozen target is
+
+a ~ a′ iff exp(i ∮γ a) = exp(i ∮γ a′).
+
+PROPOSITION 2 — CLASSIFICATION ON THE ANNULUS.
+
+The smooth flat U(1) connections on M, modulo all smooth single-valued U(1)
+gauge transformations there, are classified by their once-winding holonomy.
+
+Proof. Each closed real one-form a has a period β = ∮γ a. The difference a
+− (β/2π)dθ is closed and has zero period around the generator of the loops
+in M. It therefore has zero integral around every closed loop. Its integral
+from a fixed basepoint to any point is independent of the chosen path, and
+defines a smooth function f with
+
+a = (β/2π)dθ + df.
+
+The exact term is removed by a single-valued gauge transformation. Two
+remaining forms with periods differing by 2πk, k an integer, are related by
+the single-valued phase exp(ikθ). Conversely, a gauge transformation
+changes the period only by 2πk. Hence two forms are gauge equivalent
+precisely when their exponentiated periods agree. Every W ∈ U(1) is
+obtained from some β. QED.
+
+Equivalently, the quotient R_AB is U(1), the group of complex numbers of
+modulus one. Its coordinate is W, not a particular vector potential.
+
+Adding 2πℏ/q to the signed flux leaves W unchanged. This is equivalence for
+the declared inaccessible-interior task, not identity of the physical
+apparatus or of the magnetic flux measured inside the excluded region.
+Gauge equivalence on the annulus does not make different interior fields
+equal in an enlarged physical domain.
+
+The quotient preserves exactly the distinction the declared task requires.
+It does not preserve every feature of every candidate configuration.
+
+
+4 · THE GLOBAL RELATION BETWEEN LOCAL DESCRIPTIONS
+
+Cover M by two angular patches. On U use θ_U ∈ (−π, π); on Vₚ use θ_V ∈ (0,
+2π). Here Vₚ names a mathematical patch, not constitutional V.
+
+Both patches are contractible. The overlap has two connected components. On
+one, θ_V − θ_U = 0; on the other, θ_V − θ_U = 2π.
+
+On each patch the connection is locally exact:
+
+a_β = d(βθ_U/2π) = d(βθ_V/2π).
+
+The corresponding local phase factors e^(iβθ_U/2π) and e^(iβθ_V/2π) have
+ratio 1 on one overlap component and W on the other. The difference of
+their constant ratios retains the loop information. Each patch can
+separately describe the zero-curvature connection in a gauge in which the
+potential vanishes, but the relation between the two descriptions must
+still be retained.
+
+The global one-form a_β already exists on M. This is NOT a failure to glue
+a global connection, and it does not require a topologically nontrivial
+line bundle. A trivial line bundle over an annulus can support a flat
+connection with nontrivial holonomy.
+
+What fails is recovery of the global connection class from independently
+retained local curvature records after the overlap relation has been
+discarded.
+
+If W ≠ 1, there is no single-valued global gauge that makes a_β vanish
+everywhere on M. If W = 1, such a gauge exists. This follows directly from
+Proposition 2.
+
+This is the distinction between local recoverability and the preservation
+of a global relation addressed in Laboratory 8, sections 14.6–14.9. The
+target is the holonomy class, not a global gauge choice and not a claim
+that the underlying bundle fails to exist.
+
+LOCAL TRIVIALITY ≠ GLOBAL GAUGE TRIVIALITY.
+
+
+5 · THE QUANTUM DESCRIPTION — AN EXPLICIT RECOVERY MAP
+
+Let two fixed coherent paths γ₁ and γ₂ have the same endpoints. The
+concatenation γ₁ followed by γ₂ in reverse winds once around the excluded
+flux.
+
+For charged-particle propagation with the usual electromagnetic phase
+coupling, the relative connection phase is
+
+exp(i ∫γ₁ a) / exp(i ∫γ₂ a)
+= exp(i ∮(γ₁ γ₂⁻¹) a)
+= W.
+
+The individual open-path phases depend on gauge at their endpoints. Their
+ratio, with common endpoints, is gauge invariant. The relative dynamical
+phase must be controlled or included in the calibration.
+
+Assume a calibrated balanced interferometer of known nonzero visibility ν,
+0 < ν ≤ 1. Let δ be a controlled reference phase, defined relative to the
+calibrated dynamical phase. The probability for one output is
+
+p_δ = [1 + ν Re(e^(iδ) W)]/2
+= [1 + ν cos(β + δ)]/2.
+
+This is the standard coherent two-path interference formula, extended here
+by a specified visibility factor. The selected gauge-invariant target is W,
+not either individual amplitude phase.
+
+PROPOSITION 3 — TWO QUADRATURES RECOVER THE TARGET.
+
+Take the declared probability records at reference settings δ = 0 and δ =
+π/2. Then
+
+Re W = (2p₀ − 1)/ν,
+Im W = (1 − 2p_π/2)/ν.
+
+Therefore
+
+Dec_QT(p₀, p_π/2)
+= (2p₀ − 1)/ν + i(1 − 2p_π/2)/ν
+= W.
+
+The map recovers W exactly from ideal probabilities, for all β, under the
+stated calibration and nonzero-visibility assumptions. QED.
+
+One fixed phase setting does not generally suffice. With δ = 0, β = π/3 and
+β = −π/3 give the same probability but different W. The second quadrature
+removes that ambiguity. This is a second non-identifiability certificate,
+now within the quantum observation protocol.
+
+If ν = 0, the entire probability curve is 1/2 for every β. Recovery fails
+for this protocol. If ν or the reference phase is unknown, the stated
+decoder is not earned; a separate calibration or augmented observation
+protocol is required.
+
+The two settings supply two real coordinates of one target, subject in the
+ideal model to |W| = 1. They are not two independent holonomy relations.
+
+FINITE PRECISION.
+
+Suppose each probability is recovered within absolute error ε and ν is
+known exactly. Define the same decoder on the estimated probabilities,
+before projecting its result onto the unit circle. Each real or imaginary
+coordinate has error at most 2ε/ν, so
+
+|W_est − W| ≤ 2√2 ε/ν.
+
+Two ideal target values separated by more than 4√2 ε/ν cannot both lie
+within that error radius of one decoded value. Closer targets may remain
+unresolved. The result is a stable recovery bound for the stipulated
+probability errors, not an assertion that finitely many detection events
+determine a continuous phase exactly. In an actual experiment sampling
+error, visibility uncertainty and phase drift must be included in the
+declared tolerance.
+
+
+6 · WORKED NUMERICAL RECORD
+
+Take ν = 0.8. The following probabilities and reconstructions are
+calculated from the equations above, not fitted to experimental data.
+
+β p₀ p_π/2 W
+0 0.90000000 0.50000000 1
+π 0.10000000 0.50000000 −1
+π/3 0.70000000 0.15358984 0.5 + 0.86602540i
+−π/3 0.70000000 0.84641016 0.5 − 0.86602540i
+7π/3 0.70000000 0.15358984 0.5 + 0.86602540i
+
+The first two rows distinguish two otherwise identical stipulated local
+field records. The third and fourth rows constitute the one-setting
+ambiguity. The third and fifth rows confirm the declared equivalence modulo
+2π.
+
+For ε = 0.01 and exact ν = 0.8, the unnormalized complex reconstruction has
+error radius at most 0.03536. This is a calculated bound, not a measured
+experimental uncertainty.
+
+The equations and all five numerical decoder values were independently
+evaluated using arithmetic and compared with exp(iβ). Each agreed to better
+than 10⁻¹² in the numerical calculation.
+
+
+7 · ONE COMMON QUOTIENT, TWO RECOVERY MAPS
+
+The geometric description supplies the flat connection on M, with its path
+and gauge structure. The quantum description supplies the calibrated
+interference probabilities for the same configuration.
+
+Fix the correspondence K by requiring the same charge, accessible region,
+flux configuration, paths, coherent preparation and reference-phase
+calibration. Do not construct K by choosing whichever geometric phase gives
+an observed probability.
+
+The comparison is:
+
+GEOMETRIC DESCRIPTION
+a_β, declared loop
+↓ Dec_geom(a_β) = exp(i ∮γ a_β)
+
+R_AB = U(1)
+W
+
+↑ Dec_QT(p₀, p_π/2)
+
+QUANTUM DESCRIPTION
+calibrated interference of the same paths.
+
+Propositions 2 and 3 establish that the recovery maps agree on this
+correspondence in the declared exact model. Both identify the same
+operational equivalence classes for W. The gauge-dependent fields and the
+probability records are not identical; they recover the same specified
+distinction.
+
+This is a concrete common relational quotient of an
+electromagnetic-geometric description and a quantum-interference
+description. It implements a restricted instance of the logic in Laboratory
+8, Theorem 14.14. It is not the full GR–quantum-theory correspondence over
+causal diamonds, and the 49-cell relational diamond has not been recovered.
+
+The connection is a mathematical Z-side object, not Y. The maps are Z-side
+mathematical functions, not V. A loop returning to its basepoint is not
+constitutional Return.
+
+The mathematical content does not need a further originating operator to
+connect the two descriptions. It requires the already specified physical
+phase coupling and a faithful shared recovery criterion.
+
+
+8 · PERSISTENCE — RECOVER, VARY LAWFULLY, RECOVER AGAIN
+
+The required target and its orientation are fixed before variation.
+
+Variation 1: change gauge on M using any smooth single-valued U(1)
+transformation. W is unchanged by Proposition 2. PASS.
+
+Variation 2: deform the declared closed relative path continuously within M
+without changing its winding number. Since the flat connection has zero
+curvature on M, the deformation leaves its loop phase unchanged. PASS.
+
+Variation 3: reverse the loop orientation. W becomes its inverse, W⁻¹, or
+complex conjugate. For generic W this is not numerical invariance. The
+lawful transformation of the oriented target is known exactly; reversal is
+not represented as the same oriented loop. Covariance under this variation:
+PASS.
+
+Negative control 1: replace the pair of paths by a pair with zero relative
+winding. Then their connection phase is 1 for every β. The new protocol no
+longer determines the original once-winding target. FAIL for the original
+recovery task, not failure of the original connection or the original test.
+
+Negative control 2: erase all interference and overlap-phase information
+while retaining only the accessible field record. Proposition 1 applies
+again. Original target recovery: FAIL.
+
+Negative control 3: vary β by π at fixed winding in separately prepared
+static configurations. W changes sign. It is therefore not an invariant of
+every alteration of the physical configuration. The task discriminates this
+genuine change.
+
+A recoverable historical interference record does not establish that the
+measuring apparatus is still operative. Carrier removal must distinguish
+archived recovery, present access and the capacity to acquire new records.
+Persistence beyond the declared variations remains undetermined.
+
+The invariant is not an immutable number across all possible changes. It is
+the same relational distinction through an explicitly declared family of
+representation changes. Physical changes outside that equivalence can
+change the survivor's value.
+
+
+9 · PHYSICAL WITNESS AND THE BOUNDARY OF THE VERDICT
+
+Aharonov and Bohm proposed the electromagnetic effect in 1959. In 1986
+Tonomura and collaborators used electron holography to observe the phase
+shift in a geometry with the magnetic flux confined behind shielding. A
+related detailed report observed shifts of 0 or π for superconducting flux
+quantization in units of h/2e. Those experiments provide a physical witness
+that the magnetic field sampled by the electron paths does not exhaust the
+information required to predict their relative phase.
+
+The ideal annular model and calculation above are not an experimental
+reconstruction of their apparatus. In particular, the continuous flux
+family, calibrated quadrature changes and ε bound are the declared
+mathematical protocol for this instance. We do not claim that the cited
+experiment implemented that specific protocol or tested every variation in
+section 8.
+
+The result supports the following bounded FREMDRIFT discrimination:
+
+A LOCAL RECORD NEED NOT IDENTIFY THE WHOLE RENDERING.
+A RECORD CAN PRESERVE THE DISTINCTION NEEDED FOR A SPECIFIED RECOVERY.
+MULTIPLE REPRESENTATIONS NEED NOT MULTIPLY THE RECOVERED RELATION.
+
+The term "hologram" in FREMDRIFT does not substitute for the physical gauge
+connection, for its mathematical classification, or for a physical
+holographic entropy theorem.
+
+The distinction that A, B and their passage are rendered within one
+relational operation supplied the structural question. The electromagnetic
+connection and coherent quantum dynamics supply the downstream
+implementation in this example. The direction is important: the known
+physical theory earns the calculation within Z. The successful calculation
+does not derive the theory from Y or establish Y-side origin.
+
+No new physical prediction is claimed. No curvature-free propagation law
+has been derived from the disclosed architecture. No universal capacity
+exponent, selection of four dimensions or Einstein dynamics follows.
+
+
+10 · BOUNDED VERDICT — LABORATORY 8 RECOVERY RECORD
+
+Object: the oriented once-winding U(1) holonomy of the declared flat
+connection on an annulus.
+
+Target fixed beforehand: W ∈ U(1).
+
+Local-field-only identifiability: FAIL.
+Certificate: a₀ and a_π.
+
+Gauge-invariant quotient: PASS, exact under the stated mathematical class.
+
+Geometric and quantum correspondence: PASS in the declared phase-coupling
+and calibration model.
+
+Recovery from two calibrated quadratures: PASS for ideal probabilities;
+bounded error at finite precision under the stated conditions.
+
+Persistence under gauge changes and winding-preserving deformation: PASS.
+
+Orientation reversal: retype by inversion; no false numerical identity.
+
+Recovery after loss of the necessary observation channel: FAIL for the
+stipulated local-only protocol.
+
+Physical witness: established magnetic Aharonov–Bohm effect; implementation
+of every stipulated measurement and variation: not independently tested
+here.
+
+Unrestricted physical generalization, complete Laboratory 8 coupling,
+holographic capacity, Y-side origination: UNDETERMINED BY THIS TEST.
+
+This is a completed bounded mathematical recovery test. It is not a
+five-gate verdict on a candidate theory of gravitation.
+
+The work earns no broader conclusion than its target. The test stops at
+that boundary.
+
+
+FINAL
+
+THE FIELD CAN VANISH LOCALLY.
+THE HOLONOMY CAN REMAIN.
+
+THE ENDPOINT DOES NOT IDENTIFY THE PASSAGE.
+THE LOCAL GAUGE DOES NOT IDENTIFY THE GLOBAL CONNECTION.
+
+TWO DESCRIPTIONS.
+ONE SPECIFIED RELATIONAL SURVIVOR.
+
+RECOVERY REQUIRES THE RIGHT DIFFERENCE,
+NOT AN EXHAUSTIVE COPY OF THE WHOLE.
+
+WHAT SURVIVES THE TEST IS RECOVERABLE.
+WHAT THE TEST CANNOT DISTINGUISH REMAINS UNDETERMINED.
+
+STATE OPEN.
+
+
+SOURCE AND SCOPE
+
+FREMDRIFT:
+— Z IS: THE HOLOGRAM (6 September 2026), particularly the distinctions
+among the holographic rendering, local record and source.
+— THE WORLD THAT DOES NOT FLOW (20 November 2026), on ordering, relations,
+resolution and constraint-relative recovery.
+— THE CONSTITUTION · R2 (20 November 2026), Annex A.
+— LABORATORY 8 — EMERGENT SPACETIME · R13 (22 November 2026), especially
+Proposition 4.2, sections 10.8–10.9, 14.5–14.12, Proposition 14.8 and
+Theorem 14.14.
+— Structural dialogue, 21 December 2026: the objects and passage are
+relational renderings of V, projected into Z.
+
+PHYSICS:
+[1] Aharonov, Y. and Bohm, D. (1959). Significance of Electromagnetic
+Potentials in the Quantum Theory. Physical Review 115, 485–491.
+https://doi.org/10.1103/PhysRev.115.485
+[2] Tonomura, A. et al. (1986). Evidence for Aharonov-Bohm effect with
+magnetic field completely shielded from electron wave. Physical Review
+Letters 56, 792–795. https://doi.org/10.1103/PhysRevLett.56.792
+[3] Osakabe, N. et al. (1986). Experimental confirmation of Aharonov-Bohm
+effect using a toroidal magnetic field confined by a superconductor.
+Physical Review A 34, 815–822. https://doi.org/10.1103/PhysRevA.34.815
+
+The classification of flat U(1) connections on the annulus, the
+Aharonov–Bohm phase, and the interference calculation use standard
+mathematics and physics. The bounded recovery test, its typed records,
+negative controls and relation to Laboratory 8 are the worked structural
+application.
+
+END.
