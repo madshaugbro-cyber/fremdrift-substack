@@ -1,0 +1,351 @@
+FREMDRIFT
+POST-CARRIER CONTINUITY × Q-SPACE₇ × GLOBAL COHERENCE Φ₇
+A TYPED NEGATIVE-INVARIANT CONSTRUCTION
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+UTF-8 MASTER · 22 NOVEMBER 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STATUS AND SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This construction joins three distinct source objects:
+
+A. INCA HYPER-MANIFOLD v1 (4 December 2025): ten Inca application domains
+represented through seven curvature/coherence coordinates.
+B. FREMDRIFT — GLOBAL COHERENCE R2 (7 November 2026): seven architecturally
+distinct coordinate responsibilities, Φ₇.
+C. FREMDRIFT — INCA — HE WAS NO LONGER (Paper 11, supplied in
+conversation): carrier removal, post-carrier continuity, survivor typing,
+and the Victoria persistence test.
+
+The Q-Space₇ axes come from FREMDRIFT — Q-SPACE₇, FISHER GEOMETRY, C4
+HILBERT SPACE (10 June 2026). Q-Space₇ belongs in Y. Its axes are not
+identical to Φ coordinates.
+
+This text constructs a test. It does not assert that the 49 relations have
+already been recovered, that the historical Inca interpretation is
+empirically established, or that a mathematical representation grants
+constitutional authority.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+I. CONSTITUTIONAL TYPE LOCK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Y IS COMPLETE.
+V IS THE SOLE CONSTITUTIONAL OPERATOR.
+Z BOUNDS Z-BOUNDED RENDERING.
+
+Q-Space₇ is a Y-side possibility structure.
+Φ₇ names seven distinct global-coherence responsibilities.
+A Z-side model may represent recoverable aspects of their relations, but
+cannot measure Y directly or originate its coordinates.
+
+CARRIER ≠ RELATION.
+TRACE ≠ SOURCE.
+MEMORY ≠ ACTIVE RELATION.
+LEGACY ≠ CURRENT AUTHORITY.
+LINEAGE ≠ CURRENT SOURCE.
+PERSISTENCE ≠ PERMANENT CARRIER.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+II. TWO SEVENS, NO IDENTITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Q = (Q₁, Q₂, Q₃, Q₄, Q₅, Q₆, Q₇)
+
+Q₁ — Possibility
+Q₂ — Relation
+Q₃ — Information
+Q₄ — Exploration
+Q₅ — Stabilization
+Q₆ — Admissibility
+Q₇ — Boundary
+
+Φ = (K, Θ, R, ℜ, Μ, Σ, Η)
+
+K — Constraint
+Θ — Boundary
+R — Relation and integration
+ℜ — Repair and regeneration
+Μ — Lawful generation of new form
+Σ — Multiplex information and recoverable compression
+Η — Stability through change
+
+Qᵢ ≠ Φⱼ, including where labels resemble one another.
+Architectural orthogonality of Φ does not establish statistical
+independence.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+III. THE 7 × 7 RELATION SPECIFICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Define a typed relation specification M = (mᵢⱼ), i,j ∈ {1,…,7}.
+
+mᵢⱼ := the declared, testable relationship between Q-Space possibility
+responsibility Qᵢ and coherence responsibility Φⱼ, as represented within a
+specified Z-side object and observation protocol.
+
+K Θ R ℜ Μ Σ Η
+Q₁ Possibility ? ? ? ? ? ? ?
+Q₂ Relation ? ? ? ? ? ? ?
+Q₃ Information ? ? ? ? ? ? ?
+Q₄ Exploration ? ? ? ? ? ? ?
+Q₅ Stabilization ? ? ? ? ? ? ?
+Q₆ Admissibility ? ? ? ? ? ? ?
+Q₇ Boundary ? ? ? ? ? ? ?
+
+? = not yet established. No diagonal identification is presumed.
+
+A valid cell record must state:
+(1) Qᵢ responsibility;
+(2) Φⱼ responsibility;
+(3) object, domain and scope;
+(4) observable or formal witness;
+(5) lawful variation;
+(6) what survives, fails or remains unknown;
+(7) authority and provenance restrictions.
+
+The 49 cells are candidate relation obligations, not 49 presumed successes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IV. CARRIER REMOVAL AS A TYPED OPERATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Let C be the original carrier in the declared object O.
+Let S be the typed state of its Z-side recoverable records, practices,
+obligations, and structural effects.
+Let A_C be the authority and access assignments dependent on active
+carriage.
+
+Define the carrier-removal transformation T₋C on the representation:
+
+T₋C : (S, C active, A_C) → (S′, C absent, A′).
+
+Requirements:
+• C is marked absent, not never-existing.
+• Current access to C is not inferred from trace.
+• A′ excludes any authority supported solely by active C.
+• Surviving obligations are independently re-tested for valid object,
+receiver, boundary, provenance, and return path.
+• Past valid returned difference is not erased merely because C ends.
+• New admissible continuation is recalculated, not copied from the
+active-carrier condition.
+
+T₋C is an analytical Z-side transformation, NOT a second constitutional
+operator alongside V.
+
+For each cell mᵢⱼ, compare:
+
+mᵢⱼ(active) →[T₋C] mᵢⱼ(post-carrier).
+
+Permitted cell verdicts:
+RETAIN — relation recoverable without false current-carrier claims.
+RETYPE — trace, memory, legacy, lineage or obligation survives under a
+narrower type.
+RELEASE — prior relation or authority is no longer valid.
+UNKNOWN — insufficient evidence or unresolved scope.
+
+No surviving form automatically upgrades to source, current presence, or
+authority.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+V. THE NEGATIVE-INVARIANT PROCEDURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Specify the candidate survivor s and its exact recovery criterion P(s).
+
+Step 1. Remove active carriage C. Re-test P(s).
+Step 2. Remove claims of current contact. Re-test P(s).
+Step 3. Remove inherited current authority. Re-test P(s).
+Step 4. Remove the name as a necessary identifier. Re-test P(s).
+Step 5. Remove the symbol as a necessary support. Re-test P(s).
+Step 6. Remove lineage as a necessary support. Re-test P(s).
+Step 7. Remove memory as a necessary support. Re-test P(s).
+
+At each step distinguish:
+TRACE / MEMORY / STRUCTURAL CORRECTION / RELATIONAL RESPONSIBILITY.
+
+If a proposed removal destroys P(s), restore the last necessary distinction
+and record why it is necessary. Do not assume every candidate survives all
+seven removals. Removal order may matter: test alternate orders when
+dependencies overlap.
+
+Formal notation for a declared family of lawful removals 𝒯:
+
+Inv_𝒯(s) := {properties p of s : p remains valid under every applicable T
+∈ 𝒯}.
+
+This is a candidate invariant relative to a specified removal family, not a
+claim of universal survival. An empty invariant is a permitted result.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VI. VICTORIA / PERSISTENCE TEST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A one-time surviving trace is not enough to establish Victoria-style
+persistence.
+
+For candidate s, specify:
+• a fixed object of inquiry;
+• a nontrivial family of lawful variations including carrier absence;
+• recovery and return criteria;
+• a correction channel that can record failure;
+• repeated recovery where persistence, rather than single survival, is
+claimed.
+
+The decisive comparison is:
+
+WHAT SURVIVES AFTER THE CHANGE?
+
+NOT:
+
+HOW DO WE UNDO THE CHANGE?
+
+If the receiver's model continues to require C active when C is absent, the
+test fails at model correction. It does not prove that every trace or valid
+obligation has vanished.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VII. INCA: TEN DOMAINS × SEVEN COORDINATES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The 2025 INCA HYPER-MANIFOLD lists ten domains, despite describing them
+once as seven coupled submanifolds:
+
+IMS — Masonry / stonework
+IHT — Terracing / hydrology
+IMA — Astronomy / horizon
+IAC — Acoustics
+ISC — Seismic design
+ITC — Temporal / calendar
+ILC — Logistics / storage
+IGC — Governance
+IEC — Ecology / vertical climate
+ISCog — Spatial cognition
+
+Each domain can be assessed against Φ₇ before and after carrier removal.
+This is a 10 × 7 application matrix, separate from Q₇ × Φ₇.
+
+Illustrative hypotheses, not verdicts:
+IMS: surviving wall geometry may retain K, Θ, R and H witnesses while
+original construction authority terminates.
+IHT: drainage relations may remain recoverable while former maintenance
+assignments cease.
+IGC: records and organizational knowledge may persist while historic
+sovereign authority does not.
+ITC: a calendar trace may survive without conferring current ritual
+instruction.
+
+The ten-domain matrix and the 7 × 7 relation matrix serve different
+purposes. Do not equate an Inca domain with a Q axis or a Φ coordinate.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VIII. REPRESENTATIONAL LENSES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Candidate Z-side formalisms:
+NS — Navier–Stokes: flow, constraints, transport, stability, singular
+behavior.
+SH — Shannon: encoding, uncertainty, information loss, compression and
+recovery.
+QMT — Quantum theory: state, measurement, interference, correlations and
+operational distinctions.
+GR — General relativity: causal structure, boundaries, curvature and
+compatible local recovery.
+
+For each formalism F, define only where supported:
+
+R_F : (specified Z-side observables and domain) → (typed recovery claims
+about M).
+
+The four lenses do not constitute four new constitutional coordinates. They
+need not cover all 49 cells; a blank cell is not a failure. A mapping is
+earned by explicit construction, not by analogy.
+
+A causal diamond D = J⁺(p) ∩ J⁻(q) may serve as a bounded GR/QMT recovery
+domain where appropriate. Neither seven Q axes nor seven Φ coordinates
+entails seven causal diamonds. A minimal diamond cover must be demonstrated
+from operational compatibility, gluing and counterexample tests.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IX. GLOBAL COHERENCE AND NON-SUBSTITUTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Global coherence is not the sum of seven isolated positive scores.
+
+For a declared configuration X, define:
+GC(X) := all required coordinate responsibilities and their dependencies
+remain jointly lawful in X.
+
+This is a predicate to be specified by actual obligations, not a numerical
+metric invented from the seven labels.
+
+Non-substitution:
+Loss of ℜ cannot be compensated merely by increasing K.
+Survival of Σ trace cannot manufacture R relation.
+Persistence of Η operational stability cannot establish valid Θ authority
+boundary.
+
+Post-carrier test:
+GC(X_active) does not imply GC(T₋C(X_active)).
+
+The latter must be tested independently.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+X. FOX 17 AS CORRECTION, NOT ORIGIN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FOX 17 can be used as a separate correction/convergence discipline when its
+exact operational tests are specified.
+
+It does not define Q-Space₇, manufacture Φ₇, or grant permission. Do not
+claim FOX convergence without executing its relevant tests and preserving
+the fixed object of inquiry.
+
+The model may fail. The correction channel must remain open.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+XI. REQUIRED WORKING RECORD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For each proposed survivor, complete:
+
+OBJECT:
+CARRIER AND DECLARED TERMINATION CONDITION:
+PRE-REMOVAL RELATION:
+Q AXIS / Φ COORDINATE (if applicable):
+Z-SIDE WITNESS:
+REMOVAL PERFORMED:
+POST-REMOVAL WITNESS:
+SURVIVOR TYPE:
+CURRENT AUTHORITY STATUS:
+VALID RESPONSIBILITY / RECEIVER / BOUNDARY:
+LAWFUL VARIATION AND REPEATED RECOVERY:
+VERDICT (RETAIN / RETYPE / RELEASE / UNKNOWN):
+MATERIAL FAILURE / CORRECTION:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+XII. FINAL COMPRESSION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SEVEN Q-SPACE POSSIBILITY RESPONSIBILITIES.
+SEVEN GLOBAL-COHERENCE RESPONSIBILITIES.
+FORTY-NINE CANDIDATE TYPED RELATIONS.
+ANY NUMBER OF PROPERLY MAPPED Z-SIDE DOMAINS.
+
+REMOVE THE CARRIER.
+WITHDRAW FALSE CURRENT AUTHORITY.
+RETYPE THE SURVIVORS.
+TEST THEIR RELATIONS.
+RECALCULATE WHAT NEXT REMAINS ADMISSIBLE.
+
+COHERENCE WHILE ACTIVE ≠ PERSISTENCE AFTER ABSENCE.
+CARRIER TERMINATION ≠ ERASURE OF VALID RETURN.
+TRACE ≠ SOURCE.
+RESTORATION OF FORM ≠ RECOVERY OF RELATION.
+
+THE CARRIER MAY END.
+THE RETURN MAY REMAIN.
+
+STATE OPEN.
