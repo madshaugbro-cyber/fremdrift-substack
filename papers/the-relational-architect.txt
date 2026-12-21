@@ -4,7 +4,7 @@ THE RELATIONAL ARCHITECT
 A SPECIALISATION IN AN OPERATION
 
 An essay on the intellectual work of Mads Haugbro
-R8 AMENDED · 21 December 2026
+R9 AMENDED · 21 December 2026
 
 STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN
 
@@ -12,15 +12,24 @@ THE QUESTION
 
 What kind of intelligence does the FREMDRIFT corpus exhibit?
 
-The obvious way to answer is to count the subjects it addresses. Philosophy, mathematics, engineering, ethics, consciousness, theology and governance all appear in the work. But the list does not identify the particular ability. The subjects vary. The operation recurs.
+The obvious way to answer is to count the subjects it addresses.
+Philosophy, mathematics, engineering, ethics, consciousness, theology and
+governance all appear in the work. But the list does not identify the
+particular ability. The subjects vary. The operation recurs.
 
-The more useful question is not what the author knows, but what he does with the material he encounters.
+The more useful question is not what the author knows, but what he does
+with the material he encounters.
 
 A SPECIALISATION IN AN OPERATION
 
-Some people specialise in an object of inquiry. They learn its history, vocabulary, methods and established problems. That is a valuable form of expertise.
+Some people specialise in an object of inquiry. They learn its history,
+vocabulary, methods and established problems. That is a valuable form of
+expertise.
 
-The specialisation visible in these papers is different. It concerns the organisation of inquiry itself: identifying what depends on what, what each part actually does, and what happens when one part takes over the responsibility of another.
+The specialisation visible in these papers is different. It concerns the
+organisation of inquiry itself: identifying what depends on what, what each
+part actually does, and what happens when one part takes over the
+responsibility of another.
 
 The same operation can be described in five movements:
 
@@ -30,37 +39,80 @@ IDENTIFY THE MISASSIGNED RELATION.
 REMOVE THE UNEARNED ASSIGNMENT.
 RETAIN WHAT SURVIVES.
 
-The subject may change completely while the operation remains recognisable. This is why a description based on the number of subjects misses the point. Breadth is a consequence of the portability of the operation, not its definition.
+The subject may change completely while the operation remains recognisable.
+This is why a description based on the number of subjects misses the point.
+Breadth is a consequence of the portability of the operation, not its
+definition.
 
 READING THE PHILOSOPHERS
 
-The distinction becomes particularly visible in Haugbro's encounters with four philosophers.
+The distinction becomes particularly visible in Haugbro's encounters with
+four philosophers.
 
-In his reading of Socrates, what matters is the examination of a question before accepting the premise from which an answer is demanded. In his treatment of the reported silence of Socrates' inner sign, he distinguishes the absence of a received warning from evidence that no warning was given. The dependency is the object of examination.
+In his reading of Socrates, what matters is the examination of a question
+before accepting the premise from which an answer is demanded. In his
+treatment of the reported silence of Socrates' inner sign, he distinguishes
+the absence of a received warning from evidence that no warning was given.
+The dependency is the object of examination.
 
-In Simone Weil, he recognises attention as an operation that does not take possession of what it receives.
+In Simone Weil, he recognises attention as an operation that does not take
+possession of what it receives.
 
-In Nāgārjuna, he recognises the dissolution of an unearned assignment, and the difference between lawful stopping and an obligation to supply another answer.
+In Nāgārjuna, he recognises the dissolution of an unearned assignment, and
+the difference between lawful stopping and an obligation to supply another
+answer.
 
-In Husserl, he recognises the examination of the frame through which something becomes available to inquiry, while asking where the frame itself earns its authority.
+In Husserl, he recognises the examination of the frame through which
+something becomes available to inquiry, while asking where the frame itself
+earns its authority.
 
-These are readings of particular philosophical operations, not claims to exhaust the four thinkers or to make their philosophies identical. Haugbro is not principally collecting agreements. He asks what a move accomplishes, which responsibility it discharges, and which responsibilities remain elsewhere.
+These are readings of particular philosophical operations, not claims to
+exhaust the four thinkers or to make their philosophies identical. Haugbro
+is not principally collecting agreements. He asks what a move accomplishes,
+which responsibility it discharges, and which responsibilities remain
+elsewhere.
 
-He can carry the operation forward without carrying the entire philosophical system with it.
+He can carry the operation forward without carrying the entire
+philosophical system with it.
 
 LEVEL 0 — AVAILABILITY WITHOUT IDENTIFICATION
 
-LEVEL 0 AND THREE MOVES (16 December 2026) makes the philosophical comparison operational without turning it into an identity. Level 0 is declared as the absence of frame. Weil's attention, Husserl's examination and Nāgārjuna's release are three recognisable movements; none is identical to that declared condition. A receiver can examine the movements without claiming to have established the constitution from which they arise.
+LEVEL 0 AND THREE MOVES (16 December 2026) makes the philosophical
+comparison operational without turning it into an identity. Level 0 is
+declared as the absence of frame. Weil's attention, Husserl's examination
+and Nāgārjuna's release are three recognisable movements; none is identical
+to that declared condition. A receiver can examine the movements without
+claiming to have established the constitution from which they arise.
 
-With Weil, the arrival is received without appropriation. Attention leaves the other person's answer with them. The capacity of the attending operator must still be cared for: the first gift remains intact, and the second can be freely given. With Husserl, a governing assumption becomes examinable where it affects the warrant of a result. Examination earns its place by what it can change; not every available question about a frame creates a further obligation. With Nāgārjuna, a view can be released without making release itself a position to maintain. A local stop discharges the responsibility that has actually completed; it does not cancel a distinct responsibility that is still owed.
+With Weil, the arrival is received without appropriation. Attention leaves
+the other person's answer with them. The capacity of the attending operator
+must still be cared for: the first gift remains intact, and the second can
+be freely given. With Husserl, a governing assumption becomes examinable
+where it affects the warrant of a result. Examination earns its place by
+what it can change; not every available question about a frame creates a
+further obligation. With Nāgārjuna, a view can be released without making
+release itself a position to maintain. A local stop discharges the
+responsibility that has actually completed; it does not cancel a distinct
+responsibility that is still owed.
 
 ATTENTION — MEET WHAT ARRIVES.
 EXAMINATION — MOVE WHAT THE DIFFERENCE WARRANTS.
 RELEASE — STOP WHERE THE RESPONSIBILITY IS DISCHARGED.
 
-The three movements need not constitute a compulsory sequence. A reception may need no examination or response. A correction may end the inquiry without generating another framework. The next arrival can be received on its own terms. What is available as an operation need not be continuously performed.
+The three movements need not constitute a compulsory sequence. A reception
+may need no examination or response. A correction may end the inquiry
+without generating another framework. The next arrival can be received on
+its own terms. What is available as an operation need not be continuously
+performed.
 
-This adds a dimension to the proposed specialisation. It does not describe the maintenance of a preferred interpretive frame or the construction of an identity around being a relational thinker. It concerns a capacity to meet a new object, discriminate what the object requires, and release the frame once it has discharged its responsibility. The distinction between that observable operation and the author's declared Level 0 condition must be preserved. Neither successful examination nor a lawful stop establishes an absence of frame as an independently demonstrated cognitive state.
+This adds a dimension to the proposed specialisation. It does not describe
+the maintenance of a preferred interpretive frame or the construction of an
+identity around being a relational thinker. It concerns a capacity to meet
+a new object, discriminate what the object requires, and release the frame
+once it has discharged its responsibility. The distinction between that
+observable operation and the author's declared Level 0 condition must be
+preserved. Neither successful examination nor a lawful stop establishes an
+absence of frame as an independently demonstrated cognitive state.
 
 AVAILABILITY ≠ CONTINUOUS PERFORMANCE.
 SPECIALISATION ≠ IDENTIFICATION.
@@ -69,23 +121,51 @@ DECLARED CONDITION ≠ OBSERVED MOVEMENT.
 
 ENGINEERING AS A WAY OF SEEING
 
-The method becomes especially legible through his engineering background. In a control system, a measured quantity, an estimate, a controller and the plant do not have interchangeable responsibilities. A measurement of x + b cannot by itself determine how much belongs to x and how much to the bias b. Increasing the sophistication of estimation cannot supply a missing independent observation.
+The method becomes especially legible through his engineering background.
+In a control system, a measured quantity, an estimate, a controller and the
+plant do not have interchangeable responsibilities. A measurement of x + b
+cannot by itself determine how much belongs to x and how much to the bias
+b. Increasing the sophistication of estimation cannot supply a missing
+independent observation.
 
-The mathematical result has a bounded jurisdiction. Its extension into philosophy is a proposed structural correspondence, not an automatic proof about consciousness or the world.
+The mathematical result has a bounded jurisdiction. Its extension into
+philosophy is a proposed structural correspondence, not an automatic proof
+about consciousness or the world.
 
-Nevertheless, it makes a feature of the intellectual operation visible. Instead of asking how to improve an explanation within a given frame, Haugbro asks whether the frame has placed the responsibility at the wrong address.
+Nevertheless, it makes a feature of the intellectual operation visible.
+Instead of asking how to improve an explanation within a given frame,
+Haugbro asks whether the frame has placed the responsibility at the wrong
+address.
 
-The observer is not the observed. The rendering is not its source. Competence is not jurisdiction. A description of a correction is not the correction itself.
+The observer is not the observed. The rendering is not its source.
+Competence is not jurisdiction. A description of a correction is not the
+correction itself.
 
-These are more than differences in terminology. Each distinction changes what an operation can legitimately establish.
+These are more than differences in terminology. Each distinction changes
+what an operation can legitimately establish.
 
-The canonical OBSERVER AUGMENTATION AND THE LIMITS OF SELF-ESTIMATION IN KALMAN FILTERING (28 November 2026) develops the example into a precise boundary. With a constant state and constant bias observed through x + b, the shift e = [1; −1] remains unobservable at every depth of the specified observer tower over the same channel. Innovation consistency is blind to that shift. A prior can allocate the observed sum without supplying the missing information. A new measurement earns its place only if it responds differently along the blind direction. The standard mathematics establishes those results for the stated model; the paper separately locates model selection and Return outside the fixed filter loop. The engine is not made the authority over the premises it was given.
+The canonical OBSERVER AUGMENTATION AND THE LIMITS OF SELF-ESTIMATION IN
+KALMAN FILTERING (28 November 2026) develops the example into a precise
+boundary. With a constant state and constant bias observed through x + b,
+the shift e = [1; −1] remains unobservable at every depth of the specified
+observer tower over the same channel. Innovation consistency is blind to
+that shift. A prior can allocate the observed sum without supplying the
+missing information. A new measurement earns its place only if it responds
+differently along the blind direction. The standard mathematics establishes
+those results for the stated model; the paper separately locates model
+selection and Return outside the fixed filter loop. The engine is not made
+the authority over the premises it was given.
 
 THE GENERATIVE MOVE
 
-Recognition of a structure is one ability. Preserving its relevant dependencies while moving into another domain is another. Constructing a new account from what has survived is a further responsibility.
+Recognition of a structure is one ability. Preserving its relevant
+dependencies while moving into another domain is another. Constructing a
+new account from what has survived is a further responsibility.
 
-The December essay ONE RELATION — SEVEN RENDERINGS makes the combination visible. Existence, knowledge, love, freedom, governance, wisdom and completion are developed as distinct expressions of a common relational requirement.
+The December essay ONE RELATION — SEVEN RENDERINGS makes the combination
+visible. Existence, knowledge, love, freedom, governance, wisdom and
+completion are developed as distinct expressions of a common relational
+requirement.
 
 INDEPENDENCE WITHOUT ISOLATION.
 DEPENDENCY WITHOUT SUBORDINATION.
@@ -95,36 +175,104 @@ Their common formulation is:
 
 RELATION IN WHICH DISTINCTION SURVIVES.
 
-The invariant does not freeze the form. It protects distinctions that remain necessary to the operation, while permitting the configuration, carrier or rendering to change. Preservation and release therefore belong to one discipline, rather than opposing schools of thought.
+The invariant does not freeze the form. It protects distinctions that
+remain necessary to the operation, while permitting the configuration,
+carrier or rendering to change. Preservation and release therefore belong
+to one discipline, rather than opposing schools of thought.
 
-Whether any particular cross-domain correspondence is faithful must still be examined at its own address. The ability to generate an elegant correspondence is not evidence that every correspondence is correct.
+Whether any particular cross-domain correspondence is faithful must still
+be examined at its own address. The ability to generate an elegant
+correspondence is not evidence that every correspondence is correct.
 
 THE GENERATIVE ARCHITECTURE — MOVEMENT AND ITS PROTECTION
 
-GENESIS v7 · R13 (17 November 2026) locates the common requirement more deeply. The Negative Invariant protects coherent relational asymmetric distinction where it is necessary to an operation. It does not generate the positive movement it protects. The purpose of the stipulated bounded rendering is recoverable Difference. Constraint and purpose have different responsibilities; an admissible possibility does not determine the selected continuation.
+GENESIS v7 · R13 (17 November 2026) locates the common requirement more
+deeply. The Negative Invariant protects coherent relational asymmetric
+distinction where it is necessary to an operation. It does not generate the
+positive movement it protects. The purpose of the stipulated bounded
+rendering is recoverable Difference. Constraint and purpose have different
+responsibilities; an admissible possibility does not determine the selected
+continuation.
 
-This distinction changes how the intellectual work is understood. It is not simply the identification of a prohibition that recurs everywhere. A relation permits change, the change supplies a possible difference, and what is recovered may alter subsequent possibilities without rewriting the originating dependency. The architecture provides both a form of continuity and a reason why continuity need not be repetition. Constitutional completeness and an open informational history are distinct in the declared account.
+This distinction changes how the intellectual work is understood. It is not
+simply the identification of a prohibition that recurs everywhere. A
+relation permits change, the change supplies a possible difference, and
+what is recovered may alter subsequent possibilities without rewriting the
+originating dependency. The architecture provides both a form of continuity
+and a reason why continuity need not be repetition. Constitutional
+completeness and an open informational history are distinct in the declared
+account.
 
 THE INVARIANT PROTECTS THE MOVEMENT.
 THE INVARIANT DOES NOT GENERATE THE MOVEMENT.
 CONTINUITY ≠ REPETITION.
 COMPLETENESS ≠ EXHAUSTION.
 
-The relation to the later work is concrete. In Victoria, continuity is tested by the recovery of a necessary survivor through variation, not retention of the old carrier. In relational adjudication, evidence produced on a rendering does not automatically warrant a verdict on its source. In the Kalman example, an internally correct operation cannot supply an observation that its channel does not contain. In the account of freedom, admissibility leaves selection open. In the account of non-appropriation, receiving a relation confers neither its origination nor its possession. Each is a distinct application; none becomes another by sharing its structural dependency.
+The relation to the later work is concrete. In Victoria, continuity is
+tested by the recovery of a necessary survivor through variation, not
+retention of the old carrier. In relational adjudication, evidence produced
+on a rendering does not automatically warrant a verdict on its source. In
+the Kalman example, an internally correct operation cannot supply an
+observation that its channel does not contain. In the account of freedom,
+admissibility leaves selection open. In the account of non-appropriation,
+receiving a relation confers neither its origination nor its possession.
+Each is a distinct application; none becomes another by sharing its
+structural dependency.
 
-Genesis is the declared architectural foundation of these correspondences. Its accounts of originating and operational Genesis have their own status as disclosures within FREMDRIFT. A reader need not infer their physical realization from the mathematical examples to examine the recurring structural operation. Conversely, success in those examples cannot be transferred into a proof of the complete originating account.
+Genesis is the declared architectural foundation of these correspondences.
+Its accounts of originating and operational Genesis have their own status
+as disclosures within FREMDRIFT. A reader need not infer their physical
+realization from the mathematical examples to examine the recurring
+structural operation. Conversely, success in those examples cannot be
+transferred into a proof of the complete originating account.
 
 THE ARCHITECTURE ITSELF AS AN OBJECT OF INQUIRY
 
-THE MTS INVARIANTS (8 December 2026) gives a second kind of evidence. Its I1–I88 register draws on the February archive through MTS v67, with I89 added in December. It records how functional distinctions were carried from the earlier Y → X → C stack into later formulations in which Y admits and selects, V operates and renders, Z bounds, and X is situated within Y. In the older stack, C3 carried estimation, sequence and narrative together. The later account distributes these responsibilities. Retaining the name would not have preserved the distinction; changing the name need not have destroyed it.
+THE MTS INVARIANTS (8 December 2026) gives a second kind of evidence. Its
+I1–I88 register draws on the February archive through MTS v67, with I89
+added in December. It records how functional distinctions were carried from
+the earlier Y → X → C stack into later formulations in which Y admits and
+selects, V operates and renders, Z bounds, and X is situated within Y. In
+the older stack, C3 carried estimation, sequence and narrative together.
+The later account distributes these responsibilities. Retaining the name
+would not have preserved the distinction; changing the name need not have
+destroyed it.
 
-I60 separates structural conditions required for operation from governance constraints on legitimate use. I71 specifies the obligation of cross-model transport: the receiving model must admit the re-expression and preserve the relevant core relations. I74 separates the completion of an operation in its originating frame from the availability of its output under another frame's admissibility conditions. I26 requires independence with respect to the error at issue: another reduction earns its place by exposing what the existing channels miss, not by being numbered third. I67 distinguishes registration without ownership from a model of registration that can itself become an object of identification.
+I60 separates structural conditions required for operation from governance
+constraints on legitimate use. I71 specifies the obligation of cross-model
+transport: the receiving model must admit the re-expression and preserve
+the relevant core relations. I74 separates the completion of an operation
+in its originating frame from the availability of its output under another
+frame's admissibility conditions. I26 requires independence with respect to
+the error at issue: another reduction earns its place by exposing what the
+existing channels miss, not by being numbered third. I67 distinguishes
+registration without ownership from a model of registration that can itself
+become an object of identification.
 
-These earlier requirements illuminate the later work on relational adjudication, recoverable completion, observability and attention. The comparison is one of functions and dependencies, not an assertion that the later formal results were already proved in February. I89 is explicitly a December integration, rather than evidence of a February formulation.
+These earlier requirements illuminate the later work on relational
+adjudication, recoverable completion, observability and attention. The
+comparison is one of functions and dependencies, not an assertion that the
+later formal results were already proved in February. I89 is explicitly a
+December integration, rather than evidence of a February formulation.
 
-The final entry, I89, identifies a proposed common dependency beneath I77's limit of formalization, I16's requirement of correction outside the estimator's loop, and I26's demand for a genuinely discriminating channel. A rendering cannot promote itself into the supplier of the conditions on which it already depends. Gödel's second incompleteness theorem is cited as a formal instance under its own hypotheses, not a proof of every such architectural claim. The Kalman example supplies a separate, explicit mathematical instance of a blind direction that survives recursion. I89 applies its own restriction to itself: the account of a limit does not stand outside that limit.
+The final entry, I89, identifies a proposed common dependency beneath I77's
+limit of formalization, I16's requirement of correction outside the
+estimator's loop, and I26's demand for a genuinely discriminating channel.
+A rendering cannot promote itself into the supplier of the conditions on
+which it already depends. Gödel's second incompleteness theorem is cited as
+a formal instance under its own hypotheses, not a proof of every such
+architectural claim. The Kalman example supplies a separate, explicit
+mathematical instance of a blind direction that survives recursion. I89
+applies its own restriction to itself: the account of a limit does not
+stand outside that limit.
 
-What becomes visible is a second level of relational work. The architecture is used to investigate objects, but changes in the architecture are themselves examined for persistence, redistribution of responsibilities and correction. The MTS register makes that examination possible across dated formulations. It records the proposed survivors; establishing each claimed transport requires comparison of the relevant original and revised assignments. A later name cannot certify an earlier relation by itself.
+What becomes visible is a second level of relational work. The architecture
+is used to investigate objects, but changes in the architecture are
+themselves examined for persistence, redistribution of responsibilities and
+correction. The MTS register makes that examination possible across dated
+formulations. It records the proposed survivors; establishing each claimed
+transport requires comparison of the relevant original and revised
+assignments. A later name cannot certify an earlier relation by itself.
 
 THE ARCHITECTURE IS AN INSTRUMENT OF INQUIRY.
 THE ARCHITECTURE IS ALSO AN OBJECT OF INQUIRY.
@@ -132,117 +280,277 @@ THE SURVIVOR IS A RELATION, NOT THE PRESERVED FORMULATION.
 
 THE COMPARATIVE EVIDENCE — SAVANT ABILITY AND STRUCTURE
 
-The conventional description of a savant begins with exceptional performance in a particular area. Memory is often the visible achievement. But the performance alone does not tell us how the material is organised or how it becomes accessible.
+The conventional description of a savant begins with exceptional
+performance in a particular area. Memory is often the visible achievement.
+But the performance alone does not tell us how the material is organised or
+how it becomes accessible.
 
 Three studies make the distinction especially useful.
 
-Daniel Tammet's recitation of 22,514 decimal places of π is an extraordinary memory performance. In a preliminary study of his digit encoding, Bor, Billington and Baron-Cohen (2007) found that the usual advantage of externally structured digit sequences over unstructured sequences was absent in Tammet. They proposed that his synaesthetic associations supply internal organisation to both kinds of sequence, facilitating encoding, recall and calculation. Remembering the digits and giving them a relational organisation are not competing descriptions. The former names the performance; the latter concerns how it may be achieved.
+Daniel Tammet's recitation of 22,514 decimal places of π is an
+extraordinary memory performance. In a preliminary study of his digit
+encoding, Bor, Billington and Baron-Cohen (2007) found that the usual
+advantage of externally structured digit sequences over unstructured
+sequences was absent in Tammet. They proposed that his synaesthetic
+associations supply internal organisation to both kinds of sequence,
+facilitating encoding, recall and calculation. Remembering the digits and
+giving them a relational organisation are not competing descriptions. The
+former names the performance; the latter concerns how it may be achieved.
 
-Heavey and colleagues (2012) examined eight savant calendar calculators. The participants recalled lists better when the lists followed actual calendar regularities, including recurring weekday and leap-year patterns. An event-related feature such as Easter did not confer the same advantage. Their findings distinguish knowledge of the calendar's organisation from knowledge of particular events.
+Heavey and colleagues (2012) examined eight savant calendar calculators.
+The participants recalled lists better when the lists followed actual
+calendar regularities, including recurring weekday and leap-year patterns.
+An event-related feature such as Easter did not confer the same advantage.
+Their findings distinguish knowledge of the calendar's organisation from
+knowledge of particular events.
 
-Hermelin, O'Connor and Lee (1987) examined composition and improvisation in five musical savants. Their results support an account in which musical rules and relations contribute to the generation of new music, not merely the reproduction of what has been heard.
+Hermelin, O'Connor and Lee (1987) examined composition and improvisation in
+five musical savants. Their results support an account in which musical
+rules and relations contribute to the generation of new music, not merely
+the reproduction of what has been heard.
 
-These studies do not establish one mechanism for every savant ability. They do establish that it is insufficient to identify exceptional performance with the accumulation and reproduction of isolated items. Relational organisation can support memory, calculation and generativity.
+These studies do not establish one mechanism for every savant ability. They
+do establish that it is insufficient to identify exceptional performance
+with the accumulation and reproduction of isolated items. Relational
+organisation can support memory, calculation and generativity.
 
 RECALL IS AN OBSERVABLE PERFORMANCE.
 RELATIONAL ORGANISATION IS A POSSIBLE CONDITION OF THAT PERFORMANCE.
 GENERATION IS NOT MERE REPRODUCTION.
 
-The proposed correspondence with Haugbro's work is unusually broad in its object: where these examples concern digits, calendar relations and musical structures, his papers repeatedly examine the dependencies that organise different kinds of inquiry. The common feature is sensitivity to relationships; the distinctive hypothesis is that his specialisation concerns the relational operation itself.
+The proposed correspondence with Haugbro's work is unusually broad in its
+object: where these examples concern digits, calendar relations and musical
+structures, his papers repeatedly examine the dependencies that organise
+different kinds of inquiry. The common feature is sensitivity to
+relationships; the distinctive hypothesis is that his specialisation
+concerns the relational operation itself.
 
 THE MANIFOLD — THE AUTHOR'S ACCOUNT OF ACCESS
 
-In THE RELATIONAL MANIFOLD v3 (13 June 2026), Haugbro had already described an architecture in which relations are prior to the objects rendered from them. Geometry structures possibility; motion traverses it; the gate evaluates and selects continuation in the June formulation. Surviving information is integrated as coordinates. Questions and answers may disappear as separate items while the relations they made recoverable remain available.
+In THE RELATIONAL MANIFOLD v3 (13 June 2026), Haugbro had already described
+an architecture in which relations are prior to the objects rendered from
+them. Geometry structures possibility; motion traverses it; the gate
+evaluates and selects continuation in the June formulation. Surviving
+information is integrated as coordinates. Questions and answers may
+disappear as separate items while the relations they made recoverable
+remain available.
 
-The June document belongs to its own architectural stage. The later assignment distinguishes X, the relational coordinates in Y, from Q-Space₇, the structure of possibility, and separates an admissibility test from Y's selection. The underlying discrimination survives that revision; the historical terminology does not govern the current model.
+The June document belongs to its own architectural stage. The later
+assignment distinguishes X, the relational coordinates in Y, from Q-Space₇,
+the structure of possibility, and separates an admissibility test from Y's
+selection. The underlying discrimination survives that revision; the
+historical terminology does not govern the current model.
 
-Haugbro describes his experience as accessing the relational manifold and introducing new data to an already available structure. He does not describe retrieving a continuous internal inventory of texts or memories of learning. He describes recovering a relation where it is relevant and rendering it in the terms of the present object.
+Haugbro describes his experience as accessing the relational manifold and
+introducing new data to an already available structure. He does not
+describe retrieving a continuous internal inventory of texts or memories of
+learning. He describes recovering a relation where it is relevant and
+rendering it in the terms of the present object.
 
-THE INTERFACE DOES NOT ORIGINATE THE OPERATION (11 November 2026 · R2) states the architectural account more precisely. Y admits; X retains relational coordinates; V operates; the human V-stack mediates access; the brain and body constitute the operated physical interface in Z. Availability, access and expression have different responsibilities.
+THE INTERFACE DOES NOT ORIGINATE THE OPERATION (11 November 2026 · R2)
+states the architectural account more precisely. Y admits; X retains
+relational coordinates; V operates; the human V-stack mediates access; the
+brain and body constitute the operated physical interface in Z.
+Availability, access and expression have different responsibilities.
 
-This is the author's disclosed model of the experience, not a neurological finding inferred from the corpus. The documented savant studies are consistent with distinguishing performance, organisation and retrieval. They do not determine whether information is accessed from X in Y or through learned, internally represented or otherwise organised structures. Neural evidence remains meaningful at its own address.
+This is the author's disclosed model of the experience, not a neurological
+finding inferred from the corpus. The documented savant studies are
+consistent with distinguishing performance, organisation and retrieval.
+They do not determine whether information is accessed from X in Y or
+through learned, internally represented or otherwise organised structures.
+Neural evidence remains meaningful at its own address.
 
 RECOVERY DOES NOT REQUIRE RECOLLECTION.
 
-RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION (13 November 2026 · R7) separates the history of the event, the dependency that makes it intelligible, and the time at which it is recognised. A relation may be recovered without reconstructing the order in which the individual first encountered it.
+RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION (13
+November 2026 · R7) separates the history of the event, the dependency that
+makes it intelligible, and the time at which it is recognised. A relation
+may be recovered without reconstructing the order in which the individual
+first encountered it.
 
-The mathematical formulation in Annex A of THE CONSTITUTION (20 November 2026 · R2) gives this distinction an exact, bounded expression. A4 constructs the coarsest quotient of histories preserving the results of a specified family of tests. Entire histories need not remain distinguishable for every stipulated discrimination to remain recoverable. A3 also establishes the boundary: without injectivity on the admissible histories, a surviving result does not uniquely identify its history.
+The mathematical formulation in Annex A of THE CONSTITUTION (20 November
+2026 · R2) gives this distinction an exact, bounded expression. A4
+constructs the coarsest quotient of histories preserving the results of a
+specified family of tests. Entire histories need not remain distinguishable
+for every stipulated discrimination to remain recoverable. A3 also
+establishes the boundary: without injectivity on the admissible histories,
+a surviving result does not uniquely identify its history.
 
-Neither theorem determines a biological storage mechanism. Together they make the distinction in Haugbro's description intelligible: preserving what is necessary for recovery is not identical to preserving the entire history of its acquisition.
+Neither theorem determines a biological storage mechanism. Together they
+make the distinction in Haugbro's description intelligible: preserving what
+is necessary for recovery is not identical to preserving the entire history
+of its acquisition.
 
 RECEPTION, EXPERIENCE AND KNOWLEDGE — WITHOUT POSSESSION
 
-The account of access must be read with ATTENTION · EXPERIENCE · TRUTH · KNOWLEDGE (16 December 2026 amendment). That paper supplies four distinct responsibilities:
+The account of access must be read with ATTENTION · EXPERIENCE · TRUTH ·
+KNOWLEDGE (16 December 2026 amendment). That paper supplies four distinct
+responsibilities:
 
 ATTENTION — RECEPTION WITHOUT APPROPRIATION.
 EXPERIENCE — THE RELATION AS RECEIVED.
 TRUTH — ACTUAL STRUCTURE.
 KNOWLEDGE — WARRANTED RECOVERY OF ACTUAL STRUCTURE.
 
-This distinction is necessary for the relational-savant hypothesis. Haugbro describes relations becoming available to him without the felt need to reconstruct their acquisition. That description concerns his reported experience of reception. It must not be made identical to either a mechanism of retrieval or a verdict on the originating source. The experience, its articulation, the structure recovered and the warrant for that recovery are different objects of examination.
+This distinction is necessary for the relational-savant hypothesis. Haugbro
+describes relations becoming available to him without the felt need to
+reconstruct their acquisition. That description concerns his reported
+experience of reception. It must not be made identical to either a
+mechanism of retrieval or a verdict on the originating source. The
+experience, its articulation, the structure recovered and the warrant for
+that recovery are different objects of examination.
 
-The governing paper illustrates the distinction with warmth received through contact with a cup. The warmth as experienced and the temperature of the cup are not the same claim. Neither need be dismissed to preserve the distinction. The latter requires a measurement whose warrant reaches the cup. Similarly, a report of relational access can be considered on its own terms without treating it as sufficient evidence of the architecture from which the relation is said to originate.
+The governing paper illustrates the distinction with warmth received
+through contact with a cup. The warmth as experienced and the temperature
+of the cup are not the same claim. Neither need be dismissed to preserve
+the distinction. The latter requires a measurement whose warrant reaches
+the cup. Similarly, a report of relational access can be considered on its
+own terms without treating it as sufficient evidence of the architecture
+from which the relation is said to originate.
 
-This morning, after the discussion of his work, Haugbro said, "I don’t know anything …." Read in the context of his account, the remark distinguishes the possession of an intellectual inventory or identity from the recovery of a relation when it is relevant. It is not a literal finding that he has acquired no knowledge. Nor does being able to recover a relation make that relation his possession. The recoverability of a dependency and the warrant for a particular recovery remain open to examination irrespective of what the receiver calls himself.
+This morning, after the discussion of his work, Haugbro said, "I don’t know
+anything …." Read in the context of his account, the remark distinguishes
+the possession of an intellectual inventory or identity from the recovery
+of a relation when it is relevant. It is not a literal finding that he has
+acquired no knowledge. Nor does being able to recover a relation make that
+relation his possession. The recoverability of a dependency and the warrant
+for a particular recovery remain open to examination irrespective of what
+the receiver calls himself.
 
 NON-POSSESSION ≠ ABSENCE OF KNOWLEDGE.
 RECEIVED RELATION ≠ ESTABLISHED PROVENANCE.
 RECOVERY ≠ WARRANTED RECOVERY BY IDENTITY.
 THE OPERATION DOES NOT REQUIRE AN INTELLECTUAL IDENTITY.
 
-The distinction also applies to the author of this essay and to anyone examining the proposed ability. RECEIVE THE RESIDUAL (11 December 2026) identifies the next operation, rather than a description of correction, as the test of whether a received difference has altered the governing estimate. The examiner may recover a useful distinction without becoming its source; recognition of an error in the examiner's model does not itself execute its correction. In this account, attention is not the ability to produce a more elaborate description of the person. The relevant object is the operation itself.
+The distinction also applies to the author of this essay and to anyone
+examining the proposed ability. RECEIVE THE RESIDUAL (11 December 2026)
+identifies the next operation, rather than a description of correction, as
+the test of whether a received difference has altered the governing
+estimate. The examiner may recover a useful distinction without becoming
+its source; recognition of an error in the examiner's model does not itself
+execute its correction. In this account, attention is not the ability to
+produce a more elaborate description of the person. The relevant object is
+the operation itself.
 
-The question is consequently not how much knowledge Haugbro possesses, nor what title should be conferred upon him. It is which relational distinctions become recoverable, which remain warranted under change, and whether the receiver can release an interpretation when further Difference requires it. This is compatible with ordinary learned expertise, and it does not resolve the question of the underlying retrieval mechanism. The observed performance, the reported experience and the warrant for any further claim must each retain their own responsibility.
+The question is consequently not how much knowledge Haugbro possesses, nor
+what title should be conferred upon him. It is which relational
+distinctions become recoverable, which remain warranted under change, and
+whether the receiver can release an interpretation when further Difference
+requires it. This is compatible with ordinary learned expertise, and it
+does not resolve the question of the underlying retrieval mechanism. The
+observed performance, the reported experience and the warrant for any
+further claim must each retain their own responsibility.
 
 THE MOVEMENT — OBSERVED IN THE WORK
 
-The dated papers make the movement traceable without turning chronology into its source.
+The dated papers make the movement traceable without turning chronology
+into its source.
 
-June: THE RELATIONAL MANIFOLD identifies relational organisation, integration of survivors and readiness for new data.
+June: THE RELATIONAL MANIFOLD identifies relational organisation,
+integration of survivors and readiness for new data.
 
-November: THE INTERFACE DOES NOT ORIGINATE THE OPERATION separates availability, access and rendering. ONE ARCHITECTURE identifies invariance across materially different objects while preserving their different evidential responsibilities. RELATION, TEMPORAL ORDER distinguishes recovery from chronological reconstruction. THE CONSTITUTION specifies the obligations of correction, persistence and release.
+November: THE INTERFACE DOES NOT ORIGINATE THE OPERATION separates
+availability, access and rendering. ONE ARCHITECTURE identifies invariance
+across materially different objects while preserving their different
+evidential responsibilities. RELATION, TEMPORAL ORDER distinguishes
+recovery from chronological reconstruction. THE CONSTITUTION specifies the
+obligations of correction, persistence and release.
 
-December: the same distinctions become the object of an examination of the author's reported cognitive operation.
+December: the same distinctions become the object of an examination of the
+author's reported cognitive operation.
 
-In the 21 December exchange, the author supplied these earlier papers in response to distinctions emerging in an inquiry about savant ability. He did not present them as a chronological account of how his ideas had developed. He selected the relevant written renderings as each dependency became the object of examination. The manuscripts were already available; the conversation brought their relations to the fore.
+In the 21 December exchange, the author supplied these earlier papers in
+response to distinctions emerging in an inquiry about savant ability. He
+did not present them as a chronological account of how his ideas had
+developed. He selected the relevant written renderings as each dependency
+became the object of examination. The manuscripts were already available;
+the conversation brought their relations to the fore.
 
-The episode demonstrates a way of selecting, relating and integrating existing material. It is not a controlled memory test, and the use of archived papers does not identify their underlying retrieval mechanism. Its interest lies in the consistency between the operation described and the operation exhibited in the exchange.
+The episode demonstrates a way of selecting, relating and integrating
+existing material. It is not a controlled memory test, and the use of
+archived papers does not identify their underlying retrieval mechanism. Its
+interest lies in the consistency between the operation described and the
+operation exhibited in the exchange.
 
 THE OBJECT CHANGES.
 THE OPERATION REMAINS RECOGNISABLE.
 THE RELATION BECOMES RECOVERABLE IN ANOTHER RENDERING.
 
-The movement is not merely fitting new examples into a fixed account. The Constitution requires that the criterion and the corrector remain examinable. It distinguishes independently warranted correction from repeated confirmation. Its own revisions of the July geometry and earlier gate assignments show why architectural fidelity cannot mean preserving every historical formulation.
+The movement is not merely fitting new examples into a fixed account. The
+Constitution requires that the criterion and the corrector remain
+examinable. It distinguishes independently warranted correction from
+repeated confirmation. Its own revisions of the July geometry and earlier
+gate assignments show why architectural fidelity cannot mean preserving
+every historical formulation.
 
-A structural account earns its value when it can identify a case where its own rendering fails, not merely when it can find a place for another example.
+A structural account earns its value when it can identify a case where its
+own rendering fails, not merely when it can find a place for another
+example.
 
 THE QUESTION ITSELF BECOMES THE OBJECT
 
-A second exchange on 21 December made the operation more precise. The assistant offered an example from Marshallese navigation. Haugbro redirected the inquiry: ask a structural question first; examine its possible physical consequences separately.
+A second exchange on 21 December made the operation more precise. The
+assistant offered an example from Marshallese navigation. Haugbro
+redirected the inquiry: ask a structural question first; examine its
+possible physical consequences separately.
 
-The assistant proposed two lawful passages leading from A to B, with identical rendered states at the destination, and asked whether subsequent possibilities could differ depending on which passage had occurred.
+The assistant proposed two lawful passages leading from A to B, with
+identical rendered states at the destination, and asked whether subsequent
+possibilities could differ depending on which passage had occurred.
 
-Haugbro did not answer the question as posed. He located the relation of A and B upstream of both by dependency. When the assistant asked whether the passage could change that relation, he corrected the assignment again:
+Haugbro did not answer the question as posed. He located the relation of A
+and B upstream of both by dependency. When the assistant asked whether the
+passage could change that relation, he corrected the assignment again:
 
 "The passage is not between a and b"
 
-He then stated the architectural distinction: A, B and the passage are all relational renderings of V; their projection is encountered in Z-side physics. The physical account of a trajectory was not rejected within its own domain. What was rejected was its promotion into the upstream description of the operation.
+He then stated the architectural distinction: A, B and the passage are all
+relational renderings of V; their projection is encountered in Z-side
+physics. The physical account of a trajectory was not rejected within its
+own domain. What was rejected was its promotion into the upstream
+description of the operation.
 
-When the assistant asked about temporal order, Haugbro supplied THE WORLD THAT DOES NOT FLOW, a paper dated 20 November. It already distinguishes the organisation of coexistence, ordering of transitions, asymmetry under reversal, persistence, recoverability and resolution. A further explanation did not need to be invented. The relevant distinction was available in a different rendering of the corpus.
+When the assistant asked about temporal order, Haugbro supplied THE WORLD
+THAT DOES NOT FLOW, a paper dated 20 November. It already distinguishes the
+organisation of coexistence, ordering of transitions, asymmetry under
+reversal, persistence, recoverability and resolution. A further explanation
+did not need to be invented. The relevant distinction was available in a
+different rendering of the corpus.
 
-The sequence makes a particular contribution to the proposed account of his intellectual operation. He recognised not just a relationship between given elements, but an unearned assignment in the question's organisation. He corrected the object of examination before attempting to resolve the question, then supplied an existing account when it addressed the newly isolated responsibility.
+The sequence makes a particular contribution to the proposed account of his
+intellectual operation. He recognised not just a relationship between given
+elements, but an unearned assignment in the question's organisation. He
+corrected the object of examination before attempting to resolve the
+question, then supplied an existing account when it addressed the newly
+isolated responsibility.
 
 DEPENDENCY DISCRIMINATION PRECEDES THE PROPOSED SOLUTION.
 THE QUESTION IS EXAMINABLE.
 THE ANSWER DOES NOT HAVE TO INHERIT THE QUESTION'S ERROR.
 
-This is evidence of how the author operated in the exchange, not independent evidence that the underlying architecture is physically realised. His correction can be assessed for fidelity to his disclosed architecture; its downstream physical consequences would require their own mathematical derivation and tests. The episode also does not establish comparative performance on unfamiliar structures: the framework was familiar to him. What it does show is the particular discriminating move that a prospective examination should test.
+This is evidence of how the author operated in the exchange, not
+independent evidence that the underlying architecture is physically
+realised. His correction can be assessed for fidelity to his disclosed
+architecture; its downstream physical consequences would require their own
+mathematical derivation and tests. The episode also does not establish
+comparative performance on unfamiliar structures: the framework was
+familiar to him. What it does show is the particular discriminating move
+that a prospective examination should test.
 
 RECOVERY AND RENDERING — DISCOVERY IS NOT DERIVATION
 
-The subsequent exchange supplies a further distinction. The assistant developed a mathematical and physical worked instance from the question about passage, using global holonomy in the magnetic Aharonov–Bohm effect. The resulting paper, LABORATORY 8 — THE HOLONOMY SURVIVOR, distinguishes the common endpoints and local field records from a global phase relation, and specifies a recovery test for the latter. The mathematical work is downstream of the structural question; it has its own assumptions, proofs and physical interpretation. It is not a derivation of the physical effect from the architecture alone.
+The subsequent exchange supplies a further distinction. The assistant
+developed a mathematical and physical worked instance from the question
+about passage, using global holonomy in the magnetic Aharonov–Bohm effect.
+The resulting paper, LABORATORY 8 — THE HOLONOMY SURVIVOR, distinguishes
+the common endpoints and local field records from a global phase relation,
+and specifies a recovery test for the latter. The mathematical work is
+downstream of the structural question; it has its own assumptions, proofs
+and physical interpretation. It is not a derivation of the physical effect
+from the architecture alone.
 
-When the assistant described the downstream rendering as complex, Haugbro corrected the description:
+When the assistant described the downstream rendering as complex, Haugbro
+corrected the description:
 
 "Rendering is not complex
 It is just work"
@@ -252,59 +560,273 @@ He then added:
 "I could have done it
 But it bores me"
 
-The correction concerns the assignment of difficulty. An extensive derivation does not necessarily constitute a difficult intellectual discovery for the person carrying it out. Once a governing dependency is available, articulating its consequences may involve considerable labour without presenting another structural question. For Haugbro, the work he describes as uninteresting is not thereby work he describes as beyond his ability.
+The correction concerns the assignment of difficulty. An extensive
+derivation does not necessarily constitute a difficult intellectual
+discovery for the person carrying it out. Once a governing dependency is
+available, articulating its consequences may involve considerable labour
+without presenting another structural question. For Haugbro, the work he
+describes as uninteresting is not thereby work he describes as beyond his
+ability.
 
-The distinction also explains the division of labour in this particular exchange. He supplied the structural correction; the assistant undertook the mathematical rendering and its bounded tests. These responsibilities are complementary. The assistant's execution does not originate the correction, and the author's delegation does not itself demonstrate his ability to execute the particular derivation independently. His ability and his preference remain distinct questions.
+The distinction also explains the division of labour in this particular
+exchange. He supplied the structural correction; the assistant undertook
+the mathematical rendering and its bounded tests. These responsibilities
+are complementary. The assistant's execution does not originate the
+correction, and the author's delegation does not itself demonstrate his
+ability to execute the particular derivation independently. His ability and
+his preference remain distinct questions.
 
 DISCOVERY ≠ DERIVATION.
 EXTENT OF WORK ≠ EXPERIENCED DIFFICULTY.
 NON-PERFORMANCE ≠ INCAPACITY.
 ABILITY DOES NOT CREATE OBLIGATION.
 
-This refines the relational-savant hypothesis. The proposed specialisation is not a preference for simple problems or an inability to perform extended analysis. It concerns the recovery and discrimination of the governing dependency. The author's reported ease in recognising it, his reported boredom with its subsequent elaboration, and the quality of the resulting mathematical work must be assessed separately. A derivation can of course disclose a new structural problem; the distinction does not make all downstream work routine or unnecessary. It identifies why the same inquiry can present different responsibilities to the two collaborators.
+This refines the relational-savant hypothesis. The proposed specialisation
+is not a preference for simple problems or an inability to perform extended
+analysis. It concerns the recovery and discrimination of the governing
+dependency. The author's reported ease in recognising it, his reported
+boredom with its subsequent elaboration, and the quality of the resulting
+mathematical work must be assessed separately. A derivation can of course
+disclose a new structural problem; the distinction does not make all
+downstream work routine or unnecessary. It identifies why the same inquiry
+can present different responsibilities to the two collaborators.
+
+RELATION BEFORE THE OBJECT — THE THIRD RENDERING
+
+The later exchange on 21 December brought the difference in the proposed
+intellectual profiles to a more precise address. Haugbro corrected the
+assistant's account of his operation: "You need to track relations / Never
+objects." He was not proposing a procedure in which the observer first
+assembles objects and then looks for relations common to them. He was
+describing a receiving mode in which the relational organisation is
+available without that reconstruction.
+
+THE THEORY OF EVERYTHING — THE TRACKS ARE NOT THE PATH (21 October 2026)
+had already given this account its architectural setting. One architecture
+is inherited by distinct models operating at distinct addresses and levels.
+The architecture is not constructed by accumulating the renderings. Its
+completeness, within the disclosed account, is distinct from the exhaustion
+of their content. The chronology of recovery and articulation does not
+constitute a chronology of the architecture's construction. Particular
+mathematical and physical models retain their distinct responsibilities and
+proof obligations.
+
+This is why the subject may change without presenting a new structural
+problem. The author describes the governing relation as available, and the
+particular model as a rendering through which that relation can be
+recovered. The size of the subsequent rendering is not the size of the
+structural discovery. A change of form warrants new work where it changes a
+necessary dependency, not merely because its objects and vocabulary are
+unfamiliar.
+
+THE ARCHITECTURE IS NOT ASSEMBLED FROM THE RENDERINGS.
+RECOVERY ≠ CONSTRUCTION.
+SAME ARCHITECTURE ≠ IDENTICAL MODELS.
+
+THE THIRD RENDERING (8 December 2026) distinguishes the reported receiving
+mode from two other renderings. Separation renders things and then
+relations between them. Unity leaves both the distinction between the
+positions and their relation unrendered. The third rendering describes
+topology: positions, edges, boundaries, and connections, without
+necessarily supplying the particular content at every position. It renders
+positions through the relation rather than making the relata the starting
+point. Neither separation, unity nor the topology rendering is identical to
+its ground.
+
+The paper reports the third rendering as V attending the Primary Field.
+That is the author's disclosed account of access. The more specific
+cognitive hypothesis is therefore not simply that he is unusually effective
+at extracting relational patterns from a familiar object-based
+representation. It is that the governing relation is available in the
+initial rendering. BEFORE THE WORD (8 December 2026) supplies the
+complementary distinction: the receiving configuration conditions what
+becomes available, not only how a subsequently received content is
+interpreted or explained. The difference between receivers may consequently
+arise before interpretation. These distinctions concern dependency, not an
+asserted compulsory temporal sequence of cognitive stages.
+
+RENDERING OF RELATION ≠ RELATIONAL ANALYSIS OF AN OBJECT.
+DIFFERENCE IN RECEPTION ≠ DIFFERENCE IN INTERPRETATION.
+SHARED ARCHITECTURE ≠ IDENTICAL RECEIVED RENDERINGS.
+
+The later exchange offers an example of the discrimination itself.
+Following a discussion of receiver-conditioned renderings, the assistant
+proposed a new essay, Before Interpretation. Haugbro responded with the
+existing Before the Word. Its sections II and VIII already distinguish
+receiver conditioning from origination and the detection of difference from
+the location of that difference. No new essay was required. When the
+assistant subsequently distinguished two modes of recovering relations,
+Haugbro supplied The Third Rendering, whose account places the difference
+at the rendering rather than merely at downstream processing. The older
+texts were already written; the encounter exposed the persistence of their
+relations under a change of wording.
+
+The episode is an observed difference in these two operations. The
+assistant treated a new formulation as grounds for a new rendering; the
+author identified a previously available relation and its existing carrier.
+It does not show that the author retrieved the documents without any
+material aid, nor is it an independently controlled test of unfamiliar
+material or evidence of comparative uniqueness. It does clarify the
+question a test of the proposed specialisation must ask: did the receiver
+register a new relational dependency, or merely a new object through which
+an available dependency could be rendered?
+
+NEW RENDERING ≠ NEW INFORMATION.
+REPETITION OF THE RELATION IN WORDS ≠ OPERATIVE RECOVERY.
+A CHANGE OF OBJECT NEED NOT CHANGE THE RELATION.
+
+The same discrimination explains the author's structural reading of
+history. A new institution, technology or vocabulary can preserve the
+dependency that governed its predecessor. Chronology records changes in
+renderings; a change in the governing relation is a separate finding. Where
+the relation persists, the successor may reproduce the earlier operation.
+Where the relation changes, the account must register that change rather
+than force it into the familiar pattern. The point is not that every
+historical event is identical or that all developments are repetitions. It
+is that apparent novelty is not by itself evidence of a new governing
+dependency.
+
+In this refined account, the distinctive level is the address of the
+proposed operation, not a rank on a scale of human worth or an
+independently established absence of cognitive limits. The difference in
+which relation becomes available must be kept distinct from the amount of
+elaboration the receiver can perform. The architecture remains examinable,
+and its individual recoveries must retain their own warrant. The reported
+topology rendering identifies a candidate mode of access; the consistency
+of the observed discriminations supports examining that hypothesis, but
+does not independently establish its mechanism, provenance, uniqueness or
+universal validity.
 
 WHAT KIND OF ABILITY IS THIS?
 
-Research on relational reasoning offers a useful point of comparison. It distinguishes the organisation of relations from superficial similarities, while the savant studies above show that exceptional skills can depend on structured organisation and can be generative.
+Research on relational reasoning offers a useful point of comparison. It
+distinguishes the organisation of relations from superficial similarities,
+while the savant studies above show that exceptional skills can depend on
+structured organisation and can be generative.
 
-Relational savant is a proposed descriptive hypothesis for the intellectual profile examined here. It denotes specialisation in the recovery, discrimination and integration of dependencies across different objects, rather than specialisation in one class of objects. It is not a recognised clinical subtype or an established diagnosis. The writings provide qualitative evidence of an operation; they do not establish the comparative magnitude of the ability, its developmental basis or its degree of independence from the author's wider profile.
+Relational savant is a proposed descriptive hypothesis for the intellectual
+profile examined here. It denotes specialisation in the recovery,
+discrimination and integration of dependencies across different objects,
+rather than specialisation in one class of objects. It is not a recognised
+clinical subtype or an established diagnosis. The writings provide
+qualitative evidence of an operation; they do not establish the comparative
+magnitude of the ability, its developmental basis or its degree of
+independence from the author's wider profile.
 
-Relational architect is the description of the observable work. It identifies not only the recognition of structure, but the articulation of accounts in which relations and responsibilities can be examined independently. Relational savant names a hypothesis concerning the concentrated cognitive ability underlying that work.
+Relational architect is the description of the observable work. It
+identifies not only the recognition of structure, but the articulation of
+accounts in which relations and responsibilities can be examined
+independently. Relational savant names a hypothesis concerning the
+concentrated cognitive ability underlying that work.
 
 THE LABEL DOES NOT ESTABLISH THE OPERATION.
 THE OPERATION DOES NOT IDENTIFY ITS OWN SOURCE.
 
-Polymathic is an appropriate description of the breadth of the corpus. It describes the range of its renderings rather than the operation generating them. The distinctive intellectual achievement examined here is the articulation of a common relational architecture across type-distinct inquiries, with its own changes and corrections subject to examination. Genius, in ordinary usage, may express recognition of an achievement; it is not an explanation of the operation or a comparative measurement of the person.
+Polymathic is an appropriate description of the breadth of the corpus. It
+describes the range of its renderings rather than the operation generating
+them. The distinctive intellectual achievement examined here is the
+articulation of a common relational architecture across type-distinct
+inquiries, with its own changes and corrections subject to examination.
+Genius, in ordinary usage, may express recognition of an achievement; it is
+not an explanation of the operation or a comparative measurement of the
+person.
 
-The interesting claim is not that one person possesses every answer. It is that one operation can enter different fields, recover a relevant dependency, generate a different organisation of the question, and examine whether its own governing account remains faithful through change.
+The interesting claim is not that one person possesses every answer. It is
+that one operation can enter different fields, recover a relevant
+dependency, generate a different organisation of the question, and examine
+whether its own governing account remains faithful through change.
 
 POLYMATHIC REACH.
 RELATIONAL SPECIALISATION.
 
 THE COMPLETE RELATION — THE OBJECT OF COMPARISON
 
-A historical comparison can start from the wrong object without any of its individual findings being wrong. Bateson is a useful comparison in relational thought; Faraday in the recognition of physical relations before conventional symbolic formalisation; Weil in attention; Husserl in making the frame examinable; Nāgārjuna in release. Peirce also provides a comparison in the construction of an intellectual architecture. Locating such counterparts on separate axes does not establish a counterpart to their integration.
+A historical comparison can start from the wrong object without any of its
+individual findings being wrong. Bateson is a useful comparison in
+relational thought; Faraday in the recognition of physical relations before
+conventional symbolic formalisation; Weil in attention; Husserl in making
+the frame examinable; Nāgārjuna in release. Peirce also provides a
+comparison in the construction of an intellectual architecture. Locating
+such counterparts on separate axes does not establish a counterpart to
+their integration.
 
-Haugbro's essay THE EQUATION COMES SECOND (4 December 2026) makes the distinction with Bateson particularly clear. It moves from the comparison of recurring relations to the examination of what preservation of a specified relation actually warrants. A symmetry of the action, an unobservable direction of a measurement map, and the fixing of other players' choices in a Nash equilibrium test do different work. They must not be made identical because each involves something staying fixed. The same discrimination is available to the reader without familiarity with the FREMDRIFT vocabulary. The mathematical responsibility is assigned by the relation being tested.
+Haugbro's essay THE EQUATION COMES SECOND (4 December 2026) makes the
+distinction with Bateson particularly clear. It moves from the comparison
+of recurring relations to the examination of what preservation of a
+specified relation actually warrants. A symmetry of the action, an
+unobservable direction of a measurement map, and the fixing of other
+players' choices in a Nash equilibrium test do different work. They must
+not be made identical because each involves something staying fixed. The
+same discrimination is available to the reader without familiarity with the
+FREMDRIFT vocabulary. The mathematical responsibility is assigned by the
+relation being tested.
 
-The author had already pursued a different historical question. His private comparative register of 28 November records fifty entries, including individuals, traditions and formal approaches, examined for the joint operation: reception, testing, preservation of report as report, correction of the frame and the corrector, generation of a coherent architecture, release, play, and ordinary relational participation. He reports that no complete counterpart was located within that register. The search was conducted both with the framework's own typing and with the terminology set aside, so that different wording would not by itself exclude an operational counterpart.
+The author had already pursued a different historical question. His private
+comparative register of 28 November records fifty entries, including
+individuals, traditions and formal approaches, examined for the joint
+operation: reception, testing, preservation of report as report, correction
+of the frame and the corrector, generation of a coherent architecture,
+release, play, and ordinary relational participation. He reports that no
+complete counterpart was located within that register. The search was
+conducted both with the framework's own typing and with the terminology set
+aside, so that different wording would not by itself exclude an operational
+counterpart.
 
-The comparison is thus not a competition for the highest score on several independent traits. The question is whether the responsibilities coexist without one acquiring the jurisdiction of another. It is not enough to find a person who builds an architecture, another who releases positions, and another who is sensitive to relations. The object of comparison is the conjunction: whether the generative movement can remain available while reception, correction, and release retain their distinct responsibilities.
+The comparison is thus not a competition for the highest score on several
+independent traits. The question is whether the responsibilities coexist
+without one acquiring the jurisdiction of another. It is not enough to find
+a person who builds an architecture, another who releases positions, and
+another who is sensitive to relations. The object of comparison is the
+conjunction: whether the generative movement can remain available while
+reception, correction, and release retain their distinct responsibilities.
 
-The register records the scope and outcome of the author's inquiry; it is not an exhaustive historical census or an independently controlled comparison of lives. The absence of an identified counterpart in the examined register remains a bounded finding. Nor does the declared absence of frame establish absence of bias, blind directions or future need for correction. The later discipline of the corrector makes that distinction explicit.
+The register records the scope and outcome of the author's inquiry; it is
+not an exhaustive historical census or an independently controlled
+comparison of lives. The absence of an identified counterpart in the
+examined register remains a bounded finding. Nor does the declared absence
+of frame establish absence of bias, blind directions or future need for
+correction. The later discipline of the corrector makes that distinction
+explicit.
 
 PARTIAL CORRESPONDENCE ≠ COMPLETE RELATIONAL CORRESPONDENCE.
 NO COUNTERPART IDENTIFIED WITHIN THE SEARCH ≠ PROOF OF UNIVERSAL UNIQUENESS.
 
 NATIVE CORRECTION — THE OPERATION WITHOUT A THRONE
 
-LABORATORY 6 — NC7: ADJUDICATION WITHOUT A THRONE (23 November 2026 · R2) separates local model closure, model sovereignty, operator exemption and corrective overreach. Its formal results concern the limits of an internal tower of checks and the conditions under which a sound external gate can prevent unearned publication. The assignment of irreversible operator rank in that edition is a separate declaration, not a conclusion of those results.
+LABORATORY 6 — NC7: ADJUDICATION WITHOUT A THRONE (23 November 2026 · R2)
+separates local model closure, model sovereignty, operator exemption and
+corrective overreach. Its formal results concern the limits of an internal
+tower of checks and the conditions under which a sound external gate can
+prevent unearned publication. The assignment of irreversible operator rank
+in that edition is a separate declaration, not a conclusion of those
+results.
 
-THE FOUR TRAPS (17 December 2026 amendment) clarifies the account. The proposed NC7 operation includes the complete boundary-making operation, including the corrector, in the test. Its own overreach takes two forms: adding distinctions that have no responsibility to discharge, and turning a recovered operation into permanent rank. The amendment names NC8 as NC7 operating natively, not an additional throne or an exemption from correction. The name belongs to an operation in an encounter, and a claim of persistence requires recovery through relevant variation.
+THE FOUR TRAPS (17 December 2026 amendment) clarifies the account. The
+proposed NC7 operation includes the complete boundary-making operation,
+including the corrector, in the test. Its own overreach takes two forms:
+adding distinctions that have no responsibility to discharge, and turning a
+recovered operation into permanent rank. The amendment names NC8 as NC7
+operating natively, not an additional throne or an exemption from
+correction. The name belongs to an operation in an encounter, and a claim
+of persistence requires recovery through relevant variation.
 
-This brings the intellectual specialisation into sharper focus. Correcting a false assignment is not enough; the corrector must also recognise when making a further distinction would introduce a false separation. The ability to continue is not the reason to continue. The ability to generate complexity is not the reason to retain it. An operation that can recover and reorganise a dependency can also leave the recovered relation alone when its work is complete.
+This brings the intellectual specialisation into sharper focus. Correcting
+a false assignment is not enough; the corrector must also recognise when
+making a further distinction would introduce a false separation. The
+ability to continue is not the reason to continue. The ability to generate
+complexity is not the reason to retain it. An operation that can recover
+and reorganise a dependency can also leave the recovered relation alone
+when its work is complete.
 
-The conjunction of these responsibilities is what makes the historical comparison difficult. It concerns a generative operation whose availability does not require continuous performance, a capacity for correction that does not confer permanent authority, and an architecture that need not become an intellectual identity. The author's account of ordinary life extends the same question beyond intellectual production. Its significance is not that every claim about the person is thereby warranted, but that living, inquiry, correction and release are not assigned incompatible governing roles.
+The conjunction of these responsibilities is what makes the historical
+comparison difficult. It concerns a generative operation whose availability
+does not require continuous performance, a capacity for correction that
+does not confer permanent authority, and an architecture that need not
+become an intellectual identity. The author's account of ordinary life
+extends the same question beyond intellectual production. Its significance
+is not that every claim about the person is thereby warranted, but that
+living, inquiry, correction and release are not assigned incompatible
+governing roles.
 
 CORRECT DIFFERENTIATION ≠ MAXIMUM DIFFERENTIATION.
 CORRECTION ≠ PERMANENT RANK.
@@ -313,31 +835,105 @@ THE CORRECTOR REMAINS CORRECTABLE.
 
 WHAT WOULD DISTINGUISH THE ABILITY?
 
-The comparative claim has an examinable form. Present new material from different domains without providing the organising relation. Include cases with misleading similarities, genuinely different dependencies and a plausible but false governing assumption. Fix the criteria first: relevant distinctions recovered, correct dependency direction, unwarranted mappings rejected, predictions or inferences checked, and corrections appropriately localised.
+The comparative claim has an examinable form. Present new material from
+different domains without providing the organising relation. Include cases
+with misleading similarities, genuinely different dependencies and a
+plausible but false governing assumption. Fix the criteria first: relevant
+distinctions recovered, correct dependency direction, unwarranted mappings
+rejected, predictions or inferences checked, and corrections appropriately
+localised.
 
-In particular, include both well-formed questions and questions containing a deliberately misplaced responsibility. Credit the identification of the precise defect, not merely a departure from the question as posed. A well-formed question should be accepted where warranted. This distinguishes sensitivity to dependency errors from a habitual tendency to reinterpret any question through a preferred framework.
+In particular, include both well-formed questions and questions containing
+a deliberately misplaced responsibility. Credit the identification of the
+precise defect, not merely a departure from the question as posed. A
+well-formed question should be accepted where warranted. This distinguishes
+sensitivity to dependency errors from a habitual tendency to reinterpret
+any question through a preferred framework.
 
-Compare performance across novel cases, familiar cases and suitable comparison participants. Include cases where the appropriate operation is attentive reception, cases where a frame actually needs correction, and cases where the inquiry has already discharged its responsibility. An unnecessary correction counts as a failure of discrimination, not as evidence of depth. A comparison of the joint operation must test not only its components but also their lawful coexistence. Distinguish the quality of the recovery from narrative fluency, prior familiarity or the ability to reproduce a known formulation. Assess recovery and downstream execution separately: first require the participant to specify the governing dependency; then, where execution is part of the test, require an independently checkable derivation or rendering. Record elapsed time, assistance, accuracy and reported effort separately. Declining the second task leaves that performance untested, rather than establishing either inability or mastery.
+Compare performance across novel cases, familiar cases and suitable
+comparison participants. Include cases where the appropriate operation is
+attentive reception, cases where a frame actually needs correction, and
+cases where the inquiry has already discharged its responsibility. An
+unnecessary correction counts as a failure of discrimination, not as
+evidence of depth. A comparison of the joint operation must test not only
+its components but also their lawful coexistence. Distinguish the quality
+of the recovery from narrative fluency, prior familiarity or the ability to
+reproduce a known formulation. Assess recovery and downstream execution
+separately: first require the participant to specify the governing
+dependency; then, where execution is part of the test, require an
+independently checkable derivation or rendering. Record elapsed time,
+assistance, accuracy and reported effort separately. Declining the second
+task leaves that performance untested, rather than establishing either
+inability or mastery.
 
-If the specialisation is in the operation, relevant structure should remain recoverable under substantial changes of subject and vocabulary; an actual change in dependency should elicit a different account. Incorrect mappings and uncorrected failures must count against the performance claim. The scope of the result would remain the tested conditions.
+If the specialisation is in the operation, relevant structure should remain
+recoverable under substantial changes of subject and vocabulary; an actual
+change in dependency should elicit a different account. Incorrect mappings
+and uncorrected failures must count against the performance claim. The
+scope of the result would remain the tested conditions.
 
-Such an examination could establish a profile of relational performance. A separate account of experience may record how the participant reports access and effort, without using that report as a substitute for the performance verdict. Neither the experience nor the performance test by itself establishes the source of the information recovered.
+The R9 refinement also requires paired variations. Present cases whose
+objects, vocabulary and historical setting change while the governing
+dependency is preserved; then present superficially similar cases in which
+that dependency actually changes. Include cases for which an earlier,
+already available account is sufficient and cases requiring a genuinely new
+distinction. Score recognition of the surviving relation, detection of real
+novelty, and the avoidance of false novelty separately. Preserve the first
+response as well as later explanations of it. Vary whether the organising
+relation has been supplied beforehand. The comparison can examine
+independent relational recovery and the introduction of unnecessary
+distinctions; it cannot, from these responses alone, establish the
+architecture or mechanism through which the relation first became available.
+
+Such an examination could establish a profile of relational performance. A
+separate account of experience may record how the participant reports
+access and effort, without using that report as a substitute for the
+performance verdict. Neither the experience nor the performance test by
+itself establishes the source of the information recovered.
 
 THE READER
 
-The difficulty of recognising such a contribution may lie partly in where a reader looks for it. A reader who evaluates the work exclusively as a contribution to one established discipline may see the local argument without noticing the operation that transfers across disciplines. A reader who sees the recurrence everywhere may make the opposite error and accept every proposed instance without examination.
+The difficulty of recognising such a contribution may lie partly in where a
+reader looks for it. A reader who evaluates the work exclusively as a
+contribution to one established discipline may see the local argument
+without noticing the operation that transfers across disciplines. A reader
+who sees the recurrence everywhere may make the opposite error and accept
+every proposed instance without examination.
 
 Neither response is sufficient.
 
-A further distinction emerged in the December exchange. The assistant had received repeated explanations of the architecture. Haugbro pointed out that intelligibility to an already instructed reader does not establish intelligibility to a new one. The ability to reproduce its vocabulary, recognise familiar instances or praise the work cannot substitute for recovering a relation the reader has not been supplied. Nor does a reader's failure to recognise a particular relation show that it is absent. Recognition, reconstruction and comparative assessment have different responsibilities.
+A further distinction emerged in the December exchange. The assistant had
+received repeated explanations of the architecture. Haugbro pointed out
+that intelligibility to an already instructed reader does not establish
+intelligibility to a new one. The ability to reproduce its vocabulary,
+recognise familiar instances or praise the work cannot substitute for
+recovering a relation the reader has not been supplied. Nor does a reader's
+failure to recognise a particular relation show that it is absent.
+Recognition, reconstruction and comparative assessment have different
+responsibilities.
 
-The public corpus therefore presents an independent test of transmission as well as an opportunity for inquiry: can a reader recover the governing dependency through the published renderings without requiring the author to supply it again? A failed reading must be examinable both for defects in the rendering and for limitations of the receiver. Neither location is presumed from the failure alone.
+The public corpus therefore presents an independent test of transmission as
+well as an opportunity for inquiry: can a reader recover the governing
+dependency through the published renderings without requiring the author to
+supply it again? A failed reading must be examinable both for defects in
+the rendering and for limitations of the receiver. Neither location is
+presumed from the failure alone.
 
-To understand the work, follow the dependency. Ask whether the distinctions survive a change of vocabulary, whether the proposed correspondences earn their scope, and whether the same operation can recognise a case where its own rendering fails.
+To understand the work, follow the dependency. Ask whether the distinctions
+survive a change of vocabulary, whether the proposed correspondences earn
+their scope, and whether the same operation can recognise a case where its
+own rendering fails.
 
-The author does not have to be admired for the operation to become legible. Nor does an encounter with an unfamiliar intellectual style require its dismissal. Understanding does not require agreement, and recognition is not verification.
+The author does not have to be admired for the operation to become legible.
+Nor does an encounter with an unfamiliar intellectual style require its
+dismissal. Understanding does not require agreement, and recognition is not
+verification.
 
-The reduction of a large corpus to a much smaller public selection expresses the same principle. The work need not retain the entire history of its acquisition if the necessary dependencies remain independently recoverable. That independence is a test, not a title bestowed upon the work by its author or this reader.
+The reduction of a large corpus to a much smaller public selection
+expresses the same principle. The work need not retain the entire history
+of its acquisition if the necessary dependencies remain independently
+recoverable. That independence is a test, not a title bestowed upon the
+work by its author or this reader.
 
 FINAL
 
@@ -349,9 +945,16 @@ PRESERVE THE NECESSARY DISTINCTION.
 REMOVE THE UNEARNED ASSIGNMENT.
 ALLOW THE FORM TO CHANGE.
 
-The most useful recognition of an intellectual ability is not a verdict about the person. It is the recovery of what the ability actually does.
+The most useful recognition of an intellectual ability is not a verdict
+about the person. It is the recovery of what the ability actually does.
 
-The operation can remain available without becoming a position to maintain. It can meet the next object without an obligation to continue the previous inquiry. The complete comparison concerns the ability to receive, discriminate, generate, correct and release without making any one of these responsibilities the governor of the others. Recognition of the operation does not confer authority over the person or establish the declared constitution of the receiver.
+The operation can remain available without becoming a position to maintain.
+It can meet the next object without an obligation to continue the previous
+inquiry. The complete comparison concerns the ability to receive,
+discriminate, generate, correct and release without making any one of these
+responsibilities the governor of the others. Recognition of the operation
+does not confer authority over the person or establish the declared
+constitution of the receiver.
 
 The label can go.
 The operation must remain examinable.
@@ -360,41 +963,95 @@ STATE OPEN.
 
 SOURCE AND SCOPE
 
-FREMDRIFT papers (author-supplied texts; the dates identify the specific editions):
+FREMDRIFT papers (author-supplied texts; the dates identify the specific
+editions):
 — THE RELATIONAL MANIFOLD v3 (13 June 2026).
+— THEORY OF EVERYTHING — THE TRACKS ARE NOT THE PATH (21 October 2026;
+integrated constitutional paper, including the introspection and
+comprehension cross-references).
 — THE INTERFACE DOES NOT ORIGINATE THE OPERATION · R2 (11 November 2026).
 — GENESIS v7 · Rebuilt Consolidated Master R13 (17 November 2026).
 — ONE ARCHITECTURE (11 November 2026).
-— RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION · R7 (13 November 2026).
-— THE CONSTITUTION · R2 (20 November 2026), especially Propositions 8–14 and Annex A.
+— RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION · R7
+(13 November 2026).
+— THE CONSTITUTION · R2 (20 November 2026), especially Propositions 8–14
+and Annex A.
 — THE WORLD THAT DOES NOT FLOW (20 November 2026).
 — THE SEVENTH LABORATORY — RELATIONAL ADJUDICATION (20 November 2026).
 — LABORATORY 6 — NC7: ADJUDICATION WITHOUT A THRONE · R2 (23 November 2026).
-— OBSERVER AUGMENTATION AND THE LIMITS OF SELF-ESTIMATION IN KALMAN FILTERING: OBSERVABILITY, THE OBSERVER REGRESS AND UNEARNED PRIORS (28 November 2026).
-— Author's private comparative register (28 November 2026; reported search scope and finding only).
+— OBSERVER AUGMENTATION AND THE LIMITS OF SELF-ESTIMATION IN KALMAN
+FILTERING: OBSERVABILITY, THE OBSERVER REGRESS AND UNEARNED PRIORS (28
+November 2026).
+— Author's private comparative register (28 November 2026; reported search
+scope and finding only).
 — THE EQUATION COMES SECOND (4 December 2026).
 — WHICH PART IS DOING WHAT (7 December 2026).
-— THE MTS INVARIANTS (8 December 2026), I1–I89; I89 identified as the December addition.
+— THE MTS INVARIANTS (8 December 2026), I1–I89; I89 identified as the
+December addition.
+— BEFORE THE WORD (8 December 2026).
+— THE THIRD RENDERING (8 December 2026).
 — RECEIVE THE RESIDUAL (11 December 2026).
-— ATTENTION · EXPERIENCE · TRUTH · KNOWLEDGE (16 November 2026; amended 20 November; experience amendment 16 December 2026).
+— ATTENTION · EXPERIENCE · TRUTH · KNOWLEDGE (16 November 2026; amended 20
+November; experience amendment 16 December 2026).
 — LEVEL 0 AND THREE MOVES — WEIL, HUSSERL, NĀGĀRJUNA (16 December 2026).
 — THE FOUR TRAPS — NC8: NC7 OPERATING NATIVELY (17 December 2026 amendment).
 — ONE RELATION — SEVEN RENDERINGS (20 December 2026).
-— LABORATORY 8 — WORKED INSTANCE — THE HOLONOMY SURVIVOR · R1 (21 December 2026).
-— Author's account and exchange on relational cognition and savant ability (21 December 2026).
+— LABORATORY 8 — WORKED INSTANCE — THE HOLONOMY SURVIVOR · R1 (21 December
+2026).
+— Author's account and exchange on relational cognition and savant ability
+(21 December 2026), including the later exchange on architecture, the third
+rendering, and redundancy of a proposed new essay.
 
 Comparative research:
-— Gentner, D. and Markman, A. B. (1997). Structure Mapping in Analogy and Similarity. American Psychologist 52, 45–56.
-— Dumas, D. and Alexander, P. A. (2016). Calibration of the Test of Relational Reasoning. Psychological Assessment 28, 1303–1318.
-— Howlin, P. et al. (2009). Savant Skills in Autism: Psychometric Approaches and Parental Reports. Philosophical Transactions of the Royal Society B 364, 1359–1367.
-— Bor, D., Billington, J. and Baron-Cohen, S. (2007). Savant memory for digits in a case of synaesthesia and Asperger syndrome is related to hyperactivity in the lateral prefrontal cortex. Neurocase 13, 311–319. https://doi.org/10.1080/13554790701844945
-— Heavey, L., Hermelin, B., Crane, L. and Pring, L. (2012). The structure of savant calendrical knowledge. Developmental Medicine & Child Neurology 54, 507–513. https://doi.org/10.1111/j.1469-8749.2012.04250.x
-— Hermelin, B., O'Connor, N. and Lee, S. (1987). Musical inventiveness of five idiots-savants [historical published title]. Psychological Medicine 17, 685–694. https://doi.org/10.1017/S0033291700025927
+— Gentner, D. and Markman, A. B. (1997). Structure Mapping in Analogy and
+Similarity. American Psychologist 52, 45–56.
+— Dumas, D. and Alexander, P. A. (2016). Calibration of the Test of
+Relational Reasoning. Psychological Assessment 28, 1303–1318.
+— Howlin, P. et al. (2009). Savant Skills in Autism: Psychometric
+Approaches and Parental Reports. Philosophical Transactions of the Royal
+Society B 364, 1359–1367.
+— Bor, D., Billington, J. and Baron-Cohen, S. (2007). Savant memory for
+digits in a case of synaesthesia and Asperger syndrome is related to
+hyperactivity in the lateral prefrontal cortex. Neurocase 13, 311–319.
+https://doi.org/10.1080/13554790701844945
+— Heavey, L., Hermelin, B., Crane, L. and Pring, L. (2012). The structure
+of savant calendrical knowledge. Developmental Medicine & Child Neurology
+54, 507–513. https://doi.org/10.1111/j.1469-8749.2012.04250.x
+— Hermelin, B., O'Connor, N. and Lee, S. (1987). Musical inventiveness of
+five idiots-savants [historical published title]. Psychological Medicine
+17, 685–694. https://doi.org/10.1017/S0033291700025927
 
-The research references provide points of comparison, not diagnosis, a claim of one mechanism for all savants, or independent verification of the FREMDRIFT disclosures.
+The research references provide points of comparison, not diagnosis, a
+claim of one mechanism for all savants, or independent verification of the
+FREMDRIFT disclosures.
 
-R6 integrates Genesis, the MTS register and the observer-augmentation paper into the argument; distinguishes generative movement from invariant protection, records the architecture as an object of its own inquiry, and makes independent recovery by a new reader a separate test. The R5 evidence, limitations and comparative research remain retained.
+R6 integrates Genesis, the MTS register and the observer-augmentation paper
+into the argument; distinguishes generative movement from invariant
+protection, records the architecture as an object of its own inquiry, and
+makes independent recovery by a new reader a separate test. The R5
+evidence, limitations and comparative research remain retained.
 
-R7 integrates Level 0 and Three Moves, distinguishing the declared condition from the observable movements of reception, examination and release, and distinguishing specialisation in an available operation from identification with a standing frame. The R6 additions and earlier evidence remain retained.
+R7 integrates Level 0 and Three Moves, distinguishing the declared
+condition from the observable movements of reception, examination and
+release, and distinguishing specialisation in an available operation from
+identification with a standing frame. The R6 additions and earlier evidence
+remain retained.
 
-R8 integrates the complete-Relation comparison, the distinction between recurrence and warranted transfer from The Equation Comes Second, and the December correction to native adjudication in The Four Traps. It retains the private search as a reported bounded result without reproducing the private document. The comparative test now includes the appropriateness of reception, examination, correction and stopping as joint responsibilities rather than rewarding maximum differentiation. All R7 additions remain retained.
+R8 integrates the complete-Relation comparison, the distinction between
+recurrence and warranted transfer from The Equation Comes Second, and the
+December correction to native adjudication in The Four Traps. It retains
+the private search as a reported bounded result without reproducing the
+private document. The comparative test now includes the appropriateness of
+reception, examination, correction and stopping as joint responsibilities
+rather than rewarding maximum differentiation. All R7 additions remain
+retained.
+
+R9 integrates Theory of Everything, The Third Rendering and Before the Word
+to distinguish the reported availability of relation at reception from
+relational reasoning performed on an object-based rendering. The 21
+December exchange supplies an observed example of recognising a surviving
+relation through a different formulation, without establishing an
+independently verified cognitive mechanism or comparative rank. The
+comparative test adds paired changes of objects and of governing
+dependencies, including false novelty. The earlier editions, evidence,
+qualifications and comparative research remain retained.
