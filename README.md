@@ -161,6 +161,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 ## Companion papers on rendering and correction
 
 - [The Four Traps](papers/the-four-traps.txt) follows four ways a bounded function can claim governing authority. The NC8 amendment describes native NC7 operation.
+- [Inheritance Is Not Recovery](papers/inheritance-is-not-recovery.txt) (21 December 2026) distinguishes the shared architectural inheritance of models from explicit recovery and native NC7 operation (NC8), without converting recovery into ownership or permanent rank. Read alongside [One Architecture](papers/one-architecture.txt) and [The Relational Architect](papers/the-relational-architect.txt).
 - [Feelings Are the Culprit · R10](papers/feelings-are-the-culprit.txt) traces how identification can govern what institutions defend and what they count as successful correction.
 - [Psychoanalysis in 2026](papers/psychoanalysis-in-2026.txt) is an archive note on interpretation, test capture, and the client’s right to end treatment.
 - [Psychoanalysis (Rewritten)](papers/psychoanalysis-rewritten.txt) is the companion archive note on what interpretation must accomplish and when it should stop.
