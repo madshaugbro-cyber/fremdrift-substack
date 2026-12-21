@@ -1,0 +1,409 @@
+FREMDRIFT - THE WORLD THAT DOES NOT FLOW
+Space · Time · Objects · Relations · Continuity
+
+CONSOLIDATED MASTER · STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+THE GLASS
+
+A glass rests on a table.
+
+It has a shape, a location, and a name.
+
+Look away and return. It is still the same glass.
+
+Yet nothing in it is still.
+
+Its atoms move. Its temperature changes. Light reaches its surface and
+scatters. The table beneath it participates in countless physical processes.
+
+What persists is not an unchanged inventory of parts.
+
+It is a configuration of relations that remains sufficiently stable to be
+recovered.
+
+Stability does not require stillness.
+Identity does not require immobility.
+
+The glass remains real because its structure continues to support the
+distinctions and interactions by which it is encountered.
+
+It holds water. It has weight. It can break.
+
+The object is what the relations sustain.
+
+
+SPACE — THE POSSIBILITY OF COEXISTENCE
+
+Space is ordinarily imagined as a container in which objects are placed.
+
+But a coordinate system does not produce the relations it describes.
+
+A location is meaningful through distinctions of separation, proximity,
+extension and possible interaction.
+
+Structurally, space can be approached as the organization of possible
+coexistence under constraints on separation.
+
+Two distinguishable configurations may coexist without occupying the same
+position or entering the same relation.
+
+Their separation is not an additional object between them. It is a relation.
+
+This does not establish that physical space is reducible to relations
+alone. It establishes the distinction between spatial structure and the
+coordinates used to represent it.
+
+SPACE ORGANIZES COEXISTENCE.
+COORDINATES DESCRIBE; THEY DO NOT ORIGINATE.
+
+
+TIME — THE ORDERING OF TRANSITIONS
+
+Time is often described as something that flows.
+
+But what is observed?
+
+Events. Changes. Transitions. Relations of precedence.
+
+A glass falls. A pulse repeats. A memory forms. A star consumes its fuel.
+
+These processes can be temporally ordered without requiring a separate
+substance moving behind them.
+
+Write:
+
+A ≺ B
+
+when event A causally precedes event B.
+
+Not every pair of events must be causally comparable.
+
+A causal ordering can therefore be partial rather than a single universal
+sequence.
+
+Temporal ordering and irreversibility must nevertheless remain distinct.
+
+A reversible process can possess temporal order.
+
+An irreversible process introduces an asymmetry between transitions.
+
+The first concerns ordering. The second concerns the accessibility of
+reversal.
+
+TIME ORDERS TRANSITIONS.
+IRREVERSIBILITY DISTINGUISHES THEIR DIRECTION.
+
+Neither distinction requires a universal flowing clock.
+
+
+THE ARROW
+
+Some transitions leave recoverable traces.
+
+A glass shatters. Heat disperses. A memory forms. A physical record
+persists.
+
+Such processes can distinguish directions within a history.
+
+But irreversibility must be specified relative to the physical dynamics,
+constraints and description under consideration.
+
+A loss of accessible alternatives under one description does not
+automatically establish fundamental irreversibility.
+
+Nor does a locally observed performance floor establish a universal limit.
+
+The arrow of time concerns directional asymmetry in physical processes.
+
+It is not identical to temporal order itself.
+
+ORDERING ≠ IRREVERSIBILITY.
+LOCAL IRREVERSIBILITY ≠ UNIVERSAL NECESSITY.
+
+
+RECOVERABILITY — THE BOUNDARY OF RECONSTRUCTION
+
+A configuration can lose its recognizable organization without becoming
+impossible to reconstruct.
+
+Three claims must remain distinct:
+
+Loss of coherence: an identifiable organization is no longer maintained.
+
+Loss of recoverability: that organization cannot be reconstructed under
+specified constraints and admissible operations.
+
+Fundamental irreversibility: reversal is impossible in principle, not
+merely inaccessible to a particular system or description.
+
+These are not interchangeable.
+
+A threshold of practical recovery can depend on available information,
+energy, control, resolution and the permitted transformations.
+
+Crossing such a threshold does not by itself establish a universal physical
+constant or an absolute prohibition on reconstruction.
+
+RECOVERABILITY IS CONSTRAINT-RELATIVE.
+A LOCAL RECOVERY LIMIT IS NOT A UNIVERSAL LAW.
+
+
+CONTINUITY — THE RESOLUTION OF DIFFERENCE
+
+A film presents movement through successive images.
+
+A digital display presents curves through finite elements.
+
+A receiving system may encounter continuity even when the representation
+contains distinguishable steps.
+
+Let δ denote a difference between configurations and ε an effective
+resolution.
+
+When:
+
+δ < ε
+
+the difference may remain unresolved at that scale.
+
+The appearance of continuity therefore does not establish the fundamental
+continuity of what is represented.
+
+Equally, a discrete representation does not establish that the underlying
+world is discrete.
+
+Resolution governs what can be distinguished. It does not determine what
+must exist.
+
+UNRESOLVED DIFFERENCE ≠ ABSENCE OF DIFFERENCE.
+APPARENT CONTINUITY ≠ FUNDAMENTAL CONTINUITY.
+
+
+SCALE — DESCRIPTION WITHOUT ONTOLOGICAL PROMOTION
+
+The Planck length is:
+
+ℓₚ = √(ℏG/c³) ≈ 1.616 × 10⁻³⁵ m
+
+For a characteristic cosmological length L, the dimensionless ratio:
+
+R = L/ℓₚ
+
+may be of order 10⁶¹.
+
+Its successive powers give scale comparisons in different dimensions:
+
+R ≈ 10⁶¹
+R² ≈ 10¹²²
+R³ ≈ 10¹⁸³
+R⁴ ≈ 10²⁴⁴
+
+These expressions do not independently establish the number of physical
+constituents, events or degrees of freedom in the universe.
+
+They describe how a chosen scale ratio changes with dimension.
+
+A mathematical representation can reveal structure without determining the
+ontology of what it represents.
+
+SCALE COMPARISON ≠ PHYSICAL STATE COUNT.
+
+
+PERSISTENCE — WHAT REMAINS RECOVERABLE
+
+A river retains its name while its water changes.
+
+A flame persists while its fuel is consumed.
+
+A glass remains recognizable through microscopic rearrangements.
+
+Their identities need not depend on unchanged constituents.
+
+They depend on configurations that remain sufficiently stable under the
+relevant transformations.
+
+Persistence is therefore not the absence of change.
+
+It is the recoverability of structure through change.
+
+This is a structural characterization, not a claim that all physical
+objects are identical to their descriptions.
+
+PERSISTENCE ≠ STILLNESS.
+IDENTITY DOES NOT REQUIRE UNCHANGED CONSTITUENTS.
+
+
+THE WORLD, ITS DESCRIPTION, AND ITS EXPERIENCE
+
+A room can be measured. It can be remembered. It can be imagined.
+
+These are different relations to the same possible object of description.
+
+A coordinate belongs to a representational system.
+
+A perceived surface belongs to experience.
+
+A physical glass belongs to the shared world.
+
+Their relations may be investigated. Their distinctions must not be erased.
+
+The experience of a room does not establish another physical room.
+
+A mathematical coordinate does not generate the event it locates.
+
+And the conscious recognition of an operation does not establish that
+consciousness originated the operation.
+
+Within FREMDRIFT:
+
+Y admits.
+V operates and renders.
+Z bounds V-renderings and recurses locally in Z.
+Return is to Y.
+
+Consciousness is V modelling V.
+
+The self-model is not the originating operator.
+
+DESCRIPTION ≠ DESCRIBED.
+RECOGNITION ≠ ORIGINATION.
+
+
+CONSTRAINT · SCALE · RECOVERABILITY
+MDCL × MDL × MDSL — STRUCTURAL LINK
+
+The MDCL × MDL × MDSL synthesis supplies an admissibility grammar for
+refinement, representation and continuation. It does not redefine time.
+
+MDCL names the constraint gate or intensity governing whether a proposed
+continuation is admissible within the specified model. Its binary and
+graded forms are different representations of enforcement, not evidence of
+a universal physical decoherence constant.
+
+MDL names a compression objective: preserve necessary distinctions while
+reducing representational excess. A shorter description is not
+automatically a truer description; compression remains subordinate to
+fidelity.
+
+MDSL names a context- and scale-relative boundary of admissible refinement.
+Below a model's supported resolution, further subdivision may cease to
+preserve coherent distinctions. This is not, without separate physical
+evidence, a universal minimum length or proof of discrete spacetime.
+
+C6 names the requirement that locally admissible descriptions remain
+mutually consistent across the transformations under consideration. Ø keeps
+that consistency requirement from being mistaken for terminal or total
+knowledge.
+
+Recoverability must be stated relative to an initial configuration, allowed
+operations, available information and a specified scale. Failure to
+reconstruct a configuration within those constraints does not prove
+fundamental information destruction.
+
+The dependencies remain distinct:
+
+CONSTRAINT GOVERNS ADMISSIBILITY.
+SCALE BOUNDS SUPPORTED REFINEMENT.
+COMPRESSION PRESERVES NECESSARY DISTINCTIONS.
+TIME ORDERS TRANSITIONS.
+IRREVERSIBILITY DISTINGUISHES DIRECTION.
+RECOVERABILITY CONCERNS ACCESSIBLE RECONSTRUCTION.
+
+No one of these functions may silently substitute for another.
+
+
+COHERENCE WITHOUT CLOSURE
+
+A stable configuration need not be perfectly closed.
+
+It may exchange matter, energy and information while preserving recoverable
+relations.
+
+Nor must every distinction be permanently resolved for coherent operation
+to continue.
+
+Constraint determines which configurations and transitions remain
+admissible within a specified structure.
+
+But constraint alone does not demonstrate the physical necessity of space,
+time or irreversibility.
+
+Those claims require their own derivations.
+
+The structural contribution is narrower and cleaner:
+
+Coexistence, ordering, persistence, resolution, recoverability and
+recognition perform different functions.
+
+They may interact without becoming interchangeable.
+
+A distinction is preserved by assigning each relation its proper
+responsibility.
+
+
+THE GOVERNING DISTINCTIONS
+
+Space concerns the organization of coexistence.
+
+Time concerns temporal ordering.
+
+Irreversibility concerns asymmetry under reversal.
+
+Persistence concerns recoverable structure across change.
+
+Recoverability concerns reconstruction under specified constraints.
+
+Resolution concerns which differences become distinguishable.
+
+Coordinates describe events without producing them.
+
+Experience renders a world without becoming an additional physical location.
+
+No one category must be promoted into another to make the world
+intelligible.
+
+
+RETURN TO THE GLASS
+
+The glass remains on the table.
+
+Its particles move. Its surface exchanges energy. Its boundaries depend
+partly on the scale at which they are examined.
+
+It occupies spatial relations. It participates in temporally ordered
+processes. It persists through change. It can eventually break.
+
+None of this requires an unchanging substance beneath its transformations.
+
+Nor does it require a universal flowing time behind its events.
+
+The glass is still on the table.
+
+Not because nothing changes.
+
+Because enough remains.
+
+
+FINAL COMPRESSION
+
+SPACE ORGANIZES COEXISTENCE.
+TIME ORDERS TRANSITIONS.
+IRREVERSIBILITY DISTINGUISHES DIRECTION.
+PERSISTENCE PRESERVES RECOVERABLE RELATIONS.
+RECOVERABILITY IS CONSTRAINT-RELATIVE.
+REFINEMENT IS SCALE- AND CONTEXT-BOUNDED.
+RESOLUTION GOVERNS APPEARANCE.
+DESCRIPTION DOES NOT ORIGINATE THE DESCRIBED.
+
+The world does not require stillness to contain stable objects.
+
+It does not require a flowing substance to contain temporal relations.
+
+And it does not require its representations to originate what they
+represent.
+
+STABILITY DOES NOT REQUIRE STILLNESS.
+TIME DOES NOT REQUIRE FLOW.
+THE MAP IS NOT THE WORLD.
+
+STATE OPEN.
