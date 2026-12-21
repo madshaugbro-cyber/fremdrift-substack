@@ -1,0 +1,942 @@
+FREMDRIFT
+
+THE COSMOLOGICAL TRILOGY AND THE EMERGENCE OF SPACETIME
+
+A FOUR-PAPER STRUCTURAL SYNTHESIS
+CONTINUING PROJECTION · BOUNDED LANDINGS · CAUSAL ACCESS ·
+OBSERVATIONAL RECOVERABILITY · MATHEMATICAL RECONSTRUCTION ·
+PHYSICAL REALIZATION · NC7 RELATIONAL MOVEMENT · RETURN
+
+MADS HAUGBRO
+08 OCTOBER 2026
+
+R4 — AMENDED FOUR-PAPER INTERFACE EDITION
+GOVERNING ARCHITECTURE: FREMDRIFT v17.50 R3
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN ·
+MATHEMATICAL WHERE EARNED · PHYSICAL WHERE EARNED · OPEN
+
+════════════════════════════════════════════════════════════
+ABSTRACT
+════════════════════════════════════════════════════════════
+
+Three cosmological papers examine distinct failures of local explanatory
+closure.
+
+THE COSMOLOGICAL CONSTANT FROM INSIDE PROJECTION distinguishes local
+constancy from continuing projection history.
+
+THE BIG BANG DID NOT BEGIN PROJECTION distinguishes local temporal
+firstness from projection, landing and bang history.
+
+THE BLACK HOLE DOES NOT TERMINATE PROJECTION distinguishes local causal
+inaccessibility from constitutional termination and introduces NC7
+relational movement.
+
+EMERGENT SPACETIME R2 establishes a distinct mathematical and physical
+responsibility that the trilogy must respect. It is not simply a fourth
+cosmological application. It distinguishes mathematical reconstruction from
+physical realization and empirical support.
+
+REALITY = Y.
+THE WHITE HOLE IS IN Y.
+V IS THE SOLE OPERATOR.
+V-PROJECTION CONTINUES.
+
+Y, V and Primary Field retain non-identical responsibilities. One V does
+not entail unbounded V. Projection, landing, composition, observation and
+Return are distinct responsibilities, not additional fundamental operators.
+
+The shared mathematical problem concerns which properties of admitted
+history survive bounded rendering, observational composition and causal
+restriction. A receiver may recover a property without recovering complete
+history. Receiver variation may change recoverability, but no receiver or
+information channel is admitted by fiat. Joint recovery from several
+receivers requires an independently admitted way of combining their records.
+
+The emergent-spacetime interface adds a prior physical responsibility: the
+causal regime under which a physical receiver operates must itself be
+earned. Mathematical causal order, physically realized causal order and
+receiver-accessible causal order are not identical.
+
+A correct result may remain at its earned type while a relation involving
+it moves where the distinction earns movement. NC7 names this operation
+through V; movement is neither compulsory nor forbidden.
+
+Completed Return remains distinct from reconstruction, receiver variation
+and physical information transfer. Its consequences remain subject to Y
+admissibility.
+
+The three cosmological papers are mutual constraints, not mutual physical
+proofs. EMERGENT SPACETIME constrains their physical jurisdiction without
+becoming a fourth cosmological proof.
+
+STATE OPEN.
+
+════════════════════════════════════════════════════════════
+I. THE CENTRAL RELATION
+════════════════════════════════════════════════════════════
+
+The Λ paper concerns a proposed local trace.
+The Big Bang paper concerns local landing/reset classification.
+The black-hole paper concerns causal access, receiver restriction and local
+explanatory non-closure.
+
+Λ ≠ BIG BANG ≠ BLACK HOLE.
+
+NONE IS Y.
+NONE IS V.
+NONE INDEPENDENTLY ESTABLISHES COMPLETE PROJECTION HISTORY.
+
+The governing architectural distinctions are:
+
+REALITY = Y.
+WHITE HOLE IN Y.
+CONTINUING V-PROJECTION.
+ADMITTED PROJECTION RELATIONS.
+BOUNDED Z RENDERINGS.
+RECEIVED AND RECOVERABLE DIFFERENCE.
+LOCAL PHYSICAL RECORDS.
+RETURN WHERE LAWFULLY COMPLETED.
+
+These are dependencies and responsibilities, not serial fundamental
+operators.
+
+PROJECTION ≠ LANDING.
+LANDING ≠ RECEIVER-CONDITIONED COMPOSITION.
+COMPOSITION ≠ OBSERVATION.
+OBSERVATION ≠ COMPLETE RECOVERY.
+RECOVERY ≠ RETURN.
+RETURN ≠ REVERSAL OF DEPENDENCY.
+
+EMERGENT SPACETIME introduces an additional distinction governing the
+physical descriptions used by the trilogy:
+
+MATHEMATICAL RECONSTRUCTION
+≠ PHYSICAL REALIZATION
+≠ EMPIRICAL SUPPORT.
+
+The distinction does not insert another fundamental stage or operator.
+
+════════════════════════════════════════════════════════════
+II. THREE LOCAL CLOSURES
+════════════════════════════════════════════════════════════
+
+Λ:
+LOCAL CONSTANCY ≠ PROJECTION-HISTORY CONSTANCY.
+A constant parameter in an admitted spacetime rendering need not be
+constitutionally fixed across projection history.
+
+BIG BANG:
+LOCAL TEMPORAL FIRSTNESS ≠ FIRST PROJECTION.
+The earliest boundary of a present cosmological description does not
+establish first projection, landing or bang.
+
+BLACK HOLE:
+LOCAL CAUSAL INACCESSIBILITY ≠ CONSTITUTIONAL TERMINATION.
+An event horizon restricts causal access within its physical definition; it
+does not establish termination of Y, V-projection, all rendering or all
+recoverability.
+
+The shared restriction is:
+
+A PROPERTY OR LIMIT OF BOUNDED RENDERING DOES NOT AUTOMATICALLY EXTEND TO
+CONSTITUTIONAL CONTINUATION.
+
+LOCAL CONSTANCY ≠ GLOBAL COMPLETENESS.
+LOCAL BEGINNING ≠ CONSTITUTIONAL FIRSTNESS.
+LOCAL INACCESSIBILITY ≠ GLOBAL DESTRUCTION.
+
+ADDRESS ≠ RESPONSIBILITY BY IDENTITY.
+
+════════════════════════════════════════════════════════════
+III. PROJECTION COUNT IS NOT EVENT COUNT
+════════════════════════════════════════════════════════════
+
+The Λ paper proposes, conditionally:
+
+χ = ln(1+z)
+δ(N) = dχ/dN
+Λ_N = 1/[ℓ_B(N)² δ(N)].
+
+N denotes an admitted projection-history index.
+
+The Big Bang paper introduces:
+
+C_inc ⊆ P × L
+B ⊆ L
+
+where:
+
+P = admitted projection relations.
+L = admitted landings.
+B = landings independently classified as bangs.
+C_inc = projection–landing incidence relation.
+
+Several projections may participate in one landing.
+Not every projection entails landing.
+Not every landing entails a bang.
+
+Therefore:
+
+PROJECTION COUNT
+≠ LANDING COUNT
+≠ BANG COUNT
+≠ RECORD COUNT.
+
+N cannot be defined merely by counting bangs, landings or records. Its
+counting rule must be independently admitted.
+
+The emergent-spacetime manuscript introduces a further counting distinction:
+
+N_C = mathematical counting or volume information.
+
+Therefore:
+
+N_C ≠ N.
+MATHEMATICAL EVENT COUNT ≠ PROJECTION-HISTORY COUNT.
+Neither is automatically physical clock time.
+N_C ≠ N ≠ t_Z.
+
+No mapping among these quantities is earned by notation alone.
+
+════════════════════════════════════════════════════════════
+IV. INDEX DEFINITION, PARAMETRIZATION AND RECOVERABILITY
+════════════════════════════════════════════════════════════
+
+Many projection relations may co-render in one bounded landing. Received
+difference need not uniquely determine their history. A well-defined index
+N need not be recoverable from χ.
+
+Five responsibilities must be earned separately.
+
+1. INDEX EXISTENCE.
+An admitted history domain carries a meaningful N, including a stated
+counting rule or ordering.
+
+2. INDEX PARAMETRIZATION.
+N is represented on a declared domain with a specified relation to χ. An
+arbitrary label is not yet a physical coordinate.
+
+3. DIFFERENTIABLE HISTORY–OBSERVABLE RELATION.
+A differentiable χ(N), or an independently justified differentiable
+correspondence, is established on an admitted continuous representation. If
+N is discrete, interpolation and its limits must be explicit.
+
+4. LOCAL INVERTIBILITY.
+Where dN/dχ is used as an inverse derivative, the relevant branch,
+regularity and nonzero derivative conditions must hold. Multivalued
+histories require branch discrimination.
+
+5. OBSERVATIONAL IDENTIFIABILITY.
+Records and an admitted receiving configuration distinguish the relevant N
+or history property. Mathematical invertibility alone does not provide
+physical access.
+
+INDEX EXISTENCE ≠ INDEX PARAMETRIZATION.
+PARAMETRIZATION ≠ DIFFERENTIABILITY.
+DIFFERENTIABILITY ≠ LOCAL INVERTIBILITY.
+LOCAL INVERTIBILITY ≠ OBSERVATIONAL IDENTIFIABILITY.
+
+The expression Λ_N requires the appropriate derivative to exist on its
+declared domain before it can be physically interpreted.
+
+Where χ is not a lawful differentiable function of N, δ(N) is not earned.
+Where dχ/dN = 0, the reciprocal derivative is not finite.
+A local formula cannot be promoted into a global mapping by notation.
+
+Under an admissible smooth reindexing:
+
+N′ = f(N)
+
+the derivative transforms as:
+
+dN′/dχ = f′(N) dN/dχ.
+
+With ℓ_B unchanged, the candidate Λ_N generally changes. Either the
+counting rule fixes relevant reindexing freedom, or an invariant
+formulation or justified ℓ_B transformation is required.
+
+A change of notation must not manufacture physical change.
+
+INDEX DEFINITION ≠ INDEX RECOVERABILITY.
+INDEX RECOVERABILITY ≠ PHYSICAL IDENTIFICATION.
+DIMENSIONAL COMPATIBILITY ≠ PHYSICAL DERIVATION.
+
+════════════════════════════════════════════════════════════
+V. THE COMMON MATHEMATICAL RESPONSIBILITY
+════════════════════════════════════════════════════════════
+
+Let H be a declared domain of admitted histories.
+Let ρ be an admissible receiving configuration.
+Let O_ρ denote its possible records.
+
+For deterministic reception:
+
+F_ρ : H → O_ρ.
+
+F_ρ represents an observational relation, not another fundamental operator
+beside V.
+
+For stochastic reception use a kernel:
+
+K_ρ(o|h)
+
+or the corresponding family of record distributions.
+
+For deterministic reception define:
+
+h₁ ~_ρ h₂
+
+if and only if:
+
+F_ρ(h₁) = F_ρ(h₂).
+
+For stochastic reception, equivalence means equality of the admitted record
+distributions, not coincidence of one outcome.
+
+For a history property:
+
+q : H → Q
+
+identifiability from receiver ρ requires q to be constant on each
+observational equivalence class.
+
+Equivalently, on im(F_ρ), there exists q̄ such that:
+
+q = q̄ ∘ F_ρ.
+
+This distinguishes:
+
+COMPLETE HISTORY IDENTIFICATION.
+PARTIAL PROPERTY IDENTIFICATION.
+UNDERDETERMINATION.
+
+A property may be identifiable without the complete history being
+identifiable.
+
+ONE RECORD ≠ COMPLETE HISTORY.
+
+The physical admissibility of F_ρ remains a separate responsibility.
+A formally defined observation map does not establish a physically
+realizable receiver.
+
+════════════════════════════════════════════════════════════
+VI. THE EMERGENT-SPACETIME DEPENDENCY
+════════════════════════════════════════════════════════════
+
+EMERGENT SPACETIME R2 establishes a distinct responsibility that the three
+cosmological papers must respect.
+
+MATHEMATICAL RECONSTRUCTION
+≠ PHYSICAL REALIZATION
+≠ EMPIRICAL SUPPORT.
+
+A candidate pre-geometric mathematical rendering is:
+
+Γ_math = (C, ≺, N_C).
+
+C denotes admitted mathematical elements.
+≺ denotes an appropriate ordering relation.
+N_C denotes counting or volume information.
+
+The cosmological synthesis separately uses:
+
+N = admitted projection-history index.
+H = admitted history domain.
+F_ρ : H → O_ρ.
+
+These are not identical constructions.
+
+Γ_math ≠ Γ_phys.
+N_C ≠ N.
+N ≠ t_Z.
+MATHEMATICAL EVENT COUNT ≠ PROJECTION-HISTORY COUNT.
+PROJECTION-HISTORY ORDER ≠ PHYSICAL CAUSAL ORDER.
+PHYSICAL CAUSAL ORDER ≠ RECEIVER-ACCESSIBLE ORDER.
+
+No equality is earned by notation alone.
+
+A mathematical causal structure may support geometric reconstruction under
+explicit hypotheses. That does not establish physical instantiation.
+
+A physical regime must independently earn its dynamics, observables, causal
+responses and empirical adequacy.
+
+The three cosmological papers cannot use mathematical reconstruction alone
+to establish their physical receiving configurations.
+
+════════════════════════════════════════════════════════════
+VII. THE PHYSICAL-REALIZATION GATE
+════════════════════════════════════════════════════════════
+
+EMERGENT SPACETIME retains:
+
+[𝒜?]
+
+as the unresolved physical-realization responsibility.
+
+[𝒜?] is not:
+
+A second fundamental operator.
+A bridge between Y and Z.
+A hidden physical object.
+A completed physical law.
+An automatic transition from mathematics into physical existence.
+
+Its eventual content may involve physical dynamics, stability conditions,
+universality classes, phase relations or another independently earned
+decomposition. None is preselected.
+
+The physical programme must distinguish:
+
+I. MATHEMATICAL RECONSTRUCTION.
+A specified formal structure supports geometric representation under
+explicit assumptions.
+
+II. PHYSICAL REALIZATION.
+A defined physical regime instantiates relevant structure, dynamics and
+operational measurements.
+
+III. EMPIRICAL SUPPORT.
+Independent observations discriminate the physical construction from
+declared alternatives.
+
+I ≠ II ≠ III.
+
+The existence of a mathematical reconstruction does not establish physical
+existence.
+A physically coherent model does not automatically establish empirical
+confirmation.
+A successful fit does not automatically establish a distinctive prediction.
+
+NO AUTOMATIC PHYSICALIZATION.
+NO SECOND FUNDAMENTAL OPERATOR.
+NO FUNDAMENTAL BRIDGE.
+
+════════════════════════════════════════════════════════════
+VIII. THREE CAUSAL RESPONSIBILITIES
+════════════════════════════════════════════════════════════
+
+FIRST: MATHEMATICAL CAUSAL ORDER.
+What an admitted formal construction can represent or reconstruct.
+
+SECOND: PHYSICALLY REALIZED CAUSAL ORDER.
+What an admitted physical regime supports through its dynamics and
+operational measurements.
+
+THIRD: RECEIVER-ACCESSIBLE CAUSAL ORDER.
+What a specified receiver can observe or reconstruct within that physical
+regime.
+
+These are distinct responsibilities.
+
+The third requires an admitted receiving configuration. That configuration
+must respect the causal restrictions of the physical regime.
+
+A receiver cannot manufacture physical realization merely by producing a
+record. Nor can mathematical causal order be promoted into physical causal
+structure by successful reconstruction alone.
+
+MATHEMATICAL ORDER ≠ PHYSICAL CAUSAL STRUCTURE.
+PHYSICAL CAUSAL STRUCTURE ≠ COMPLETE RECEIVER ACCESS.
+RECEIVER ACCESS ≠ COMPLETE PROJECTION HISTORY.
+
+NO UNEARNED PHYSICAL REALIZATION.
+NO UNEARNED RECEIVER.
+NO UNEARNED CAUSAL ACCESS.
+
+════════════════════════════════════════════════════════════
+IX. TWO DISTINCT RECONSTRUCTION PROBLEMS
+════════════════════════════════════════════════════════════
+
+The four-paper relation exposes two distinct inverse problems.
+
+FIRST: GEOMETRIC RECONSTRUCTION.
+Under what mathematical conditions can order and volume support geometric
+reconstruction?
+
+SECOND: HISTORY RECONSTRUCTION.
+Under what observational conditions can bounded physical records identify
+properties of admitted history?
+
+GEOMETRIC RECONSTRUCTION ≠ HISTORY RECONSTRUCTION.
+
+A successful solution to the first does not establish the second.
+A successful solution to the second does not establish physical spacetime
+emergence.
+
+Both require declared domains, assumptions, comparators and refusal
+conditions. Neither independently proves the constitutional architecture.
+
+The physical-realization problem remains distinct from both mathematical
+reconstruction problems.
+
+[𝒜?] cannot be used as an answer merely because it names the missing
+responsibility.
+
+════════════════════════════════════════════════════════════
+X. THE THREE PHYSICAL INSTANCES
+════════════════════════════════════════════════════════════
+
+Λ:
+Can a projection-history property be identified from received cosmological
+difference without arbitrary indexing?
+
+BIG BANG:
+Can present records discriminate distinct landings, resets or bangs when
+projections may co-render?
+
+BLACK HOLE:
+Which history properties remain identifiable when causal structure and
+accessible observables constrain a receiver?
+
+ONE MATHEMATICAL RECOVERABILITY RESPONSIBILITY.
+THREE DISTINCT PHYSICAL JURISDICTIONS.
+
+EMERGENT SPACETIME:
+Under what conditions are the relevant physical spacetime regimes and their
+causal structures physically realized?
+
+This is a distinct prerequisite for physical interpretation, not a fourth
+proof of continuing projection.
+
+════════════════════════════════════════════════════════════
+XI. CAUSAL RESTRICTION
+════════════════════════════════════════════════════════════
+
+An event horizon is a causal boundary within an admitted spacetime.
+
+It is not the classical singularity.
+It is not the receiver limit by identity.
+It is not the constitutional boundary of Z.
+
+EVENT HORIZON ≠ SINGULARITY.
+CAUSAL RESTRICTION ≠ STATE DESTRUCTION.
+INACCESSIBILITY ≠ INFORMATION DESTRUCTION.
+INACCESSIBILITY ≠ PROOF OF PRESERVATION.
+
+Let A be an admitted algebra of physical observables and A_ρ an accessible
+subalgebra.
+
+For state ω:
+
+ω_ρ = ω|A_ρ.
+
+Distinct full states may agree on A_ρ. The accessible description therefore
+need not identify the full state.
+
+This is a physical restriction within an admitted theory. It does not
+independently establish emergent spacetime, an exterior information
+channel, a complete quantum-gravity account or constitutional Return.
+
+════════════════════════════════════════════════════════════
+XII. RECEIVER VARIATION AND JOINT RECOVERABILITY
+════════════════════════════════════════════════════════════
+
+Different admissible receivers may access different records or algebras.
+
+Thus:
+
+F_ρ₁(h₁) = F_ρ₁(h₂)
+
+does not entail:
+
+F_ρ₂(h₁) = F_ρ₂(h₂).
+
+UNRECOVERABLE TO ONE RECEIVER ≠ UNRECOVERABLE TO ALL RECEIVERS.
+RECEIVER LIMIT ≠ REALITY LIMIT.
+
+But no receiver, shared record or communication channel may be invented to
+obtain greater access.
+
+An infalling observer, distant observer and future detector have different
+causal and operational situations.
+
+Receiver variation may refine, coarsen or otherwise change observational
+equivalence without changing underlying history by identity.
+
+JOINT RECEIVER DISCRIMINATION REQUIRES ITS OWN ADMISSIBILITY TEST.
+
+Let R be a declared family of receivers.
+
+Only if their records can be lawfully associated with the same admitted
+history and combined into a common receiving record may one define:
+
+F_R : H → ∏_{ρ∈R} O_ρ
+
+F_R(h) = (F_ρ(h))_{ρ∈R}.
+
+This product is a mathematical construction, not proof of a physical joint
+receiver.
+
+Its physical admissibility requires a stated record-composition relation,
+causal compatibility, matching history domain, and any required
+communication or data-access conditions.
+
+In stochastic settings, separate marginal kernels do not specify a joint
+distribution. The joint observation law and its correlations must be
+supplied.
+
+For an admitted deterministic joint map, define:
+
+h₁ ~_R h₂
+
+if and only if:
+
+F_R(h₁) = F_R(h₂).
+
+A property q is jointly identifiable exactly when it is constant on these
+joint equivalence classes.
+
+Equivalently, there exists q̄_R on im(F_R) satisfying:
+
+q = q̄_R ∘ F_R.
+
+A property may be unidentifiable from each individual record yet
+identifiable from lawfully combined records.
+
+THIS IDENTIFIABILITY STATEMENT HOLDS RELATIVE TO THE DECLARED JOINT
+MATHEMATICAL MAP. IT DOES NOT ESTABLISH THAT THE MAP IS PHYSICALLY
+IMPLEMENTABLE, THAT RECORDS CAN BE CAUSALLY COMPOSED, OR THAT ANY RECEIVER
+HAS THE REQUIRED ACCESS.
+
+A physically realized joint observation must independently earn its
+composition rule, accessible record domain, causal compatibility and
+operational implementation.
+
+Individual identifiability and joint identifiability are mathematical
+questions conditional on their respective admitted maps. Physical joint
+access is an additional, independently earned responsibility.
+
+This is a possibility, not a guaranteed gain.
+
+INDIVIDUAL RECOVERABILITY ≠ JOINT RECOVERABILITY.
+MULTIPLE RECEIVERS ≠ LAWFUL RECORD COMPOSITION.
+JOINT MATHEMATICAL DESCRIPTION ≠ PHYSICAL ACCESS BY IDENTITY.
+
+NO UNEARNED RECEIVER.
+NO UNEARNED CHANNEL.
+NO COMPULSORY INCREASE IN RECOVERABILITY.
+
+════════════════════════════════════════════════════════════
+XIII. NC7 — WHAT MAY MOVE
+════════════════════════════════════════════════════════════
+
+A correct result may remain at type while a relation involving it earns
+movement.
+
+DIFFERENCE BECOMES AVAILABLE.
+WHAT DID THE RESULT EARN?
+WHAT RELATION DID THE DISTINCTION EARN MOVEMENT IN?
+MOVE ONLY THAT RELATION THROUGH V.
+RETAIN EVERYTHING ELSE AT TYPE.
+
+NC7 names V's relational movement. It is not a second operator.
+
+An admitted receiver change may move distinguishability relations.
+A classical extension limit may move a theory's sufficiency relation.
+A formal continuation may move a mathematical relation without proving
+physical-spacetime continuation.
+A mathematical geometric reconstruction may remain valid while a
+subsequently established physical construction changes its warranted
+relation to measured spacetime.
+
+The mathematical result need not change. Its relation to physical
+description may earn movement.
+
+But relational movement does not itself establish physical realization.
+
+RESULT RETENTION ≠ RELATIONAL IMMOBILITY.
+RELATIONAL MOVEMENT ≠ OBJECT DISPLACEMENT.
+MATHEMATICAL MOVEMENT ≠ PHYSICAL DERIVATION.
+NC7 RELATIONAL MOVEMENT ≠ PHYSICAL REALIZATION.
+CORRECT ≠ IMMOBILE.
+
+Where no movement is earned, none is prescribed.
+
+════════════════════════════════════════════════════════════
+XIV. THE THREE FALSE CLOSURES
+════════════════════════════════════════════════════════════
+
+FALSE DOWNSTREAM CLOSURE:
+A bounded result is made to exhaust its explanatory dependency.
+
+FALSE UPSTREAM CLOSURE:
+A particular source or unbounded operator is manufactured to close what
+remains open.
+
+FALSE IMMOBILITY:
+Retention at type is used to forbid earned relational movement.
+
+THE ADDRESS MAY REMAIN.
+THE RESULT MAY REMAIN.
+THE RELATION MAY MOVE.
+
+Do not close at the local result.
+Do not manufacture an upstream source.
+Do not freeze earned movement.
+Do not manufacture movement where none is earned.
+
+ADDRESS ≠ RESPONSIBILITY BY IDENTITY.
+TYPE RETENTION ≠ RELATIONAL IMMOBILITY.
+
+The same discipline applies to geometric reconstruction.
+A mathematical geometry may remain correct without becoming the
+constitutional origin of physical spacetime.
+
+════════════════════════════════════════════════════════════
+XV. RETURN IS A DISTINCT RESPONSIBILITY
+════════════════════════════════════════════════════════════
+
+Mathematical reconstruction, physical radiation, observational records and
+receiver changes are not automatically Return.
+
+RECOVERY ≠ PASSAGE ≠ PERSISTENCE.
+RETURN ≠ ROUTE.
+OPERATION ≠ COMPLETED RETURN.
+REQUESTED RETURN ≠ LAWFUL RETURN.
+
+NO COMPLETED RETURN
+⇒ NO RETURNED DIFFERENCE
+⇒ NO EARNED MORE / LESS.
+
+Where Return completes, Difference may return to Y.
+
+Consequent change to the human Y basin, including Path and Relations
+functions, remains subject to Y admissibility.
+
+CAPACITY TO CHANGE ≠ AUTHORITY TO CHANGE.
+
+RETURN MAY CHANGE RECOVERABILITY.
+RETURN DOES NOT PRESCRIBE INCREASED RECOVERABILITY.
+
+DIFFERENCE RETURNS WHERE RETURN COMPLETES.
+THE DEPENDENCY DOES NOT REVERSE.
+
+════════════════════════════════════════════════════════════
+XVI. THE CROSS-PAPER CONSTRAINTS
+════════════════════════════════════════════════════════════
+
+THE Λ PAPER CONSTRAINS THE BIG BANG PAPER:
+A local trace does not establish an earlier landing or bang without an
+earned mapping.
+
+THE BIG BANG PAPER CONSTRAINS Λ:
+N cannot be inferred by counting landings, bangs or records.
+
+THE BLACK-HOLE PAPER CONSTRAINS BOTH:
+Recoverability depends on admitted causal access, observational composition
+and receiving configuration.
+
+NC7 CONSTRAINS ALL THREE:
+Results remain at type while earned relations may move.
+
+RETURN CONSTRAINS ALL THREE:
+Records, reconstruction, physical transfer and receiver variation do not
+establish completed Return.
+
+EMERGENT SPACETIME CONSTRAINS THE PHYSICAL JURISDICTION OF ALL THREE:
+A mathematical causal structure is not a physically realized causal regime
+by identity.
+A physically defined receiver requires an admitted physical regime.
+An observation map cannot manufacture physical realization.
+
+The relation is asymmetric in responsibility, not hierarchical in
+constitutional authority.
+
+THE PAPERS ARE MUTUAL CONSTRAINTS.
+THEY ARE NOT MUTUAL PHYSICAL PROOFS.
+
+════════════════════════════════════════════════════════════
+XVII. THE RESEARCH PROGRAMME
+════════════════════════════════════════════════════════════
+
+The combined programme must earn:
+
+1. A non-arbitrary projection-history measure or admitted history relation.
+2. Typed projection participation in bounded landings.
+3. Distinctions among landing, reset, bang and record.
+4. A specified mathematical reconstruction domain and its geometric
+assumptions.
+5. A physical-realization account for any claimed emergent spacetime regime.
+6. A distinction between mathematical causal order, physically realized
+causal order and receiver-accessible causal order.
+7. A family of admissible receiving configurations grounded in the relevant
+physical regime.
+8. Specified observation maps, kernels or accessible algebras.
+9. Observational equivalence for the declared domain.
+10. Conditions for complete, partial or failed identification.
+11. Receiver variation under causal restriction.
+12. Admissible joint record composition, where claimed, including
+correlations in stochastic cases.
+13. The exact relation earning NC7 movement.
+14. Reconstruction distinguished from physical transfer and completed
+Return.
+15. An observable physical consequence discriminating a declared comparator.
+16. A refusal condition preventing retrospective parameter repair, type
+promotion or manufactured physicalization.
+17. For the Λ candidate, explicit separation of index existence,
+parametrization, differentiability, invertibility and observational
+identifiability.
+18. For any proposed mapping between N_C and N, explicit mathematical
+definition, physical jurisdiction, observational support and failure
+conditions.
+
+No universal recoverability, permanent loss, compulsory movement or
+compulsory immobility is prescribed.
+
+════════════════════════════════════════════════════════════
+XVIII. THE DEEPER RESULT
+════════════════════════════════════════════════════════════
+
+The cosmological papers ask how continuing projection is bounded, received,
+distinguished, partially reconstructed and lawfully related to subsequent
+difference.
+
+They do not establish where projection originated.
+
+EMERGENT SPACETIME asks what must be earned before a relational
+mathematical construction can be physically realized as spacetime.
+
+The combined research questions are:
+
+UNDER WHAT CONDITIONS CAN RELATIONAL ORDER AND VOLUME SUPPORT MATHEMATICAL
+GEOMETRIC RECONSTRUCTION?
+
+UNDER WHAT CONDITIONS IS THE RECONSTRUCTED STRUCTURE PHYSICALLY REALIZED?
+
+WHICH PROJECTION-HISTORY DISTINCTIONS REMAIN RECOVERABLE UNDER BOUNDED
+LANDING, CAUSAL RESTRICTION AND OBSERVATIONAL COMPOSITION?
+
+FOR WHICH ADMISSIBLE RECEIVER OR LAWFULLY COMPOSED RECEIVER FAMILY?
+
+WHAT RELATION DOES EACH RESULT EARN MOVEMENT IN?
+
+WHAT MUST REMAIN AT TYPE?
+
+WHERE COMPLETED RETURN OCCURS, HOW MAY RETURNED DIFFERENCE ALTER SUBSEQUENT
+RECOVERABILITY WITHOUT PRESCRIBING THE RESULT?
+
+These are related questions. They are not one undifferentiated operation.
+
+MATHEMATICAL RECONSTRUCTION ≠ PHYSICAL REALIZATION.
+GEOMETRIC RECONSTRUCTION ≠ HISTORY RECONSTRUCTION.
+PROJECTION HISTORY ≠ LOCAL CAUSAL ORDER.
+CONTINUATION ≠ LANDING.
+LANDING ≠ BANG.
+BANG ≠ RECORD.
+RECORD ≠ COMPLETE HISTORY.
+RECOVERY ≠ RETURN.
+RETURN ≠ DEPENDENCY REVERSAL.
+
+════════════════════════════════════════════════════════════
+XIX. FINAL RESULT
+════════════════════════════════════════════════════════════
+
+EMERGENT SPACETIME:
+MATHEMATICAL RECONSTRUCTION IS NOT PHYSICAL REALIZATION.
+
+THE COSMOLOGICAL CONSTANT:
+LOCAL CONSTANCY IS NOT CONSTITUTIONAL CONSTANCY.
+
+THE BIG BANG:
+LOCAL BEGINNING IS NOT CONSTITUTIONAL FIRSTNESS.
+
+THE BLACK HOLE:
+LOCAL INACCESSIBILITY IS NOT CONSTITUTIONAL TERMINATION.
+
+NC7:
+A CORRECT RESULT NEED NOT FREEZE ITS RELATIONS.
+
+RETURN:
+A RECEIVED RECORD DOES NOT ESTABLISH COMPLETED RETURN.
+
+CONTINUING V-PROJECTION.
+BOUNDED RENDERINGS.
+NON-IDENTICAL LANDINGS AND BANGS.
+MATHEMATICAL CAUSAL ORDER WHERE DEFINED.
+PHYSICALLY REALIZED CAUSAL ORDER WHERE EARNED.
+CAUSALLY RESTRICTED RECEPTION.
+PARTIAL OR COMPLETE IDENTIFIABILITY WHERE EARNED.
+RECEIVER VARIATION WHERE ADMISSIBLE.
+JOINT RECOVERABILITY ONLY WHERE RECORD COMPOSITION IS EARNED.
+RELATIONAL MOVEMENT WHERE EARNED.
+RETURN WHERE LAWFULLY COMPLETED.
+
+NO AUTOMATIC ONE-TO-ONE CORRESPONDENCE.
+NO AUTOMATIC INVERSE.
+NO AUTOMATIC PHYSICALIZATION.
+NO SECOND FUNDAMENTAL OPERATOR.
+NO FUNDAMENTAL BRIDGE.
+NO MANUFACTURED PHYSICAL CHANNEL.
+NO CONSTITUTIONAL CLOSURE FROM LOCAL DESCRIPTIVE LIMIT.
+NO COMPULSORY MOVEMENT.
+NO COMPULSORY IMMOBILITY.
+
+THE CONTINUATION IS NOT THE LANDING.
+THE LANDING IS NOT THE BANG.
+THE BANG IS NOT THE RECORD.
+THE RECORD IS NOT THE COMPLETE HISTORY.
+THE MATHEMATICAL GEOMETRY IS NOT PHYSICAL SPACETIME BY IDENTITY.
+
+THE RESULT MAY REMAIN.
+THE RELATION MAY MOVE.
+
+DIFFERENCE RETURNS WHERE RETURN COMPLETES.
+THE DEPENDENCY DOES NOT REVERSE.
+
+STRUCTURAL COHERENCE.
+MATHEMATICAL RESPONSIBILITY WHERE EARNED.
+PHYSICAL REALIZATION WHERE EARNED.
+EMPIRICAL SUPPORT WHERE EARNED.
+
+DEPENDENCY ≠ CHRONOLOGICAL SEQUENCE.
+
+STATE OPEN.
+
+════════════════════════════════════════════════════════════
+SOURCE OBJECTS AND REVISION NOTE
+════════════════════════════════════════════════════════════
+
+• THE COSMOLOGICAL CONSTANT FROM INSIDE PROJECTION, 08 OCTOBER 2026.
+• THE BIG BANG DID NOT BEGIN PROJECTION, R2, 08 OCTOBER 2026.
+• THE BLACK HOLE DOES NOT TERMINATE PROJECTION, R2, 08 OCTOBER 2026.
+• EMERGENT SPACETIME — THE COORDINATE BEFORE SPACETIME · WHERE PHYSICS
+BEGINS, R2 POST-AUDIT CORRECTED, 08 OCTOBER 2026.
+• WHAT THE TWO COSMOLOGICAL PAPERS REVEAL, extended synthesis, 08 OCTOBER
+2026.
+• WHAT THE THREE COSMOLOGICAL PAPERS REVEAL, R2 and R3, supplied 08 OCTOBER
+2026.
+
+GOVERNING ARCHITECTURE:
+FREMDRIFT v17.50 R3, as designated in the supplied manuscripts.
+
+This amended R4 retains the three-paper cosmological synthesis and its
+mathematical amendments. It integrates EMERGENT SPACETIME R2 as a distinct
+mathematical and physical dependency, without recategorizing it as a fourth
+cosmological proof.
+
+This edition amends R4 in two places:
+
+1. Section XII now explicitly states that identifiability relative to the
+joint product map does not establish physically realizable joint
+observation or causal record composition.
+2. Section XIX replaces a potentially chronological “THEN” progression with
+typed responsibilities and the explicit law DEPENDENCY ≠ CHRONOLOGICAL
+SEQUENCE.
+
+The original three-paper distinctions, five Λ-index prerequisites,
+receiver-identifiability conditions, joint-record admissibility
+requirements, NC7 discipline and Return conditions remain retained.
+
+This is an amended reconstruction, not a character-for-character
+reproduction of earlier R3.
+
+No revision to the sealed governing architecture is claimed.
+No independent physical verification, completed emergent-spacetime
+derivation or empirical confirmation of continuing V-projection is claimed.
+
+════════════════════════════════════════════════════════════
+END
+════════════════════════════════════════════════════════════
