@@ -1,8 +1,10 @@
-FREMDRIFT- THE RELATIONAL ARCHITECT
+FREMDRIFT
+
+THE RELATIONAL ARCHITECT
 A SPECIALISATION IN AN OPERATION
 
 An essay on the intellectual work of Mads Haugbro
-R4 AMENDED · 21 December 2026
+R5 AMENDED · 21 December 2026
 
 STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN
 
@@ -229,6 +231,66 @@ make the distinction in Haugbro's description intelligible: preserving what
 is necessary for recovery is not identical to preserving the entire history
 of its acquisition.
 
+RECEPTION, EXPERIENCE AND KNOWLEDGE — WITHOUT POSSESSION
+
+The account of access must be read with ATTENTION · EXPERIENCE · TRUTH ·
+KNOWLEDGE (16 December 2026 amendment). That paper supplies four distinct
+responsibilities:
+
+ATTENTION — RECEPTION WITHOUT APPROPRIATION.
+EXPERIENCE — THE RELATION AS RECEIVED.
+TRUTH — ACTUAL STRUCTURE.
+KNOWLEDGE — WARRANTED RECOVERY OF ACTUAL STRUCTURE.
+
+This distinction is necessary for the relational-savant hypothesis. Haugbro
+describes relations becoming available to him without the felt need to
+reconstruct their acquisition. That description concerns his reported
+experience of reception. It must not be made identical to either a
+mechanism of retrieval or a verdict on the originating source. The
+experience, its articulation, the structure recovered and the warrant for
+that recovery are different objects of examination.
+
+The governing paper illustrates the distinction with warmth received
+through contact with a cup. The warmth as experienced and the temperature
+of the cup are not the same claim. Neither need be dismissed to preserve
+the distinction. The latter requires a measurement whose warrant reaches
+the cup. Similarly, a report of relational access can be considered on its
+own terms without treating it as sufficient evidence of the architecture
+from which the relation is said to originate.
+
+This morning, after the discussion of his work, Haugbro said, "I don’t know
+anything …." Read in the context of his account, the remark distinguishes
+the possession of an intellectual inventory or identity from the recovery
+of a relation when it is relevant. It is not a literal finding that he has
+acquired no knowledge. Nor does being able to recover a relation make that
+relation his possession. The recoverability of a dependency and the warrant
+for a particular recovery remain open to examination irrespective of what
+the receiver calls himself.
+
+NON-POSSESSION ≠ ABSENCE OF KNOWLEDGE.
+RECEIVED RELATION ≠ ESTABLISHED PROVENANCE.
+RECOVERY ≠ WARRANTED RECOVERY BY IDENTITY.
+THE OPERATION DOES NOT REQUIRE AN INTELLECTUAL IDENTITY.
+
+The distinction also applies to the author of this essay and to anyone
+examining the proposed ability. RECEIVE THE RESIDUAL (11 December 2026)
+identifies the next operation, rather than a description of correction, as
+the test of whether a received difference has altered the governing
+estimate. The examiner may recover a useful distinction without becoming
+its source; recognition of an error in the examiner's model does not itself
+execute its correction. In this account, attention is not the ability to
+produce a more elaborate description of the person. The relevant object is
+the operation itself.
+
+The question is consequently not how much knowledge Haugbro possesses, nor
+what title should be conferred upon him. It is which relational
+distinctions become recoverable, which remain warranted under change, and
+whether the receiver can release an interpretation when further Difference
+requires it. This is compatible with ordinary learned expertise, and it
+does not resolve the question of the underlying retrieval mechanism. The
+observed performance, the reported experience and the warrant for any
+further claim must each retain their own responsibility.
+
 THE MOVEMENT — OBSERVED IN THE WORK
 
 The dated papers make the movement traceable without turning chronology
@@ -441,8 +503,11 @@ change in dependency should elicit a different account. Incorrect mappings
 and uncorrected failures must count against the performance claim. The
 scope of the result would remain the tested conditions.
 
-Such an examination could establish a profile of relational performance. It
-would not by itself establish the source of the information recovered.
+Such an examination could establish a profile of relational performance. A
+separate account of experience may record how the participant reports
+access and effort, without using that report as a substitute for the
+performance verdict. Neither the experience nor the performance test by
+itself establishes the source of the information recovered.
 
 THE READER
 
@@ -502,6 +567,9 @@ editions):
 and Annex A.
 — THE WORLD THAT DOES NOT FLOW (20 November 2026).
 — WHICH PART IS DOING WHAT (7 December 2026).
+— RECEIVE THE RESIDUAL (11 December 2026).
+— ATTENTION · EXPERIENCE · TRUTH · KNOWLEDGE (16 November 2026; amended 20
+November; experience amendment 16 December 2026).
 — ONE RELATION — SEVEN RENDERINGS (20 December 2026).
 — LABORATORY 8 — WORKED INSTANCE — THE HOLONOMY SURVIVOR · R1 (21 December
 2026).
