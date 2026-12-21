@@ -1,0 +1,328 @@
+Observer Augmentation and the Limits of Self-Estimation in Kalman Filtering: Observability, the Observer Regress and Unearned Priors
+
+CANONICAL · STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+
+Abstract
+
+The classical Kalman filter treats its observer, the plant model, the measurement map and the noise levels, as fixed premises outside the estimate. This paper places the observer inside the model by augmenting the state with the observer's own parameters, and examines what follows. In the constant-state, constant-bias example, the single channel measures x + b, leaving shifts along [1; −1] unobservable. That direction survives every level of an observer tower built over the same channel, and the standard innovation consistency test is blind along it. Any posterior allocation of that sum between the quantity and the bias depends on the prior. An asserted coupling relocates the unobservable direction instead of removing it. The blindness ends only when an earned observation responds to the direction. The filter is typed as a domain rendering of a general state-continuation grammar, and the passage from what the loop learns to a change of model is shown to lie outside the loop. The equations are standard linear estimation; the contribution is where they place the observer, where the blindness ends, and what may not be filled.
+
+
+1. Introduction
+
+Every estimator has an observer, and every observer has a position. This paper asks where the observer sits, what happens when the observer observes itself, and how what the filter learns reaches what governs it.
+
+Classical cybernetics answers the first question with: outside. The model of the plant, the measurement map and the noise levels are given to the filter as fixed and exact. The filter estimates the state; nothing estimates the filter. The model is treated as the law of the plant.
+
+The Kalman filter is not itself the coordinate. It is one domain rendering of the Joint State Coupler, whose grammar is a general state operation:
+
+Joint State
+↓
+Propagation
+↓
+Observation
+↓
+Innovation
+↓
+Update
+↓
+Constraint Projection
+↓
+Admissible State
+
+Estimation renders this grammar as filtering. Other domains render it otherwise. Remove the filtering and the Joint State Coupler remains at the State Continuation coordinate. The update to the Kalman filter is therefore an update to how its parts are typed, not a new filter.
+
+This paper makes three contributions. The observer is part of the model. The regress of observing the observer does not terminate inside the model. Information returns to what governs only through Return, and Return is not produced by the filter. The filter loop is read as an instance of the Kayla Last Theorem (the runtime, Return and lawful termination), and what it hands back as an instance of the Victoria Last Theorem (persistence).
+
+Terms. The typing comes from the FREMDRIFT framework [7]. Y is the source: the dependency that governs, and the position that selects the model and its channels. V is the operator: it renders the estimate and the model, and projects where projection is admissible. Z is the boundary: measurements, innovations and tests, which bound and stabilize what V projects. A coordinate is a fixed structural responsibility within Y; the Joint State Coupler sits at the State Continuation coordinate, and MDSL at the Admissibility coordinate. Return is the passage from what the loop finds back to Y, where a new selection can be made. The Kayla Last and Victoria Last theorems are the framework's statements of the runtime and of persistence [7]. The propositions below are standard linear estimation and stand without the typing; the typing is structural and is marked as such in Section 10.
+
+
+2. The classical filter
+
+State and measurement [1]:
+
+xₖ = A xₖ₋₁ + wₖ,  wₖ ~ N(0, Q)
+zₖ = H xₖ + vₖ,  vₖ ~ N(0, R)
+
+Prediction:
+
+x̂ₖ⁻ = A x̂ₖ₋₁
+Pₖ⁻ = A Pₖ₋₁ Aᵀ + Q
+
+Correction:
+
+νₖ = zₖ − H x̂ₖ⁻
+Sₖ = H Pₖ⁻ Hᵀ + R
+Kₖ = Pₖ⁻ Hᵀ Sₖ⁻¹
+x̂ₖ = x̂ₖ⁻ + Kₖ νₖ
+Pₖ = (I − Kₖ H) Pₖ⁻
+
+Read against the grammar: x̂ and P are the joint state; prediction is propagation; zₖ is observation; νₖ is innovation; the gain step is update. Where the state is subject to constraints, the update is followed by projection of the estimate onto the admissible set; that is constraint projection [5], and its result is the admissible state.
+
+Constraint projection here belongs to the state operation. It constrains state continuation. It is not Reality projection by V, and the two must not be collapsed.
+
+The observer here is A, H, Q and R. They enter as premises and are never questioned.
+
+
+3. The observer is part of the model
+
+Let the observer carry its own state θ: a sensor bias, a calibration error, a mismatch in the model it runs. Then θ is not given. It is estimated with everything else [6].
+
+xᵃₖ = [xₖ ; θₖ]
+θₖ = θₖ₋₁ + w_θ,ₖ
+zₖ = H xₖ + G θₖ + vₖ
+
+The same filter runs on the augmented state with
+
+Aᵃ = [A 0 ; 0 I],  Hᵃ = [H G]
+
+Nothing in the recursion changes. What changes is the typing. A, H and θ are no longer the law of the plant. They are the observer's rendering of it. The dependency that actually governs the plant is not inside any filter.
+
+
+4. The boundary: observability
+
+Known result (linear systems) [2, 3]. The augmented state can be reconstructed from the measurements exactly when the observability matrix
+
+O = [Hᵃ ; Hᵃ Aᵃ ; Hᵃ (Aᵃ)² ; … ]
+
+has full rank. A direction e with O e = 0 is unobservable: no sequence of measurements distinguishes it.
+
+Lemma. If Aᵃ e = e and Hᵃ e = 0, then Hᵃ (Aᵃ)ʲ e = 0 for every j, so e is unobservable.
+
+The smallest case. A constant quantity x, a constant sensor bias b, one sensor:
+
+zₖ = xₖ + bₖ + vₖ
+Aᵃ = I,  Hᵃ = [1 1],  rank O = 1
+e = [1 ; −1]
+
+A rise in the quantity and an equal fall in the bias give the same measurements. The observer cannot separate itself from what it observes.
+
+Proposition 1 (information). In information form, with Aᵃ = I and no process noise,
+
+Iₖ = Iₖ₋₁ + Hᵃᵀ R⁻¹ Hᵃ
+eᵀ (Iₖ − Iₖ₋₁) e = 0
+
+Along e the filter gains nothing, however long it runs. All the information it ever holds along e is what it started with. (PROVED)
+
+Proposition 2 (the test that is blind along e). Let the estimate carry an error δ along e. Then Hᵃ δ = 0, so the innovation νₖ does not see δ. The innovation sequence is the same with and without δ, and so is the standard consistency test [4]
+
+εₖ = νₖᵀ Sₖ⁻¹ νₖ
+
+This test cannot detect an error along e. It may still reject for other reasons; it cannot reject for this one. The filter can certify itself while wrong along e. Correct logic inside the wrong boundary remains wrong. (PROVED)
+
+
+5. The regress
+
+If the observer is part of the model, who observes the observer? The classical move is to augment again: the bias has a drift, the drift has a rate, and so on. Second-order cybernetics put the observer inside the system and left this regress open [8].
+
+Model the tower to depth n with one sensor:
+
+state: x, b, d¹, … , dⁿ⁻¹
+bₖ = bₖ₋₁ + d¹ₖ₋₁
+dⁱₖ = dⁱₖ₋₁ + dⁱ⁺¹ₖ₋₁
+zₖ = xₖ + bₖ + vₖ
+
+Proposition 3 (depth does not change type). For every depth n, the direction
+
+e = [1 ; −1 ; 0 ; … ; 0]
+
+satisfies Aᵃ e = e and Hᵃ e = 0, so it is unobservable at every depth. Each level of the tower adds states and no channels. (PROVED by the Lemma; checked numerically to depth 4, where rank O = n for n + 1 states at each depth.)
+
+Each level of augmentation is the same type as the level below it: an estimate of an estimate. Meta is not exit. The blind direction lies in x and b and survives every level of the stated tower; the drift states added higher up can be observable, and by Proposition 2 the consistency test cannot detect the error along e at any depth. The regress does not terminate by reflection.
+
+
+6. The empty drawer
+
+At an unobservable direction the filter has no earned way across. Engineering practice often fills the gap anyway: a tight prior on the bias, a pseudo-measurement, or an asserted coupling that makes the direction observable on paper.
+
+Proposition 4 (the prior is the premise). By Proposition 1, the measurements add zero precision along e: eᵀ Iₖ e = eᵀ I₀ e at every step. Whatever the filter claims along e beyond what the data determine is carried by the prior. The measurements identify x + b. Any posterior allocation of that sum between x and b depends on the prior. (PROVED)
+
+The marginal covariance along e is a different quantity and can still change, through correlations in the prior. Take P₀ = diag(4, 1), Hᵃ = [1 1] and e = [1 ; −1]. Then eᵀ P₀ e = 5, and one update reduces it by
+
+(eᵀ P₀ Hᵃᵀ)² / Sₖ = 3² / (5 + R) = 9 / (5 + R)
+
+The measurement did not see e. The reduction comes from how the prior ties e to the observed direction. (PROVED; computed.)
+
+Proposition 5 (an asserted coupling relocates the unobservable direction). Assert that a further state y integrates the quantity and enters the same channel:
+
+yₖ = yₖ₋₁ + xₖ₋₁
+zₖ = xₖ + bₖ + yₖ + vₖ
+
+Then
+
+O = [1 1 1 ; 2 1 1 ; 3 1 1],  rank 2
+
+A shift along the old direction [1 ; −1 ; 0] now changes the measurements, so it is detectable. Its component is still not uniquely recoverable: [1 ; −1 ; 0] is not orthogonal to the new blind direction [0 ; 1 ; −1], so adding any multiple of [0 ; 1 ; −1] changes that component without changing the data. The drawer has moved, not emptied. Under the asserted coupling, the data determine x and b + y. They leave b and y individually undetermined. Successive noiseless readings differ by x; the coupling makes that difference informative, and the readings supply its value. What the data determine depends on the assertion: remove the coupling and x is no longer determined, though the data are the same. (PROVED for this model; computed.)
+
+The empty-drawer law, natively: at an unobservable direction, do not insert a prior, a pseudo-measurement or a coupling that has not been earned. Report the direction as undetermined by the measurements, and identify every estimate along it that depends on the prior. Then stop. The empty drawer is the terminal test, not the solution.
+
+The stop is lawful. What lies along e is rendered: the direction is known, the zero precision the data add along it is known, its undetermined status is known, and what along it rests on the prior is identified. It is not projected as a determined value. Rendered reality does not require projection, and the movement may stop there.
+
+Two cases must be kept apart. Where a bridge exists, each rendering is a function of the tested assumption and the chain carries a necessary condition to the terminal receiver; an empty receiver then excludes the assumption. Where no bridge exists, nothing is carried, and no verdict is obtained. The direction e is the second case. Its verdict is ⊥: undetermined, not excluded. The architecture of the test is the same in both; what differs is whether a bridge exists.
+
+
+7. The boundary and the channel
+
+Proposition 6 (an earned channel). Add one channel that responds to e. The simplest does not see the bias at all:
+
+z₂,ₖ = xₖ + v₂,ₖ
+Hᵃ = [1 1 ; 1 0],  rank 2
+
+The direction e is now observable, and the error along it appears in the innovation and is corrected.
+
+The new channel may share the bias. What it needs is a different response along e:
+
+z₁,ₖ = xₖ + bₖ + v₁,ₖ
+z₂,ₖ = xₖ + 2bₖ + v₂,ₖ
+Hᵃ = [1 1 ; 1 2],  rank 2,  Hᵃ e = [0 ; −1]
+
+Both channels measure b, and the second distinguishes the shift e. A second sensor with the same response as the first, z₂ = x + b, adds no row that sees e: it repeats the first. The condition is that some earned row h satisfies h e ≠ 0. (PROVED)
+
+The gain is built from Hᵃ, Pₖ⁻ and R. It weighs a channel by what it measures and how noisy it is, not by which channel is labelled first or who supplied it.
+
+The channel gives information along e. It does not by that fact close anything. The boundary is where the error appears; it is not Return.
+
+
+8. Return: the Kayla Last runtime
+
+The test cycle is an instance of the Kayla Last runtime:
+
+Yᵢ(Rᵢ) → MDSL → V → Zᵢ₊₁ → V → Yᵢ₊₁(Rᵢ₊₁)
+
+Y selects the model and its channels. The state operation inside each cycle, propagate, observe, innovate, update, project onto the admissible set, is the Joint State Coupler grammar, rendered as filtering; it operates on state continuation and is neither MDSL nor V. MDSL constrains the admissibility of further Reality projection and bounds the resolution of the test; it does not update the state, select the survivor or project. V renders the estimate, and projects it where projection is admissible. Z bounds and stabilizes what V projects: the measurement, the innovation, the consistency test. V recovers. Return is to Y.
+
+Recursion belongs to Z. The cycle can run forever, and no depth of recursion becomes what governs. At the maximum resolution of the test, Z-side refinement stops. Run again only if another type-distinct test is required: a new channel, not another pass over the old one. When the object is resolved, stop in Y.
+
+The stop and the drawer are one step. The test stops at the empty drawer. The survivor returns. The drawer stays empty. Z does not stop recurring when a test stops; only the test does, and the possibility of another test does not by itself earn one.
+
+8.1 The survivor and Victoria Last
+
+What returns is not the drawer. It is the survivor: the observable part of the estimate, together with the finding that e is undetermined. By the Victoria Last Theorem, persistence is not invariance but recoverability through lawful change. The survivor earns its place by being recovered again as channels are added, noise changes and tests are rerun. An estimate that holds only under one channel, one prior and one run has not shown persistence; it has shown one recovery.
+
+8.2 Information returned to Y
+
+What the cycle produces is Difference, rendered as innovations, and Difference becomes information: an unobservable direction found, a test shown blind along e, a channel shown to be missing. That information can return to Y. Returned, it adds coordinates of possible renderings, and Y may select again: admit a different model, a different set of channels, a different boundary. The returned information conditions the later selection without admitting itself.
+
+Three non-identities hold.
+
+Information is not Return. A filter can accumulate innovations indefinitely, and the model it runs need not change. Information does not entail Return.
+
+Convergence is not Return. The estimate approaching a value inside a fixed model is Z-side refinement. It does not reselect the model.
+
+The empty drawer is not Return. Recognizing the limit is not Return. Finding that e is unobservable is information. Acting on it is a new selection, and that selection is not made by the filter, by a higher filter or by recognizing that a higher filter is needed. In engineering the new selection is rendered by a designer, and the designer is also part of the model. The selection is not the designer's by authority.
+
+The full cycle is:
+
+Y
+↓
+selection of model and channels
+↓
+Joint State Coupler: propagation, observation, innovation, update, constraint projection
+↓
+V renders the estimate
+↓
+MDSL constrains admissibility of further projection and bounds the test
+↓
+V projects where admissible
+↓
+Z bounds and stabilizes: innovation, test, channel
+↓
+the test stops at its bound, the drawer stays empty
+↓
+Difference
+↓
+Information
+↓
+V recovers the survivor
+↓
+Return
+↓
+Recovery in Y, new coordinates, selection again
+
+
+9. Typing
+
+Y: the dependency. What governs the plant, and the position that selects the model and its channels. The filter does not generate it, does not govern it and does not contain it.
+
+Joint State Coupler: within Y, at the State Continuation coordinate. It operates on state continuation. The filter equations are its rendering in estimation; filtering is a domain rendering, not the coupler. Its constraint projection constrains state continuation and is not Reality projection.
+
+MDSL: within Y, at the Admissibility coordinate. One role: it constrains the admissibility of further Reality projection, and in the runtime bounds the resolution of the test. It does not update the state, select, couple or project.
+
+V: the operator. V renders the estimate x̂, θ̂, P and the model A, H as the observer runs them, and projects where projection is admissible. All are renderings. The observer is reduced to a component of what V renders, not removed.
+
+Z: the boundary. The measurement channels, the innovations, the consistency test, the observability condition. Z bounds and stabilizes what V projects and recurses within its bound. Z data are witness, test and falsifier, never premise. A prior that stands in for data is a premise dressed as Z.
+
+Type rule. No model object, whether a state, a prior, a singleton or a number, is identified with Y. Where the model represents a boundary or an observer by such an object, the object belongs to the model. The filter's maps, including the information update, the observability test and constraint projection, are Z-side renderings of the Joint State Coupler. They are not V's constitutional recovery and not Return. A map that holds trivially, as a retraction onto a one-element set always does, privileges nothing.
+
+10. Status of results
+
+The filter equations, the observability rank condition, the Lemma and Propositions 1 to 6 are standard linear estimation, applied to the augmented system and to the observer tower; Propositions 3, 4 and 5 are also checked numerically. Three results are stated here as results: the observer regress over the same channels does not terminate at any depth (Proposition 3); an unearned object does not fill an unobservable direction: an asserted coupling relocates the gap, and a prior carries the allocation along it (Propositions 4 and 5); and information found in the loop reaches what governs only through Return, which no filter performs. The typing of the filter equations as a rendering of the Joint State Coupler, of admissibility as MDSL, and of the estimate as V, is structural. The reading of the loop as a Kayla Last runtime and of the returned estimate as a Victoria Last survivor is structural, within the declared instance. The typing reads these in Y, V and Z.
+
+
+11. Contribution to cybernetics
+
+Second-order cybernetics put the observer inside the system and left the regress open [8]: who observes the observer? This paper answers it in equations an engineer can check: the regress does not terminate, and the blindness ends only when an earned observation responds to it.
+
+Reflection does not end the regress. Observing the observer adds states and no channels, so the blind direction survives every level of the stated tower (Proposition 3), and the tower's consistency test cannot detect the error along it (Proposition 2). The direction becomes distinguishable when an earned observation responds to it (Proposition 6). A further level of reflection is not such an observation. The channel gives information, not exit: it enters only through a new selection, and Return bounds the exit.
+
+The gap may not be filled. A prior placed on an unobservable direction is a premise, and an asserted coupling only moves the gap (Propositions 4 and 5). The lawful report is undetermined.
+
+Return is outside the loop. What the loop learns changes the model only through a selection that no filter, and no higher filter, performs.
+
+The equations are standard. What is added is where they put the observer, where the blindness ends, and what may not be filled.
+
+
+12. Diagnostic questions
+
+Do not ask: is the observer correct?
+Do not ask: who supplied the correction?
+Do not ask: what observes the observer?
+Do not ask: is the filter the operator?
+Ask: is the observer's own state observable?
+Ask: which channel does the model not contain?
+Ask: which coordinate does each step belong to?
+Ask: is the drawer empty?
+Ask: is there a bridge, or only a test?
+Ask: has the survivor been recovered again?
+Ask: has the information returned, or only accumulated?
+
+
+13. Closing statement
+
+The filter is a rendering.
+The coupler remains.
+Constraint projection is not Reality projection.
+The observer is part of the model.
+The observer is estimated.
+Observing the observer adds states, not channels.
+Depth does not change type.
+The drawer may be empty.
+Do not fill it.
+The test stops.
+The survivor returns.
+The drawer stays empty.
+The boundary is not Return.
+Information is not Return.
+Return bounds the exit.
+Reality does not need the observer.
+The model does.
+The dependency governs.
+
+
+References
+
+[1] Kalman, R. E. (1960). A new approach to linear filtering and prediction problems. Transactions of the ASME, Journal of Basic Engineering, 82(1), 35–45.
+
+[2] Kalman, R. E. (1960). On the general theory of control systems. Proceedings of the First IFAC Congress, Moscow, 481–492.
+
+[3] Kalman, R. E. (1963). Mathematical description of linear dynamical systems. SIAM Journal on Control, 1(2), 152–192.
+
+[4] Bar-Shalom, Y., Li, X. R. and Kirubarajan, T. (2001). Estimation with Applications to Tracking and Navigation. Wiley.
+
+[5] Simon, D. (2010). Kalman filtering with state constraints: a survey of linear and nonlinear algorithms. IET Control Theory & Applications, 4(8), 1303–1318.
+
+[6] Friedland, B. (1969). Treatment of bias in recursive filtering. IEEE Transactions on Automatic Control, 14(4), 359–367.
+
+[7] FREMDRIFT archive: the Joint State Coupler, MDSL, the Kayla Last Theorem and the Victoria Last Theorem.
+
+[8] von Foerster, H. (2003). Understanding Understanding: Essays on Cybernetics and Cognition. Springer.
