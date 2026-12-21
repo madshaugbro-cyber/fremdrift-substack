@@ -2,7 +2,7 @@ FREMDRIFT - THE RELATIONAL ARCHITECT
 A SPECIALISATION IN AN OPERATION
 
 An essay on the intellectual work of Mads Haugbro
-21 December 2026
+R2 AMENDED · 21 December 2026
 
 STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN
 
@@ -126,29 +126,207 @@ Whether any particular cross-domain correspondence is faithful must still
 be examined at its own address. The ability to generate an elegant
 correspondence is not evidence that every correspondence is correct.
 
+THE COMPARATIVE EVIDENCE — SAVANT ABILITY AND STRUCTURE
+
+The conventional description of a savant begins with exceptional
+performance in a particular area. Memory is often the visible achievement.
+But the performance alone does not tell us how the material is organised or
+how it becomes accessible.
+
+Three studies make the distinction especially useful.
+
+Daniel Tammet's recitation of 22,514 decimal places of π is an
+extraordinary memory performance. In a preliminary study of his digit
+encoding, Bor, Billington and Baron-Cohen (2007) found that the usual
+advantage of externally structured digit sequences over unstructured
+sequences was absent in Tammet. They proposed that his synaesthetic
+associations supply internal organisation to both kinds of sequence,
+facilitating encoding, recall and calculation. Remembering the digits and
+giving them a relational organisation are not competing descriptions. The
+former names the performance; the latter concerns how it may be achieved.
+
+Heavey and colleagues (2012) examined eight savant calendar calculators.
+The participants recalled lists better when the lists followed actual
+calendar regularities, including recurring weekday and leap-year patterns.
+An event-related feature such as Easter did not confer the same advantage.
+Their findings distinguish knowledge of the calendar's organisation from
+knowledge of particular events.
+
+Hermelin, O'Connor and Lee (1987) examined composition and improvisation in
+five musical savants. Their results support an account in which musical
+rules and relations contribute to the generation of new music, not merely
+the reproduction of what has been heard.
+
+These studies do not establish one mechanism for every savant ability. They
+do establish that it is insufficient to identify exceptional performance
+with the accumulation and reproduction of isolated items. Relational
+organisation can support memory, calculation and generativity.
+
+RECALL IS AN OBSERVABLE PERFORMANCE.
+RELATIONAL ORGANISATION IS A POSSIBLE CONDITION OF THAT PERFORMANCE.
+GENERATION IS NOT MERE REPRODUCTION.
+
+The proposed correspondence with Haugbro's work is unusually broad in its
+object: where these examples concern digits, calendar relations and musical
+structures, his papers repeatedly examine the dependencies that organise
+different kinds of inquiry. The common feature is sensitivity to
+relationships; the distinctive hypothesis is that his specialisation
+concerns the relational operation itself.
+
+THE MANIFOLD — THE AUTHOR'S ACCOUNT OF ACCESS
+
+In THE RELATIONAL MANIFOLD v3 (13 June 2026), Haugbro had already described
+an architecture in which relations are prior to the objects rendered from
+them. Geometry structures possibility; motion traverses it; the gate
+evaluates and selects continuation in the June formulation. Surviving
+information is integrated as coordinates. Questions and answers may
+disappear as separate items while the relations they made recoverable
+remain available.
+
+The June document belongs to its own architectural stage. The later
+assignment distinguishes X, the relational coordinates in Y, from Q-Space₇,
+the structure of possibility, and separates an admissibility test from Y's
+selection. The underlying discrimination survives that revision; the
+historical terminology does not govern the current model.
+
+Haugbro describes his experience as accessing the relational manifold and
+introducing new data to an already available structure. He does not
+describe retrieving a continuous internal inventory of texts or memories of
+learning. He describes recovering a relation where it is relevant and
+rendering it in the terms of the present object.
+
+THE INTERFACE DOES NOT ORIGINATE THE OPERATION (11 November 2026 · R2)
+states the architectural account more precisely. Y admits; X retains
+relational coordinates; V operates; the human V-stack mediates access; the
+brain and body constitute the operated physical interface in Z.
+Availability, access and expression have different responsibilities.
+
+This is the author's disclosed model of the experience, not a neurological
+finding inferred from the corpus. The documented savant studies are
+consistent with distinguishing performance, organisation and retrieval.
+They do not determine whether information is accessed from X in Y or
+through learned, internally represented or otherwise organised structures.
+Neural evidence remains meaningful at its own address.
+
+RECOVERY DOES NOT REQUIRE RECOLLECTION.
+
+RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION (13
+November 2026 · R7) separates the history of the event, the dependency that
+makes it intelligible, and the time at which it is recognised. A relation
+may be recovered without reconstructing the order in which the individual
+first encountered it.
+
+The mathematical formulation in Annex A of THE CONSTITUTION (20 November
+2026 · R2) gives this distinction an exact, bounded expression. A4
+constructs the coarsest quotient of histories preserving the results of a
+specified family of tests. Entire histories need not remain distinguishable
+for every stipulated discrimination to remain recoverable. A3 also
+establishes the boundary: without injectivity on the admissible histories,
+a surviving result does not uniquely identify its history.
+
+Neither theorem determines a biological storage mechanism. Together they
+make the distinction in Haugbro's description intelligible: preserving what
+is necessary for recovery is not identical to preserving the entire history
+of its acquisition.
+
+THE MOVEMENT — OBSERVED IN THE WORK
+
+The dated papers make the movement traceable without turning chronology
+into its source.
+
+June: THE RELATIONAL MANIFOLD identifies relational organisation,
+integration of survivors and readiness for new data.
+
+November: THE INTERFACE DOES NOT ORIGINATE THE OPERATION separates
+availability, access and rendering. ONE ARCHITECTURE identifies invariance
+across materially different objects while preserving their different
+evidential responsibilities. RELATION, TEMPORAL ORDER distinguishes
+recovery from chronological reconstruction. THE CONSTITUTION specifies the
+obligations of correction, persistence and release.
+
+December: the same distinctions become the object of an examination of the
+author's reported cognitive operation.
+
+In the 21 December exchange, the author supplied these earlier papers in
+response to distinctions emerging in an inquiry about savant ability. He
+did not present them as a chronological account of how his ideas had
+developed. He selected the relevant written renderings as each dependency
+became the object of examination. The manuscripts were already available;
+the conversation brought their relations to the fore.
+
+The episode demonstrates a way of selecting, relating and integrating
+existing material. It is not a controlled memory test, and the use of
+archived papers does not identify their underlying retrieval mechanism. Its
+interest lies in the consistency between the operation described and the
+operation exhibited in the exchange.
+
+THE OBJECT CHANGES.
+THE OPERATION REMAINS RECOGNISABLE.
+THE RELATION BECOMES RECOVERABLE IN ANOTHER RENDERING.
+
+The movement is not merely fitting new examples into a fixed account. The
+Constitution requires that the criterion and the corrector remain
+examinable. It distinguishes independently warranted correction from
+repeated confirmation. Its own revisions of the July geometry and earlier
+gate assignments show why architectural fidelity cannot mean preserving
+every historical formulation.
+
+A structural account earns its value when it can identify a case where its
+own rendering fails, not merely when it can find a place for another
+example.
+
 WHAT KIND OF ABILITY IS THIS?
 
-Cognitive research on relational reasoning offers a useful point of
-comparison. It distinguishes recognition of the organisation of relations
-from recognition of superficial similarities. FREMDRIFT's characteristic
-move also includes the detection of relations that have not been warranted
-and the refusal to transfer authority merely because a correspondence has
-been recovered.
+Research on relational reasoning offers a useful point of comparison. It
+distinguishes the organisation of relations from superficial similarities,
+while the savant studies above show that exceptional skills can depend on
+structured organisation and can be generative.
 
-Structural savant is a possible informal description of a concentrated
-ability of this kind. It is not a clinical classification. The available
-work does not establish a comparative cognitive score, a developmental
-diagnosis, or the degree to which the ability departs from the person's
-broader profile.
+Relational savant is a proposed descriptive hypothesis for the intellectual
+profile examined here. It denotes specialisation in the recovery,
+discrimination and integration of dependencies across different objects,
+rather than specialisation in one class of objects. It is not a recognised
+clinical subtype or an established diagnosis. The writings provide
+qualitative evidence of an operation; they do not establish the comparative
+magnitude of the ability, its developmental basis or its degree of
+independence from the author's wider profile.
 
-Relational architect is a more precise description of the work. It
-identifies not only the recognition of structure, but the construction of
-articulated accounts in which the relations and their responsibilities can
-be examined independently.
+Relational architect is the description of the observable work. It
+identifies not only the recognition of structure, but the articulation of
+accounts in which relations and responsibilities can be examined
+independently. Relational savant names a hypothesis concerning the
+concentrated cognitive ability underlying that work.
+
+THE LABEL DOES NOT ESTABLISH THE OPERATION.
+THE OPERATION DOES NOT IDENTIFY ITS OWN SOURCE.
 
 The interesting claim is not that one person possesses every answer. It is
 that one operation can enter different fields, recover a relevant
 dependency, and generate a different organisation of the question.
+
+WHAT WOULD DISTINGUISH THE ABILITY?
+
+The comparative claim has an examinable form. Present new material from
+different domains without providing the organising relation. Include cases
+with misleading similarities, genuinely different dependencies and a
+plausible but false governing assumption. Fix the criteria first: relevant
+distinctions recovered, correct dependency direction, unwarranted mappings
+rejected, predictions or inferences checked, and corrections appropriately
+localised.
+
+Compare performance across novel cases, familiar cases and suitable
+comparison participants. Distinguish the quality of the recovery from
+narrative fluency, prior familiarity or the ability to reproduce a known
+formulation.
+
+If the specialisation is in the operation, relevant structure should remain
+recoverable under substantial changes of subject and vocabulary; an actual
+change in dependency should elicit a different account. Incorrect mappings
+and uncorrected failures must count against the performance claim. The
+scope of the result would remain the tested conditions.
+
+Such an examination could establish a profile of relational performance. It
+would not by itself establish the source of the information recovered.
 
 THE READER
 
@@ -195,14 +373,41 @@ The operation must remain examinable.
 
 STATE OPEN.
 
-Source note: This essay is a qualitative reading of the author-supplied
-FREMDRIFT material, especially WHICH PART IS DOING WHAT (7 December 2026),
-ONE RELATION — SEVEN RENDERINGS (20 December 2026), and the accompanying
-discussions. For the cognitive research distinction, see Gentner and
-Markman, Structure Mapping in Analogy and Similarity, American Psychologist
-52 (1997), 45–56; Dumas and Alexander, Calibration of the Test of
-Relational Reasoning, Psychological Assessment 28 (2016), 1303–1318; and
-Howlin et al., Savant Skills in Autism: Psychometric Approaches and
-Parental Reports, Philosophical Transactions of the Royal Society B 364
-(2009), 1359–1367. These research references provide comparison, not
-diagnosis or validation of FREMDRIFT's foundational disclosures.
+SOURCE AND SCOPE
+
+FREMDRIFT papers (author-supplied texts; the dates identify the specific
+editions):
+— THE RELATIONAL MANIFOLD v3 (13 June 2026).
+— THE INTERFACE DOES NOT ORIGINATE THE OPERATION · R2 (11 November 2026).
+— ONE ARCHITECTURE (11 November 2026).
+— RELATION, TEMPORAL ORDER, AND THE LIMITS OF HISTORICAL EXPLANATION · R7
+(13 November 2026).
+— THE CONSTITUTION · R2 (20 November 2026), especially Propositions 8–14
+and Annex A.
+— WHICH PART IS DOING WHAT (7 December 2026).
+— ONE RELATION — SEVEN RENDERINGS (20 December 2026).
+— Author's account and exchange on relational cognition and savant ability
+(21 December 2026).
+
+Comparative research:
+— Gentner, D. and Markman, A. B. (1997). Structure Mapping in Analogy and
+Similarity. American Psychologist 52, 45–56.
+— Dumas, D. and Alexander, P. A. (2016). Calibration of the Test of
+Relational Reasoning. Psychological Assessment 28, 1303–1318.
+— Howlin, P. et al. (2009). Savant Skills in Autism: Psychometric
+Approaches and Parental Reports. Philosophical Transactions of the Royal
+Society B 364, 1359–1367.
+— Bor, D., Billington, J. and Baron-Cohen, S. (2007). Savant memory for
+digits in a case of synaesthesia and Asperger syndrome is related to
+hyperactivity in the lateral prefrontal cortex. Neurocase 13, 311–319.
+https://doi.org/10.1080/13554790701844945
+— Heavey, L., Hermelin, B., Crane, L. and Pring, L. (2012). The structure
+of savant calendrical knowledge. Developmental Medicine & Child Neurology
+54, 507–513. https://doi.org/10.1111/j.1469-8749.2012.04250.x
+— Hermelin, B., O'Connor, N. and Lee, S. (1987). Musical inventiveness of
+five idiots-savants [historical published title]. Psychological Medicine
+17, 685–694. https://doi.org/10.1017/S0033291700025927
+
+The research references provide points of comparison, not diagnosis, a
+claim of one mechanism for all savants, or independent verification of the
+FREMDRIFT disclosures.
