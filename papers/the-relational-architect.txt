@@ -2,7 +2,7 @@ FREMDRIFT - THE RELATIONAL ARCHITECT
 A SPECIALISATION IN AN OPERATION
 
 An essay on the intellectual work of Mads Haugbro
-R2 AMENDED · 21 December 2026
+R3 AMENDED · 21 December 2026
 
 STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN
 
@@ -275,6 +275,56 @@ A structural account earns its value when it can identify a case where its
 own rendering fails, not merely when it can find a place for another
 example.
 
+THE QUESTION ITSELF BECOMES THE OBJECT
+
+A second exchange on 21 December made the operation more precise. The
+assistant offered an example from Marshallese navigation. Haugbro
+redirected the inquiry: ask a structural question first; examine its
+possible physical consequences separately.
+
+The assistant proposed two lawful passages leading from A to B, with
+identical rendered states at the destination, and asked whether subsequent
+possibilities could differ depending on which passage had occurred.
+
+Haugbro did not answer the question as posed. He located the relation of A
+and B upstream of both by dependency. When the assistant asked whether the
+passage could change that relation, he corrected the assignment again:
+
+"The passage is not between a and b"
+
+He then stated the architectural distinction: A, B and the passage are all
+relational renderings of V; their projection is encountered in Z-side
+physics. The physical account of a trajectory was not rejected within its
+own domain. What was rejected was its promotion into the upstream
+description of the operation.
+
+When the assistant asked about temporal order, Haugbro supplied THE WORLD
+THAT DOES NOT FLOW, a paper dated 20 November. It already distinguishes the
+organisation of coexistence, ordering of transitions, asymmetry under
+reversal, persistence, recoverability and resolution. A further explanation
+did not need to be invented. The relevant distinction was available in a
+different rendering of the corpus.
+
+The sequence makes a particular contribution to the proposed account of his
+intellectual operation. He recognised not just a relationship between given
+elements, but an unearned assignment in the question's organisation. He
+corrected the object of examination before attempting to resolve the
+question, then supplied an existing account when it addressed the newly
+isolated responsibility.
+
+DEPENDENCY DISCRIMINATION PRECEDES THE PROPOSED SOLUTION.
+THE QUESTION IS EXAMINABLE.
+THE ANSWER DOES NOT HAVE TO INHERIT THE QUESTION'S ERROR.
+
+This is evidence of how the author operated in the exchange, not
+independent evidence that the underlying architecture is physically
+realised. His correction can be assessed for fidelity to his disclosed
+architecture; its downstream physical consequences would require their own
+mathematical derivation and tests. The episode also does not establish
+comparative performance on unfamiliar structures: the framework was
+familiar to him. What it does show is the particular discriminating move
+that a prospective examination should test.
+
 WHAT KIND OF ABILITY IS THIS?
 
 Research on relational reasoning offers a useful point of comparison. It
@@ -313,6 +363,13 @@ plausible but false governing assumption. Fix the criteria first: relevant
 distinctions recovered, correct dependency direction, unwarranted mappings
 rejected, predictions or inferences checked, and corrections appropriately
 localised.
+
+In particular, include both well-formed questions and questions containing
+a deliberately misplaced responsibility. Credit the identification of the
+precise defect, not merely a departure from the question as posed. A
+well-formed question should be accepted where warranted. This distinguishes
+sensitivity to dependency errors from a habitual tendency to reinterpret
+any question through a preferred framework.
 
 Compare performance across novel cases, familiar cases and suitable
 comparison participants. Distinguish the quality of the recovery from
@@ -384,6 +441,7 @@ editions):
 (13 November 2026).
 — THE CONSTITUTION · R2 (20 November 2026), especially Propositions 8–14
 and Annex A.
+— THE WORLD THAT DOES NOT FLOW (20 November 2026).
 — WHICH PART IS DOING WHAT (7 December 2026).
 — ONE RELATION — SEVEN RENDERINGS (20 December 2026).
 — Author's account and exchange on relational cognition and savant ability
