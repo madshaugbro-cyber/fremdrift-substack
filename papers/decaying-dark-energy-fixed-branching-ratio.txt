@@ -1,0 +1,558 @@
+FREMDRIFT
+
+Decaying Dark Energy with a Fixed Branching Ratio: A Derivative-Free
+Background Test
+
+Abstract
+
+In trace-free gravity, a constant vacuum offset can be absorbed into the
+integration constant. The small observed value of their invariant
+combination remains unexplained. As a phenomenological extension, we let
+the dark-energy density decrease with time and describe the dark sector as
+an effective fluid whose pressure follows from total conservation. We study
+the case in which a fixed fraction f of the release goes into dark matter,
+while the remainder is carried as dark-energy pressure, during a
+post-inflationary release regime in which baryons and radiation are
+conserved. The intrinsic dark-energy equation of state then lies above −1.
+Today's inferred equation of state is w_eff,0 = −1 + (1 − f)ε₀/3, where ε₀
+is the present logarithmic decline rate. An apparent phantom crossing can
+occur in the past without a phantom field. The cosmic baryon-to-dark-matter
+ratio falls while the release continues. The model's distinctive constraint
+is that f is constant. We give an instantaneous and an interval form of the
+test. The interval form uses only endpoint densities and an integral of the
+reconstructed dark-energy density, so no history has to be differentiated.
+It can be implemented with expansion data and an independent matter history
+from galaxy-cluster gas fractions in a joint fit. A running-vacuum law with
+an H² term gives the correct sign of the present DESI shift but a magnitude
+of order 10⁻⁴, so a fixed-branching fit must specify the release history
+separately.
+
+1. Introduction
+
+The cosmological constant problem is usually stated as a mismatch of about
+120 orders of magnitude between a Planck-scale estimate of the vacuum
+energy density and the observed value of Λ. The question that follows is
+what cancels the vacuum contribution so precisely. That question assumes
+the two numbers are estimates of one quantity.
+
+In trace-free, or unimodular, gravity they need not be. A constant vacuum
+offset drops out of the trace-free field equations, and Λ returns as a
+constant of integration [1–4]. The observable curvature is then a free
+datum, and its value is not predicted by quantum field theory. Classically
+the theory is equivalent to general relativity with a free cosmological
+constant [5]. The value problem remains, but no cancellation between
+separately observable quantities is required.
+
+Once Λ_eff is a datum rather than a coupling, a time-dependent dark-energy
+density can be introduced as a phenomenological extension. The trace-free
+derivation itself gives a spacetime constant under its conservation
+assumption, so the extension is a further step. Decaying-vacuum and
+interacting dark-sector models take that step, and recent DESI data have
+renewed interest in them [6–10]. Such models usually introduce a coupling
+function that can vary freely with time.
+
+This paper studies a restricted case: the energy released by decaying dark
+energy is divided in a fixed proportion between dark matter and dark-energy
+pressure. That single constraint makes the model falsifiable at the
+background level. Section 2 reviews the trace-free argument. Section 3 sets
+up the background equations. Section 4 derives the observables. Section 5
+states the test. Section 6 describes how to run it. Section 7 gives the
+interpretation that motivates the constant branching ratio, and the
+early-universe assumptions. Section 8 concludes.
+
+2. The Vacuum Offset and Trace-Free Gravity
+
+With a Planck-scale cutoff, the vacuum energy density is of order ρ_vac ~
+M_P⁴, corresponding to a curvature scale Λ_naive ~ 1/ℓ_P² ≈ 4 × 10⁶⁹ m⁻².
+The observed value, from Λ = 3Ω_Λ H₀²/c² with H₀ ≈ 67.4 km/s/Mpc and Ω_Λ ≈
+0.69, is Λ_obs ≈ 1.1 × 10⁻⁵² m⁻², or Λ_obs ℓ_P² ≈ 3 × 10⁻¹²².
+
+A constant shift of the matter Lagrangian, L_m → L_m − C, leaves the matter
+equations of motion unchanged and shifts the stress tensor by a pure metric
+term:
+
+T_μν → T_μν − C g_μν
+
+A pure vacuum contribution has this form, T_μν^vac = −ρ_vac g_μν. The
+trace-free part,
+
+P[T]_μν = T_μν − ¼ T g_μν
+
+is invariant under the shift, and P[T^vac]_μν = 0.
+
+Take the trace-free field equation:
+
+R_μν − ¼ R g_μν = 8πG (T_μν − ¼ T g_μν)
+
+With ∇^μ T_μν = 0 and the contracted Bianchi identity ∇^μ R_μν = ½ ∂_ν R,
+its divergence gives ∂_ν(R + 8πG T) = 0, so R + 8πG T = 4Λ for a constant
+Λ, and
+
+G_μν + Λ g_μν = 8πG T_μν
+
+The full T_μν still contains −ρ_vac g_μν, so the curvature responds to
+Λ_eff = Λ + 8πG ρ_vac. The split between Λ and ρ_vac is conventional; only
+Λ_eff is observed. Energy differences, excitations, radiation and
+boundary-dependent stresses gravitate normally. The Casimir force, often
+cited as evidence for zero-point energy, can be computed without reference
+to it [11]. Whether the small effective value is stable under quantum
+corrections is a separate, contested question [5].
+
+The derivation gives Λ as a spacetime constant under its stated
+conservation assumption. The time-dependent dark-energy fluid of Section 3
+is a phenomenological extension, not a consequence of it.
+
+The order of magnitude can be read through the de Sitter identity Λ_eff
+ℓ_P² = 3π/N_Λ, where N_Λ ≈ 3 × 10¹²² is the horizon entropy [12, 13]. This
+is an interpretation, not a derivation.
+
+3. Background Equations
+
+3.1 The effective dark-energy fluid
+
+A vacuum stress tensor has p = −ρ. A dark-energy component that releases
+energy while carrying the remaining share as pressure does not. The cleaner
+presentation therefore puts the entire effective dark-energy fluid on the
+right-hand side:
+
+G_μν = 8πG (T_μν^b + T_μν^r + T_μν^dm + T_μν^DE)
+
+where T_μν^DE is a perfect fluid with density ρ_DE and pressure p_DE. Any
+constant integration datum is absorbed into ρ_DE. The Bianchi identity
+requires the total stress tensor to be conserved. It does not say how
+energy is exchanged among the components.
+
+3.2 The equations
+
+Work in a spatially flat FLRW background. Define the release rate
+
+Q ≡ −dρ_DE/dt
+
+We consider a release regime after inflation and reheating in which Q > 0.
+Baryons and radiation are conserved separately in this regime:
+
+dρ_b/dt + 3Hρ_b = 0
+
+dρ_r/dt + 4Hρ_r = 0
+
+A fixed fraction f of the release goes into dark matter:
+
+dρ_dm/dt + 3Hρ_dm = f Q
+
+Total conservation then fixes the dark-energy pressure:
+
+dρ_DE/dt + 3H(ρ_DE + p_DE) = −f Q
+
+which, with dρ_DE/dt = −Q, gives
+
+3H(ρ_DE + p_DE) = (1 − f) Q
+
+and
+
+w_DE = p_DE/ρ_DE = −1 + (1 − f) Q / (3Hρ_DE)
+
+This lies above −1 for 0 < f < 1 and Q > 0. In the limit f = 1 the
+component has p_DE = −ρ_DE and behaves as decaying vacuum energy.
+
+These are the background equations of a conserved interacting dark sector.
+The (1 − f) share does not require any transfer outside the observable
+universe. Section 7 gives the interpretation that motivates it.
+
+The branching ratio is fixed, with 0 < f < 1, throughout the release
+regime. f and the release history Q(t) are parameters to be fitted.
+
+4. Background Observables
+
+4.1 Today's equation of state
+
+Standard analyses assume matter dilutes as a⁻³ and attribute the remainder
+to dark energy. Call the inferred equation of state w_eff and define
+
+ε₀ ≡ −d ln ρ_DE / d ln a, evaluated today, with ε₀ > 0
+
+At the present epoch the matter excess vanishes by normalisation, and
+
+w_eff,0 = −1 + (1 − f) ε₀ / 3
+
+The inferred value lies above −1 if and only if f < 1. Decay into dark
+matter alone (f = 1) gives exactly −1 today.
+
+4.2 Apparent phantom crossing
+
+In the past, dark matter had received less of its present density, so
+earlier matter densities lie below the a⁻³ extrapolation from today. A fit
+assigns the deficit to dark energy, which pushes w_eff down. The inferred
+w_eff crosses −1 when the accumulated deficit outweighs the positive
+pressure term. The intrinsic w_DE stays above −1 throughout. This mechanism
+for apparent phantom behaviour is known for interacting dark sectors [7, 8].
+
+A falling dark-energy density and a fixed f do not guarantee a crossing.
+Whether one occurs, and where, depends on f and on the release history. A
+small f can still allow a crossing if the release was stronger earlier. The
+presence or absence of a crossing is therefore a test of a specified
+release history, not a general prediction. The crossing found in the w₀–w_a
+parametrisation of DESI data is itself parametrisation-dependent [9].
+
+4.3 A worked example
+
+The following illustrates the sign structure and is not a fit. Take Ω_m =
+0.31, Ω_Λ = 0.69 and a linear decline ρ_DE(a) = ρ_DE0[1 + 0.3(1 − a)], so
+ε₀ = 0.3. The inferred w_eff at z = 0, 0.25 and 0.67 is:
+
+f = 0: −0.90, −0.93, −0.95.
+
+f = 0.25: −0.93, −0.96, −1.03.
+
+f = 0.5: −0.95, −1.00, −1.13.
+
+f = 0.75: −0.98, −1.05, −1.24.
+
+f = 1: −1.00, −1.09, −1.37.
+
+In this example, for 0.25 ≤ f < 1 the inferred equation of state lies above
+−1 today and below −1 by z = 0.67. That is the sign pattern of the DESI fit
+(w₀ > −1, w_a < 0). For f = 0 there is no crossing in this range.
+
+4.4 The cosmic baryon-to-dark-matter ratio
+
+Baryons are conserved and dark matter receives fQ, so the cosmic ratio
+ρ_b/ρ_dm falls while fQ > 0. ΛCDM predicts a constant ratio. A
+galaxy-cluster baryon fraction tests this only through its own link to the
+cosmic ratio (Section 6).
+
+4.5 The DESI benchmark and the limit of a running-vacuum law
+
+The DESI DR2 fit with CMB and DES supernovae gives w₀ = −0.752 and w_a =
+−0.86 [10]. Through Section 4.1 this corresponds to
+
+(1 − f) ε₀ ≈ 0.74
+
+This is a benchmark for the combination, not a determination of f. The
+preference for evolving dark energy is about 3σ for most data combinations
+and has weakened with the 2026 supernova recalibration and DESI Lyman-alpha
+results.
+
+A natural candidate for the release history is the running vacuum [14],
+
+ρ_DE(H) = ρ_DE0 + (3ν / 8πG)(H² − H₀²)
+
+with ν small. For a flat background with radiation neglected today, the
+equations of Section 3 give
+
+ε₀ = (3ν Ω_m / Ω_Λ) / [1 − (1 − f)ν]
+
+and at small ν, ε₀ ≈ 1.35ν. The H² term is a fraction ν of the total
+density at every epoch, so early-universe data bound ν to order 10⁻³. Then
+
+w_eff,0 ≈ −1 + 0.45 (1 − f) ν
+
+which shifts w_eff,0 from −1 by order 10⁻⁴. The running-vacuum law gives
+the sign of the DESI shift but not its size. A fixed-branching fit must
+therefore specify the late-time release history separately. If the DESI
+signal weakens toward −1, a gentler history suffices.
+
+In the high-H limit of the running-vacuum law the dark-energy fraction
+tends to ν, so the same law cannot drive inflation. The early universe is
+treated as a separate regime (Section 7).
+
+4.6 The Hubble tension
+
+This paper has not shown that the fixed-branching model closes the gap
+between the local distance-ladder value H₀ = 73.50 ± 0.81 km/s/Mpc [15] and
+the early-universe value. Section 4.5 rules out the small-ν H² law as an
+explanation of the quoted DESI-size shift; the wider class of release
+histories awaits the joint fit. In current fits, dark energy that weakens
+today tends to lower the CMB-inferred H₀. Section 7 records a separate
+hypothesis. A dark-sector explanation found elsewhere would leave the test
+of Section 5 unaffected.
+
+5. The Fixed-Branching Test
+
+5.1 Instantaneous form
+
+For a flat background, reconstruct the dark-energy density from H and
+independently constrained matter and radiation densities:
+
+ρ_DE = 3H²/(8πG) − ρ_b − ρ_dm − ρ_r
+
+Wherever the release is nonzero, the recovered branching ratio is
+
+f_rec(t) = [dρ_dm/dt + 3Hρ_dm] / [−dρ_DE/dt]
+
+H alone cannot perform the test, because the matter history needs its own
+observational constraint.
+
+5.2 Interval form
+
+Derivatives of noisy reconstructions are poorly determined. Multiply the
+dark-matter equation by a³ and integrate between epochs with scale factors
+a₁ and a₂:
+
+a₂³ρ_dm(a₂) − a₁³ρ_dm(a₁) = f ∫ a³ Q dt
+
+Integrating by parts,
+
+∫ a³ Q dt = a₁³ρ_DE(a₁) − a₂³ρ_DE(a₂) + 3 ∫ a² ρ_DE(a) da
+
+with the first integral over t from t₁ to t₂ and the second over a from a₁
+to a₂. Hence
+
+f = [a₂³ρ_dm(a₂) − a₁³ρ_dm(a₁)] / [a₁³ρ_DE(a₁) − a₂³ρ_DE(a₂) + 3 ∫ a²
+ρ_DE(a) da]
+
+Both numerator and denominator use endpoint values and an integral of the
+reconstructed density. No derivative is needed. If f is constant, this
+ratio is the same for every pair of epochs. If it is the same for every
+interval, f is constant, so the interval form is equivalent to the
+instantaneous form.
+
+Where the denominator is poorly constrained, the interval equation should
+be fitted directly rather than the ratio formed. A ratio can look unstable
+simply because the data cannot distinguish the release from zero.
+
+5.3 The full test
+
+The test has three parts. Each interval in the specified release regime
+must be consistent with a positive release. Each must be consistent with a
+positive dark-matter source. Each must give the same f, with 0 < f < 1. A
+constant ratio alone is not sufficient, because it would also arise if both
+the release and the dark-matter source had the opposite sign.
+
+Finite intervals test the relation at their resolution. A positive
+integrated release and a common fitted f across the measured intervals
+support the model at that resolution. They cannot exclude sign reversals,
+or changes in f, within an interval. The equivalence of Section 5.2 holds
+only when the relation holds on every interval.
+
+5.4 What a pass would establish
+
+Any interacting dark sector can be fitted with a time-dependent coupling. A
+constant f is a strong restriction: one number must hold throughout the
+release while H falls by orders of magnitude. A pass would support a fixed
+branching rule over models whose split measurably drifts. It would not
+single out this model: another interacting model with the same fixed split
+could pass the same test. A drifting f, an interval inconsistent with the
+sign conditions, or a value outside 0 < f < 1 rules the mechanism out.
+
+6. Implementation
+
+6.1 Inputs
+
+The release follows from the reconstructed ρ_DE, which needs H(z) from
+baryon acoustic oscillations, supernovae and cosmic chronometers.
+
+The baryon density is the cleanest anchor. In the release regime baryons
+are conserved, so ρ_b(z) scales as a⁻³ from the value fixed by
+light-element abundances and the cosmic microwave background.
+
+The dark-matter density follows from the ratio of dark to ordinary matter
+at each redshift. Galaxy-cluster gas mass fractions supply an independent
+observational probe of that matter history. The gas-fraction route is an
+established test for interacting dark sectors [16, 17, 18], and has been
+combined with cosmic chronometers and supernovae to reconstruct the matter
+density as a function of redshift [19]. The CMB supplies an early anchor
+for the dark-matter density. Growth and lensing data add a model-dependent
+cross-check.
+
+6.2 Systematics
+
+Cluster data should enter a joint fit with the expansion data, not serve as
+a stand-alone measurement. The fit must allow for the distance dependence
+of the inferred gas fraction, for baryon depletion within clusters, and for
+mass calibration. A redshift trend in any of these corrections can mimic
+part of the signal.
+
+6.3 Size of the signal
+
+A rough estimate, to be replaced by a forecast: if the present decline rate
+had held since z ≈ 2, a³ρ_dm would have changed over that interval by a
+fraction of order f. A branching ratio of a few percent then requires the
+dark-to-ordinary matter ratio at the percent level across redshift. Present
+cluster samples constrain departures from a⁻³ dilution only loosely, and
+forecasts identify per-cluster precision as the most effective lever [17].
+Larger X-ray and Sunyaev–Zel'dovich cluster samples, with expansion data
+from DESI's extension and from Euclid, are the route to the required
+precision, provided the depletion and calibration trends are controlled at
+the same level.
+
+6.4 The fit
+
+Before the reconstruction reaches that precision, a fit with one fixed f
+and a specified release history, against the CMB, BAO, supernovae and
+cluster gas fractions together, can test whether the model competes with
+ΛCDM. That fit, and a forecast for the interval test, are the next steps.
+
+6.5 Consistency with clustering
+
+The completed Kilo-Degree Survey finds S8 = 0.815, in agreement at 0.73σ
+with Planck [20]. Whether the model is compatible with this result is left
+open until the perturbation model has been calculated. A small integrated
+transfer alone does not establish a small effect on S8. Where the released
+dark matter is deposited in a perturbed spacetime, and with what momentum,
+requires that model, as does any spatial structure in the dark-energy
+component.
+
+7. Interpretation and Early-Universe Assumptions
+
+The background equations of Sections 3 to 6 stand on their own. This
+section records the interpretation that motivates the fixed branching
+ratio, and the assumptions about the early universe. Each item is a
+proposal, labelled as such.
+
+7.1 One source, three outputs
+
+The model was developed within a structural framework in which a single
+source sets three outputs: ordinary matter and radiation, which are seen;
+dark matter, which is measurable but not seen; and the current rate, the
+dark-energy density. Cosmic expansion is typed as the rendering of a
+continuing process; inside our universe the expansion is real and all
+expansion observables are standard. The fixed branching ratio is proposed
+as a structural constraint of that source: what the falling rate releases
+is divided in one fixed proportion. The (1 − f) share is interpreted as
+transfer to a sector we cannot observe, other universes that the
+framework's architecture allows. The equations do not establish that
+destination.
+
+7.2 Parameters as inputs
+
+In the framework, the values of constants are set within each universe by a
+constraint that may develop over time. That says where the values are set.
+It leaves open whether a law could derive them once the constraint is
+specified. This paper takes f, ε₀, the dark-to-ordinary matter ratio (about
+5.3), the baryon-to-photon ratio (about 6 × 10⁻¹⁰) and the scalar tilt as
+inputs or fitted parameters.
+
+7.3 The early regime
+
+The big bang is treated as a separate early regime: an inflation-like phase
+followed by reheating, which renders ordinary matter and radiation and lays
+down most of the dark matter. The singularity theorems of 1965 and 1970
+prove geodesic incompleteness under stated conditions, not a point of
+infinite density. The paper makes no claim about an interior or endpoint,
+and treats the big bang as the start of the regime, not as an absolute
+origin.
+
+The matter–antimatter asymmetry is taken as given at reheating. Because it
+is set after the inflation-like phase, it is not diluted by that phase.
+
+The density ripples arise after the start through ordinary physics. Their
+Gaussianity, tilt and tensor amplitude require early-regime dynamics that
+this paper does not supply. The measured values are n_s = 0.9682 ± 0.0032
+and r < 0.034 at 95 percent confidence [21].
+
+A proposed initial condition is that the baryon–photon fluid and dark
+matter inherit the same local time shift, so their relative abundance has
+no independent fluctuation. That would give adiabatic perturbations. A
+detected dark-matter isocurvature mode would rule out this initial
+condition, but not the background equations.
+
+The smoothness of the start, with gravitational degrees of freedom almost
+unexcited, matches the Weyl curvature hypothesis in content. It is taken as
+an input, not derived.
+
+Unlike conformal cyclic cosmology, the interpretation places no previous
+aeon before the start inside spacetime. It therefore predicts no
+preceding-aeon imprint in the cosmic microwave background. A confirmed,
+pre-specified detection of such an imprint would count against this
+interpretation.
+
+7.4 A separate hypothesis for the Hubble tension
+
+Both the CMB and the distance ladder estimate today's expansion rate; the
+CMB does so through early-universe observations and a model. If a value
+such as the electron mass differed slightly at recombination, the CMB
+inference would shift. A larger electron mass shortens the sound horizon
+and raises the inferred H₀; fits reach about 69.6 km/s/Mpc with DESI DR2
+[22]. The local ladder's own methods currently span roughly 68 to 74
+km/s/Mpc, with the difference traced in part to calibrator selection [23,
+24]. The framework permits a developing constant; the recombination
+calculation is what would connect it to H₀. This hypothesis is independent
+of the fixed-branching test.
+
+8. Conclusions
+
+In trace-free gravity a constant vacuum offset can be absorbed into the
+integration constant, so no cancellation between separately observable
+quantities is required; the small observed value remains unexplained. As a
+phenomenological extension, we let the dark-energy density decrease and
+derived its pressure from total conservation.
+
+We have studied the case in which a fixed fraction f of the release goes
+into dark matter and the remainder is carried as dark-energy pressure,
+during a post-inflationary regime in which baryons and radiation are
+conserved. The intrinsic dark-energy equation of state lies above −1.
+Today's inferred value is −1 + (1 − f)ε₀/3. An apparent phantom crossing
+can occur without a phantom field, depending on the release history. The
+cosmic baryon-to-dark-matter ratio falls while the release continues.
+
+The model's distinctive constraint is a constant f. We gave a
+derivative-free interval form of the test, with sign conditions that
+exclude spurious constancy. It can be implemented by a joint fit of
+expansion data and cluster gas fractions, anchored by the conserved baryon
+density. A running-vacuum release history gives the sign of the present
+DESI shift but not its size.
+
+Two pieces of work remain: a forecast for the interval test with upcoming
+cluster and expansion surveys, and a joint fit of the fixed-branching model
+against ΛCDM. A perturbation model is required before structure growth can
+be confronted in detail.
+
+References
+
+[1] A. Einstein, Sitzungsber. Preuss. Akad. Wiss. (1919) 349.
+
+[2] S. Weinberg, Rev. Mod. Phys. 61 (1989) 1.
+
+[3] G. F. R. Ellis, H. van Elst, J. Murugan and J.-P. Uzan, Class. Quantum
+Grav. 28 (2011) 225007.
+
+[4] M. Henneaux and C. Teitelboim, Phys. Lett. B 222 (1989) 195.
+
+[5] A. Padilla and I. D. Saltas, Eur. Phys. J. C 75 (2015) 561.
+
+[6] N. Kaloper and A. Padilla, Phys. Rev. Lett. 112 (2014) 091304.
+
+[7] S. L. Guedezounme, B. R. Dinda and R. Maartens, arXiv:2507.18274 (2025).
+
+[8] S. Antusch, S. F. King and X. Wang, arXiv:2604.08449 (2026).
+
+[9] B. R. Dinda and R. Maartens, arXiv:2504.15190 (2025).
+
+[10] DESI Collaboration, DESI DR2 Results II, arXiv:2503.14738 (2025).
+
+[11] R. L. Jaffe, Phys. Rev. D 72 (2005) 021301.
+
+[12] T. Banks, arXiv:hep-th/0007146 (2000).
+
+[13] R. Bousso, JHEP 0011 (2000) 038, arXiv:hep-th/0010252.
+
+[14] J. Solà Peracaula, A. Gómez-Valent, J. de Cruz Pérez and C.
+Moreno-Pulido, EPL 134 (2021) 19001.
+
+[15] H0DN Collaboration, S. Casertano et al., Astron. Astrophys. 708 (2026)
+A166.
+
+[16] R. S. Gonçalves, J. S. Alcaniz, A. Dev and D. Jain, arXiv:0910.4141
+(2009).
+
+[17] R. F. L. Holanda et al., arXiv:1507.01921 (2015).
+
+[18] A. B. Mantz et al., Mon. Not. R. Astron. Soc., arXiv:2111.09343 (2022).
+
+[19] arXiv:2603.25851 (2026), Ω_m(z) from cluster gas fractions, cosmic
+chronometers and supernovae.
+
+[20] A. H. Wright et al. (KiDS), Astron. Astrophys. 703 (2025) A158.
+
+[21] L. Balkenhol et al., arXiv:2512.10613 (2025).
+
+[22] Y.-Y. Wang, L. Lei, S.-P. Tang and Y.-Z. Fan, arXiv:2508.19081 (2025).
+
+[23] W. L. Freedman et al., Astrophys. J. (2025), arXiv:2408.06153.
+
+[24] S. Li et al., arXiv:2504.08921 (2025).
+
+Further background: A. G. Cohen, D. B. Kaplan and A. E. Nelson, Phys. Rev.
+Lett. 82 (1999) 4971; M. Li, Phys. Lett. B 603 (2004) 1; R. D. Sorkin,
+arXiv:0710.1675; T. Padmanabhan and H. Padmanabhan, Int. J. Mod. Phys. D 22
+(2013) 1342001; Y. Toda and O. Seto, arXiv:2508.09025.
