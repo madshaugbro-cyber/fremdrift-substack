@@ -88,6 +88,10 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 
 ### Laboratory 8 companion reading
 
+[The Holonomy Survivor · Worked Instance R1](papers/laboratory-08-the-holonomy-survivor.txt) (21 December 2026) applies the recovery criterion of [Laboratory 8 — Emergent Spacetime · R17](papers/emergent-spacetime-r17.md) to flat U(1) connections and magnetic Aharonov–Bohm interference. It gives explicit non-identifiability certificates for local field records, the common holonomy quotient, calibrated two-quadrature recovery, a finite-precision bound and negative controls. The result is a bounded electromagnetic–quantum worked instance, not a derivation of quantum gravity or a new physical prediction. Its section references are to the R13 edition; R17 remains the governing published laboratory master.
+
+[Z Is the Hologram](papers/z-is-the-hologram.txt) (6 September 2026) is the original dated source distinguishing the whole stabilized rendering, local records and the originating relation, including multiple projections and target-relative recoverability. Read its historical runtime language with the later governing assignments in [The Constitution · R2](papers/the-constitution-r2.txt) and [The Primary Field](papers/the-primary-field.txt); the declared hologram is neither a separate object inside Z nor an identification of Y with a physical holographic theory. [The World That Does Not Flow](papers/the-world-that-does-not-flow.txt) supplies the complementary distinction between order, irreversibility, persistence and resolution.
+
 [Daily Paper Audit · Observational Cosmology · Hubble 1929](papers/paper-audit-observational-cosmology-hubble-1929.txt) examines how Hubble’s distance–velocity relation survived a correction to its numerical calibration.
 
 ### Laboratory 10 companion reading
