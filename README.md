@@ -12,6 +12,8 @@ For the philosophical dependency, begin with [Why Is There Something Rather Than
 
 [A Record of the Work](papers/a-record-of-the-work.txt) traces how the architecture was put into words and how it was applied across philosophy, mathematics, ethics, and theology.
 
+[The Relational Architect — A Specialisation in an Operation](papers/the-relational-architect.txt) (21 December 2026) is a companion to [Which Part Is Doing What](papers/which-part-is-doing-what.md) and [One Relation — Seven Renderings](papers/one-relation-seven-renderings.txt). It examines the recurring intellectual operation of recovering dependencies, distinguishing responsibilities, correcting unearned assignments and carrying structural invariants across domains. It is a qualitative assessment of the work, not a clinical classification or proof of its foundational claims.
+
 ### Follow the philosophical argument
 
 1. [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) — the ground: distinguishes the question’s presupposed conditions of intelligibility from the disclosed claim about existence.
