@@ -1,0 +1,49 @@
+THE EQUATION COMES SECOND
+
+Gabriel’s horn has finite volume and infinite surface area. Before you calculate either, you have to decide what you’re asking about. How much does the horn hold? How much surface does it have? Both questions concern the same horn. The calculation makes each answer exact.
+
+Play a tune a semitone higher. Every pitch changes, and the tune is still there. Now go back to the original key and change just the last note. The tune is still recognisable, but it may no longer sound finished. Which change was greater? Count the pitches that moved and the first change is greater. Listen for where the tune comes to rest and the second may matter more.
+
+That is what I mean by structure before mathematics. “Before” describes a dependency. You can find an equation first and only later understand what it is an equation of. What the result tells you still depends on the relation the equation expresses.
+
+In the preface to his treatise on electricity and magnetism, Maxwell describes Faraday seeing lines of force running through space. Faraday began with the whole and worked toward the parts. Maxwell could translate that picture into equations because it already had enough structure to carry a translation. He regarded Faraday’s reasoning as mathematical even before it took the conventional symbolic form.
+
+Patrick Suppes and the measurement theorists made the order explicit. Put two rods side by side and you can see that one is longer. If numbers are going to represent the rods’ lengths, the longer rod has to get the larger number. Once the scale is established, the numbers can tell you how much longer. The relation gives the scale its job.
+
+Gregory Bateson came closest to how this essay began. Compare a crab with a lobster, then a person with a horse. Now compare the two comparisons. The first step asks which relations recur among the parts. The next asks what those recurring relations have in common. You can look as hard as you like at a single crab and still miss what Bateson was after.
+
+Put the horn beside a depth sensor. With the horn, hold the shape fixed and change what you measure. With the sensor, hold the reading fixed and change the state. A pressure sensor reading depth plus bias reports the same sum if the vehicle is a metre deeper and the bias is a metre lower. Every calculation that has only that sum to work with inherits the ambiguity. To separate depth from bias, you need information that responds differently to them.
+
+This is why Noether belongs here. A continuous symmetry of the action can give you a conservation law. A change in state that leaves a sensor reading fixed can expose a blind spot. Something stays fixed in both cases. Which thing stays fixed determines what you can conclude.
+
+Nash uses what stays fixed to make a test possible. Take a set of choices and hold everyone’s choice fixed except one player’s. Can that player do better by choosing differently? Ask the same question for each player in turn. One profitable change is enough to rule out an equilibrium. The arrangement is a Nash equilibrium if nobody can do better by changing their choice alone.
+
+With the sensor, the fixed reading hides a difference. With Nash, holding the other players’ choices fixed lets you see what difference one player can make. The verdict can be trusted because every available move was allowed into the test.
+
+There is a danger in seeing the likeness. You can carry more across it than it will bear. Take two letters with the same sentence in them. “You can leave whenever you like.” One is from a friend who will let you go. The other is from someone who will make you pay for leaving. The words match. Whether the offer matches becomes clear when someone takes it up.
+
+These cases call for different kinds of precision. With a tune, you can write down the intervals and check what the transposition kept. With the letters, you can see whether the person was free to leave. Seeing a resemblance lets a thought travel. Testing the relation tells you how far it can go.
+
+Galileo said the book of nature was written in mathematics. I would start one step earlier. Before you can trust an equation about the world, you have to know what the equation is being asked to preserve. Sometimes the numbers show you a relation you would otherwise have missed. Then you can go back to the world and look for it.
+
+The horn stays where it is. The question changes. That is enough.
+
+References
+
+James Clerk Maxwell, A Treatise on Electricity and Magnetism, preface
+https://en.wikisource.org/wiki/A_Treatise_on_Electricity_and_Magnetism/Preface
+
+Stanford Encyclopedia of Philosophy, “Measurement in Science,” section on representational measurement
+https://plato.stanford.edu/entries/measurement-science/
+
+Gregory Bateson, Mind and Nature: A Necessary Unity, introduction
+https://www.batesonsymposium.com/Writings/Bateson.Mind.and.Nature.Introduction.pdf
+
+Emmy Noether, “Invariant Variation Problems,” translated by M. A. Tavel
+https://arxiv.org/abs/physics/0503066
+
+John F. Nash, Jr., “Equilibrium Points in N-Person Games”
+https://doi.org/10.1073/pnas.36.1.48
+
+Galileo Galilei, The Assayer
+https://web.stanford.edu/~jsabol/certainty/readings/Galileo-Assayer.pdf
