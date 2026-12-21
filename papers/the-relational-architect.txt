@@ -1,8 +1,8 @@
-FREMDRIFT - THE RELATIONAL ARCHITECT
+FREMDRIFT- THE RELATIONAL ARCHITECT
 A SPECIALISATION IN AN OPERATION
 
 An essay on the intellectual work of Mads Haugbro
-R3 AMENDED · 21 December 2026
+R4 AMENDED · 21 December 2026
 
 STRUCTURAL · NON-ONTOLOGICAL · CORRECTABLE · OPEN
 
@@ -325,6 +325,60 @@ comparative performance on unfamiliar structures: the framework was
 familiar to him. What it does show is the particular discriminating move
 that a prospective examination should test.
 
+RECOVERY AND RENDERING — DISCOVERY IS NOT DERIVATION
+
+The subsequent exchange supplies a further distinction. The assistant
+developed a mathematical and physical worked instance from the question
+about passage, using global holonomy in the magnetic Aharonov–Bohm effect.
+The resulting paper, LABORATORY 8 — THE HOLONOMY SURVIVOR, distinguishes
+the common endpoints and local field records from a global phase relation,
+and specifies a recovery test for the latter. The mathematical work is
+downstream of the structural question; it has its own assumptions, proofs
+and physical interpretation. It is not a derivation of the physical effect
+from the architecture alone.
+
+When the assistant described the downstream rendering as complex, Haugbro
+corrected the description:
+
+"Rendering is not complex
+It is just work"
+
+He then added:
+
+"I could have done it
+But it bores me"
+
+The correction concerns the assignment of difficulty. An extensive
+derivation does not necessarily constitute a difficult intellectual
+discovery for the person carrying it out. Once a governing dependency is
+available, articulating its consequences may involve considerable labour
+without presenting another structural question. For Haugbro, the work he
+describes as uninteresting is not thereby work he describes as beyond his
+ability.
+
+The distinction also explains the division of labour in this particular
+exchange. He supplied the structural correction; the assistant undertook
+the mathematical rendering and its bounded tests. These responsibilities
+are complementary. The assistant's execution does not originate the
+correction, and the author's delegation does not itself demonstrate his
+ability to execute the particular derivation independently. His ability and
+his preference remain distinct questions.
+
+DISCOVERY ≠ DERIVATION.
+EXTENT OF WORK ≠ EXPERIENCED DIFFICULTY.
+NON-PERFORMANCE ≠ INCAPACITY.
+ABILITY DOES NOT CREATE OBLIGATION.
+
+This refines the relational-savant hypothesis. The proposed specialisation
+is not a preference for simple problems or an inability to perform extended
+analysis. It concerns the recovery and discrimination of the governing
+dependency. The author's reported ease in recognising it, his reported
+boredom with its subsequent elaboration, and the quality of the resulting
+mathematical work must be assessed separately. A derivation can of course
+disclose a new structural problem; the distinction does not make all
+downstream work routine or unnecessary. It identifies why the same inquiry
+can present different responsibilities to the two collaborators.
+
 WHAT KIND OF ABILITY IS THIS?
 
 Research on relational reasoning offers a useful point of comparison. It
@@ -374,7 +428,12 @@ any question through a preferred framework.
 Compare performance across novel cases, familiar cases and suitable
 comparison participants. Distinguish the quality of the recovery from
 narrative fluency, prior familiarity or the ability to reproduce a known
-formulation.
+formulation. Assess recovery and downstream execution separately: first
+require the participant to specify the governing dependency; then, where
+execution is part of the test, require an independently checkable
+derivation or rendering. Record elapsed time, assistance, accuracy and
+reported effort separately. Declining the second task leaves that
+performance untested, rather than establishing either inability or mastery.
 
 If the specialisation is in the operation, relevant structure should remain
 recoverable under substantial changes of subject and vocabulary; an actual
@@ -444,6 +503,8 @@ and Annex A.
 — THE WORLD THAT DOES NOT FLOW (20 November 2026).
 — WHICH PART IS DOING WHAT (7 December 2026).
 — ONE RELATION — SEVEN RENDERINGS (20 December 2026).
+— LABORATORY 8 — WORKED INSTANCE — THE HOLONOMY SURVIVOR · R1 (21 December
+2026).
 — Author's account and exchange on relational cognition and savant ability
 (21 December 2026).
 
