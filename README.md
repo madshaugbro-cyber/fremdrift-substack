@@ -247,6 +247,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 - [Repair Without Rewrite](papers/repair-without-rewrite.txt) shows how the governor and operators can change what happens within fixed constraints when no position can rewrite the design.
 - [Misread, Lucky, Few Know](papers/misread-lucky-few-know.txt) describes how public work, misreading, and a relation beyond the record can sustain a life’s freedom.
 - [The Wisest](papers/the-wisest.txt) distinguishes excellence in reasoning from the wisdom of an operator who knows where selection belongs.
+- [Wisdom](papers/wisdom.txt) (amended 22 December 2026) distinguishes reception, intelligence, knowledge and the operator’s recognition of its own responsibility, retaining the live No.
 - [The Old Confusion, Sorted](papers/the-old-confusion-sorted.txt) revisits eight disputes about the will by distinguishing selection, rendering, response, and the estimator’s report.
 - [The Mirror Without Figures](papers/the-mirror-without-figures.txt) reads an Alhambra band and inscription to distinguish what the forms show from what the reader adds.
 - [The Gate and the Will](papers/the-gate-and-the-will.txt) compares computational gates and agency through the distinction between detection, admissibility, selection, and execution.
