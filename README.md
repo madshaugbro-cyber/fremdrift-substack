@@ -154,7 +154,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 
 [Two Stopping Places](papers/two-stopping-places.txt) brings Nāgārjuna’s stop and Simone Weil’s attention together with the first gift and local discharge.
 
-[Simone Weil — Integrity: An Essay of Awe](papers/simone-weil-integrity-an-essay-of-awe.txt) (22 December 2026) is a personal tribute distinguishing the integrity of Weil’s commitment from the necessity of sacrifice, and connecting attention, motherhood, and the first gift to the self.
+[Simone Weil — Integrity: An Essay of Awe · R2](papers/simone-weil-integrity-an-essay-of-awe.txt) (22 December 2026) is a personal tribute to the courage of reception, distinguishing the integrity of Weil’s commitment from the necessity of sacrifice and connecting attention, motherhood, and the first gift to the self. R2 distinguishes the courage to stand by an understanding from the courage to receive what might undo it.
 
 [The Three Roots](papers/the-three-roots.txt) distinguishes the primitive, Genesis, and human relational senses of root. It is a companion to [Why Is There Something Rather Than Nothing?](papers/why-is-there-something-rather-than-nothing.txt) and [Relation · R3](papers/relation.txt): the primitive ground, differentiated architecture and human participation must not be collapsed into one referent.
 
