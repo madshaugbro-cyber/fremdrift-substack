@@ -247,6 +247,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 - [Meeting More](papers/meeting-more.txt) examines how receiving a correction can register as loss or advance the work, and uses the next move to tell the two apart.
 - [Kindness Unseen](papers/kindness-unseen.txt) is the original concise essay on how a refusal, an ending, or a hard word can serve the receiver without asking for recognition. Its distinctions are integrated and qualified in [Compassion and Kindness Unseen · R3](papers/compassion-and-kindness-unseen.txt).
 - [Father — The Gate That Never Caught](papers/father-the-gate-that-never-caught.txt) distinguishes giving a child a beginning from claiming the continuation, and particular care from ownership of the receiver's life.
+- [The First Gift — A Christmas Story](papers/the-first-gift-a-christmas-story.txt) renders attention, boundary and play as the mother, father and child, three responsibilities that can be held together in a gift to oneself.
 - [The Mirror Is Not the Teacher](papers/the-mirror-is-not-the-teacher.txt) describes how models in Z give what arrives from Y a form and return differences exposed by the rendering.
 - [One Relation in Three Places](papers/one-relation-in-three-places.txt) reads agency, love, and the fold as three views of the relation between the Y-side partner and the one embodied in Z.
 - [Seven Absences](papers/seven-absences.txt) describes seven absences that show in how a receiver takes up what arrives and responds.
