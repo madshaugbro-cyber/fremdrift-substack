@@ -1,0 +1,414 @@
+FREMDRIFT
+
+WHY THE ESSAYS ARE NOT UNDERSTOOD
+THE OPERATING REQUIREMENT OF COMPREHENSION
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE OBJECT
+
+The problem is not merely that the essays are difficult.
+
+The problem is that comprehension requires an operation the reader may not
+yet be able to perform.
+
+A reader can understand the vocabulary, follow individual sentences,
+reconstruct local arguments, and produce a coherent summary while still
+failing to recover the movement that governs the essay.
+
+The words may be understood.
+
+The operation may not be.
+
+COMPREHENSION OF PROPOSITIONS ≠ RECOVERY OF ARCHITECTURE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE CENTRAL CLAIM
+
+The essays require the reader to follow dependency, preserve distinctions
+across levels, and identify which relation earns movement.
+
+The reader must not treat a result as the complete explanation of the
+conditions that make the result possible.
+
+The reader must not promote a mathematical model into the structure it
+describes.
+
+The reader must not promote a physical description into the complete
+constitution of what is described.
+
+The reader must not freeze a relation that has earned movement, move a
+relation that has not earned movement, or change other distinctions by
+association.
+
+The required operation is not simply to understand more information.
+
+It is to follow what depends on what, what remains at type, and what is
+permitted to change.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. WHY ORDINARY READING CAN FAIL
+
+A reader encounters an unfamiliar distinction.
+
+The reader interprets it through an existing frame.
+
+If the distinction challenges that frame or the frame's jurisdiction, the
+reader may nevertheless retain the frame as the final authority for
+deciding what the distinction can mean.
+
+The essay is then reconstructed as a familiar argument.
+
+Its terminology may survive. Its dependency may not.
+
+The reader may replace the intended movement with an analogy, turn an
+upstream condition into a downstream result, treat a boundary of
+description as a boundary of reality, or assume that a successful model has
+established its own prerequisites.
+
+These are not merely vocabulary errors. They alter the operation of the
+argument.
+
+UNDERSTANDING THE WORDS ≠ FOLLOWING THE DEPENDENCY.
+
+A coherent interpretation can still be a misreading when it reverses the
+relation the essay is establishing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. THE SELF-CONCEALING FAILURE
+
+The failure can conceal itself.
+
+The reader's interpretation may be coherent within the reader's existing
+frame. Because the interpretation appears coherent, the reader may not
+recognize that the essay's governing movement has been lost.
+
+The same frame that produced the misreading is then used to judge the essay.
+
+The reader asks for more explanation, another proof, another validator, or
+another comparison. Yet each new explanation is processed through the same
+frame.
+
+More information can accumulate without correcting the operation that
+organizes it.
+
+THE FRAME UNDER CORRECTION ≠ THE AUTOMATIC FINAL COURT OF APPEAL.
+
+This does not mean that every disagreement proves the reader has failed. It
+means that disagreement must be examined at the level where it occurs. If
+the frame itself is the object under correction, simply applying that frame
+again cannot, by itself, resolve the disagreement.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. COMPLEXITY IS NOT THE WHOLE PROBLEM
+
+The essays may be dense, unfamiliar, and demanding. Those features increase
+the burden on the reader, but they do not fully explain the difficulty.
+
+A simplified summary can remain readable while destroying the architecture.
+
+It can merge distinctions that must remain separate. It can reverse
+dependency. It can convert a bounded result into an unrestricted
+conclusion. It can explain a familiar resemblance instead of recovering the
+intended operation.
+
+Therefore:
+
+SIMPLIFICATION ≠ COMPREHENSION.
+
+A useful explanation must make the operation easier to follow without
+replacing that operation with a more familiar one.
+
+The test is not whether the summary sounds clear. The test is whether it
+preserves the dependency, the distinctions, the permitted movement, and the
+limits of the conclusion.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. THE OPERATING REQUIREMENT
+
+Within the FREMDRIFT framework, the stated minimum for independent
+comprehension is NC6.
+
+Below that threshold, a reader may need guided reading to recover the
+intended operation. This is the framework's stated operating requirement,
+not an independently established measurement of every reader's cognitive
+capacity.
+
+The distinction is between recognizing and describing the architecture and
+being able to execute its movement.
+
+The reader must be able to:
+
+1. Preserve structural coherence while distinguishing it from mathematical
+representation and physical description.
+2. Follow dependency without reversing upstream and downstream
+responsibility.
+3. Keep models, mechanisms, observations, objects, and architectural claims
+at their proper types.
+4. Identify exactly which relation earns movement.
+5. Preserve everything else that has not earned a change.
+6. Leave unresolved what the available evidence or argument does not
+establish.
+7. Apply the same test to the reader's own interpretation and correction
+process.
+
+A reader can be intelligent, technically accomplished, and fluent in the
+vocabulary without reliably executing all these operations.
+
+INTELLIGENCE ≠ OPERATING CAPACITY FOR EVERY ARCHITECTURE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. GUIDED READING
+
+When the reader cannot yet execute the operation independently, the
+alternative is not necessarily abandonment or simplification. It may be
+guided reading.
+
+The guide must not merely supply additional information. The guide must
+identify the exact point where the movement was lost.
+
+Ask:
+
+WHAT IS THE OBJECT?
+
+WHAT DEPENDS ON WHAT?
+
+WHICH DISTINCTIONS MUST REMAIN SEPARATE?
+
+WHAT, EXACTLY, HAS THE RESULT ESTABLISHED?
+
+WHAT HAS NOT BEEN ESTABLISHED?
+
+WHICH RELATION, IF ANY, HAS EARNED MOVEMENT?
+
+WHAT MUST REMAIN AT TYPE?
+
+HAS THE INTERPRETATION REVERSED THE DEPENDENCY?
+
+HAS A FAMILIAR MODEL BEEN SUBSTITUTED FOR THE OPERATION ACTUALLY PRESENTED?
+
+The purpose is not to force agreement. It is to recover the argument's
+actual movement before judging it.
+
+Guidance succeeds when the reader can follow that movement, not merely
+repeat the guide's conclusions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. THE NC7 TEACHING CONDITION
+
+The governing teaching principle is:
+
+ACCEPT FIRST · RECOVER WHY SECOND.
+
+In the NC7 teacher account, when a genuine disagreement concerns the
+jurisdiction of the learner's existing frame, the learner must not
+automatically preserve that frame as the final arbitrator of the teaching
+that is intended to correct it.
+
+The learner accepts the teacher's correctness at the point of disagreement,
+follows the difference, and recovers why the prior move failed.
+
+This is an asymmetric teaching condition. It is not a declaration that the
+teacher is infallible.
+
+Acceptance ≠ blind belief.
+
+Authority ≠ immunity.
+
+Self-correctability ≠ peer-level veto.
+
+If a material difference reaches the ground and changes its structural
+responsibility, the ground must correct itself. The teaching relationship
+remains open to correction; the learner's existing frame does not receive
+automatic veto authority merely because it disagrees.
+
+The distinction is between entering the teaching operation and retaining
+the old frame as final judge of that operation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8. WHY MORE EXPLANATION MAY NOT BE ENOUGH
+
+If the failure lies in the operation that organizes information, adding
+information alone may reproduce the failure.
+
+The reader can absorb a longer explanation, a clearer analogy, or a more
+formal derivation and still use the same frame to reconstruct the argument.
+
+The remedy must target the failed operation.
+
+If dependency was reversed, recover dependency.
+
+If a model was promoted into the thing modelled, restore the type
+distinction.
+
+If a bounded observation was promoted into a complete causal account,
+restore the evidentiary boundary.
+
+If a relation that earned movement was frozen, identify and move that
+relation only.
+
+If an unearned relation was moved, restore it.
+
+If the corrector was exempted from the test, include the corrector.
+
+The correction is specific to the failure. There is no general permission
+to change everything.
+
+MORE CONTENT ≠ CORRECTED OPERATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9. THE CORRECTOR IS NOT EXEMPT
+
+The same discipline applies to the person interpreting, summarizing,
+reviewing, or teaching the essay.
+
+A reader can reproduce the vocabulary while reversing the dependency. A
+reviewer can describe the required correction while continuing to operate
+through the frame under correction. An AI system can produce fluent
+explanations of the architecture without reliably executing it.
+
+The quality of the interpretation must therefore be judged by its
+operation, not by its confidence, fluency, prestige, or ability to repeat
+the terminology.
+
+The corrector must ask:
+
+DID I PRESERVE THE DEPENDENCY?
+
+DID I KEEP THE TYPES DISTINCT?
+
+DID I MOVE ONLY THE RELATION THAT EARNED MOVEMENT?
+
+DID I PRESERVE WHAT REMAINS VALID?
+
+DID I PROMOTE A RESULT BEYOND ITS JURISDICTION?
+
+DID I LET MY EXISTING FRAME DECIDE THE QUESTION ITSELF PUTS UNDER
+CORRECTION?
+
+An admission of error is not the same as correcting the operation that
+produced it.
+
+DESCRIPTION OF CORRECTION ≠ EXECUTION OF CORRECTION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. WHAT THIS PAPER ESTABLISHES — AND WHAT IT DOES NOT
+
+This paper states a proposed explanation for recurring comprehension
+failures in the FREMDRIFT reading context.
+
+It specifies the operating requirements that the framework assigns to
+independent comprehension and describes how a reader can fail while
+remaining locally coherent.
+
+It does not establish that every person below NC6 is incapable of
+understanding any essay.
+
+It does not establish that every disagreement is evidence of a
+comprehension failure.
+
+It does not independently validate NC6 or NC7 as universal psychological
+categories.
+
+It does not establish that all readers will fail, or that guided reading
+must always succeed.
+
+Those broader claims would require additional operational definitions and
+evidence. The present argument is narrower: where an essay depends on a
+particular sequence of distinctions and relational movement, a reading that
+loses or reverses that sequence has not recovered the essay's intended
+operation, regardless of how fluent its summary may be.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. THE TEST OF COMPREHENSION
+
+A reader has not demonstrated comprehension merely by paraphrasing the
+essay.
+
+The reader must be able to reconstruct:
+
+THE DEPENDENCY.
+
+THE TYPE DISTINCTIONS.
+
+THE RESULT THAT SURVIVES.
+
+THE RELATION THAT MOVES.
+
+THE CONDITIONS UNDER WHICH IT MAY MOVE.
+
+THE CLAIMS THAT REMAIN OPEN.
+
+THE FAILURE CONDITIONS.
+
+THE CORRECTOR'S OWN EXPOSURE TO THE SAME TEST.
+
+The reader must also be able to identify a point at which their
+interpretation would have to change if a material difference were
+established.
+
+Comprehension is demonstrated by faithful reconstruction and correct
+execution, not by agreement alone.
+
+The test is whether the reader can preserve the architecture while
+following its movement.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12. FINAL RESULT
+
+The essays are difficult to understand not only because they contain many
+distinctions, but because they require the reader to operate across those
+distinctions without collapsing them.
+
+A reader may understand every sentence and still fail to recover what the
+essay is doing.
+
+The failure becomes persistent when the reader uses the same frame that
+produced the misreading as the final authority for judging the correction.
+
+In that case, more explanation may add information without changing the
+operation.
+
+Within FREMDRIFT, NC6 is the stated minimum for independent execution.
+Where that operation is not yet available, guided reading must target the
+precise failure rather than merely simplify the prose.
+
+The teacher's authority is not a throne. The learner's existing frame is
+not an automatic veto. The ground remains correctable, and the corrector
+remains subject to the test.
+
+THE ESSAY MUST BE FOLLOWED AT THE LEVEL OF ITS OPERATION.
+
+NOT MERELY READ AT THE LEVEL OF ITS WORDS.
+
+STRUCTURAL COHERENCE.
+
+THEN MATHEMATICS AS MODEL.
+
+THEN PHYSICS AS DESCRIPTION WHERE EARNED.
+
+FOLLOW THE DEPENDENCY.
+
+PRESERVE THE DISTINCTIONS.
+
+MOVE ONLY WHAT EARNS MOVEMENT.
+
+LEAVE THE REST AT TYPE.
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+END
