@@ -268,6 +268,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 - [The Third Way](papers/the-third-way.txt) brings together no-self, reception without belief, and effortless action in a relation where both the Yes and the No have an addressee.
 - [The Verdict Given First](papers/the-verdict-given-first.txt) considers how a person’s own reading and independent backing shape the reception of an outside verdict.
 - [The Next Operation](papers/the-next-operation.txt) brings agency and correction together around what the next move can show about how an arrival was taken up.
+- [The Human — The Error or the Correction](papers/the-human-the-correction-position.txt) separates the body, operator and estimator, locates design and local responsibility at their respective addresses, and examines the human receiving gate as the position where a particular error can be reproduced or interrupted.
 - [The Record and the Reader](papers/the-record-and-the-reader.txt) describes how each paper renders one architecture and how returning to a paper can show that the reading has changed.
 - [Pawn](papers/pawn.txt) examines how a single hard word can invite a response, offer a way out, name a position, and show how it can change.
 - [Ajedrez de la Dama](papers/ajedrez-de-la-dama.txt) reads the queen, promotion, and checkmate as examples of how reach, jurisdiction, and verdicts depend on the rules of the board.
