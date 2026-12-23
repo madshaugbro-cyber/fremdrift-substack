@@ -215,6 +215,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 ## Application
 
 - [Receiver Responsibility](papers/receiver-responsibility.txt) traces how errors in reception become binding under power and what independent review must be able to change.
+- [Why the Essays Are Not Understood — The Operating Requirement of Comprehension](papers/why-the-essays-are-not-understood.txt) (19 October 2026) distinguishes fluent paraphrase from faithful recovery of dependency, specifies the proposed operating requirements and the tests of guided reading, and keeps the corrector subject to correction.
 - [The Verdict That Travels](papers/the-verdict-that-travels.txt) follows a judgment from reception through transmission, institutional power, and correction.
 - [Governance by Negative Verdict](papers/governance-by-negative-verdict.txt) proposes a way to enter an independent negative verdict into the decision record while keeping authority and accountability with the decision-maker.
 - [The Seat That Must Be Asked For](papers/the-seat-that-must-be-asked-for.txt) asks what has to happen before a government makes room for an independent negative verdict.
