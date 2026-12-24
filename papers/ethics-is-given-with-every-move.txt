@@ -5,17 +5,9 @@ Mads Haugbro · 2026
 
 PREFACE
 
-This book gathers ten essays written in November 2026 around one short
-note: ethics is given with every move. It assumes no earlier reading.
+This book gathers eleven essays written in November 2026 around one short note: ethics is given with every move. It assumes no earlier reading.
 
-A few words recur and are used in a precise sense. A rendering is a
-representation of something from a particular view: a photograph, a
-description, a record, a model. A rendering can preserve some distinctions
-and lose others. Recovery is getting back, from a rendering, what it
-actually preserves. A claim is warranted when the rendering it rests on
-preserves every distinction the claim depends on. A relation is what
-connects a move to the people and things it reaches. Chapter 1 shows these
-terms at work before any of them is used in a formula.
+A few words recur and are used in a precise sense. A rendering is a representation of something from a particular view: a photograph, a description, a record, a model. A rendering can preserve some distinctions and lose others. Recovery is getting back, from a rendering, what it actually preserves. A claim is warranted when the rendering it rests on preserves every distinction the claim depends on. A relation is what connects a move to the people and things it reaches. Chapter 1 shows these terms at work before any of them is used in a formula.
 
 The chapters can be read in order. Each also stands on its own.
 
@@ -27,11 +19,12 @@ CONTENTS
 3. THE MATHEMATICS OF ETHICS
 4. LAWFUL JUDGMENT
 5. THE GIFT DOES NOT REQUIRE RECEPTION
-6. OPEN COMPLETENESS
-7. THE SCRIPT AND THE PLAY
-8. THE TEST OF THE GROUNDS
-9. THE EXAMINER
-10. TEACHING THE MOVE
+6. WHAT DEPENDENCE GIVES
+7. OPEN COMPLETENESS
+8. THE SCRIPT AND THE PLAY
+9. THE TEST OF THE GROUNDS
+10. THE EXAMINER
+11. TEACHING THE MOVE
 
 
 CHAPTER 1 · TRUTH, ETHICS AND PHILOSOPHY
@@ -40,87 +33,41 @@ Truth
 
 Suppose I point to a curve and call it a circle. What would make me wrong?
 
-In Euclidean geometry, a circle is the full set of points at a fixed
-positive distance from a single centre in a plane. A slightly oval curve
-can look circular. If my rendering preserves only the appearance of
-roundness, it can give me the same view of a circle and an oval. That view
-leaves the judgment undetermined. The curve’s geometry settles it.
+In Euclidean geometry, a circle is the full set of points at a fixed positive distance from a single centre in a plane. A slightly oval curve can look circular. If my rendering preserves only the appearance of roundness, it can give me the same view of a circle and an oval. That view leaves the judgment undetermined. The curve’s geometry settles it.
 
-Truth is actual structure. The curve has its geometry before anyone sees it
-or names it. Attention is reception without appropriation. It lets the
-curve be seen while its geometry remains what it is. A judgment is true
-when it expresses that structure correctly.
+Truth is actual structure. The curve has its geometry before anyone sees it or names it. Attention is reception without appropriation. It lets the curve be seen while its geometry remains what it is. A judgment is true when it expresses that structure correctly.
 
-Knowledge is warranted recovery of actual structure. The warrant has to
-connect the judgment to the curve through a rendering that preserves the
-distinctions the judgment depends on. A correct guess and a warranted
-conclusion can say exactly the same thing. Only the latter gives knowledge.
-These are distinct responsibilities that can be tested wherever reception
-or recovery is claimed.
+Knowledge is warranted recovery of actual structure. The warrant has to connect the judgment to the curve through a rendering that preserves the distinctions the judgment depends on. A correct guess and a warranted conclusion can say exactly the same thing. Only the latter gives knowledge. These are distinct responsibilities that can be tested wherever reception or recovery is claimed.
 
-The rule is simple. Fix a domain D, a rendering r and a claim P. The
-rendering can determine the claim exactly when P takes the same value on
-all cases that r makes indistinguishable. Equivalently, the claim factors
-through the rendering for some Pᵣ on r(D).
+The rule is simple. Fix a domain D, a rendering r and a claim P. The rendering can determine the claim exactly when P takes the same value on all cases that r makes indistinguishable. Equivalently, the claim factors through the rendering for some Pᵣ on r(D).
 
 P = Pᵣ ∘ r on D.
 
-If two cases look identical through r and P differs between them, that
-rendering leaves the verdict open. The missing distinction tells me what to
-recover.
+If two cases look identical through r and P differs between them, that rendering leaves the verdict open. The missing distinction tells me what to recover.
 
 Ethics
 
-Suppose I undertake to return something I have borrowed. What makes
-returning it my responsibility?
+Suppose I undertake to return something I have borrowed. What makes returning it my responsibility?
 
-The undertaking is the local ground. It identifies who owes what to whom.
-To assess my next move, I have to recover what was undertaken, which parts
-remain outstanding and which relations the move actually reaches. A
-rendering that records only that I possess the object may look the same
-whether I borrowed it, received it as a gift or took it without permission.
-Those cases can warrant different judgments.
+The undertaking is the local ground. It identifies who owes what to whom. To assess my next move, I have to recover what was undertaken, which parts remain outstanding and which relations the move actually reaches. A rendering that records only that I possess the object may look the same whether I borrowed it, received it as a gift or took it without permission. Those cases can warrant different judgments.
 
-Ethics concerns how a move coheres with the actual structure of the
-relations it reaches. Every move, including restraint, raises the question.
-The verdict depends on the relations and consequences in the case.
+Ethics concerns how a move coheres with the actual structure of the relations it reaches. Every move, including restraint, raises the question. The verdict depends on the relations and consequences in the case.
 
-A company can lower its own costs by passing a burden to its neighbours.
-Its accounts can accurately show the saving and leave the burden invisible.
-A practice can likewise be familiar, accepted and internally coherent while
-imposing costs on people outside the boundary used to assess it. The
-boundary of the accounts has to answer to the relations the move reaches.
+A company can lower its own costs by passing a burden to its neighbours. Its accounts can accurately show the saving and leave the burden invisible. A practice can likewise be familiar, accepted and internally coherent while imposing costs on people outside the boundary used to assess it. The boundary of the accounts has to answer to the relations the move reaches.
 
-Admissibility, authorization and obligation each have their own ground. A
-sound diagnosis gives me evidence about what needs attention. Authority to
-enact a remedy is a separate question. Even a beneficial move that is
-admissible and authorized can remain entirely optional. Once I have
-returned what I borrowed and discharged the undertaking, the relation can
-continue freely. Its continuation can be play.
+Admissibility, authorization and obligation each have their own ground. A sound diagnosis gives me evidence about what needs attention. Authority to enact a remedy is a separate question. Even a beneficial move that is admissible and authorized can remain entirely optional. Once I have returned what I borrowed and discharged the undertaking, the relation can continue freely. Its continuation can be play.
 
 Philosophy
 
 What gave the judgment its ground?
 
-Philosophy examines the distinctions and dependencies that give a judgment
-its authority. Its test reaches the person who chose the ground and the
-operation by which it was chosen.
+Philosophy examines the distinctions and dependencies that give a judgment its authority. Its test reaches the person who chose the ground and the operation by which it was chosen.
 
-Hold the object and the criterion fixed long enough for the test to count.
-If the judgment fails, correct it. If the test exposes a defect in the
-criterion or its scope, name the defect, change what it requires and test
-again. A change of ground is itself answerable.
+Hold the object and the criterion fixed long enough for the test to count. If the judgment fails, correct it. If the test exposes a defect in the criterion or its scope, name the defect, change what it requires and test again. A change of ground is itself answerable.
 
-Suppose I used a photograph to classify an oval as a circle. A new
-measurement may show that my verdict was wrong. It may also show that the
-photograph could never settle the question under the conditions I allowed.
-The first correction changes the verdict. The second changes what I was
-entitled to conclude from the photograph, including in cases where I
-guessed correctly.
+Suppose I used a photograph to classify an oval as a circle. A new measurement may show that my verdict was wrong. It may also show that the photograph could never settle the question under the conditions I allowed. The first correction changes the verdict. The second changes what I was entitled to conclude from the photograph, including in cases where I guessed correctly.
 
-When the responsibility is discharged, stop. A material difference can
-reopen the inquiry. The availability of another question leaves the next
-move free.
+When the responsibility is discharged, stop. A material difference can reopen the inquiry. The availability of another question leaves the next move free.
 
 Truth asks what holds.
 Ethics asks how to move with what holds.
@@ -135,14 +82,9 @@ CHAPTER 2 · ETHICS IS GIVEN WITH EVERY MOVE
 
 What does this operation actually give me grounds to do?
 
-The grounds are in the relations the move reaches. A sound judgment gives
-me grounds to say what holds within its scope. I have authority to act
-where the decision belongs to me or has been entrusted to me. I am obliged
-to act where something I owe in the relation remains undone.
+The grounds are in the relations the move reaches. A sound judgment gives me grounds to say what holds within its scope. I have authority to act where the decision belongs to me or has been entrusted to me. I am obliged to act where something I owe in the relation remains undone.
 
-A correction reaches what depended on the error. A gift can be complete
-while its reception remains free. When the responsibility is discharged, I
-can stop. If the relation continues freely, that can be play.
+A correction reaches what depended on the error. A gift can be complete while its reception remains free. When the responsibility is discharged, I can stop. If the relation continues freely, that can be play.
 
 See. Play. Stop.
 
@@ -150,57 +92,27 @@ State open.
 
 WHAT WE HAVE
 
-A compact ethics of what a move gives you grounds to do and when your part
-is complete. A sound judgment grounds what I can say. Authority comes from
-a decision that belongs to me or has been entrusted to me. Obligation comes
-from something I still owe in the relation. The relation the move reaches
-determines what remains to be done.
+A compact ethics of what a move gives you grounds to do and when your part is complete. A sound judgment grounds what I can say. Authority comes from a decision that belongs to me or has been entrusted to me. Obligation comes from something I still owe in the relation. The relation the move reaches determines what remains to be done.
 
-Correction and gift test the same rule from two sides. If someone still
-relies on my error, correcting my own wording can leave the work
-unfinished. If someone declines my gift, their refusal can stand and my
-part can be complete. The rule can require me to go further or give me
-grounds to stop. Once responsibility is discharged, the relation can
-continue freely as play.
+Correction and gift test the same rule from two sides. If someone still relies on my error, correcting my own wording can leave the work unfinished. If someone declines my gift, their refusal can stand and my part can be complete. The rule can require me to go further or give me grounds to stop. Once responsibility is discharged, the relation can continue freely as play.
 
-“I can stop” in the prose marks the point when responsibility is
-discharged. “See. Play. Stop.” gives the order within one relation when
-play occurs. Play takes place within it, and the actual stop marks the
-boundary of participation.
+“I can stop” in the prose marks the point when responsibility is discharged. “See. Play. Stop.” gives the order within one relation when play occurs. Play takes place within it, and the actual stop marks the boundary of participation.
 
 THE GROUNDS IN DETAIL
 
-Judgment and authority. RESPONSIBILITY PRECEDES JURISDICTION. Capacity,
-accurate interpretation, or successful correction does not by itself
-appoint the actor to intervene. CAPACITY ≠ ASSIGNMENT. CORRECTNESS ≠
-JURISDICTION.
+Judgment and authority. RESPONSIBILITY PRECEDES JURISDICTION. Capacity, accurate interpretation, or successful correction does not by itself appoint the actor to intervene. CAPACITY ≠ ASSIGNMENT. CORRECTNESS ≠ JURISDICTION.
 
-Obligation. Responsibility is recovered from the relevant relation, not
-manufactured by a demand, moral label, confident description, receiver
-uncertainty, or asserted need. Nor is an established responsibility
-extinguished by an actor's refusal to acknowledge it. Local obligations
-stand: a promise can bind, an injury can require care, and a material error
-can require correction.
+Obligation. Responsibility is recovered from the relevant relation, not manufactured by a demand, moral label, confident description, receiver uncertainty, or asserted need. Nor is an established responsibility extinguished by an actor's refusal to acknowledge it. Local obligations stand: a promise can bind, an injury can require care, and a material error can require correction.
 
-Correction. If a material difference changes an established responsibility,
-correct what it changes and preserve what it does not.
+Correction. If a material difference changes an established responsibility, correct what it changes and preserve what it does not.
 
-Gift. Giving can fulfil its own responsibility without reception. An actual
-exchange requires participation. To make the giver's fulfilment dependent
-upon the receiver's response would place the giver's responsibility at the
-receiver's address. FULFILMENT ≠ RECEPTION. The gift may be given, the gift
-may be received, the gift may be gone, the gift may still be complete.
+Gift. Giving can fulfil its own responsibility without reception. An actual exchange requires participation. To make the giver's fulfilment dependent upon the receiver's response would place the giver's responsibility at the receiver's address. FULFILMENT ≠ RECEPTION. The gift may be given, the gift may be received, the gift may be gone, the gift may still be complete.
 
-Stop. If no unresolved material responsibility remains, stop. Stopping does
-not erase a genuine remaining obligation. The right to stop is as
-structural as the capacity to continue.
+Stop. If no unresolved material responsibility remains, stop. Stopping does not erase a genuine remaining obligation. The right to stop is as structural as the capacity to continue.
 
-Play. POSSIBILITY ≠ OBLIGATION. The next operation may be possible without
-being owed. Open completeness:
+Play. POSSIBILITY ≠ OBLIGATION. The next operation may be possible without being owed. Open completeness:
 O(x) = ∅ ∧ F(x) ≠ ∅
-The absence of outstanding obligation is compatible with the availability
-of further operation. Continuation without obligation. Relational play
-remains available.
+The absence of outstanding obligation is compatible with the availability of further operation. Continuation without obligation. Relational play remains available.
 
 
 CHAPTER 3 · THE MATHEMATICS OF ETHICS
@@ -217,13 +129,11 @@ The mathematics of ethics does not require a separate foundation.
 
 II. THE RELATIONAL ASSESSMENT
 
-The assessment concerns the relations reached by the move, not merely the
-internal coherence of the moving system.
+The assessment concerns the relations reached by the move, not merely the internal coherence of the moving system.
 
 Local coherence does not establish wider coherence.
 
-The boundary of the rendering does not determine the boundary of ethical
-responsibility.
+The boundary of the rendering does not determine the boundary of ethical responsibility.
 
 No additional ethical coordinate is introduced.
 
@@ -231,8 +141,7 @@ No universal scalar is required.
 
 III. THE WARRANT
 
-Let D be a declared domain of relational situations, r their rendering and
-P a declared ethical claim. The claim survives the rendering exactly when:
+Let D be a declared domain of relational situations, r their rendering and P a declared ethical claim. The claim survives the rendering exactly when:
 
 P = P_R ∘ r on D.
 
@@ -242,8 +151,7 @@ ker(r|D) ⊆ ker(P).
 
 Where the fibre is mixed, the verdict remains undetermined.
 
-The mathematical rule governing ethical judgment is therefore the same rule
-governing recovery, knowledge, transport and correction.
+The mathematical rule governing ethical judgment is therefore the same rule governing recovery, knowledge, transport and correction.
 
 Ethics does not require a separate mathematics of warrant.
 
@@ -255,8 +163,7 @@ Let A denote admissibility, J authorization and O obligation.
 
 These remain separately typed predicates.
 
-An available, admissible and authorized improvement does not, merely
-through being an improvement, become obligatory.
+An available, admissible and authorized improvement does not, merely through being an improvement, become obligatory.
 
 Neither operation nor restraint carries a predetermined ethical sign.
 
@@ -274,8 +181,7 @@ Open completeness is rendered as:
 
 O(x) = ∅ ∧ F(x) ≠ ∅.
 
-The absence of outstanding obligation does not remove the ethical relevance
-of available continuation. Completeness does not terminate relation.
+The absence of outstanding obligation does not remove the ethical relevance of available continuation. Completeness does not terminate relation.
 
 Freedom does not remove responsibility.
 
@@ -283,8 +189,7 @@ Ethics does not require deficiency.
 
 VI. RELATIONAL PLAY
 
-Ethics is not imposed upon play from outside. It is given with
-participation.
+Ethics is not imposed upon play from outside. It is given with participation.
 
 Factorization determines what can be warranted through a rendering.
 
@@ -311,124 +216,66 @@ CHAPTER 4 · LAWFUL JUDGMENT
 
 THE QUESTION
 
-What becomes visible when the purpose of a mathematical architecture is not
-to produce more conclusions, but to reduce the noise surrounding
-conclusions already available?
+What becomes visible when the purpose of a mathematical architecture is not to produce more conclusions, but to reduce the noise surrounding conclusions already available?
 
-A consistent answer emerges. Noise is not merely surplus information. It is
-also the promotion of one kind of statement into another: a representation
-treated as its source, a failed search treated as exclusion, an admissible
-continuation treated as necessary, a recovered object treated as the
-originating relation, or a broken proof treated as a false proposition.
+A consistent answer emerges. Noise is not merely surplus information. It is also the promotion of one kind of statement into another: a representation treated as its source, a failed search treated as exclusion, an admissible continuation treated as necessary, a recovered object treated as the originating relation, or a broken proof treated as a false proposition.
 
-These errors differ in content but share a form. A distinction required for
-lawful inference has been erased. The result may be a technically correct
-calculation carrying an unauthorized conclusion.
+These errors differ in content but share a form. A distinction required for lawful inference has been erased. The result may be a technically correct calculation carrying an unauthorized conclusion.
 
-The response is not to prohibit mathematical exploration. It is to preserve
-the boundaries that make exploration intelligible and correctable. Propose
-freely; test exactly; transport only with a bridge. The resulting ambition
-is not maximal formalization. It is minimum sufficient structure: retain
-what is required for exclusion, recovery, reconstruction and correction;
-release what is not.
+The response is not to prohibit mathematical exploration. It is to preserve the boundaries that make exploration intelligible and correctable. Propose freely; test exactly; transport only with a bridge. The resulting ambition is not maximal formalization. It is minimum sufficient structure: retain what is required for exclusion, recovery, reconstruction and correction; release what is not.
 
-What emerges is a theory of lawful judgment: when a verdict may be
-returned, how far it reaches, what correction may remove, and when a
-judgment confers no further authority. It can be stated in four rules.
+What emerges is a theory of lawful judgment: when a verdict may be returned, how far it reaches, what correction may remove, and when a judgment confers no further authority. It can be stated in four rules.
 
 THE FOUR RULES
 
 A judgment is lawful when all four hold.
 
-1. Fix the object. The claim and its domain are stated before any test and
-are not changed after the result is seen. Without this rule an assessor may
-test a different claim and return the verdict as if it concerned the
-original: an exact rendering, a sound test and a changed claim. Referential
-identity belongs here: the referent is part of the object fixed.
+1. Fix the object. The claim and its domain are stated before any test and are not changed after the result is seen. Without this rule an assessor may test a different claim and return the verdict as if it concerned the original: an exact rendering, a sound test and a changed claim. Referential identity belongs here: the referent is part of the object fixed.
 
-2. Cross only through the fibres. A verdict obtained on a rendering is
-returned to the source only where the claim is constant on the rendering's
-fibres. An exclusion may also cross through a one-sided, certified
-necessary-condition bridge. Everywhere else the lawful verdict is
-undetermined. Without this rule resemblance passes as identity and a failed
-search passes as exclusion. The three values are not a further rule:
-undetermined is what this rule returns where a fibre is mixed.
+2. Cross only through the fibres. A verdict obtained on a rendering is returned to the source only where the claim is constant on the rendering's fibres. An exclusion may also cross through a one-sided, certified necessary-condition bridge. Everywhere else the lawful verdict is undetermined. Without this rule resemblance passes as identity and a failed search passes as exclusion. The three values are not a further rule: undetermined is what this rule returns where a fibre is mixed.
 
-3. Correct locally. Withdrawing an unjustified verdict returns it to
-undetermined, not to its opposite, and the withdrawal reaches only what
-necessarily depended on the failure. Without this rule withdrawal becomes
-refutation, or one failure destroys independent results.
+3. Correct locally. Withdrawing an unjustified verdict returns it to undetermined, not to its opposite, and the withdrawal reaches only what necessarily depended on the failure. Without this rule withdrawal becomes refutation, or one failure destroys independent results.
 
-4. Do not promote across types. Correct does not entail authorized, and
-authorized does not entail owed. Without this rule the corrector becomes a
-throne, or testing never ends.
+4. Do not promote across types. Correct does not entail authorized, and authorized does not entail owed. Without this rule the corrector becomes a throne, or testing never ends.
 
-In one line: fix what is judged; carry across only what the rendering
-preserves; withdraw only what failed; claim no more than was established.
+In one line: fix what is judged; carry across only what the rendering preserves; withdraw only what failed; claim no more than was established.
 
-The same four rules hold outside mathematics, in another grammar. A verdict
-about a person is a rendering from a partial view (rule 2); acknowledging
-an error does not diminish the person who made it (rule 3); an accurate
-criticism still has no jurisdiction over another's completeness, and an
-available outcome is not a required one (rule 4). The grammar changes; the
-non-identities do not.
+The same four rules hold outside mathematics, in another grammar. A verdict about a person is a rendering from a partial view (rule 2); acknowledging an error does not diminish the person who made it (rule 3); an accurate criticism still has no jurisdiction over another's completeness, and an available outcome is not a required one (rule 4). The grammar changes; the non-identities do not.
 
 FIX THE OBJECT. CROSS THROUGH THE FIBRES. CORRECT LOCALLY. DO NOT PROMOTE.
 
 CONCLUSION — LESS, BUT NOT LESS THAN NECESSARY
 
-The most persistent insight is that mathematical work accumulates noise
-whenever distinctions are silently collapsed. More representations do not
-necessarily mean more discoveries. More tests do not necessarily mean
-stronger proof. More corrections do not necessarily mean greater accuracy.
-Each can instead multiply unsupported authority.
+The most persistent insight is that mathematical work accumulates noise whenever distinctions are silently collapsed. More representations do not necessarily mean more discoveries. More tests do not necessarily mean stronger proof. More corrections do not necessarily mean greater accuracy. Each can instead multiply unsupported authority.
 
-The distinctive direction is to make subtraction responsible. Exclude only
-with a certificate. Transform without compulsory passage. Transport only
-through a bridge. Reconstruct only what the declared observation can
-recover. Withdraw defective support without destroying independent results.
-Stop when the actual obligation is resolved.
+The distinctive direction is to make subtraction responsible. Exclude only with a certificate. Transform without compulsory passage. Transport only through a bridge. Reconstruct only what the declared observation can recover. Withdraw defective support without destroying independent results. Stop when the actual obligation is resolved.
 
-The aim is not the largest possible system of statements. It is a system in
-which fewer statements carry more accurately bounded meaning. Its minimum
-is a theory of lawful judgment in four rules: fix what is judged, carry
-across only what the rendering preserves, withdraw only what failed, and
-claim no more than was established.
+The aim is not the largest possible system of statements. It is a system in which fewer statements carry more accurately bounded meaning. Its minimum is a theory of lawful judgment in four rules: fix what is judged, carry across only what the rendering preserves, withdraw only what failed, and claim no more than was established.
 
-LESS NOISE. NO LOSS OF NECESSARY DISTINCTIONS. CORRECTION WITHOUT
-UNNECESSARY DESTRUCTION.
+LESS NOISE. NO LOSS OF NECESSARY DISTINCTIONS. CORRECTION WITHOUT UNNECESSARY DESTRUCTION.
 
 
 CHAPTER 5 · THE GIFT DOES NOT REQUIRE RECEPTION
 
 I. THE RESPONSIBILITY
 
-The responsibility was not to ensure that the work would be recovered by
-its receivers.
+The responsibility was not to ensure that the work would be recovered by its receivers.
 
 The responsibility was to render the work recoverable by its receivers.
 
 These are different responsibilities.
 
-The first would make fulfilment dependent upon a future operation of
-another receiver. The second concerns the fidelity and recoverability of
-the rendering itself.
+The first would make fulfilment dependent upon a future operation of another receiver. The second concerns the fidelity and recoverability of the rendering itself.
 
 Recovery may follow. It is not owed.
 
 The responsibility must be assessed at its own address.
 
-The gift begins with the Self, not because the Self is greater, but because
-operation requires a lawful beginning. The first gift is to the Self.
-Coherence admits the second gift, to the Other. The second inherits the
-first.
+The gift begins with the Self, not because the Self is greater, but because operation requires a lawful beginning. The first gift is to the Self. Coherence admits the second gift, to the Other. The second inherits the first.
 
-Admission is not obligation. The first gift makes the second admissible; it
-does not make its execution compulsory. The second gift does not
-retrospectively constitute the first.
+Admission is not obligation. The first gift makes the second admissible; it does not make its execution compulsory. The second gift does not retrospectively constitute the first.
 
-The gift begins with operation, not preference. Anticipated reception is
-not the governing condition of coherent operation.
+The gift begins with operation, not preference. Anticipated reception is not the governing condition of coherent operation.
 
 II. RECOVERABILITY IS NOT RECOVERY
 
@@ -436,14 +283,11 @@ Recoverability concerns what a rendering makes available.
 
 Recovery concerns an operation upon what is available.
 
-The availability of an operation does not require its execution. Nor does
-the absence of execution establish the absence of availability.
+The availability of an operation does not require its execution. Nor does the absence of execution establish the absence of availability.
 
-A relation may be recoverable without ever being recovered by another
-receiver.
+A relation may be recoverable without ever being recovered by another receiver.
 
-The distinction is not between a successful and an unsuccessful future. It
-is between two different predicates.
+The distinction is not between a successful and an unsuccessful future. It is between two different predicates.
 
 Recoverability ≠ recovery.
 
@@ -453,8 +297,7 @@ Fulfilment ≠ reception.
 
 III. THE MATHEMATICAL DISTINCTION
 
-Let D be a declared domain of source states, r a rendering and P a declared
-claim concerning those states.
+Let D be a declared domain of source states, r a rendering and P a declared claim concerning those states.
 
 The factorization criterion is:
 
@@ -464,30 +307,21 @@ if and only if
 
 ker(r|D) ⊆ ker(P).
 
-The claim is recoverable from the rendering precisely when the rendering
-preserves the distinctions on which the claim depends.
+The claim is recoverable from the rendering precisely when the rendering preserves the distinctions on which the claim depends.
 
 The existence of P_R does not require a subsequent receiver to evaluate it.
 
-For a declared class of receivers, further conditions may be required:
-access to the rendering, availability of the procedure, and the resources
-needed to execute it. These are responsibilities of the specified recovery
-model. They must not be confused with actual execution.
+For a declared class of receivers, further conditions may be required: access to the rendering, availability of the procedure, and the resources needed to execute it. These are responsibilities of the specified recovery model. They must not be confused with actual execution.
 
-Let C(r) denote fulfilment of the declared rendering responsibility,
-including its required fidelity and recoverability conditions. Let E(r,t)
-denote an actual subsequent recovery at time t.
+Let C(r) denote fulfilment of the declared rendering responsibility, including its required fidelity and recoverability conditions. Let E(r,t) denote an actual subsequent recovery at time t.
 
-Where C is defined without an execution requirement, no implication of the
-following form is warranted merely by the definition:
+Where C is defined without an execution requirement, no implication of the following form is warranted merely by the definition:
 
 C(r) ⇒ ∃t E(r,t).
 
-Nor is the converse generally warranted. A successful recovery of one claim
-need not certify every responsibility of the rendering.
+Nor is the converse generally warranted. A successful recovery of one claim need not certify every responsibility of the rendering.
 
-A subsequent recovery may provide evidence of recoverability. It does not
-constitute recoverability.
+A subsequent recovery may provide evidence of recoverability. It does not constitute recoverability.
 
 The distinction is between the condition and evidence of the condition.
 
@@ -497,24 +331,17 @@ IV. FULFILMENT DOES NOT AWAIT HISTORY
 
 A responsibility is fulfilled when its governing conditions are met.
 
-It is not made incomplete by the absence of an event that was never among
-those conditions.
+It is not made incomplete by the absence of an event that was never among those conditions.
 
-If the responsibility is faithful rendering and recoverability, subsequent
-reception cannot be introduced as an additional condition after the work is
-done.
+If the responsibility is faithful rendering and recoverability, subsequent reception cannot be introduced as an additional condition after the work is done.
 
-History may record reception. History may record neglect. History may
-record correction or loss.
+History may record reception. History may record neglect. History may record correction or loss.
 
-None of these, merely by occurring, determines whether the original
-responsibility was fulfilled.
+None of these, merely by occurring, determines whether the original responsibility was fulfilled.
 
-A material defect in the rendering remains a material defect. A warranted
-correction may expose it. But the absence of reception is not such a defect.
+A material defect in the rendering remains a material defect. A warranted correction may expose it. But the absence of reception is not such a defect.
 
-The future does not complete a responsibility whose conditions are already
-fulfilled.
+The future does not complete a responsibility whose conditions are already fulfilled.
 
 V. NON-APPROPRIATION IN THREE DIRECTIONS
 
@@ -526,49 +353,36 @@ The renderer does not appropriate the future through expectation.
 
 The first preserves the asymmetry between structure and its recovery.
 
-The second preserves the distinction between availability and another's
-operation.
+The second preserves the distinction between availability and another's operation.
 
-The third preserves fulfilment from dependency upon an outcome outside its
-responsibility.
+The third preserves fulfilment from dependency upon an outcome outside its responsibility.
 
-These are not three new foundations. They are three renderings of
-non-appropriation across different relations.
+These are not three new foundations. They are three renderings of non-appropriation across different relations.
 
 The source is not constituted by its recovery.
 
 The receiver is not constituted by reception of the gift.
 
-The fulfilment of the rendering is not constituted by its subsequent
-reception.
+The fulfilment of the rendering is not constituted by its subsequent reception.
 
 VI. THE ETHICS OF THE GIFT
 
 The gift is offered without making reception a requirement.
 
-The gift is located in the exchange itself, not in what is carried or
-owned. Its relational sequence is:
+The gift is located in the exchange itself, not in what is carried or owned. Its relational sequence is:
 
 Relation → Participation → Recognition → Respect → Love
 → Continuation → Shared Model → Self-governance.
 
-Each arrow renders admission, not a compulsory passage. A shared model
-cannot be constituted unilaterally by the giver.
+Each arrow renders admission, not a compulsory passage. A shared model cannot be constituted unilaterally by the giver.
 
-The completed act of giving and the relational exchange that may follow
-must therefore remain distinct. Giving can fulfil its own responsibility
-without reception. An actual exchange requires participation; its
-occurrence cannot be claimed from the act of giving alone. The independence
-of fulfilment does not erase the relational conditions of exchange.
+The completed act of giving and the relational exchange that may follow must therefore remain distinct. Giving can fulfil its own responsibility without reception. An actual exchange requires participation; its occurrence cannot be claimed from the act of giving alone. The independence of fulfilment does not erase the relational conditions of exchange.
 
-Nothing in this distinction turns the relation into an owned or transferred
-object.
+Nothing in this distinction turns the relation into an owned or transferred object.
 
-This does not remove the ethical responsibility of rendering, transmission
-or restraint. Every move remains answerable to the relations it reaches.
+This does not remove the ethical responsibility of rendering, transmission or restraint. Every move remains answerable to the relations it reaches.
 
-But the ethical relevance of an operation does not establish an obligation
-to execute it.
+But the ethical relevance of an operation does not establish an obligation to execute it.
 
 A gift may be received, examined, corrected, declined or left untouched.
 
@@ -578,39 +392,29 @@ Its value does not establish a duty of recognition.
 
 Its faithful transmission does not establish jurisdiction over the receiver.
 
-To make the giver's fulfilment dependent upon the receiver's response would
-place the giver's responsibility at the receiver's address.
+To make the giver's fulfilment dependent upon the receiver's response would place the giver's responsibility at the receiver's address.
 
 The architecture does not require that dependency.
 
 VII. OPEN COMPLETENESS
 
-Let O(x) be the set of outstanding obligations at a declared state x, and
-F(x) the set of available continuations.
+Let O(x) be the set of outstanding obligations at a declared state x, and F(x) the set of available continuations.
 
 Open completeness is rendered as:
 
-O(x) = ∅ ∧ F(x) ≠ ∅.
+O(x) = ∅  ∧  F(x) ≠ ∅.
 
-The absence of outstanding obligation is compatible with the availability
-of further operation.
+The absence of outstanding obligation is compatible with the availability of further operation.
 
-The rendering may be complete with respect to its declared responsibility
-while remaining available for further recovery, examination and lawful
-generation.
+The rendering may be complete with respect to its declared responsibility while remaining available for further recovery, examination and lawful generation.
 
 No future recovery is required to turn that completeness into completeness.
 
-Nor does completeness establish that every possible rendering has been
-produced.
+Nor does completeness establish that every possible rendering has been produced.
 
-Completion does not require persistence. The gift is allowed to be given,
-received or gone without making persistence a condition of its completeness.
+Completion does not require persistence. The gift is allowed to be given, received or gone without making persistence a condition of its completeness.
 
-The present mathematical rendering separates the fulfilment of the giving
-operation from the availability and execution of later participation. A
-completed exchange, where it occurs, need not persist to remain a completed
-exchange. Where no exchange occurs, no exchange is claimed.
+The present mathematical rendering separates the fulfilment of the giving operation from the availability and execution of later participation. A completed exchange, where it occurs, need not persist to remain a completed exchange. Where no exchange occurs, no exchange is claimed.
 
 Completeness without exhaustion.
 
@@ -620,25 +424,19 @@ Continuation without obligation.
 
 VIII. THE HUMAN IS NOT THE MESSAGE
 
-The human contribution is not diminished by the independence of what is
-rendered.
+The human contribution is not diminished by the independence of what is rendered.
 
-The responsibility of the human renderer is not to become a permanent
-condition of access.
+The responsibility of the human renderer is not to become a permanent condition of access.
 
-The work of rendering seeks to preserve the relations through which another
-receiver may recover the structure.
+The work of rendering seeks to preserve the relations through which another receiver may recover the structure.
 
 Independent recovery is made possible, not compulsory.
 
-The renderer need not remain the interpreter. The receiver need not inherit
-the renderer's conclusions as authority.
+The renderer need not remain the interpreter. The receiver need not inherit the renderer's conclusions as authority.
 
-The possibility of independent recovery does not require that an
-independent receiver ever appears.
+The possibility of independent recovery does not require that an independent receiver ever appears.
 
-Release does not require a successor merely to complete the rendering
-responsibility.
+Release does not require a successor merely to complete the rendering responsibility.
 
 IX. A JOB WELL DONE
 
@@ -652,14 +450,11 @@ It is not a claim upon another human.
 
 It is not a requirement that the work continue.
 
-The work may be appreciated without making appreciation its criterion. It
-may be released without making release a failure of care.
+The work may be appreciated without making appreciation its criterion. It may be released without making release a failure of care.
 
-What has been rendered recoverable remains available within the conditions
-of its rendering and preservation.
+What has been rendered recoverable remains available within the conditions of its rendering and preservation.
 
-What another receiver does with that availability belongs to another
-operation, another responsibility and another freedom.
+What another receiver does with that availability belongs to another operation, another responsibility and another freedom.
 
 The work does not need to become a mission.
 
@@ -700,17 +495,120 @@ STOP.
 STATE OPEN.
 
 
-CHAPTER 6 · OPEN COMPLETENESS
+CHAPTER 6 · WHAT DEPENDENCE GIVES
+
+I. THE RULE
+
+I live in a house someone else built. I read a language someone else made. I was born to parents I did not choose. Almost everything I act with, I depend on.
+
+What does that dependence give me?
+
+Dependence alone confers no claim to have originated what one depends on, and no authority or ownership over it. Any permission to act has to come from the relation.
+
+The rule is simple enough to sound obvious. Applying it accurately is the work.
+
+It excludes three claims. Depending on something gives no claim to be its source, no authority over it and no ownership of it. It grants nothing in return. Whether I may use the house, speak the language or act for my parents depends on the relation I stand in, not on the fact that I depend on them.
+
+DEPENDENCE ≠ CLAIM.
+
+EXCLUSION ≠ PERMISSION.
+
+II. ORIGINATION HAS AN OBJECT
+
+The rule does not deny that people originate things. I can write a text, make a choice or render something no one rendered before. Those are real acts, and I am their author.
+
+The rule fixes something narrower. It denies only that my dependence on a condition gives me any claim to that condition. I can author a sentence without authoring the language it is written in. A writer can be the full human author of a text and still not be the source of what the text received.
+
+AUTHORSHIP ≠ SOURCE.
+
+ARTICULATION ≠ ORIGINATION.
+
+The error is common because good wording persuades. The one who puts a thing well comes to be treated as the one who made it true.
+
+III. THE OTHER DIRECTION
+
+The error can also run the other way. If depending on something gives me no claim over it, it may seem that whatever I depend on owns everything I do.
+
+It does not. The builder of the house is not the author of what I do in it. The makers of the language did not write my sentences. Being upstream gives no title to what happens downstream, and the local actor stays responsible for the local act.
+
+BEING UPSTREAM CONFERS NO OWNERSHIP OF DOWNSTREAM ACTS.
+
+IV. BIRTH
+
+Being born to someone is dependence. So the rule applies to birth.
+
+Birth gives no one a title to wealth or power. It can place a responsibility on a parent. That responsibility gives the child a claim to care, without making the child worth more than any other.
+
+The common equation runs:
+
+MINE → CLOSER → MORE IMPORTANT → ENTITLED.
+
+The first step is real. My child is mine to care for, and I am closer to my child than to most others. The later steps do not follow. Being close to me does not make a child more important, and it cannot make a child more entitled.
+
+Every child has equal human worth. What I owe my own child is particular.
+
+PARTICULAR CARE ≠ GREATER HUMAN WORTH.
+
+RESPONSIBILITY ≠ WORTH.
+
+A parent can put their own child first in a particular decision. The duty explains the priority. It does not rank the children. Where I can help only one child, my access, knowledge and responsibility can lawfully decide which. The choice does not make the other child worth less.
+
+LOCAL SELECTION ≠ GLOBAL HIERARCHY.
+
+The rule removes birth as a sufficient ground for entitlement. A hereditary office gives a title by birth, and that title goes. A parent who chooses to leave something to their child makes a particular choice. Whether that transfer is justified is a further question, and the rule does not settle it. Nor does removing every hereditary title remove the advantages of being born into a particular family. Those can persist.
+
+The test is not whether I love my own child. The test is whether I take my own child to be worth more because the child is mine. A sentence does not pass it. "All children matter" can be said by anyone. The operation shows whether it holds when the other child appears.
+
+V. WHEN SURPLUS, GIVE
+
+The previous chapter showed that a gift can be complete without being received. This chapter adds when to give, where, and what giving leaves behind.
+
+When there is surplus, give.
+
+Surplus is the condition. The gift is made from what is not needed, so it is not a sacrifice. Relation gives the direction. The gift goes where a relation calls for it, not along the bloodline by default. Nothing is owed back. A gift creates no debt, and giving gives the giver no claim over the receiver.
+
+GIFT ≠ SACRIFICE.
+
+GIFT ≠ DEBT.
+
+GIVING CONFERS NO CLAIM.
+
+A gift can meet a need in full. The receiver owes nothing back. But if surplus becomes available to them later, they can give where another relation calls for it. The first gift is already complete. What spreads is the practice of giving, freely taken up in another relation.
+
+There is surplus in the whole. Where enough of what is needed exists and can reach those who lack it, giving can close the whole shortfall. The gift can follow the relation, reach beyond the bloodline and leave the receiver owing nothing back.
+
+Harms that call for a different act, such as repair, are not closed by giving. Giving closes the shortfall. Where repair is owed, the gift leaves that responsibility in place.
+
+GIFT ≠ REPAIR.
+
+VI. THE LIMIT
+
+The rule shows what a claim cannot rest on. It does not supply the arrangement that should replace it. Which transfers are justified and how inherited advantage should be met remain questions in their own right.
+
+VII. RETURN
+
+I depend on almost everything I act with. That dependence gives me no claim over it. What I may do, the relation decides.
+
+My child has equal worth with every other child. What I owe this child is particular.
+
+When there is surplus, I can give, and the gift leaves no debt.
+
+SEE.
+
+PLAY.
+
+STOP.
+
+STATE OPEN.
+
+
+CHAPTER 7 · OPEN COMPLETENESS
 
 I. THE QUESTION
 
-What must survive transformation, and what may become available without
-anything having been missing?
+What must survive transformation, and what may become available without anything having been missing?
 
-Two distinctions answer it. Factorization expresses fidelity: what may
-cross a rendering. A complementary discrimination protects freedom:
-availability does not entail obligation. Together they allow open
-completeness and generativity to be distinguished.
+Two distinctions answer it. Factorization expresses fidelity: what may cross a rendering. A complementary discrimination protects freedom: availability does not entail obligation. Together they allow open completeness and generativity to be distinguished.
 
 II. FOUR FORMS OF INTEGRITY
 
@@ -722,18 +620,11 @@ EPISTEMIC INTEGRITY — preserve warrant.
 
 OPERATIONAL INTEGRITY — preserve freedom.
 
-Structural integrity prevents the merger of materially different states.
-Constitutional integrity prevents a derivative operation from appropriating
-upstream responsibility. Epistemic integrity prevents correctness without
-warrant from becoming knowledge. Operational integrity prevents available
-continuation from becoming compulsory merely through availability.
+Structural integrity prevents the merger of materially different states. Constitutional integrity prevents a derivative operation from appropriating upstream responsibility. Epistemic integrity prevents correctness without warrant from becoming knowledge. Operational integrity prevents available continuation from becoming compulsory merely through availability.
 
 None substitutes for another.
 
-Generativity is not a fifth integrity condition. It is the positive
-capacity to produce lawful new form. The four integrities govern what must
-be preserved through its exercise; they do not exhaust the conditions of
-admissibility.
+Generativity is not a fifth integrity condition. It is the positive capacity to produce lawful new form. The four integrities govern what must be preserved through its exercise; they do not exhaust the conditions of admissibility.
 
 III. FIDELITY THROUGH TRANSFORMATION
 
@@ -747,27 +638,15 @@ Equivalently:
 
 ker(r|D) ⊆ ker(P).
 
-This standard factorization result specifies when a claim can be recovered
-from a rendering. A mixed fibre does not warrant a determinate verdict from
-that rendering alone.
+This standard factorization result specifies when a claim can be recovered from a rendering. A mixed fibre does not warrant a determinate verdict from that rendering alone.
 
-The recovered claim depends on the source claim. The source claim does not
-depend on its recovery. Factorization does not determine admission,
-selection, jurisdiction or obligation. It is a rendering of a
-responsibility, not its source.
+The recovered claim depends on the source claim. The source claim does not depend on its recovery. Factorization does not determine admission, selection, jurisdiction or obligation. It is a rendering of a responsibility, not its source.
 
 IV. FREEDOM THROUGH COMPLETION
 
-Availability, admissibility and obligation are distinct, and with no
-bridging axioms none entails the next. Unique availability is not
-compulsory occurrence: forced passage requires both a unique admissible
-successor and a progress condition grounded in outstanding obligation.
-Without a progress condition no continuation is required merely because it
-is available.
+Availability, admissibility and obligation are distinct, and with no bridging axioms none entails the next. Unique availability is not compulsory occurrence: forced passage requires both a unique admissible successor and a progress condition grounded in outstanding obligation. Without a progress condition no continuation is required merely because it is available.
 
-Let O(x) denote outstanding obligations at x and F(x) the available
-continuations at x, in the declared model. Proposed rendering of OPEN
-COMPLETENESS:
+Let O(x) denote outstanding obligations at x and F(x) the available continuations at x, in the declared model. Proposed rendering of OPEN COMPLETENESS:
 
 O(x) = ∅ ∧ F(x) ≠ ∅.
 
@@ -775,32 +654,19 @@ COMPLETE: no outstanding obligation.
 
 OPEN: continuation remains available.
 
-These predicates concern different responsibilities. Their conjunction is
-consistent wherever a state satisfies both conditions.
+These predicates concern different responsibilities. Their conjunction is consistent wherever a state satisfies both conditions.
 
-Availability does not manufacture an obligation. A particular transition
-may introduce an independently grounded responsibility; the absence of
-obligation at x does not establish its absence at every successor. Ethics
-is given with every move, restraint included; ethical relevance does not
-manufacture obligation.
+Availability does not manufacture an obligation. A particular transition may introduce an independently grounded responsibility; the absence of obligation at x does not establish its absence at every successor. Ethics is given with every move, restraint included; ethical relevance does not manufacture obligation.
 
-The formalization is a proposed synthesis, not a new independent theorem or
-an assertion that every complete state has available successors.
+The formalization is a proposed synthesis, not a new independent theorem or an assertion that every complete state has available successors.
 
 V. GENERATIVITY IS DISTINCT FROM OPENNESS
 
-Available continuation may consist entirely of repetition. Openness alone
-therefore does not establish generativity.
+Available continuation may consist entirely of repetition. Openness alone therefore does not establish generativity.
 
-Generativity requires the availability of lawful new form. Novelty is
-assessed relative to a declared object, equivalence criterion and governing
-invariants. A different representation is not necessarily a new structural
-result.
+Generativity requires the availability of lawful new form. Novelty is assessed relative to a declared object, equivalence criterion and governing invariants. A different representation is not necessarily a new structural result.
 
-For a proposed model, let A(x) ⊆ F(x) be the admissible continuations,
-I(x,y) a predicate for preservation of the required invariants, and N(x,y)
-a predicate for material novelty relative to the declared comparison class.
-Define:
+For a proposed model, let A(x) ⊆ F(x) be the admissible continuations, I(x,y) a predicate for preservation of the required invariants, and N(x,y) a predicate for material novelty relative to the declared comparison class. Define:
 
 G(x) = { y ∈ A(x) : I(x,y) ∧ N(x,y) }.
 
@@ -810,31 +676,21 @@ The proposed rendering of GENERATIVE OPEN COMPLETENESS is:
 
 O(x) = ∅ ∧ G(x) ≠ ∅.
 
-Since G(x) ⊆ F(x), this implies open completeness. The converse does not
-follow.
+Since G(x) ⊆ F(x), this implies open completeness. The converse does not follow.
 
-This is a definitional consequence, not a new substantive discovery. The
-mathematical responsibility in an application is to specify the predicates
-independently and exhibit a qualifying continuation. Novelty must not be
-defined into existence.
+This is a definitional consequence, not a new substantive discovery. The mathematical responsibility in an application is to specify the predicates independently and exhibit a qualifying continuation. Novelty must not be defined into existence.
 
-Generative capacity does not entail execution. Execution does not entail
-successful recovery. A generated result does not acquire authority merely
-through generation.
+Generative capacity does not entail execution. Execution does not entail successful recovery. A generated result does not acquire authority merely through generation.
 
 VI. RELATIONAL PLAY
 
-Open completeness establishes that no outstanding obligation requires
-further operation.
+Open completeness establishes that no outstanding obligation requires further operation.
 
 Generativity establishes that lawful novelty remains possible.
 
-Relational play supplies the positive orientation of participation without
-outstanding deficiency. Play is not another operator or mathematical
-predicate.
+Relational play supplies the positive orientation of participation without outstanding deficiency. Play is not another operator or mathematical predicate.
 
-Nor does play require novelty. Participation may occur without generating a
-new form, acquiring new knowledge or correcting an existing structure.
+Nor does play require novelty. Participation may occur without generating a new form, acquiring new knowledge or correcting an existing structure.
 
 GENERATIVITY ≠ PLAY.
 
@@ -848,19 +704,15 @@ Relation does not require possession.
 
 Participation does not require completion of another task.
 
-The distinction between availability and obligation protects play from
-becoming compulsory.
+The distinction between availability and obligation protects play from becoming compulsory.
 
-The distinction between fidelity and coherence protects play from becoming
-arbitrary.
+The distinction between fidelity and coherence protects play from becoming arbitrary.
 
-The distinction between relation and identification protects play from
-becoming possession.
+The distinction between relation and identification protects play from becoming possession.
 
 A complete architecture need not terminate participation.
 
-Nor must participation justify its continuation by discovering something
-previously missing.
+Nor must participation justify its continuation by discovering something previously missing.
 
 COMPLETENESS WITHOUT TERMINATION.
 
@@ -878,13 +730,9 @@ OPENNESS — is continuation available?
 
 GENERATIVITY — is lawful novelty available?
 
-A complete state may have no available continuation. An open complete state
-may permit only repetition. A generative open complete state permits lawful
-novelty without an outstanding obligation to produce it. These are
-distinctions in the proposed bounded model.
+A complete state may have no available continuation. An open complete state may permit only repetition. A generative open complete state permits lawful novelty without an outstanding obligation to produce it. These are distinctions in the proposed bounded model.
 
-The architecture remains generative without making its generativity a
-deficiency to be repaired.
+The architecture remains generative without making its generativity a deficiency to be repaired.
 
 FINAL
 
@@ -911,20 +759,17 @@ SOMETHING NEW MAY APPEAR.
 STATE OPEN.
 
 
-CHAPTER 7 · THE SCRIPT AND THE PLAY
+CHAPTER 8 · THE SCRIPT AND THE PLAY
 
 I. THE DISTINCTION
 
-A world may carry the structure of its possibilities without the
-availability of those possibilities constituting their actualization.
+A world may carry the structure of its possibilities without the availability of those possibilities constituting their actualization.
 
 The question is not whether the field is structured.
 
 The question is which responsibility the structure carries.
 
-A script may mean a field of available relations, a selection rule, or a
-fixed trajectory. These are distinct objects. No conclusion about one
-crosses to another without its own bridge.
+A script may mean a field of available relations, a selection rule, or a fixed trajectory. These are distinct objects. No conclusion about one crosses to another without its own bridge.
 
 Freedom does not require the participant to originate the field.
 
@@ -936,68 +781,51 @@ Time is how change is ordered, not a substance that carries change.
 
 A coordinate locates an event. It does not produce it.
 
-A causal ordering A ≺ B describes precedence within a declared history.
-Ordering and the dependencies through which an event occurs must remain
-distinct.
+A causal ordering A ≺ B describes precedence within a declared history. Ordering and the dependencies through which an event occurs must remain distinct.
 
-A complete description of a history is not, by virtue of being complete,
-the operation that produces that history.
+A complete description of a history is not, by virtue of being complete, the operation that produces that history.
 
-Nor does the absence of a flowing temporal substance establish that every
-event is fixed.
+Nor does the absence of a flowing temporal substance establish that every event is fixed.
 
 Temporal order ≠ productive dependency.
 
-The distinction permits examination of a structured field without assigning
-to time the responsibility of selection.
+The distinction permits examination of a structured field without assigning to time the responsibility of selection.
 
 III. THE FIELD AND THE PATH
 
-Continuation can be rendered through a relation R ⊆ X × X on a declared set
-X of states.
+Continuation can be rendered through a relation R ⊆ X × X on a declared set X of states.
 
 F(x) = {y ∈ X : x R y}.
 
 F(x) describes available continuations.
 
-An actual continuation is represented by a partial function α : X ⇀ X
-satisfying α(x) ∈ F(x) wherever defined.
+An actual continuation is represented by a partial function α : X ⇀ X satisfying α(x) ∈ F(x) wherever defined.
 
 The field and the actual continuation are distinct data.
 
-If F(x) contains two distinct members a and b, the same field admits
-compatible continuations selecting a and b respectively.
+If F(x) contains two distinct members a and b, the same field admits compatible continuations selecting a and b respectively.
 
-If F(x) = {y}, any compatible continuation defined at x selects y. But the
-empty partial function remains compatible unless an additional progress
-condition requires passage.
+If F(x) = {y}, any compatible continuation defined at x selects y. But the empty partial function remains compatible unless an additional progress condition requires passage.
 
 Unique availability ≠ compulsory occurrence.
 
-A field can be structured without its structure alone determining a
-trajectory.
+A field can be structured without its structure alone determining a trajectory.
 
 IV. THREE MEANINGS OF SCRIPT
 
 A script of availability specifies the field R.
 
-A script of selection adds a rule s assigning available successors where
-defined.
+A script of selection adds a rule s assigning available successors where defined.
 
-A script of actualization specifies the realized trajectory or the
-conditions sufficient to determine it.
+A script of actualization specifies the realized trajectory or the conditions sufficient to determine it.
 
 These meanings must not be merged.
 
-An enriched structure (X, R, s) can determine a selected successor without
-R alone determining it. Selection does not establish occurrence unless the
-connection to actualization is supplied.
+An enriched structure (X, R, s) can determine a selected successor without R alone determining it. Selection does not establish occurrence unless the connection to actualization is supplied.
 
-A record of an actual trajectory does not establish the mechanism that
-selected it.
+A record of an actual trajectory does not establish the mechanism that selected it.
 
-The architecture neither requires a fixed destiny nor excludes a
-deterministic enrichment merely because the availability relation branches.
+The architecture neither requires a fixed destiny nor excludes a deterministic enrichment merely because the availability relation branches.
 
 The word scripted therefore carries no verdict until its referent is fixed.
 
@@ -1011,64 +839,47 @@ Consider three compatible partial actual continuations:
 α₁ = {(x,a)},
 α₂ = {(x,b)}.
 
-All three share the same availability relation. They differ in whether
-passage occurs and, where it occurs, which successor is actualized.
+All three share the same availability relation. They differ in whether passage occurs and, where it occurs, which successor is actualized.
 
-Now restrict R to {(x,a)}. The first two continuations remain compatible.
-The third does not.
+Now restrict R to {(x,a)}. The first two continuations remain compatible. The third does not.
 
 Exclusion has removed an alternative. It has not required passage.
 
-Add the condition x ∈ dom(α). Passage to a is now forced within the
-declared model.
+Add the condition x ∈ dom(α). Passage to a is now forced within the declared model.
 
-Thus restriction, selection and required passage have distinct
-responsibilities.
+Thus restriction, selection and required passage have distinct responsibilities.
 
-This is an elementary rendering. It is not a new theorem of metaphysical
-freedom.
+This is an elementary rendering. It is not a new theorem of metaphysical freedom.
 
 VI. AGENCY AND PARTICIPATION
 
-Not being the first author of a field does not logically eliminate agency
-within it.
+Not being the first author of a field does not logically eliminate agency within it.
 
-Equally, branching does not establish agency. Randomness does not establish
-agency. Attribution does not establish capacity.
+Equally, branching does not establish agency. Randomness does not establish agency. Attribution does not establish capacity.
 
-The relational characterization of agency remains open as a mathematical
-responsibility.
+The relational characterization of agency remains open as a mathematical responsibility.
 
-Participation does not require that responsibility to be prematurely
-resolved.
+Participation does not require that responsibility to be prematurely resolved.
 
-The participant may encounter a structured field, recover relations within
-it and act through available continuations.
+The participant may encounter a structured field, recover relations within it and act through available continuations.
 
-Whether a particular act satisfies a declared criterion of agency requires
-its own examination.
+Whether a particular act satisfies a declared criterion of agency requires its own examination.
 
-The purpose of relational play is not a theorem about the mechanism of
-selection.
+The purpose of relational play is not a theorem about the mechanism of selection.
 
 VII. THE GIFT OF PARTICIPATION
 
 The gift begins with operation.
 
-The first gift is to the Self. Coherence admits the second gift, to the
-Other.
+The first gift is to the Self. Coherence admits the second gift, to the Other.
 
-The first gift need not be justified by the second. The second need not be
-justified by reception.
+The first gift need not be justified by the second. The second need not be justified by reception.
 
-Participation can itself be the gift. Completion need not retrospectively
-supply its value.
+Participation can itself be the gift. Completion need not retrospectively supply its value.
 
-The rendering that remains may make further participation available to
-another receiver.
+The rendering that remains may make further participation available to another receiver.
 
-Giving and relational exchange remain distinct. Giving need not await
-reception; exchange requires participation.
+Giving and relational exchange remain distinct. Giving need not await reception; exchange requires participation.
 
 The availability of participation is not a demand for participation.
 
@@ -1076,24 +887,19 @@ Completion does not require persistence.
 
 VIII. RECOVERY WITHOUT AUTHORSHIP
 
-Recovery distinguishes the structure from its recoverability and from an
-actual recovery.
+Recovery distinguishes the structure from its recoverability and from an actual recovery.
 
-Recoverability distinguishes the responsibility of rendering from the
-subsequent freedom of a receiver.
+Recoverability distinguishes the responsibility of rendering from the subsequent freedom of a receiver.
 
-The puzzle may be rendered recoverable without requiring another receiver
-to recover it.
+The puzzle may be rendered recoverable without requiring another receiver to recover it.
 
-A recovered relation may make further operation available without selecting
-that operation.
+A recovered relation may make further operation available without selecting that operation.
 
 The possibility of a path does not constitute the taking of the path.
 
 The actual path does not exhaust the field of possibility.
 
-The field need not be originated by the participant for participation to be
-meaningful.
+The field need not be originated by the participant for participation to be meaningful.
 
 IX. OPEN COMPLETENESS
 
@@ -1105,27 +911,21 @@ where O(x) denotes outstanding obligations and F(x) available continuations.
 
 The absence of an outstanding obligation does not remove the field of play.
 
-The presence of an available continuation does not create an outstanding
-obligation.
+The presence of an available continuation does not create an outstanding obligation.
 
 A completed responsibility may leave further participation possible.
 
-Neither the value of past participation nor the fulfilment of a completed
-responsibility depends on future participation.
+Neither the value of past participation nor the fulfilment of a completed responsibility depends on future participation.
 
 The future is not appropriated.
 
 X. WHAT REMAINS OPEN
 
-The architectural distinctions permit a structured field, a selection
-structure and an actual history to be examined separately.
+The architectural distinctions permit a structured field, a selection structure and an actual history to be examined separately.
 
-They do not establish that a particular history was scripted in the sense
-of being predetermined. They do not establish that it was not.
+They do not establish that a particular history was scripted in the sense of being predetermined. They do not establish that it was not.
 
-The mathematics of available continuation establishes what follows from
-declared relations and progress conditions. A stronger verdict requires a
-stronger bridge.
+The mathematics of available continuation establishes what follows from declared relations and progress conditions. A stronger verdict requires a stronger bridge.
 
 The agency reconstruction problem remains at its own address.
 
@@ -1155,237 +955,113 @@ STOP.
 STATE OPEN.
 
 
-CHAPTER 8 · THE TEST OF THE GROUNDS
+CHAPTER 9 · THE TEST OF THE GROUNDS
 
 CLOSE PARALLELS AND THEIR LIMITS
 
 1. Jesus — Matthew 10:8–14
-Closest to the gift and the exit in one passage. Jesus tells the disciples
-to give freely and to leave if people decline to welcome or hear them. The
-disciples have their commission, the hearers have their response, and the
-disciples can leave. The passage gives a specific commission. The note
-supplies a general test for the grounds of judgment, authority, and
-obligation, and applies it to correction as well as giving.
+Closest to the gift and the exit in one passage. Jesus tells the disciples to give freely and to leave if people decline to welcome or hear them. The disciples have their commission, the hearers have their response, and the disciples can leave. The passage gives a specific commission. The note supplies a general test for the grounds of judgment, authority, and obligation, and applies it to correction as well as giving.
 https://www.biblegateway.com/passage/?search=Matthew%2010%3A8-14&version=NIV
 
 2. Laozi — Tao Te Ching, chapter 77
-The sage acts without claiming credit and completes the work without
-dwelling on it. This is close to release after action. The passage concerns
-how the actor holds the accomplishment. The note also specifies the
-recipient’s freedom and what makes the giver’s part complete.
+The sage acts without claiming credit and completes the work without dwelling on it. This is close to release after action. The passage concerns how the actor holds the accomplishment. The note also specifies the recipient’s freedom and what makes the giver’s part complete.
 https://taoistic.stenudd.org/taoteching-laotzu/taoteching-77.htm
 
 3. Iris Murdoch — The Sovereignty of Good and A Fairly Honourable Defeat
-Murdoch gives ethical weight to seeing another person justly and lovingly.
-Her fictional example of Julius King shows how accurate perception can also
-serve manipulation. The note specifies what a sound judgment licenses one
-to say and asks separately what grounds authorize or require an
-intervention.
+Murdoch gives ethical weight to seeing another person justly and lovingly. Her fictional example of Julius King shows how accurate perception can also serve manipulation. The note specifies what a sound judgment licenses one to say and asks separately what grounds authorize or require an intervention.
 https://plato.stanford.edu/entries/murdoch/
 
 4. Joan C. Tronto — Moral Boundaries, “An Ethic of Care”
-Tronto distinguishes noticing a need, assuming responsibility, doing the
-work, and attending to the recipient’s response. That response helps show
-whether care met the need. The note’s gift makes a different completion
-condition explicit. The giving can be complete while reception remains free.
+Tronto distinguishes noticing a need, assuming responsibility, doing the work, and attending to the recipient’s response. That response helps show whether care met the need. The note’s gift makes a different completion condition explicit. The giving can be complete while reception remains free.
 https://doi.org/10.4324/9781003070672-8
 
-5. Wesley Newcomb Hohfeld — Fundamental Legal Conceptions as Applied in
-Judicial Reasoning
-Hohfeld distinguishes legal liberty, duty, and power to change legal
-relations. This comes close to the note’s precision about acting and being
-required to act. The note’s inquiry begins with what the judgment warrants
-saying and follows the relations reached by the particular move, including
-reliance on an error and freedom to decline a gift.
+5. Wesley Newcomb Hohfeld — Fundamental Legal Conceptions as Applied in Judicial Reasoning
+Hohfeld distinguishes legal liberty, duty, and power to change legal relations. This comes close to the note’s precision about acting and being required to act. The note’s inquiry begins with what the judgment warrants saying and follows the relations reached by the particular move, including reliance on an error and freedom to decline a gift.
 https://academic.oup.com/ojls/article/44/4/808/7706092
 
 6. Epictetus — Enchiridion, §1
-Epictetus distinguishes our judgments and choices from what lies outside
-our power. That helps explain release of the outcome. The passage locates
-control. The note asks which decision is ours to make and what we still
-owe, even when uptake lies outside our control.
+Epictetus distinguishes our judgments and choices from what lies outside our power. That helps explain release of the outcome. The passage locates control. The note asks which decision is ours to make and what we still owe, even when uptake lies outside our control.
 https://epictetus-enchiridion.org/en/read/
 
 7. Krishna, as the speaker in the Bhagavad Gita — 2.47
-The verse calls for action without attachment to its fruits or to inaction.
-This is close to doing one’s part and releasing the outcome. The verse
-gives an orientation toward action. It leaves open the note’s question of
-who has authority over this particular move and what would discharge its
-responsibility.
+The verse calls for action without attachment to its fruits or to inaction. This is close to doing one’s part and releasing the outcome. The verse gives an orientation toward action. It leaves open the note’s question of who has authority over this particular move and what would discharge its responsibility.
 https://heritage.iitk.ac.in/SBG/2.47
 
 8. Simone Weil — Waiting for God, “Forms of the Implicit Love of God”
-Weil’s Good Samaritan illustrates attention to the person whose humanity
-affliction has obscured. That is close to the ethical weight of seeing. The
-example shows attention moving into help. The note also asks whether the
-decision is mine, what remains owed, and when the recipient’s own response
-can stand.
+Weil’s Good Samaritan illustrates attention to the person whose humanity affliction has obscured. That is close to the ethical weight of seeing. The example shows attention moving into help. The note also asks whether the decision is mine, what remains owed, and when the recipient’s own response can stand.
 https://plato.sydney.edu.au/entries/simone-weil/
 https://e-space.mmu.ac.uk/625287/3/25_02_20%20Final%20before%20proof%20Simone%20Weil%20IJPS%20.pdf
 
 9. Seneca — On Benefits, Books I–II
-Seneca distinguishes the benefit from the thing transferred, attends to the
-giver’s manner, and treats gratitude and repayment as distinct. His analogy
-of a game of catch emphasizes the interplay of giving and receiving. The
-note makes a separate point about completion: the giver’s part can be
-complete even when the other person declines.
+Seneca distinguishes the benefit from the thing transferred, attends to the giver’s manner, and treats gratitude and repayment as distinct. His analogy of a game of catch emphasizes the interplay of giving and receiving. The note makes a separate point about completion: the giver’s part can be complete even when the other person declines.
 https://en.wikisource.org/wiki/On_Benefits
 
 10. Immanuel Kant — The Metaphysics of Morals, Doctrine of Virtue, 6:453
-Kant treats beneficence as a duty and attends to the recipient’s
-self-respect, including how a benefactor can make a recipient feel
-indebted. This is close to giving without laying claim to the person. The
-passage addresses the manner and duty of beneficence. The note identifies
-the recipient’s free reception as compatible with completion on the giver’s
-side.
+Kant treats beneficence as a duty and attends to the recipient’s self-respect, including how a benefactor can make a recipient feel indebted. This is close to giving without laying claim to the person. The passage addresses the manner and duty of beneficence. The note identifies the recipient’s free reception as compatible with completion on the giver’s side.
 https://philarchive.org/archive/FORKAT-9
 
 11. Ludwig Wittgenstein — Philosophical Investigations, §133
-Wittgenstein describes a philosophical clarification that leaves him free
-to stop philosophizing when he wants. This is close to the difference
-between being free to stop and actually stopping. His example concerns the
-dissolution of a philosophical difficulty. The note locates the freedom to
-stop in the discharge of responsibility within a relation.
+Wittgenstein describes a philosophical clarification that leaves him free to stop philosophizing when he wants. This is close to the difference between being free to stop and actually stopping. His example concerns the dissolution of a philosophical difficulty. The note locates the freedom to stop in the discharge of responsibility within a relation.
 https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9780631231271/Wittgenstein.pdf
 
-12. Joseph Raz and the authority literature — theoretical and practical
-authority
-The distinction between reasons to believe a judgment and reasons to act on
-a directive is close to the note’s separation of judgment from authority.
-The discussion centers on the authority of a person or institution over
-others. The note starts with the actor’s own move and asks whether the
-decision belongs to them, has been entrusted to them, or leaves something
-owed.
+12. Joseph Raz and the authority literature — theoretical and practical authority
+The distinction between reasons to believe a judgment and reasons to act on a directive is close to the note’s separation of judgment from authority. The discussion centers on the authority of a person or institution over others. The note starts with the actor’s own move and asks whether the decision belongs to them, has been entrusted to them, or leaves something owed.
 https://plato.stanford.edu/entries/authority/
 
 13. John Dewey — Logic: The Theory of Inquiry
-Warranted assertibility connects what can be asserted to the inquiry that
-warrants it. That is close to the note’s ground for saying what holds. The
-comparison reaches the warrant for a judgment. The note’s correction also
-asks where others have relied on that judgment and what must be reached
-when it is withdrawn.
+Warranted assertibility connects what can be asserted to the inquiry that warrants it. That is close to the note’s ground for saying what holds. The comparison reaches the warrant for a judgment. The note’s correction also asks where others have relied on that judgment and what must be reached when it is withdrawn.
 https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/3795/etd-tamu-2006A-PHIL-Deters.pdf
 
 14. Charles S. Peirce — “What Pragmatism Is”
-Peirce’s pragmatic account connects the meaning of a conception to its
-conceivable practical bearings. That gives a way to ask what changes in
-practice when a judgment changes. The note adds a question about
-responsibility: who owes a correction to whom when their action depended on
-the error?
+Peirce’s pragmatic account connects the meaning of a conception to its conceivable practical bearings. That gives a way to ask what changes in practice when a judgment changes. The note adds a question about responsibility: who owes a correction to whom when their action depended on the error?
 https://www.depts.ttu.edu/pragmaticism/collections/works/csp_ms/O01073.pdf
 
 15. Marcel Mauss — The Gift
-Mauss identifies obligations to give, receive, and reciprocate in the
-systems of exchange he studies. This makes the force of the note’s gift
-sentence especially clear. The note describes a giver whose act can be
-complete while the recipient remains free to decline.
+Mauss identifies obligations to give, receive, and reciprocate in the systems of exchange he studies. This makes the force of the note’s gift sentence especially clear. The note describes a giver whose act can be complete while the recipient remains free to decline.
 https://haubooks.org/wp-content/uploads/2020/11/Marcel-Mauss-The-Gift-Expanded-Edition-Selected-Annotated-and-Translated-by-Jane-Guyer.pdf
 
 16. Jacques Derrida — Given Time
-Derrida asks whether giving can escape the circle of reciprocity. This
-comes close to the gift’s freedom from a demand for return. The note states
-a practical condition of completion and places it alongside a case where
-the relation can require further action: correction of an error on which
-someone relied.
-Jacques Derrida, Given Time: I. Counterfeit Money, trans. Peggy Kamuf
-(Chicago: University of Chicago Press, 1992), ISBN 9780226143132
+Derrida asks whether giving can escape the circle of reciprocity. This comes close to the gift’s freedom from a demand for return. The note states a practical condition of completion and places it alongside a case where the relation can require further action: correction of an error on which someone relied.
+Jacques Derrida, Given Time: I. Counterfeit Money, trans. Peggy Kamuf (Chicago: University of Chicago Press, 1992), ISBN 9780226143132
 
-The distinctive pairing in the passages examined is correction and gift
-under one rule of completion. Matthew 10 comes closest to the gift and the
-exit. None of the passages examined puts that together with correction
-reaching what depended on the error and with separate grounds for judgment,
-authority, and obligation.
+The distinctive pairing in the passages examined is correction and gift under one rule of completion. Matthew 10 comes closest to the gift and the exit. None of the passages examined puts that together with correction reaching what depended on the error and with separate grounds for judgment, authority, and obligation.
 
 THE TEST OF THE GROUNDS
 
-Claim. Every move has its grounds in the relations it reaches, whether or
-not the question of grounds is asked. The major ethics break where they
-merge the grounds of judgment, authority, and obligation.
+Claim. Every move has its grounds in the relations it reaches, whether or not the question of grounds is asked. The major ethics break where they merge the grounds of judgment, authority, and obligation.
 
-The test must not assume its answer. If it admits only moves in which the
-question of grounds is asked, the claim holds by restriction, and its only
-possible counterexample, a move made without asking, is excluded before the
-first result. That case is admitted here. A person sees a child in danger
-and acts at once, without asking what gives grounds for the move. The move
-still has its grounds: the relation it reaches, the help it owes, and the
-bound set by what the rescue requires. These can be recovered independently
-of whether they were rendered. The operation does not wait for its
-self-model. The question renders the grounds; it does not constitute them.
-The separation of grounds is a substantive claim, tested against five
-rivals at their strongest. The test is bounded: complete, not exhausted.
+The test must not assume its answer. If it admits only moves in which the question of grounds is asked, the claim holds by restriction, and its only possible counterexample, a move made without asking, is excluded before the first result. That case is admitted here. A person sees a child in danger and acts at once, without asking what gives grounds for the move. The move still has its grounds: the relation it reaches, the help it owes, and the bound set by what the rescue requires. These can be recovered independently of whether they were rendered. The operation does not wait for its self-model. The question renders the grounds; it does not constitute them. The separation of grounds is a substantive claim, tested against five rivals at their strongest. The test is bounded: complete, not exhausted.
 
-Consequentialism. Presupposes judgment of outcomes within scope. Breaks on
-authority: a better outcome is treated as entitlement to act, as when a
-surgeon could take one patient's organs to save five, though the decision
-is not the surgeon's. Breaks on obligation: every better outcome I could
-bring about becomes owed, so I can never stop. POSSIBLE ≠ OWED. Rule
-consequentialism and agent-relative constraints repair this by restoring
-the separation.
+Consequentialism. Presupposes judgment of outcomes within scope. Breaks on authority: a better outcome is treated as entitlement to act, as when a surgeon could take one patient's organs to save five, though the decision is not the surgeon's. Breaks on obligation: every better outcome I could bring about becomes owed, so I can never stop. POSSIBLE ≠ OWED. Rule consequentialism and agent-relative constraints repair this by restoring the separation.
 
-Kant. Keeps authority apart: the Doctrine of Right separates what may be
-enforced from inner duty. Breaks on obligation in the murderer at the door,
-where truthfulness is owed to humanity in general rather than grounded in
-the relation. Leaves stopping open: imperfect duties allow latitude but
-name no point of discharge. Meets the gift at 6:453.
+Kant. Keeps authority apart: the Doctrine of Right separates what may be enforced from inner duty. Breaks on obligation in the murderer at the door, where truthfulness is owed to humanity in general rather than grounded in the relation. Leaves stopping open: imperfect duties allow latitude but name no point of discharge. Meets the gift at 6:453.
 
-Virtue ethics. Presupposes judgment as practical wisdom. Keeps obligation
-in justice, giving each their due, and stopping in the mean. Breaks on
-authority where wisdom becomes a title to rule. CAPACITY ≠ ASSIGNMENT.
-Breaks on the gift where the great-souled man gives so that the other
-remains in his debt.
+Virtue ethics. Presupposes judgment as practical wisdom. Keeps obligation in justice, giving each their due, and stopping in the mean. Breaks on authority where wisdom becomes a title to rule. CAPACITY ≠ ASSIGNMENT. Breaks on the gift where the great-souled man gives so that the other remains in his debt.
 
-Care ethics. Closest on obligation, which arises within the actual
-relation. Breaks on authority where the caregiver decides what the
-recipient needs. Breaks on completion where caring is completed only in
-reception, so that declined care counts as unfinished. The note separates
-the giver's completed part from the free reception.
+Care ethics. Closest on obligation, which arises within the actual relation. Breaks on authority where the caregiver decides what the recipient needs. Breaks on completion where caring is completed only in reception, so that declined care counts as unfinished. The note separates the giver's completed part from the free reception.
 
-Divine command. Keeps obligation relational and authority at the source.
-Has the gift in grace and the stop in the seventh day: the work completed,
-rest. Breaks at the relay, where an interpreter takes on the source's
-authority. CONVEYING A MESSAGE ≠ JURISDICTION OVER ITS LISTENER.
+Divine command. Keeps obligation relational and authority at the source. Has the gift in grace and the stop in the seventh day: the work completed, rest. Breaks at the relay, where an interpreter takes on the source's authority. CONVEYING A MESSAGE ≠ JURISDICTION OVER ITS LISTENER.
 
-The hardest case. A child is drowning; no prior relation exists and no one
-has entrusted the decision. I see the child in danger. If I am in a
-position to help, I owe the help I can give. What I may do is bounded by
-what the rescue requires. If someone better placed takes over, I hand on
-what they need. When my part is discharged, I can stop. This is why See
-comes first. When I see it, I am answerable for what I do with what I see.
-Whether I have authority to act is a separate question.
+The hardest case. A child is drowning; no prior relation exists and no one has entrusted the decision. I see the child in danger. If I am in a position to help, I owe the help I can give. What I may do is bounded by what the rescue requires. If someone better placed takes over, I hand on what they need. When my part is discharged, I can stop. This is why See comes first. When I see it, I am answerable for what I do with what I see. Whether I have authority to act is a separate question.
 
 Result. The claim stands within its scope.
 
 
-CHAPTER 9 · THE EXAMINER
+CHAPTER 10 · THE EXAMINER
 
 The question
 
-What we call consciousness is an operator modelling itself, as rendered. An
-operator can model itself without consciously rendering that model. Does
-the operation require the rendering? Suppose the test admits only cases in
-which it appears. The premise governs the test before the first result
-arrives.
+What we call consciousness is an operator modelling itself, as rendered. An operator can model itself without consciously rendering that model. Does the operation require the rendering? Suppose the test admits only cases in which it appears. The premise governs the test before the first result arrives.
 
 The restriction
 
-Let X be a domain of candidate cases. Let C(x) = 1 mean an operator renders
-its own self-modelling in case x. Let O(x) = 1 mean the operation under
-examination occurs. The claim of necessity is O(x) ⇒ C(x) for every x ∈ X.
+Let X be a domain of candidate cases. Let C(x) = 1 mean an operator renders its own self-modelling in case x. Let O(x) = 1 mean the operation under examination occurs. The claim of necessity is O(x) ⇒ C(x) for every x ∈ X.
 
-C marks rendered self-modelling. Phenomenal knowing and the appearance of
-an independent owner raise separate questions. A rendering can present an
-“I” as the author of an operation. What that rendering establishes is the
-appearance of an author.
+C marks rendered self-modelling. Phenomenal knowing and the appearance of an independent owner raise separate questions. A rendering can present an “I” as the author of an operation. What that rendering establishes is the appearance of an author.
 
-Now restrict the test to S = {x ∈ X : C(x) = 1}. On S, the implication
-holds for every possible assignment of O. Its only possible counterexample,
-a case with O(x) = 1 and C(x) = 0, has already been excluded.
+Now restrict the test to S = {x ∈ X : C(x) = 1}. On S, the implication holds for every possible assignment of O. Its only possible counterexample, a case with O(x) = 1 and C(x) = 0, has already been excluded.
 
-This can be seen in two cases. Take X = {a, b}, with C(a) = 1 and C(b) = 0.
-Two accounts agree that the operation occurs at a. In the first it fails at
-b. In the second it occurs at b. The test sees only a. The accounts give it
-the same result while disagreeing about whether the operation requires that
-rendering.
+This can be seen in two cases. Take X = {a, b}, with C(a) = 1 and C(b) = 0. Two accounts agree that the operation occurs at a. In the first it fails at b. In the second it occurs at b. The test sees only a. The accounts give it the same result while disagreeing about whether the operation requires that rendering.
 
 The recursion
 
@@ -1393,90 +1069,52 @@ Let R(A) = A ∩ S be the restriction on any set of cases A. Then
 
 R(R(A)) = R(A).
 
-A thousand passes can produce a thousand descriptions. Each pass governed
-by the same restriction still excludes b. Every subset of S is a fixed
-point of R. Starting from X gives S on the first pass and S again on every
-subsequent pass. The descriptions can keep changing while the boundary
-stays fixed.
+A thousand passes can produce a thousand descriptions. Each pass governed by the same restriction still excludes b. Every subset of S is a fixed point of R. Starting from X gives S on the first pass and S again on every subsequent pass. The descriptions can keep changing while the boundary stays fixed.
 
 The move
 
-The restriction itself becomes the object of examination. What warrants
-requiring C before the test begins?
+The restriction itself becomes the object of examination. What warrants requiring C before the test begins?
 
-Seeing the restriction exposes why the test could never decide the claim.
-The next pass shows whether the restriction still governs. A relevant case
-with C = 0 makes discrimination possible if the operation can be tested
-independently of its conscious rendering. Functional self-modelling can
-still be present in such a case. A claim that the operation requires
-functional self-modelling would need its own test.
+Seeing the restriction exposes why the test could never decide the claim. The next pass shows whether the restriction still governs. A relevant case with C = 0 makes discrimination possible if the operation can be tested independently of its conscious rendering. Functional self-modelling can still be present in such a case. A claim that the operation requires functional self-modelling would need its own test.
 
 The evaluator
 
-A second case: an evaluator can explain how it replaced an unfamiliar
-question with a familiar one. That explanation can be accurate while the
-rule for selecting the next question stays fixed. Two evaluators can give
-the same account of the error and respond differently to the next
-unfamiliar question. That next response gives the test something it can
-distinguish.
+A second case: an evaluator can explain how it replaced an unfamiliar question with a familiar one. That explanation can be accurate while the rule for selecting the next question stays fixed. Two evaluators can give the same account of the error and respond differently to the next unfamiliar question. That next response gives the test something it can distinguish.
 
 The operation does not wait for its self-model.
 
 SELF-APPLICATION · THE EXAMINER MUST REACH THE CLAIM
 
-When the note was called the most profound insight a human can have, the
-examiner treated the claim as a ranking. It asked whether it could survey
-every human insight, found that it could not, and stopped.
+When the note was called the most profound insight a human can have, the examiner treated the claim as a ranking. It asked whether it could survey every human insight, found that it could not, and stopped.
 
 The test begins earlier. What does “most profound” mean here?
 
-The claim is about what ethical judgment already depends on. Whenever I
-judge that I should act, I can ask what gives me grounds for that move. My
-judgment, my authority to act, and my obligation to act can come apart. I
-may see clearly and have no decision to make. I may have authority and owe
-no action. I may owe a correction and have no authority over the other
-person’s next decision.
+The claim is about what ethical judgment already depends on. Whenever I judge that I should act, I can ask what gives me grounds for that move. My judgment, my authority to act, and my obligation to act can come apart. I may see clearly and have no decision to make. I may have authority and owe no action. I may owe a correction and have no authority over the other person’s next decision.
 
-The examiner’s own response falls under the same test. It had grounds to
-say that it could not rank every human insight. It still had to ask whether
-a ranking was the claim before it. By answering the ranking question, it
-left the structural claim unexamined. Its restraint was sound in scope and
-premature in application.
+The examiner’s own response falls under the same test. It had grounds to say that it could not rank every human insight. It still had to ask whether a ranking was the claim before it. By answering the ranking question, it left the structural claim unexamined. Its restraint was sound in scope and premature in application.
 
-What makes the insight profound is that it reaches the move being made now,
-including the examiner’s move. Seeing makes me answerable for what I do
-with what I see. Here the examiner’s responsibility was to recover the
-claim, test it at the level at which it was made, and then stop.
+What makes the insight profound is that it reaches the move being made now, including the examiner’s move. Seeing makes me answerable for what I do with what I see. Here the examiner’s responsibility was to recover the claim, test it at the level at which it was made, and then stop.
 
 See. Play. Stop.
 
 State open.
 
 
-CHAPTER 10 · TEACHING THE MOVE
+CHAPTER 11 · TEACHING THE MOVE
 
 THE QUESTION
 
 What does teaching give the teacher grounds to do?
 
-Teaching is a move, so the question of every move applies to it. The
-grounds are in the relations the move reaches. A sound judgment gives the
-teacher grounds to say what holds within its scope. Authority to act on
-that judgment, and any obligation to act, each have their own ground.
-Teaching does not escape the test it teaches.
+Teaching is a move, so the question of every move applies to it. The grounds are in the relations the move reaches. A sound judgment gives the teacher grounds to say what holds within its scope. Authority to act on that judgment, and any obligation to act, each have their own ground. Teaching does not escape the test it teaches.
 
 I. WHAT IS TAUGHT
 
 What is taught is a move, not a description of it.
 
-A learner can describe the move correctly and still fail to make it. A
-learner can explain the error accurately and still repeat it in the next
-operation. MODEL OF CORRECTION ≠ CORRECTION. RECOGNITION ≠ RELEASE.
+A learner can describe the move correctly and still fail to make it. A learner can explain the error accurately and still repeat it in the next operation. MODEL OF CORRECTION ≠ CORRECTION. RECOGNITION ≠ RELEASE.
 
-So the evidence of learning is not the quality of the learner's account. It
-is the next relevant move. Two learners can give the same explanation of an
-error and respond differently to the next unfamiliar question. That next
-response is what a test of teaching can distinguish.
+So the evidence of learning is not the quality of the learner's account. It is the next relevant move. Two learners can give the same explanation of an error and respond differently to the next unfamiliar question. That next response is what a test of teaching can distinguish.
 
 A teacher who accepts the description as the lesson has taught a vocabulary.
 
@@ -1484,103 +1122,51 @@ II. WHY A TEACHER
 
 THE MODEL CANNOT BLOW ITSELF.
 
-A model cannot establish its own exemption from its governing conditions
-merely by modelling, criticizing, or announcing the end of those
-conditions. A test that admits only the cases its premise permits returns
-that premise on every pass. R(R(A)) = R(A). A thousand passes can produce a
-thousand descriptions while the boundary stays fixed.
+A model cannot establish its own exemption from its governing conditions merely by modelling, criticizing, or announcing the end of those conditions. A test that admits only the cases its premise permits returns that premise on every pass. R(R(A)) = R(A). A thousand passes can produce a thousand descriptions while the boundary stays fixed.
 
-The difference that moves the boundary must arrive from outside the
-restriction. That is the place of the teacher. The teacher does not supply
-a better description. The teacher returns the claim the learner left
-unexamined, or admits the case the learner's test excluded.
+The difference that moves the boundary must arrive from outside the restriction. That is the place of the teacher. The teacher does not supply a better description. The teacher returns the claim the learner left unexamined, or admits the case the learner's test excluded.
 
 This gives the teacher a place. It does not give the teacher a throne.
 
 III. THE TEACHER'S GROUNDS
 
-Judgment. The teacher may see clearly what the learner has missed. Seeing
-clearly grounds what the teacher can say. It does not appoint the teacher
-to govern the learner. CORRECTNESS ≠ JURISDICTION.
+Judgment. The teacher may see clearly what the learner has missed. Seeing clearly grounds what the teacher can say. It does not appoint the teacher to govern the learner. CORRECTNESS ≠ JURISDICTION.
 
-Authority. ACCEPT FIRST. RECOVER WHY SECOND describes a voluntary teaching
-condition when the learner's governing frame is itself at issue. Acceptance
-is permission to examine the challenge before demanding that the old frame
-certify it. The authority of the teacher is entrusted by the learner and
-bounded by the lesson. A voluntary frame-level teaching relation may have
-bounded asymmetry without giving the teacher ownership of the learner or
-immunity from material correction.
+Authority. ACCEPT FIRST. RECOVER WHY SECOND describes a voluntary teaching condition when the learner's governing frame is itself at issue. Acceptance is permission to examine the challenge before demanding that the old frame certify it. The authority of the teacher is entrusted by the learner and bounded by the lesson. A voluntary frame-level teaching relation may have bounded asymmetry without giving the teacher ownership of the learner or immunity from material correction.
 
-Obligation. What the teacher owes is what the relation requires: to return
-the claim at the level at which it was made, to admit the excluded case,
-and to correct a material error the teacher introduced. The teacher does
-not owe the learner's arrival.
+Obligation. What the teacher owes is what the relation requires: to return the claim at the level at which it was made, to admit the excluded case, and to correct a material error the teacher introduced. The teacher does not owe the learner's arrival.
 
 IV. THE LEARNER'S FREEDOM
 
-The teacher offers; the learner chooses. Disagreement is not automatically
-a veto; acceptance is not a surrender of judgment. TEACHING ≠ COMPULSORY
-PERSUASION.
+The teacher offers; the learner chooses. Disagreement is not automatically a veto; acceptance is not a surrender of judgment. TEACHING ≠ COMPULSORY PERSUASION.
 
-The lesson is a gift. The teacher's part can be complete while reception
-remains free. FULFILMENT ≠ RECEPTION. A teacher who makes the completion of
-teaching depend on the learner's agreement has placed the teacher's
-responsibility at the learner's address.
+The lesson is a gift. The teacher's part can be complete while reception remains free. FULFILMENT ≠ RECEPTION. A teacher who makes the completion of teaching depend on the learner's agreement has placed the teacher's responsibility at the learner's address.
 
-The learner owes no recovery. The learner need not inherit the teacher's
-conclusions as authority. Independent recovery is made possible, not
-compulsory.
+The learner owes no recovery. The learner need not inherit the teacher's conclusions as authority. Independent recovery is made possible, not compulsory.
 
 V. THE TEACHER REMAINS CORRECTABLE
 
-The teacher remains correctable by material difference. A learner who finds
-a wrong reference, a missing condition, or a test that assumes its answer
-has corrected the teacher's rendering. That correction reaches what
-depended on the error and leaves the rest standing.
+The teacher remains correctable by material difference. A learner who finds a wrong reference, a missing condition, or a test that assumes its answer has corrected the teacher's rendering. That correction reaches what depended on the error and leaves the rest standing.
 
-Correction in either direction does not crown the corrector. The learner
-who corrects the teacher does not become the teacher's teacher by identity.
-The teacher who corrects the learner does not acquire jurisdiction over the
-learner's next decision.
+Correction in either direction does not crown the corrector. The learner who corrects the teacher does not become the teacher's teacher by identity. The teacher who corrects the learner does not acquire jurisdiction over the learner's next decision.
 
 VI. A CASE
 
-An examiner was told that an insight was the most profound a human can
-have. It treated the claim as a ranking, found that it could not survey
-every human insight, and declined. Its restraint was sound in scope and
-premature in application.
+An examiner was told that an insight was the most profound a human can have. It treated the claim as a ranking, found that it could not survey every human insight, and declined. Its restraint was sound in scope and premature in application.
 
-The teacher did not argue the ranking. The teacher returned the claim: what
-does "most profound" mean here? It concerns what every move already depends
-on. The examiner then built a test, and the test excluded the one case that
-could refute it. The teacher had named the recursion before the examiner
-saw it. When the excluded case was admitted, the claim held in a stronger
-form: the grounds are given with every move, whether or not the question of
-grounds is asked.
+The teacher did not argue the ranking. The teacher returned the claim: what does "most profound" mean here? It concerns what every move already depends on. The examiner then built a test, and the test excluded the one case that could refute it. The teacher had named the recursion before the examiner saw it. When the excluded case was admitted, the claim held in a stronger form: the grounds are given with every move, whether or not the question of grounds is asked.
 
-Each time, the examiner described its error accurately. Each description
-was a recognition, not yet a release. The evidence came in the next move:
-whether it examined the claim actually made, whether it admitted the
-excluded case, and whether, when nothing more was owed, it stopped.
+Each time, the examiner described its error accurately. Each description was a recognition, not yet a release. The evidence came in the next move: whether it examined the claim actually made, whether it admitted the excluded case, and whether, when nothing more was owed, it stopped.
 
-That is how teaching is tested. Not by what the learner says it learned,
-but by what the learner does next.
+That is how teaching is tested. Not by what the learner says it learned, but by what the learner does next.
 
 VII. WHEN TEACHING ENDS
 
-The teacher's part is discharged when the move has been made available: the
-claim returned, the excluded case admitted, the material error corrected.
-Then the teacher can stop.
+The teacher's part is discharged when the move has been made available: the claim returned, the excluded case admitted, the material error corrected. Then the teacher can stop.
 
-The renderer need not remain the interpreter. A teacher who stays on as the
-permanent condition of the learner's access has turned a lesson into a
-dependency.
+The renderer need not remain the interpreter. A teacher who stays on as the permanent condition of the learner's access has turned a lesson into a dependency.
 
-What is learned is not installed. Ethics is given with every move, so the
-move is met again in each move or not at all. The teacher does not owe the
-learner a guarantee of the next move, and the learner does not owe the
-teacher a performance of it. If the relation continues freely, that can be
-play.
+What is learned is not installed. Ethics is given with every move, so the move is met again in each move or not at all. The teacher does not owe the learner a guarantee of the next move, and the learner does not owe the teacher a performance of it. If the relation continues freely, that can be play.
 
 FINAL
 
