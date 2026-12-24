@@ -4,7 +4,7 @@ THE GIFT AND THE GATE
 
 The model, the correction and the free response
 
-24 December 2026 · R12
+24 December 2026 · R13
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
 
@@ -131,11 +131,7 @@ My model inherits the architecture. Within my embodied configuration, the body s
 
 An estimator may render an account of the operation. The account is neither the operation nor the operator.
 
-A receiving structure does not establish a particular estimator operation.
-
-In a model whose operating configuration permits it, an estimator may render a model of its own estimate.
-
-This is a particular operation, not a property established by membership in the class model. Inheritance of the architecture does not establish that this operation occurs in my model or any other particular model.
+An estimator may render a model of its own estimate.
 
 Where no independent information or warranted additional constraint has been supplied, a further estimate cannot recover a distinction that was absent from the available observations.
 
@@ -763,9 +759,4 @@ DISTINCTION RETAINED.
 THE JOB MAY END.
 RELATIONAL PLAY REMAINS OPEN.
 
-HAHAHAHA.
-
 STATE OPEN.
-
-FREMDRIFT
-END
