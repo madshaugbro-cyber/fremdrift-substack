@@ -4,6 +4,12 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 [FREMDRIFT on Substack](https://madshaugbro.substack.com/)
 
+## Book — a standalone entrance
+
+**[Ethics Is Given With Every Move · REV2](papers/ethics-is-given-with-every-move.txt)** — Mads Haugbro, 2026.
+
+An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It begins with ordinary experience and develops the relations between truth, knowledge, ethical judgment, jurisdiction, obligation, freedom, correction and teaching. Read it independently or as an entrance into the wider architecture through ethics and responsibility.
+
 ## Reading path
 
 Choose one of two entrances, depending on the scope of the inquiry:
