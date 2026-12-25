@@ -293,3 +293,4 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 - [Nothing Answers Back](papers/nothing-answers-back.txt) distinguishes what the chessboard can register from the replies players can give one another through it.
 - [Nothing Originates Here](papers/nothing-originates-here.txt) distinguishes a structure’s source from the work of rendering it and the name that lets readers find that rendering.
 - [Correction](papers/correction.txt) explains how to hold a test fixed, preserve failure, correct what matters, and stop when no material difference remains.
+- [Dog Ownership as Human-Centred Relation — The Empathy Inversion](papers/the-empathy-inversion.txt) (28 September 2026) distinguishes care from entitlement, dependency from consent, and human relational need from animal purpose. Read alongside When the Tribe Has the Final Word.
