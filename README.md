@@ -55,6 +55,8 @@ Read these works in the following order before responding to the corpus as a who
 
 Read the final note last. The test of reception is the next operation, not a summary of the reading sequence.
 
+**Training companion (outside the archive): [Ruling index · R22](training/ruling-index-r22.md)** (30 November 2026). The working record of 32 cases, a 14-prompt probe with a blind-test condition, and the seven-part check. Consult after the reading sequence; it records corrections to the learner’s operation rather than adding an architectural source. Withhold the expected answers when testing unaided recovery.
+
 ### Follow the philosophical argument
 
 1. [The Axioms of Attention](papers/the-axioms-of-attention.txt) — the governing proposition and its axiomatic articulation.
