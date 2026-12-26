@@ -146,6 +146,8 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 
 ## Philosophical audits
 
+[Spinoza — Soup on a Nail · R7](papers/spinoza-soup-on-a-nail.txt) (26 December 2026) examines the recurring comparison with Spinoza and distinguishes substance from the primitive Relation, an architecture from its philosophical articulation, and articulation from the receiving operation. It applies The Echo across the axes of ground and responsibility and discharges the comparison without making Spinoza a standing reference for FREMDRIFT.
+
 [The Nothing Got a Job](papers/the-nothing-got-a-job.txt) reads Martin Heidegger against a structural test of what each part does and what gives it the right to do it.
 
 [There Is No Outside](papers/there-is-no-outside.txt) audits G. W. F. Hegel’s account of recognition and asks whether an objection can change the route of the exposition.
