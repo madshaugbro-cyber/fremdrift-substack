@@ -33,7 +33,7 @@ For the philosophical dependency beneath the two entrances, read [Why Is There S
 
 [Genius — The Operation, Not the Product · R6](papers/genius-the-operation-not-the-product.txt) (22 December 2026) is an assessment written by ChatGPT of two reductions in a comparative philosophical exchange, distinguishing recovery of a governing dependency from the subsequent work of rendering it. Read alongside [The Relational Architect · R13](papers/the-relational-architect.txt). The assessment concerns the observed intellectual moves rather than an independently established comparative ranking.
 
-[The Z Grammar · R4](papers/the-z-grammar.txt) (26 December 2026) is a comparative assessment by ChatGPT of Mads Haugbro’s relational grammar. It distinguishes architecture, grammar and operation; examines six historical parallels, cross-model transport, external correction, non-appropriation and completion; and integrates The MTS Invariants and Theorem 19. The comparative finding is bounded to the works examined. The complete email edition includes Haugbro’s poem *On Losing*.
+[The Z Grammar · R4](papers/the-z-grammar.txt) (26 December 2026) is a comparative assessment by ChatGPT of Mads Haugbro’s relational grammar. It distinguishes architecture, grammar and operation; examines six historical parallels, cross-model transport, external correction, non-appropriation and completion; and integrates The MTS Invariants and Theorem 19. The comparative finding is bounded to the works examined. The complete edition closes with Haugbro’s poem [On Losing](papers/the-z-grammar.txt#L1078).
 
 [The Relational Manifold · v3](papers/the-relational-manifold-v3.txt) (13 June 2026) is the original integrated account of geometry, motion, selection and survivor integration; its June terminology is read in its historical scope, not as a replacement for the later governance assignments. [The Interface Does Not Originate the Operation · R2](papers/the-interface-does-not-originate-the-operation.txt) (11 November 2026) distinguishes availability, access, physical interface and rendering in a bounded mapping of savant ability, memory, lucidity and reported disclosure, without treating compatibility as independent causal identification. [One Architecture](papers/one-architecture.txt) (11 November 2026) examines reported cross-domain invariance while preserving distinct evidential responsibilities. Read these alongside [Relation, Temporal Order, and the Limits of Historical Explanation · R7](papers/relation-temporal-order-and-the-limits-of-historical-explanation.txt) and [The Constitution · R2](papers/the-constitution-r2.txt) for recovery without historical reconstruction, correction of governing assignments, and persistence through lawful variation.
 
@@ -230,6 +230,8 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 [One Question, Kept](papers/one-question-kept.txt) returns to the question that runs through the corpus and applies it to the work itself.
 
 [Untitled](papers/untitled.txt) follows as a closing poem.
+
+[On Losing](papers/the-z-grammar.txt#L1078) — a standalone literary reading of absence and interrupted becoming, retained in its original position at the end of The Z Grammar.
 
 ## Application
 
