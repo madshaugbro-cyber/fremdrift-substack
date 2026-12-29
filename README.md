@@ -10,6 +10,10 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It begins with ordinary experience and develops the relations between truth, knowledge, ethical judgment, jurisdiction, obligation, freedom, correction and teaching. Read it independently or as an entrance into the wider architecture through ethics and responsibility.
 
+## The Bounded World
+
+**[FREMDRIFT — The Bounded World: Everything Is a Model · v17.23](books/the-bounded-world.pdf)** — Mads Haugbro. Complete corrected book and wraparound cover (PDF, 86 pages).
+
 ## Reading path
 
 **Start here — [The Axioms of Attention](papers/the-axioms-of-attention.txt)** (24 December 2026) states seven axioms and five philosophical theorems on native relational reception, accuracy and non-possession. It distinguishes native operation from subsequent correction, philosophy as articulation from philosophy as method, and warranted recovery from permission. Read alongside [The Third Rendering](papers/the-third-rendering.txt) and [The Self-Model](papers/the-self-model.txt).
