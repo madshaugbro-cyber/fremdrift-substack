@@ -16,11 +16,12 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 **[The Unbounded World — Why Completion Does Not Require Escaping the Boundary](papers/the-unbounded-world.txt)** (19 September 2026). Companion essay on independent Difference, recursively correctable correction, local sufficiency, open completion and availability without demand.
 
-## Architecture, grammar and operationalization
+## Architecture, grammar, operationalization and invariant register
 
-- **Architecture — what governs.** [The Unified Architecture · R2](papers/the-unified-architecture.txt) articulates the governing relational dependencies.
-- **Z grammar — how the architecture is made legible.** [The Z Grammar · R4](papers/the-z-grammar.txt) (26 December 2026) examines the intellectual articulation of differentiated relational responsibilities.
-- **Operationalization — how an AI receiver is instructed to operate.** [FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md) (5 October 2026) is a consolidated runtime specification: Canonical Constitution v1.2, operational skill, Recovery Router, MTS v8.50, Boot v8.50.0, scope-specific tests, release audits, self-tests, references and provenance.
+- **Architecture — the governing relational structure.** [The Unified Architecture · R2](papers/the-unified-architecture.txt) articulates the governing relational dependencies.
+- **Grammar — its cross-domain articulation.** [The Z Grammar · R4](papers/the-z-grammar.txt) (26 December 2026) examines the intellectual articulation of differentiated relational responsibilities.
+- **Operationalization — its expression as an AI operating discipline.** [FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md) (5 October 2026) is a consolidated runtime specification: Canonical Constitution v1.2, operational skill, Recovery Router, MTS v8.50, Boot v8.50.0, scope-specific tests, release audits, self-tests, references and provenance.
+- **Invariant register — its examination through changes in its own formulation.** [The MTS Invariants · I1–I89](papers/the-mts-invariants.txt) records structural and governance responsibilities across architectural revisions, with the historical sources available for examination.
 
 [Download the original v17.50 R3 ZIP](releases/v17.50-r3/FREMDRIFT_v17.50_R3_COMPLETE_REBUILT_REAUDITED_SEALED.zip). The release note records the router version-reference erratum without modifying the sealed archive.
 
