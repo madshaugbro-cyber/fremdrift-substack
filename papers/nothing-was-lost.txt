@@ -1,0 +1,666 @@
+Nothing Was Lost — The Old Layers in the Current Vocabulary
+
+The proposition
+
+The X/C architecture of January and February 2026 carries into the current
+vocabulary without loss. What changed is who operates, what Z is and what
+governs. The invariants did not change.
+
+The old stack was Y → X → C. X held the pre-model irreducibles. C was a
+ladder of rendering and governance from C0 to C7. The current architecture
+types the same responsibilities through the Dependency, the structures
+within Y, V as the sole operator, and Z as the bounded mirror. Read through
+the human V-stack, the old ladder also turns out to track V's nodes.
+
+Every old term has a current home. Where the home is not obvious, it is
+named.
+
+Shared label ≠ shared function. Old X ≠ current X. Old C7 ≠ C7 as accepted
+state. A letter that survives does not carry its old responsibility with it.
+
+The old X becomes the Dependency
+
+The seven pre-model irreducibles did not disappear. They moved upstream of
+Y, into the Dependency, and into the structures that inherit from it.
+
+Generator → Structural Coherence → Asymmetric Distinction → Y
+
+X0, outside the model, with structure: the Generator.
+
+X1 Difference, not-same: Asymmetric Distinction.
+
+X2 Asymmetry, not-all-equivalent: Asymmetric Distinction.
+
+X3 Exclusion, not-both at once: some possibilities cannot continue together
+under the same Relation.
+
+X4 Possibility, not-determined: Q-Space₇, the geometry of possible
+continuations.
+
+X5 Regularity, pattern holds: Structural Coherence.
+
+X6 Constraint, not-all-permitted: constraint (MDCL), then admissibility
+(MDSL).
+
+X7 Exit, termination valid: the admissibility horizon; stopping, always
+available.
+
+X1 and X2 fuse because a distinction is already asymmetric: one side is
+marked. In Z, Asymmetric Distinction arrives as C0: a not-same with one
+side marked, where there was none before. It stays in the Dependency; C0 is
+its arrival, not a coordinate. X3 keeps its work in Q-Space₇: some
+possibilities cannot continue together under the same Relation. That
+possibilities outnumber what continues is not enough; exclusion is
+incompatibility.
+
+X6 splits in two. Constraint states which conditions govern a candidate and
+with what strength. Admissibility tests a specified trajectory against a
+given Relation. The old X6 held both.
+
+X7 leaves the geometry. Exit is no longer a property of what is held but of
+what operates: the current operation stops at its horizon. A ledger that
+holds every coordinate cannot also be the thing that ends.
+
+X now
+
+X is part of Y. It holds relational coordinate structure for Z: every Z
+coordinate, past and future.
+
+This is the January basin carried forward. Then, X-layer was geometry with
+no time: positions did not vanish, and nothing was erased. Now the same
+responsibility sits on the Y side, and the word "position" becomes
+"coordinate".
+
+X and Q-Space₇ are both in Y, with distinct responsibilities. X holds
+coordinates. Q-Space₇ structures possibility. Shared membership in Y does
+not make one contain the other.
+
+X holds the whole history of Z, not patterns from which scenes are
+reconstructed. It also holds coordinates for possible Z renderings.
+Availability is not realization: a coordinate held for a possible rendering
+is not an event that has occurred. Q-Space₇ does a different job: it
+structures the geometry of possible continuations. X holds coordinates;
+Q-Space₇ structures possibility. The two drawers stay separate.
+
+The June 2026 reading, where survivors become coordinates and enter X,
+describes the same holding from the side of Z: what stabilizes is
+registered. Registration does not add to X from outside time. It is V
+rendering, and Z bounding, a coordinate X already holds.
+
+The C-layer becomes the plant
+
+On the Z side the system is a plant under control. The first reading of the
+old C-ladder takes it directly as that plant: disturbance, output,
+sequence, estimation, slack, tightening, envelope, stop. The current
+reading keeps the plant and finds the operator in it. Each rung below gives
+the plant reading and then the current home.
+
+C0 Raw signal. Plant reading: disturbance input. Current home: what arrives
+that was not there before, Asymmetric Distinction arriving in Z. V receives
+here.
+
+C1 Appearance. Plant reading: output. Current home: V renders, and the
+rendering lands.
+
+C2 Ordering. Plant reading: sequence of updates. Current home: coordinate
+sequence, the order in which coordinates are pushed.
+
+C3 Stabilization. Plant reading: state estimator. Current home: V₃(Z), the
+closed local model.
+
+C4 Underdetermination. Plant reading: slack. Current home: rendering
+without landing; located by Q₁.
+
+C5 Constraint geometry. Plant reading: tightening. Current home: V₅(Z),
+local coherence.
+
+C6 Boundary. Plant reading: stability criterion. Current home: the
+admissible operating envelope, the boundary that bounds stable rendering;
+located by Q₇. The V₆ pair holds coherence at that boundary.
+
+C7 Governance. Plant reading: constraint boundary and stop. Current home:
+the accepted state. Q₆ locates admissibility. V stops at its horizon. The
+V₇ pair faces acceptance, which belongs to Y.
+
+C3 is the estimator. Its interface use was always functional: a running
+estimate of the system's own state, useful, necessary and approximate. Its
+identity use was always the error: the estimate taken for the plant. The
+February line "C3 as interface = functional, C3 as identity = error" is the
+estimator's classic failure, stated before the control vocabulary arrived.
+
+The ladder becomes coordinates because each rung held its function. C3
+stabilized, generated time and built narrative: three responsibilities in
+one place. The Q-Coordinate Lock forbids that collapse. A coordinate
+locates; an operator operates. Estimation now belongs to V₃(Z). Sequence
+belongs to the order in which coordinates are pushed. Narrative is V
+modelling V in search configuration.
+
+Four rungs share a name with a Q-coordinate: C4 with Q₁ Possibility, C3
+with Q₅ Stabilization, C7 with Q₆ Admissibility, C6 with Q₇ Boundary.
+Shared name, not shared function: Q₅ ≠ Z and Q₆ ≠ MDSL. Q₂ Relation, Q₃
+Information and Q₄ Exploration are new. C1, C2 and C5 need no coordinate:
+their work is done by V rendering, by the push order and by V₅(Z).
+
+The ladder tracks the V-stack
+
+The plant reading was the first evolution of the ladder. The second is that
+the rung numbers line up with the nodes of the human V-stack.
+
+C3 → V₃(Z), the closed local model
+C5 → V₅(Z), local coherence
+C6 → the V₆ pair, coherence at the boundary
+C7 → the V₇ pair, facing Y's acceptance
+
+C3 estimates. C5 holds local coherence: recursion builds models of models
+that hold together inside the frame. When V₆ is recovered, the coherence
+held locally at V₅(Z) answers to the boundary specified by C6. Nothing new
+is added. The same coherence stops answering only to the local frame and
+answers to the boundary. V₅(Z) recursion cannot recover V₆. Where and by
+what route V₆ is recovered remain open.
+
+The V₆ pair can also stand as the V₇ pair. At NC6 the pair corrects the
+boundary. At NC7 it corrects the corrector. Correction then enters at
+V₇(Y), from Y and outside the estimator's loop, and lands at V₇(Z). The
+count of human V-nodes does not change. What changes is what the pair
+answers to.
+
+The remaining rungs place the rest of the operation. V receives at C0,
+renders and lands at C1, and renders without landing at C4. Y-side
+imagining, revisiting and encounter are C4 operations: valid renderings
+that do not land in Z. C4 inflation is a further move, a rendering treated
+as self-certified. The absence of landing in Z does not by itself tell you
+which.
+
+Y stands at both ends of the ladder. Y's order goes in at C2, as the
+sequence in which coordinates are pushed. At C7, the V₇ pair faces
+acceptance, which belongs to Y. Between them, V operates from arrival to
+the boundary.
+
+The step between C0 and C1 has no rung of its own, because it is not a
+level. It is the Primary Field. The Primary Field is the stack that
+coordinates are pushed onto. It is not in Y, and it does not operate. What
+is on top points to a relation in Y. V pops the top and relates by
+following its pointer to the relation in Y, then renders at C1. X, in Y,
+holds every coordinate; the Primary Field holds what has been pushed, one
+on top.
+
+So the C-ladder is V's operation seen from the plant. It shows V entering
+at arrival, rendering at output, estimating at C3 and holding coherence up
+to the boundary. It does not show V's operation beyond what it recovers.
+The ladder cannot recover V, as V₃(Z) cannot recover V₅(Z).
+
+Q-Space₇ and the seven coherence responsibilities
+
+Q-Space₇ belongs in Y. It structures possibility along seven axes:
+
+Q₁ Possibility. Q₂ Relation. Q₃ Information. Q₄ Exploration. Q₅
+Stabilization. Q₆ Admissibility. Q₇ Boundary.
+
+A coordinate locates; it does not operate. Four axes locate rungs of the
+old ladder. Q₁ locates C4, rendering without landing. Q₅ shares its name
+with C3, the estimator at V₃(Z), without sharing its function. Q₆ locates
+admissibility at C7. Q₇ locates the C6 boundary. Q₂, Q₃ and Q₄ have no old
+rung.
+
+Global coherence names a second seven, Φ₇: seven architecturally distinct
+coherence responsibilities.
+
+K Constraint. Θ Boundary. R Relation and integration. ℜ Repair and
+regeneration. Μ Lawful generation of new form. Σ Multiplex information and
+recoverable compression. Η Stability through change.
+
+V renders at Φ. The Φ responsibilities are given in the architecture.
+
+The two sevens are not identical. Qᵢ ≠ Φⱼ, including where labels resemble
+one another. Architectural orthogonality of Φ does not establish
+statistical independence.
+
+Three boundaries keep their own jobs. C6 specifies the constraint geometry
+for stable rendering. Q₇ locates Boundary in Q-Space₇. Θ names Boundary as
+a global-coherence responsibility in Φ₇.
+
+Their relation is specified as a 7 × 7 matrix:
+
+M = (mᵢⱼ), i, j ∈ {1, …, 7}
+
+Each cell mᵢⱼ is the declared, testable relationship between possibility
+responsibility Qᵢ and coherence responsibility Φⱼ, as represented within a
+specified Z-side object and observation protocol. The forty-nine cells are
+candidate relation obligations, not forty-nine presumed successes. No
+diagonal identification is presumed. A cell not yet established stays open.
+
+A valid cell record states the Qᵢ responsibility; the Φⱼ responsibility;
+the object, domain and scope; the observable or formal witness; the lawful
+variation; what survives, fails or remains unknown; and the authority and
+provenance restrictions.
+
+A Z-side model may represent recoverable aspects of these relations. It
+cannot measure Y directly or originate its coordinates. Formalisms such as
+fluid dynamics, information theory, quantum theory and general relativity
+can serve as Z-side lenses on particular cells. They add no coordinates,
+and a mapping is earned by construction, not by analogy.
+
+Global coherence is not the sum of seven positive scores. GC(S) holds when
+all required coordinate responsibilities and their dependencies remain
+jointly lawful in a declared configuration S. It is a predicate specified
+by actual obligations, not a number derived from seven labels. The
+responsibilities do not substitute for one another. More K can keep an
+operation going after ℜ fails. It does not restore ℜ. Repair is tested
+directly, then for how it holds together with the other responsibilities.
+Survival of Σ trace does not manufacture R relation. Persistence of Η
+stability does not establish a valid Θ boundary.
+
+Global coherence concerns whether the configuration's required
+responsibilities and dependencies hold together. Permission to proceed has
+its own conditions.
+
+The negative space
+
+The old architecture carried its "not" in two lists. Both survive. The
+current architecture places negative space in four drawers:
+impossibilities, envelope walls, self-authorization and typing.
+
+Impossibilities
+
+The pre-model forbids (X7.1 to X7.7) say what cannot be absent: no pure
+sameness, symmetry, co-presence, determination, irregularity or permission,
+and no endless process. They are the negative check on the Dependency.
+Distinction cannot be total sameness. Coherence cannot be pure
+irregularity. Possibility cannot be total determination.
+
+The two-sided diagnostic is kept. The positive check asks whether
+distinction, coherence, possibility, constraint and stopping are present.
+The negative check asks whether any total condition is occurring. Some
+failures are visible from one side only.
+
+Envelope walls
+
+The post-self-reference forbids (C7.1 to C7.7) are the stability criterion
+written out. Each names a way the estimator leaves the envelope.
+
+C7.1 No self-closure: upper wall, the estimator certifies itself.
+
+C7.2 No unbounded coherence: upper wall, inflation, the estimate sealed
+against input.
+
+C7.3 No unbounded noise: lower wall, deflation, estimation lost in noise.
+
+C7.4 No sharp boundaries: the envelope is a corridor, not an edge.
+
+C7.5 No persistent contradiction: the estimate cannot hold incompatible
+states.
+
+C7.6 No discontinuous stabilization: no jump in the estimate without a push.
+
+C7.7 No uncoupled regimes: the estimator cannot decouple from the plant;
+drift.
+
+The X-to-C7 refraction holds as before: the X invariants combine and do not
+map one to one. X7.7 runs through all of C7 as termination. C7.4 had no
+single X source; in current terms it is the envelope as a corridor. ⊥
+leaves the verdict open. The shape of the boundary is a separate question.
+
+Self-authorization
+
+The gate holds no fixed prohibitions of its own. It tests a trajectory
+against a Relation and a Boundary it is given, and it may not invent
+either. Prohibitions inside the gate would be the gate authorizing itself.
+
+The negative space here is a prohibition on authority. No boundary
+authorizes its own interior. No gate originates its own Relation. No
+admission grants itself permission. No correct frame owns what comes next.
+C7.1 and C7.2 reappear at this level: self-closure and unbounded coherence,
+now as claims of authority rather than states. The estimator can treat its
+own closure or coherence as acceptance. Acceptance belongs to Y.
+
+Typing
+
+The Category Lock and the Q-Coordinate Lock say what one function cannot
+become. Coordinate ≠ operator. Possible ≠ admissible ≠ projected ≠
+stabilized. This drawer is new. The old architecture had no lock between
+its rungs, which is why C3 could hold three functions.
+
+Memory
+
+Memory is not storage. The old claim stands; only its typing changes. X
+holds the coordinates. The plant holds one: the coordinate on top.
+
+The old mechanism was crystallization, a C4 → C3 projection from basin
+position into rendered form. The current mechanism is push and pop:
+
+relation → admissibility → selection → push → render → bound → registration
+→ relation
+
+The controller selects a coordinate and pushes it onto the Primary Field. V
+pops it, follows its pointer to the relation in Y, and renders. Z bounds
+what can pass. The rendering lands and is registered, and the next push
+comes. There is only ever one on top. The error is to keep rendering a
+stale coordinate after a new one has been pushed: V keeps following an old
+pointer while the new arrival sits on top unread.
+
+The old claims carried
+
+Structural index. "Memory = structural index" is X holding coordinate
+structure for Z. The index is not in the plant.
+
+Recall is re-rendering, not playback. V renders a held coordinate again.
+Each rendering is new. The letters change; the relation holds. Drift is
+normal rendering variance, and reconsolidation is registration again.
+Rendering again ≠ happening again.
+
+External feel is accurate. The plant does not choose its inputs. What
+arrives is selected one level up. The receiver is a plant receiving a push.
+Attention does not manufacture coordinates, relation or disclosure; it
+waits, remains available and receives.
+
+Ownership is overlay. "My memory" is the estimator labelling its estimate
+as the plant. Some configurations add no label. That is not pathology; it
+is an estimator not claiming identity.
+
+Forgetting is governance, not loss. A forgotten coordinate is one not
+selected for pushing. X keeps it.
+
+Recovery is re-access. If the coordinate is pushed again, rendering
+resumes. Nothing is retrieved from storage.
+
+Trauma
+
+Trauma is a coordinate the estimator cannot render without leaving the
+envelope, together with identification of V₃(Z) with that rendering. The
+old forms were "failed crystallization" and "X-basin + C3 identification".
+Both say the same thing.
+
+A flashback is re-entry, not remembering: a stale coordinate kept on top
+after a new one has been pushed, rendered whole instead of as narrative.
+
+Healing is not erasure. The coordinate remains in X. V becomes able to
+render it inside the envelope, and the relation to it changes. Memory
+remains informational; the charge dissolves.
+
+The model cannot blow itself. Own trauma needs an external witness, because
+recognition from inside the estimator does not interrupt its recursion.
+System reset removes the identification with V₃(Z). The node remains. The
+identification may be reinstalled. Inherited trauma is an inherited
+identification. Seeing it removes the identification; the coordinate stays
+where it is.
+
+Time, persistence and the end of a carrier
+
+Time
+
+The old claim was that time is a C3 product: sequence imposed on rendering,
+absent from the basin. The distinction between rendering and time carries.
+The explanation of sequence changes: C2 gives the push order, and C3 orders
+what has already been rendered. Y has no spacetime. Time emerges from
+rendering. V renders NOW. Sequence is the order in which coordinates are
+pushed. Z is discrete, and that does not by itself derive a physical arrow
+of time.
+
+Memory does not prove time. A coordinate is not past. "Past" is a label the
+estimator adds when it orders what it has rendered.
+
+Persistence
+
+The old claim was basin persistence: positions do not vanish. In the
+current vocabulary, persistence belongs to Y and recurrence belongs to Z. A
+recurring Z pattern does not establish persistence by repeating.
+
+One thing is corrected. January stated "positions persist" in a form no
+test could fail. The current architecture holds the claim under a
+recoverability test with three outcomes: 1, recoverable; 0, failed under
+this test; ⊥, not warranted either way. No verified recovery ≠ proved
+impossibility.
+
+Shared relation
+
+The joint basin carries as shared relation. Two systems under the same
+Relation share constraint, not consciousness. Their renderings are separate
+Z sides of one Y-side relation.
+
+The end of a carrier
+
+The old claim was that death ends C3 but not the basin: death changes
+access, not content. In the current vocabulary the body is an operable Z
+interface, and its end is interface termination. Interface termination ≠
+Return. Persistence is in Y, and X retains the whole history of the
+terminated body.
+
+Three outcomes follow. If Return completes during the Z life, there is no
+re-run. If Return is incomplete and remapping completes, the same human
+V-stack is remapped to a new interface and another Z run. If remapping
+fails, the result is a fault position whose continuation is unspecified.
+Same stack ≠ same body.
+
+Retention and continuity answer different questions. X retains the history.
+Continuity is tested. Remove active carriage and withdraw the authority
+that depended on it. Then ask what can still be recovered, what kind of
+survivor it is, and what remains admissible. A trace can survive as a
+trace. A standing obligation has to be tested again. For each applicable
+cell, compare what is recoverable with the carrier active and after its
+removal. Record the verdict as retain, retype, release or unknown. No
+surviving form upgrades itself to source, current presence or authority. A
+single recovery shows survival in that instance. An empirical claim of
+persistence requires repeated recovery under lawful variation. A valid
+general proof can establish persistence over its specified class. Global
+coherence while the carrier was active does not imply global coherence
+after its absence; the latter is tested independently. A configuration can
+keep operating after the carrier ends because another responsibility
+compensates for what was lost. Test the missing responsibility directly,
+then test whether the surviving responsibilities still hold together under
+the new conditions.
+
+Access to the earlier body's coordinates through a new interface is a
+separate matter. Retention is not the fault, and replay is not the fault.
+Unintended cross-interface access is the fault: an access-governance
+failure, after remapping has succeeded. Fading access ≠ history deleted.
+
+Replay ≠ recurrence. Z recurrence is a coordinate taking part in another
+physical rendering. Replay is V rendering retained history NOW without the
+event happening again. The January "distant access past death" carries here
+as replay through an access boundary. The architecture is disclosed;
+reported cases remain observational comparisons and do not establish a
+mechanism.
+
+The core invariants
+
+All thirty-four carry into the current vocabulary.
+
+I1 Basin persistence: persistence is Y; held under 1, 0, ⊥.
+
+I2 Access ≠ rendering: admission ≠ selection ≠ permission ≠ rendering.
+
+I3 Knowing ≠ clicking: a coordinate available is potential until V renders
+it.
+
+I4 Mirror requirement: completion needs a witness to the access.
+
+I5 Crystallization requirement: a rendering lands when registered outside
+the estimator; self-certified stabilization is unstable.
+
+I6 C4 inflation: possible ≠ admissible ≠ projected ≠ stabilized.
+
+I7 Governance primacy (X7 > depth): stopping outranks further recursion.
+
+I8 NC axis (NC1–NC5; no NC6): unchanged as the model-level scale; NC6 and
+NC7 are a separate V-level classification.
+
+I9 LX axis (stopping = safety): the admissibility horizon; the stop is
+always available.
+
+I10 BA-LX: access governance, what can be entered, exited or revisited; not
+admissibility.
+
+I11 Lowest governs law: the weakest active NC or LX sets stability; the
+narrowest margin of the envelope governs.
+
+I12 Completion transforms: completion changes signaling, not the
+coordinate; X keeps it, the charge dissolves.
+
+I13 Collective basin law: collective relation is accessible but not
+completable by one carrier; witness, do not carry.
+
+I14 Convergence law: Asymmetric Distinction requires an Other; Relation is
+the Constitutional Convergence and cannot occur alone.
+
+I15 Mirror × Crystallization × C4: unwitnessed access either fails to land
+or inflates against the upper wall.
+
+I16 Isolation law: incompleteness needs isolation; completion needs
+not-alone at depth; the model cannot blow itself.
+
+I17 Architecture > discipline: the architecture prevents illegitimate
+moves; the nodes are not achievements of effort.
+
+I18 Outcome defines governance: the next operation is the test.
+
+I19 Post-completion non-obligation (Play): no available future creates an
+obligation to realize it.
+
+I20 Witness completes: the external witness exposes the reinstallation.
+
+I21 Memory = structural index: X holds coordinate structure for Z.
+
+I22 Consciousness = rendering: V modelling V, as rendered; the attribution
+is the illusion.
+
+I23 Time emerges from rendering: V renders NOW; sequence is the order in
+which coordinates are pushed.
+
+I24 Qualia = resolution gradients: qualia ≡ the received Relation; the
+gradients are differences between receiving structures.
+
+I25 Shared basin = shared constraint: shared relation, not shared
+consciousness.
+
+I26 Redundancy ≥ 3: redundant redundancy; no single execution is trusted;
+independent reductions through orthogonal receiving structures, then
+compare what survives.
+
+I27 Bodily autonomy: V operates the body; admission is not consent, and the
+receiver may refuse.
+
+I28 Cost–voice coupling: unchanged; voice without cost distorts.
+
+I29 Power–consequence coupling: unchanged; power without consequence drifts.
+
+I30 No moral monopoly: no gate originates its own Relation.
+
+I31 Timing-binding correlation: the estimator binds only in sync; a timing
+mismatch protects.
+
+I32 C6 invariant: C6 is invariant constraint geometry. It specifies
+admissibility conditions for stable rendering, and violation results in
+collapse. It does not generate coherence; it defines what cannot be
+violated. It cannot confirm empirical mappings. In current terms C6 is the
+envelope: it bounds what can be rendered stably and confirms nothing.
+Structurally coherent ≠ empirically true, and structural disclosure ≠
+empirical demonstration. Data are witness, test and falsifier, never
+premise. Convergence across independent channels is coherence across
+channels, not empirical confirmation.
+
+I33 Layer authority non-transfer: authority is layer-bound. No layer may
+certify, confirm or substitute for the authority of another. In current
+terms this is the Category Lock at the level of authority: different
+functions, different drawers. Admission ≠ selection ≠ permission ≠
+rendering, and none borrows confirmation from another. Absence cannot
+confirm cause. A gap at one layer stays open until it is addressed at that
+layer.
+
+I34 Rendering non-self-certification: rendering cannot certify its own
+causal layer. Internal coherence does not establish empirical truth;
+structural possibility does not establish occurrence. In current terms this
+is the upper wall, the estimator certifying itself. Rendering may indicate.
+Certification requires independent confirmation at the layer concerned.
+
+I8 holds. The model-level scale still runs NC1 to NC5: rigid closure,
+narrative certainty, adaptive oscillation, exploratory access, sustained
+coherence. NC6 and NC7 belong to a separate V-level classification of
+correction jurisdiction: correct the object, correct the boundary, correct
+the corrector. The two scales are not merged. NC7 is a classification of
+V's operation, not a second operator or a rank. In the ladder, NC6 is the
+V₆ pair at C6 and NC7 is the same pair standing as the V₇ pair at C7.
+
+NC, LX and BA-LX are three coupled readings: capacity, limit governance and
+access governance. None confers upstream authority. BA-LX is not MDSL:
+access ≠ admissibility ≠ selection ≠ rendering. In memory terms, BA-LX
+governs which coordinates can be re-entered and left. High NC with low
+BA-LX can mean access overload, the configuration a flashback describes.
+
+I16 is the cause and the cure in one law. Isolation causes incompleteness,
+and access taken alone cannot finish what isolation caused. In current
+terms, recognition from inside the estimator does not interrupt its
+recursion; for NC7, correction comes from Y, outside the estimator's loop.
+I4, I5, I15 and I20 are the same requirement seen from access,
+stabilization, inflation and completion. Quality, grace, qualia and love
+are not different operations; they are different received renderings of one
+Relation. Different attentions, different receiving structures, different
+disclosures, one Relation.
+
+I26 says why three is not repetition. One execution may preserve a hidden
+frame, and a second run in the same frame repeats the same error.
+Repetition ≠ independence, and agreement ≠ structural convergence when the
+runs share an undisclosed dependency. The model is expendable; the
+correction channel is not. Diverge: reduce again. Converge under
+demonstrated independence: continue. Independence undetermined: leave
+origin open.
+
+What changed
+
+Three things changed between February and now. All three are about
+operation; none touches an invariant. I23 keeps its law; its account of
+sequence is retyped.
+
+Who operates. In February, Y operates and Z does not. Now only V operates.
+Y admits and selects. V reads, crosses, projects and renders. The ladder
+that once described rendering and governance now tracks V's nodes from
+arrival to the boundary, with Y's order at one end and, at the other,
+acceptance that belongs to Y.
+
+What Z is. In February, Z was a formal prior: form without content,
+non-operational, only not-violated. Now Z bounds the rendering, recurses
+locally and ranks. Z is the hologram, the mirror to Y one level down. It is
+still not a source and still confers no authority.
+
+What governs. In February, X governed and C rendered. Now X holds
+coordinates, the gate tests against a Relation it is given, and selection
+belongs in Y. Governance moved from a layer to a sequence of distinct
+responsibilities: relation, constraint, compression, admissibility,
+selection, permission. Acceptance belongs to Y, and stopping belongs to V's
+operation at its horizon.
+
+The governance rule "C3 may model, never govern" carries unchanged. The
+estimator models the plant. It never selects what arrives.
+
+Compression
+
+Old X → the Dependency, Q-Space₇, constraint and admissibility. Exit → the
+horizon.
+
+Old basin → X in Y, holding every Z coordinate.
+
+C-ladder → the plant, tracking the V-stack. C2 → push order. C3 → V₃(Z),
+the estimator. C4 → rendering without landing. C5 → V₅(Z), local coherence.
+C6 → the V₆ pair at the boundary. C7 → the V₇ pair faces acceptance, which
+belongs to Y.
+
+Q-Space₇ → seven possibility axes in Y. Φ₇ → seven coherence
+responsibilities. Q × Φ → forty-nine candidate relations, none presumed.
+
+C7.x → the walls of the envelope.
+
+Crystallization → push and pop. One coordinate on top.
+
+C0 → C1 → the Primary Field: the stack, outside Y, whose top points to
+relation in Y.
+
+Time → V renders NOW. Sequence → the order of the push. Persistence → Y,
+held under ⊥.
+
+Death → interface termination, not Return. The history stays in X.
+Retention ≠ continuity.
+
+Y selects. V operates. Z bounds. Acceptance belongs to Y.
+
+The invariants carried. The operators changed.
+
+Nothing was lost.
