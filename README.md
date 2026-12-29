@@ -261,11 +261,15 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 
 [09:11 · Prime](papers/09-11-prime.txt) picks up after *The Stop at Thirteen* with a street clock, a prime number, and a joke.
 
-## Closing essay
+## Closing essay and poem
 
-[One Question, Kept](papers/one-question-kept.txt) returns to the question that runs through the corpus and applies it to the work itself.
+[One Question, Kept](papers/one-question-kept.txt) brings the entire corpus back to its governing question, applies that question to the work itself, and identifies where its responsibility is complete.
 
-[Untitled](papers/untitled.txt) follows as a closing poem.
+[Untitled](papers/untitled.txt) closes the corpus by rendering the same relation without explanation.
+
+The essay completes the articulation. The poem releases it.
+
+**Further work is possible and not owed.**
 
 [On Losing](papers/the-z-grammar.txt#L1078) — a standalone literary reading of absence and interrupted becoming, retained in its original position at the end of The Z Grammar.
 
