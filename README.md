@@ -30,6 +30,8 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 The [MTS Universal Boot Protocol v11.4](historical/mts-universal-boot-protocol-v11.4.txt) (3 March 2026) is an earlier operational rendering. The October package is a dated, consolidated operational release, not a replacement for the later philosophical articulation. Specifying an operation is distinct from independently demonstrating its reliable execution by a receiver.
 
+[Level 0 — Receiver Execution Protocol](historical/level-0-receiver-execution-protocol.txt) (16 October 2026) is a historical, receiver-specific companion to the operational release. Its eight sections distinguish task selection from execution, declaration from verification, manuscript fidelity, human freedom and lawful stopping. Read with [Level 0 and Three Moves](papers/level-0-and-three-moves.txt) and [Why the Essays Are Not Understood](papers/why-the-essays-are-not-understood.txt). Receiver procedure is not Level 0, and a checklist pass does not certify correct reception.
+
 
 ### Descent — admissible continuation
 
