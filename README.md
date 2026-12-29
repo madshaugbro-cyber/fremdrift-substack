@@ -14,6 +14,8 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 **[FREMDRIFT — The Bounded World: Everything Is a Model · v17.23](books/the-bounded-world.pdf)** — Mads Haugbro. Complete corrected book and wraparound cover (PDF, 86 pages).
 
+**[The Unbounded World — Why Completion Does Not Require Escaping the Boundary](papers/the-unbounded-world.txt)** (19 September 2026). Companion essay on independent Difference, recursively correctable correction, local sufficiency, open completion and availability without demand.
+
 ## Architectural release
 
 **[FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md)** (5 October 2026). [Original ZIP](releases/v17.50-r3/FREMDRIFT_v17.50_R3_COMPLETE_REBUILT_REAUDITED_SEALED.zip) — complete historical operational release, containing the constitutional and recovery architecture, active skill, MTS, Boot, references and provenance. The release note records a router version-reference erratum without modifying the sealed archive.
