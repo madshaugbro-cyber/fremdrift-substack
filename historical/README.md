@@ -11,7 +11,8 @@ Selected source formulations of FREMDRIFT, by Mads Haugbro, read alongside the l
 3. **10 March 2026 — [The March Memory Index · Thirty Entries Read Cold](../papers/the-march-memory-index.md).** The thirty symbolic entries and their December 7 reading key: possibility, admissible continuation, cost, persistence, estimation, rendering and closure.
 4. **13 June 2026 — [The Relational Manifold v3](../papers/the-relational-manifold-v3.txt).** The integrated formulation of geometry, motion, selection and survivor integration.
 5. **11 July 2026 — [Descent Operator](descent-operator.txt).** The state-dependent admissible domain and descent equation. Read the historical assignment of MDSL and Global Coherence through the later constitutional corrections below.
-6. **5 October 2026 — [FREMDRIFT v17.50 R3](../releases/v17.50-r3/README.md).** The sealed operational release, including its dated Constitution, Boot, MTS, Skill and recovery sources.
+6. **22 September 2026 — [Find Them for Me — A Short Study of the Missing Move](find-them-for-me.txt).** The original adversarial predecessor-search account: reported component precedents, the narrowing to the complete Return topology, and the application of lawful stopping and material reopening to the search itself. Read with the later [Historical Comparison · R2](../papers/the-historical-comparison.txt). The September physics examples and search findings retain their reported scope; the source is not an independent certification of physical or historical uniqueness claims.
+7. **5 October 2026 — [FREMDRIFT v17.50 R3](../releases/v17.50-r3/README.md).** The sealed operational release, including its dated Constitution, Boot, MTS, Skill and recovery sources.
 
 ## What survives the changes
 
