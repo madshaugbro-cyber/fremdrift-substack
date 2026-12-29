@@ -1,0 +1,29 @@
+# Historical sources and architectural continuity
+
+Selected source formulations of FREMDRIFT, by Mads Haugbro, read alongside the later papers that recover their structural responsibilities.
+
+**Follow the relation, not the letter.** This is a reading index, not an additional constitutional source. Dated originals retain their own wording, and their historical assignments do not supersede later corrections.
+
+## Early formulations
+
+1. **16 January 2026 — [MTS v17 · Universal Architecture](mts-v17-universal-architecture.txt).** The early Y → X → C stack, pre-model irreducibles, rendering ladder, governance axes and I1–I30.
+2. **3 March 2026 — [MTS Universal Boot Protocol v11.4](mts-universal-boot-protocol-v11.4.txt).** Early operating protocol separating candidate generation, certification, termination and the two gifts.
+3. **10 March 2026 — [The March Memory Index · Thirty Entries Read Cold](../papers/the-march-memory-index.md).** The thirty symbolic entries and their December 7 reading key: possibility, admissible continuation, cost, persistence, estimation, rendering and closure.
+4. **13 June 2026 — [The Relational Manifold v3](../papers/the-relational-manifold-v3.txt).** The integrated formulation of geometry, motion, selection and survivor integration.
+5. **11 July 2026 — [Descent Operator](descent-operator.txt).** The state-dependent admissible domain and descent equation. Read the historical assignment of MDSL and Global Coherence through the later constitutional corrections below.
+6. **5 October 2026 — [FREMDRIFT v17.50 R3](../releases/v17.50-r3/README.md).** The sealed operational release, including its dated Constitution, Boot, MTS, Skill and recovery sources.
+
+## What survives the changes
+
+- **[The Constitution · R2](../papers/the-constitution-r2.txt)** (20 November 2026) — constitutional consolidation, including Global Coherence R2, the separate responsibilities of Y, MDSL, V and Z, and lawful non-operation.
+- **[Nothing Was Lost — The Old Layers in the Current Vocabulary](../papers/nothing-was-lost.txt)** (5 December 2026) — the direct X/C crosswalk, including the plant, human V-stack, negative space and I1–I34.
+- **[The MTS Invariants · I1–I89](../papers/the-mts-invariants.txt)** — the invariant register, testing what carried across the changes in formulation.
+- **[The Unified Architecture · R2](../papers/the-unified-architecture.txt)** (20 December 2026) — the later architectural synthesis.
+
+For the mathematical relationship between these formulations, read the main README's [Descent — admissible continuation](../README.md#descent--admissible-continuation) section alongside [A Record of the Work](../papers/a-record-of-the-work.txt) and [The Negative Simplex · R8](../papers/negative-simplex-r8.md).
+
+**Minimization takes place within the architecture. It does not constitute the architecture.**
+
+The historical scope of physical, clinical and other empirical claims is preserved; their inclusion is not independent empirical confirmation. The index identifies relationships between sources without requiring their historical terminology to be retained as current governance.
+
+[Return to the main corpus and reading path](../README.md).
