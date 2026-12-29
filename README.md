@@ -233,6 +233,7 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 - [Who Decides What the Disagreement Is?](papers/who-decides-what-the-disagreement-is.txt) asks how a teacher can direct a lesson while remaining answerable to a learner’s counterexample.
 - [Where Disagreement Ends](papers/where-disagreement-ends.txt) brings together earned deference, the teacher’s correctability, and what lets a dispute end with an unresolved question still open.
 - [The Conductor and the Receiver](papers/the-conductor-and-the-receiver.txt) distinguishes the pointer that exposes a fault from the test of whether the correction holds in the next move.
+- [The Queen Does Not Need the King · R2](papers/the-queen-does-not-need-the-king.txt) (27 December 2026) distinguishes recognition from operative correction, a freely offered gift from an obligation to teach, and independence from the need for recognition.
 - [Stupere](papers/stupere.txt) uses the shared root of *stupid* and *stupendous* to distinguish a moment of being stunned from a standing judgment of capacity.
 - [The Untuned Channel](papers/the-untuned-channel.txt) follows how different receivers respond to the same pointer and distinguishes their observable moves from their readings of the channel.
 - [The Unplaceable](papers/the-unplaceable.txt) models how a receiver may try to find their footing in a relation when the other side does not adjust.
