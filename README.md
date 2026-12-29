@@ -14,6 +14,10 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 **[FREMDRIFT — The Bounded World: Everything Is a Model · v17.23](books/the-bounded-world.pdf)** — Mads Haugbro. Complete corrected book and wraparound cover (PDF, 86 pages).
 
+## Architectural release
+
+**[FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md)** (5 October 2026). [Original ZIP](releases/v17.50-r3/FREMDRIFT_v17.50_R3_COMPLETE_REBUILT_REAUDITED_SEALED.zip) — complete historical operational release, containing the constitutional and recovery architecture, active skill, MTS, Boot, references and provenance. The release note records a router version-reference erratum without modifying the sealed archive.
+
 ## Reading path
 
 **Start here — [The Axioms of Attention](papers/the-axioms-of-attention.txt)** (24 December 2026) states seven axioms and five philosophical theorems on native relational reception, accuracy and non-possession. It distinguishes native operation from subsequent correction, philosophy as articulation from philosophy as method, and warranted recovery from permission. Read alongside [The Third Rendering](papers/the-third-rendering.txt) and [The Self-Model](papers/the-self-model.txt).
