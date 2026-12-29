@@ -29,6 +29,17 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 The [MTS Universal Boot Protocol v11.4](historical/mts-universal-boot-protocol-v11.4.txt) (3 March 2026) is an earlier operational rendering. The October package is a dated, consolidated operational release, not a replacement for the later philosophical articulation. Specifying an operation is distinct from independently demonstrating its reliable execution by a receiver.
 
+
+### Descent — admissible continuation
+
+**Minimization takes place within the architecture. It does not constitute the architecture.**
+
+The [March Memory Index](papers/the-march-memory-index.md) (entries 02, 05, 06, 23 and 28) preserves the original dependency: relational possibility precedes admissibility; selection is expressed by constrained minimization of structural cost with a persistence term; rendering and closure remain distinct. The master functional describes occurrence within the proposed architecture; the framework does not govern occurrence.
+
+Read the historical formulation through [Nothing Was Lost](papers/nothing-was-lost.txt), [The Constitution · R2](papers/the-constitution-r2.txt) and [The Unified Architecture · R2](papers/the-unified-architecture.txt). In the later assignments, MDSL constrains and tests admissibility, Y admits and selects, V alone operates, and Z bounds Z-side rendering. Global coherence is a condition, not a governor. A selected or admissible continuation is not thereby an obligation to execute it; lawful non-operation remains open.
+
+The variational form has mathematical relatives in thermodynamics, gradient flows, viability and optimal control. Structural cost is not identified with entropy, free energy or action merely because their mathematical forms correspond. [A Record of the Work](papers/a-record-of-the-work.txt) records the conditional Kalman correspondence, and [The Negative Simplex · R8](papers/negative-simplex-r8.md) gives a downstream constrained selector with explicit conditions on verified admissibility, existence, ties and execution. Neither establishes a universal physical cost functional or warrants transferring governance to minimization.
+
 ## Historical assessment and record of the work
 
 - **[A Record of the Work](papers/a-record-of-the-work.txt)** (4 December 2026) — the account of how the architecture was brought into language through a year of AI-assisted writing, direction, correction and release. It examines the work across philosophy, mathematics, ethics and theology, distinguishing the reported disclosure from the work of articulation.
