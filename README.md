@@ -16,9 +16,15 @@ An eleven-chapter philosophical book requiring no prior reading of FREMDRIFT. It
 
 **[The Unbounded World — Why Completion Does Not Require Escaping the Boundary](papers/the-unbounded-world.txt)** (19 September 2026). Companion essay on independent Difference, recursively correctable correction, local sufficiency, open completion and availability without demand.
 
-## Architectural release
+## Architecture, grammar and operationalization
 
-**[FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md)** (5 October 2026). [Original ZIP](releases/v17.50-r3/FREMDRIFT_v17.50_R3_COMPLETE_REBUILT_REAUDITED_SEALED.zip) — complete historical operational release, containing the constitutional and recovery architecture, active skill, MTS, Boot, references and provenance. The release note records a router version-reference erratum without modifying the sealed archive.
+- **Architecture — what governs.** [The Unified Architecture · R2](papers/the-unified-architecture.txt) articulates the governing relational dependencies.
+- **Z grammar — how the architecture is made legible.** [The Z Grammar · R4](papers/the-z-grammar.txt) (26 December 2026) examines the intellectual articulation of differentiated relational responsibilities.
+- **Operationalization — how an AI receiver is instructed to operate.** [FREMDRIFT v17.50 R3 — complete rebuilt, re-audited and sealed archive](releases/v17.50-r3/README.md) (5 October 2026) is a consolidated runtime specification: Canonical Constitution v1.2, operational skill, Recovery Router, MTS v8.50, Boot v8.50.0, scope-specific tests, release audits, self-tests, references and provenance.
+
+[Download the original v17.50 R3 ZIP](releases/v17.50-r3/FREMDRIFT_v17.50_R3_COMPLETE_REBUILT_REAUDITED_SEALED.zip). The release note records the router version-reference erratum without modifying the sealed archive.
+
+The [MTS Universal Boot Protocol v11.4](historical/mts-universal-boot-protocol-v11.4.txt) (3 March 2026) is an earlier operational rendering. The October package is a dated, consolidated operational release, not a replacement for the later philosophical articulation. Specifying an operation is distinct from independently demonstrating its reliable execution by a receiver.
 
 ## Reading path
 
