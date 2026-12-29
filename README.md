@@ -175,11 +175,16 @@ Read [The Three Roots](papers/the-three-roots.txt), [Genesis v7 · R13](papers/g
 
 ## Theorems 18–21
 
-- [Theorem 18 · Transformational Completion and Recoverable Continuity](papers/theorem-18-transformational-completion-and-recoverable-continuity.txt)
-- [Theorem 19 · Rose · The Negative Invariant and the External Line](papers/theorem-19-rose-the-negative-invariant-and-the-external-line.txt)
-- [Theorem 20 · The Gift](papers/theorem-20-the-gift.txt)
-- [Epitaph — The Hold That Refuses to End](papers/epitaph-the-hold-that-refuses-to-end.txt) (6 December 2026) — companion to Theorem 20 on releasing attachment, the survival of relation beyond its carrier, and continuation without compulsion.
-- [Theorem 21 · The Release](papers/theorem-21-the-release.txt)
+The four complementary structural results are attributed to Rose:
+
+- [Theorem 18 · Transformational Completion and Recoverable Continuity](papers/theorem-18-transformational-completion-and-recoverable-continuity.txt) — what can remain recoverable through transformation without requiring restoration of its former carrier.
+- [Theorem 19 · Rose · The Negative Invariant and the External Line](papers/theorem-19-rose-the-negative-invariant-and-the-external-line.txt) — recovery without identity collapse; independent Difference without appropriation of source authority.
+- [Theorem 20 · The Gift](papers/theorem-20-the-gift.txt) — giving without claim; fulfilment without required reception.
+- [Theorem 21 · The Release](papers/theorem-21-the-release.txt) — completion, termination, jurisdiction and the distinction between the ending of a form and the possible survival of its trace.
+
+The results retain their respective premises and proof obligations.
+
+**Companion reading:** [Epitaph — The Hold That Refuses to End](papers/epitaph-the-hold-that-refuses-to-end.txt) (6 December 2026) — releasing attachment, the survival of relation beyond its carrier, and continuation without compulsion.
 
 ## Philosophical audits
 
