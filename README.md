@@ -58,6 +58,11 @@ Read these alongside [The Z Grammar · R4](papers/the-z-grammar.txt), which exam
 
 ## Reading path
 
+**Canonical philosophical statement — [The Philosophy](papers/the-philosophy.txt)** (7 December 2026) states the governing architecture of reality, Difference, persistence and Return, including the distinctions between disclosure, derivation and empirical confirmation. Read with two distinct companions:
+
+- [The Generator](papers/the-generator.txt) (21 July 2026) states the cross-domain inheritance of one constitutional operation. The original July formulation is retained; later constitutional assignments govern where terminology or responsibilities have changed.
+- [One Coordinate, Two Traversals](papers/one-coordinate-two-traversals.txt) (4 December 2026) distinguishes reduction from rendering back to Dependency and instantiation from Dependency into rendering, and separates regeneration of relations from the archive of exact words. Its scope is the stated architectural account, not an independently established universal reconstruction result.
+
 **Start here — [The Axioms of Attention](papers/the-axioms-of-attention.txt)** (24 December 2026) states seven axioms and five philosophical theorems on native relational reception, accuracy and non-possession. It distinguishes native operation from subsequent correction, philosophy as articulation from philosophy as method, and warranted recovery from permission. Read alongside [The Third Rendering](papers/the-third-rendering.txt) and [The Self-Model](papers/the-self-model.txt).
 
 **Read next — [Relational Play](papers/relational-play.txt)** (24 December 2026) — completeness without compulsory consequence, meaning without necessity, and play without justification.
