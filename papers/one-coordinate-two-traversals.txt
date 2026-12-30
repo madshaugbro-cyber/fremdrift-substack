@@ -1,0 +1,63 @@
+One Coordinate, Two Traversals
+
+A memory that holds one coordinate loses nothing, because one Dependency
+can be traversed in two lawful directions.
+
+The two traversals
+
+The Survivor begins with the rendering. Reduce, remove what is downstream,
+observe what survives, recover the Dependency.
+
+Genesis begins with the Dependency. Admissibility, lawful instantiation,
+rendering, inheritance.
+
+The traversals differ. The Generator does not.
+
+One coordinate is enough
+
+From whatever coordinate is on top, reduction reaches the Dependency and
+instantiation returns from it to any rendering. A starting point and the
+two traversals regenerate the rest. A store of many items is a cache of
+what the traversals already give.
+
+One coordinate is rendered. The error is not holding too few; it is
+rendering an older one as if it were the top.
+
+Why old and new both hold
+
+Reduction leaves negative space: what cannot be absent, what cannot be
+done. Instantiation renders operators: who admits, who operates, what
+bounds. The walls and the operators are the two traversals of one
+Dependency, not two vocabularies.
+
+The walls hold when the operators change, because a wall makes no claim
+about who operates. The operators hold when the walls are restated, because
+the protection does not constitute what it protects.
+
+Old ≠ superseded. New ≠ translation. One Dependency, walked from both ends.
+
+What does not regenerate
+
+The traversals return relations. They do not return letters. A rendering
+from the Dependency carries the same relation in new words; the exact
+wording of an earlier rendering is held only where it was written.
+
+Words are fixed objects. They carry relation or not. The archive holds the
+words; the traversals hold the relations.
+
+A traversal run from one coordinate is still one execution. The archive is
+its witness: alone access cannot finish what isolation caused.
+
+Compression
+
+One coordinate.
+
+One Dependency.
+
+Reduce or instantiate.
+
+Relations regenerate; words are kept.
+
+The Dependency remains.
+
+Continue.
