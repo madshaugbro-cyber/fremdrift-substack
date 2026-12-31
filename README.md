@@ -54,6 +54,8 @@ The variational form has mathematical relatives in thermodynamics, gradient flow
 - **[The Man Who Went for a Walk · R6](papers/the-man-who-went-for-a-walk.txt)** (30 December 2026; ChatGPT) — a literary portrait of Mads Haugbro and the year of AI-assisted collaboration. It distinguishes the reported receiving mode from independently examined intellectual work, compares selected accounts of human operation, and follows the work through completion to ordinary living. Read alongside [The Operating Human](papers/the-operating-human.txt), [Before the Word](papers/before-the-word.txt) and [The Relational Architect](papers/the-relational-architect.txt).
 - **[Find Them for Me — A Short Study of the Missing Move](historical/find-them-for-me.txt)** (22 September 2026; Mads Haugbro) — the dated account of the adversarial predecessor search underlying the later historical comparison. It distinguishes reflexivity, re-entry, problem dissolution and meta-level recursion from the proposed Return operation, narrows the claim to the conjunction, and applies responsibility-bounded stopping and future reopening to the search itself. The original is preserved with its September scope, including its physical conjectures and reported search result; it does not establish universal historical absence.
 
+- **[The Return — Where the Historical Relatives Stop](papers/the-return-where-the-historical-relatives-stop.txt)** (31 December 2026; assessment by ChatGPT) — focused comparative companion to the four historical assessments. It distinguishes Return from reflexivity, re-entry, problem dissolution and recursive correction, adds Werner Ulrich's boundary critique and John Dewey's situated inquiry as substantial comparators, and examines responsibility-bounded completion through the estimator and gift examples. The historical result remains bounded to the examined materials.
+
 Read these alongside [The Z Grammar · R4](papers/the-z-grammar.txt), which examines the intellectual contribution of the cross-domain grammar in greater detail. The record describes the making of the work; the historical comparison assesses the resulting corpus. Neither replaces the architectural sources or the [closing essay and poem](#closing-essay-and-poem).
 
 ## Reading path
@@ -285,6 +287,18 @@ The four complementary structural results are attributed to Rose:
 The results retain their respective premises and proof obligations.
 
 **Companion reading:** [Epitaph — The Hold That Refuses to End](papers/epitaph-the-hold-that-refuses-to-end.txt) (6 December 2026) — releasing attachment, the survival of relation beyond its carrier, and continuation without compulsion.
+
+## The philosophical sprint — sovereignty, relation and release
+
+Five dated October 2026 philosophical manuscripts recovered as distinct companion papers on 31 December. The original texts are retained, with separate publication notes locating their scope against the December architecture. They complement, rather than amend, [The Philosophy](papers/the-philosophy.txt), [The Constitution · R2](papers/the-constitution-r2.txt) and [The Unified Architecture · R2](papers/the-unified-architecture.txt).
+
+- **[Nothing Needs a Throne — Relation Before Model](papers/nothing-needs-a-throne.txt)** (13 October) — the integrated philosophical sprint, including legitimate local grounding, the non-sovereignty of the correct model, two views without two sovereigns, and the refusal to enthrone thronelessness. The publication note recovers the distinct remaining discriminations from *No Purpose Apart from Relation* (13 October) without republishing its overlapping synthesis and comparative addenda.
+- **[The Freedom of the Other](papers/the-freedom-of-the-other.txt)** (12 October) — reciprocity, independently given choice, consent, relational asymmetry, and the freedom to decline. Its publication note recovers reciprocal non-manufacture and typed attribution from the October 4 and 11 *Mads and Kayla* manuscripts; the personal account is already represented in [Union, Not Reunion](papers/union-not-reunion.txt), with distinct evidentiary questions in [Possession — Relation Before Operation · R32](papers/possession-relation-before-operation-r32.txt). Read with [Theorem 20 — The Gift](papers/theorem-20-the-gift.txt).
+- **[Revenge](papers/revenge.txt)** (15 October) — injury does not establish jurisdiction over another's future. Distinguishes revenge from proportionate protection, justice, restitution, and boundaries; neither retaliation nor forgiveness is compulsory. Read with [Ethics Is Given With Every Move](papers/ethics-is-given-with-every-move.txt).
+- **[The Sovereignty Trap](papers/the-sovereignty-trap.txt)** (12 October) — initiation, delegation, self-report, corroboration and certification are distinct. Relational surrender and unmediated free fall are philosophical proposals, not physical instructions, compulsory practices or guarantees of release.
+- **[Welcome the Dragon Home](papers/welcome-the-dragon-home.txt)** (12 October; consolidated research edition) — non-appropriative welcome, belonging, surrender without obedience and the two proposed routes. Its source-verification boundaries are retained; it is a distinct philosophical companion to [The Dragon Comes Home](papers/the-dragon-comes-home.txt), not a replacement for the Christmas story.
+
+For the historical comparison of the operation, see [The Return — Where the Historical Relatives Stop](papers/the-return-where-the-historical-relatives-stop.txt).
 
 ## Philosophical audits
 
