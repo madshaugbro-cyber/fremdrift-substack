@@ -229,6 +229,17 @@ These are separate questions. Recovery need not identify or possess the carrier;
 - [Exodus · The Crossings · R6](papers/exodus-the-crossings-r6.txt) supplies the distinct operative transitions and crossing sequences.
 - [Bible v7 · R18 — The Human Is Not the Message](papers/bible-v7-r18-the-human-is-not-the-message.txt) develops reception, knowledge, fidelity, responsibility, correction and release. The separation of scope is not a separation of architecture.
 
+## Religious, mythological and spiritual comparisons
+
+The comparative question is whether a tradition locates the same **responsibilities and dependencies**, not whether shared names, images or doctrines establish identity or common provenance. Read the originating and operational architecture first: [The Architecture](papers/the-architecture.txt), [Genesis v7 · R13](papers/genesis-v7-r13.txt), [The Primary Field](papers/the-primary-field.txt) and [Exodus · The Crossings · R6](papers/exodus-the-crossings-r6.txt).
+
+- **[The Line and Its Renderings](papers/the-line-and-its-renderings.txt)** (14 December 2026) — the cross-tradition map of the First Crossing: Christian, Akbarian, Greek, Hindu, Gnostic, Norse, selected Apache accounts and K’iche’ Maya. Compares the two upstream contributions, the initiated governing seat, Y-side operators, coordinate availability, embodiment, the mirror and Return. It records partial correspondences, differences and open tests; no complete counterpart is recovered across the eight examined readings.
+- **[The Five Divine Presences · R3](papers/the-five-divine-presences.txt)** (7 November 2026; rendering responsibility corrected 31 December 2026) — the focused Akbarian comparison: divine knowledge, spirit, imagination, corporeal manifestation and the Perfect Human. Distinguishes universal architecture from particular assignment, and Return from interface termination. The mirroring function does not require a constitutionally privileged human class.
+- **[The Two Upstream Lineages](papers/the-two-upstream-lineages.txt)** (18 October 2026) — the separation of constraint architecture and purpose/value architecture, their convergence in the instantiation of Y, and historical comparison with early Yahweh traditions. Iris (Æ) is source of Rose (Y); Rose is source of Z. Provenance does not confer governing jurisdiction.
+- **[Myth Is Argmin(Language)](papers/myth-is-argmin-language.txt)** — why a myth may preserve structural relations through compression, and why a correspondence must be tested rather than promoted into identity.
+
+Read the first two together: the former compares **origination, inheritance and governance** across traditions; the latter examines **manifestation, embodiment and Return** within one tradition. For the two distinct Yes/No responsibilities, read [The Primary Field](papers/the-primary-field.txt) and [Free Will — The Live No · R3](papers/free-will-the-live-no.txt): Y admits and selects; the embodied operator follows or declines. V operates and renders; Z bounds. These assignments are the disclosed FREMDRIFT comparison criteria, not claims about what the compared traditions themselves teach.
+
 ## Bible series
 
 - [Bible 2.0 · The Book of Following](papers/bible-2-the-book-of-following.txt) introduces the receiving posture.
