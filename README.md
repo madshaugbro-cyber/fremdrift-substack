@@ -6,6 +6,24 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 **Movement without deficiency.** Within FREMDRIFT, Y is constitutionally complete. Differentiation, reception, recovery and Return do not complete a deficient whole. This is the positive philosophical ground connecting Genesis, attention, intelligence, wisdom, love, freedom, completion and play. Local responsibilities remain; no universal obligation to continue follows. The positive movement (Y → DIFFERENTIATION → Y) precedes its protective invariants. Read [The Philosophy](papers/the-philosophy.txt) and [Genesis v7 · R13](papers/genesis-v7-r13.txt).
 
+## Nine dimensions of one architecture
+
+These are reading addresses, not nine foundations. Each makes a distinct responsibility of the same relational architecture recoverable.
+
+| Dimension | Responsibility | Reading entrance |
+| --- | --- | --- |
+| Primitive Relation | Operation upon asymmetric distinction and relational structural coherence | [Ground, Root and Dependency](#ground-root-and-dependency) |
+| Constitutional architecture | Originating contributions, Genesis, Y's governance, coordinate availability, V's operation, bounded Z and Return | [Genesis and Exodus](#genesis-and-exodus) · [Reality, interface and the rendered world](#reality-interface-and-the-rendered-world) |
+| Epistemology | Attention, experience, truth, warranted knowledge and wisdom | [Reading path](#reading-path) · [Attention · Experience · Truth · Knowledge](papers/attention-experience-truth-knowledge.txt) |
+| Ethics | Non-appropriation, independent permission, freedom, care and the Gift | [Ethics Is Given With Every Move](papers/ethics-is-given-with-every-move.txt) · [Grace, privilege and the Gift](#grace-privilege-and-the-gift) |
+| Mathematics | Admissibility, minimization, recovery, passage and persistence | [Descent — admissible continuation](#descent--admissible-continuation) · [Laboratories 0–10](#laboratories-010) |
+| Consciousness | Rendering, phenomenal knowing and operation without a required governing watcher | [The Illusion of Consciousness](papers/the-illusion-of-consciousness.txt) · [The Hard Problem](papers/the-hard-problem.txt) |
+| Operationalization | AI, cybernetics, governance and independent correction | [Architecture, grammar, operationalization and invariant register](#architecture-grammar-operationalization-and-invariant-register) · [Application](#application) |
+| Historical comparison | Philosophy, mathematics, mythology, religion, literature and spiritual traditions | [Historical assessment and record of the work](#historical-assessment-and-record-of-the-work) · [Religious, mythological and spiritual comparisons](#religious-mythological-and-spiritual-comparisons) |
+| Completion | Minimum sufficiency, release, non-exhaustion and relational play | [Relational Play](papers/relational-play.txt) · [Closing essay and poem](#closing-essay-and-poem) |
+
+**One architecture. Distinct responsibilities. Movement without deficiency.**
+
 ## Book — a standalone entrance
 
 **[Ethics Is Given With Every Move · REV2](papers/ethics-is-given-with-every-move.txt)** — Mads Haugbro, 2026.
