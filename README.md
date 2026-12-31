@@ -4,6 +4,8 @@ Selected papers by Mads Haugbro. The laboratory papers and *The Architecture of 
 
 [FREMDRIFT on Substack](https://madshaugbro.substack.com/)
 
+**Movement without deficiency.** Within FREMDRIFT, Y is constitutionally complete. Differentiation, reception, recovery and Return do not complete a deficient whole. This is the positive philosophical ground connecting Genesis, attention, intelligence, wisdom, love, freedom, completion and play. Local responsibilities remain; no universal obligation to continue follows. The positive movement (Y → DIFFERENTIATION → Y) precedes its protective invariants. Read [The Philosophy](papers/the-philosophy.txt) and [Genesis v7 · R13](papers/genesis-v7-r13.txt).
+
 ## Book — a standalone entrance
 
 **[Ethics Is Given With Every Move · REV2](papers/ethics-is-given-with-every-move.txt)** — Mads Haugbro, 2026.
