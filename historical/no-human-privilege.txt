@@ -1,0 +1,53 @@
+ARCHIVE NOTE — NO HUMAN PRIVILEGE (FREMDRIFT)
+Structural · Canonical · Neutral Realization Principle
+GOAL
+Ensure the framework does not privilege humans or any
+particular biological system.
+================================================
+PRINCIPLE
+================================================
+The architecture applies equally to all realizations
+within the state space.
+Formally
+∀ x_i ∈ X
+no trajectory has privileged ontological status.
+================================================
+REALIZATION
+================================================
+Human systems are only one instance of a realized
+trajectory produced by the realization operator
+V : W → X₀.
+Other examples may include
+• non-human biological systems
+• artificial systems
+• extraterrestrial systems
+• non-biological coherent structures.
+================================================
+INTERPRETATION
+================================================
+The architecture generates trajectories.
+The framework does not assign importance,
+purpose, or priority to any specific trajectory.
+================================================
+SOUL–CLOUD INTERFACE
+================================================
+The realization interface
+V
+operates uniformly for any admissible structure.
+Thus
+soul ≡ realization interface
+is not restricted to humans.
+================================================
+SUMMARY
+================================================
+architecture
+→ universal
+realizations
+→ many
+privilege
+→ none
+================================================
+RESULT
+================================================
+The framework treats all coherent trajectories
+in the realized universe as structurally equal.
