@@ -1,0 +1,475 @@
+FREMDRIFT — WHY R8 SOLVES THE FINITE PANDORA DECISION PROBLEM
+
+LAWFUL RELATIONAL RECOVERY · WINNING BELIEF SETS · EXACT DECIDABILITY
+A standalone mathematical explanation of the R7 → R8 closure
+
+21 NOVEMBER 2026
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+ABSTRACT
+
+R7 identified a distinction between extensional recoverability (the
+information exists in a table of possible observations) and executable
+lawful recovery (a receiver can actually acquire sufficient information
+using experiments lawful at every stage). Its P-OPEN problem asked for a
+characterization of the authorization gap. R8 supplies a complete decision
+procedure for a carefully delimited finite setting: static hidden states,
+deterministic nondestructive experiments, explicit admissibility domains,
+and worst-case adaptive strategies. The solution is a monotone fixed point
+on belief sets. Membership in the fixed point is equivalent to the
+existence of a finite lawful strategy, and the first iteration at which a
+belief enters gives the exact minimum worst-case number of experiments.
+This paper proves the equivalence, gives a terminating algorithm,
+constructs winning and losing witnesses, and specifies precisely which
+broader PANDORA problems remain open.
+
+THESIS
+
+The finite PANDORA decision problem is solved in R8 because the question
+
+“Does there exist a finite, uniformly lawful, adaptive strategy that
+determines the target relational classification from initial belief B?”
+
+has been converted into an effectively computable predicate
+
+B ∈ W_∞,
+
+and R8 proves both directions of the equivalence. The result is not merely
+a necessary condition, a possible strategy, or an example: it is a complete
+characterization within its stated model.
+
+I. WHAT THE ORIGINAL PROBLEM ACTUALLY WAS
+
+R7's PANDORA laboratory distinguishes:
+(1) a target relation or classification from the identity of its carrier;
+(2) hypothetical information from lawfully accessible information;
+(3) an admissible first experiment from a complete adaptive strategy;
+(4) recoverability from the obligation to perform recovery.
+
+Its authorization-gap example used hidden states x and y with identical
+initial observations and incompatible experiment permissions. A
+counterfactual table of all possible outcomes might distinguish the states,
+while no action is lawful for both candidates. Thus extensional
+identifiability need not entail executable lawful recovery.
+
+R7 Definition 31 named the authorization gap and P-OPEN asked for a
+characterization of finite belief-state cases and minimal additional lawful
+receiver capability. That formulation contains two separable tasks:
+
+DECISION: For a fully specified finite receiver, is lawful recovery
+possible?
+OPTIMIZATION: If not, what minimally authorized extension would make it
+possible?
+
+R8 settles DECISION for its static deterministic nondestructive model. It
+does not, by the same proof, solve every optimization variant or the
+dynamic and local-to-global extensions.
+
+II. EXACT MATHEMATICAL MODEL
+
+Definition 1 (finite lawful experimental system).
+Let X be a nonempty finite set of hidden states and let q:X→Q be a target
+classification. Let A be a finite set of experiments. Each a∈A is specified
+by:
+
+D_a ⊆ X lawful domain;
+o_a:D_a→Y_a deterministic observation.
+
+The receiver does not know the actual x∈X. Its current information is a
+nonempty belief B⊆X. An experiment a is uniformly lawful at B exactly when
+
+B ⊆ D_a. (1)
+
+If a is run and outcome y is observed, the posterior belief is
+
+B_{a,y} = {x∈B : o_a(x)=y}. (2)
+
+Only nonempty posterior beliefs count as possible outcomes. The hidden
+state is unchanged by experimentation. A strategy is a finite rooted
+decision tree whose internal nodes choose experiments based on prior
+outcomes, and whose leaves identify q correctly for every hidden state
+still compatible with the observations.
+
+Definition 2 (successful leaf).
+A belief B is terminally successful if q is constant on B:
+
+∀x,x'∈B, q(x)=q(x'). (3)
+
+Notice that a successful leaf need not identify x. It need only identify
+the specified relational target.
+
+Definition 3 (worst-case depth).
+The depth of a strategy is the maximum number of experiments along any
+possible root-to-leaf path. Define d_q(B) as the minimum depth of any
+successful lawful strategy, or ∞ if no finite lawful strategy exists.
+
+These hypotheses are part of the theorem. They cannot be silently discarded
+when interpreting the result.
+
+III. THE WINNING-BELIEF CONSTRUCTION
+
+Define W_0 as the family of nonempty beliefs satisfying (3). Recursively
+define
+
+W_{k+1} = W_k ∪
+{ B⊆X, B≠∅ :
+∃a∈A [ B⊆D_a
+∧ ∀y (B_{a,y}≠∅ ⇒ B_{a,y}∈W_k) ] }. (4)
+
+Set
+
+W_∞ = ⋃_{k≥0} W_k. (5)
+
+The recursion has an exact game-theoretic reading:
+
+∃a — the receiver may choose one uniformly lawful experiment;
+∀y — every possible outcome must admit a winning continuation.
+
+This ∃/∀ structure is the decisive feature. A receiver cannot count on a
+favorable observation, and cannot use an experiment merely because it would
+be lawful in one hidden state. Lawfulness is checked against the entire
+current belief.
+
+IV. MAIN THEOREM — EXACT LAWFUL RELATIONAL RECOVERY
+
+Theorem 1 (R8-P).
+For every nonempty B⊆X and every integer k≥0,
+
+B∈W_k
+⇔
+there exists a lawful adaptive strategy that determines q
+from B in at most k experiments. (6)
+
+PROOF.
+
+Base case k=0.
+No experiment is available. The receiver can correctly announce q for every
+x∈B if and only if q is constant on B, exactly the definition of W_0.
+
+Inductive step.
+Assume (6) holds for k.
+
+Forward direction: If B∈W_{k+1}, either B∈W_k, in which case the inductive
+hypothesis already supplies a depth-k strategy, or there is an experiment a
+lawful at B such that every nonempty outcome belief B_{a,y} belongs to W_k.
+Perform a first. For each observed y, follow the depth-k strategy supplied
+by the inductive hypothesis for B_{a,y}. This constructs a lawful strategy
+of depth at most k+1.
+
+Reverse direction: Suppose a lawful strategy succeeds from B in at most k+1
+experiments. If it stops immediately, B∈W_0⊆W_{k+1}. Otherwise let a be its
+first experiment. Because the strategy is lawful, B⊆D_a. Every possible
+outcome y leads to a successful continuation of depth at most k from
+B_{a,y}. By the inductive hypothesis, each such posterior belongs to W_k.
+Therefore B meets the admission condition in (4), hence B∈W_{k+1}.
+
+The two directions complete the induction. QED.
+
+Corollary 1 (exact decision).
+There exists a finite lawful strategy from B if and only if B∈W_∞.
+
+Corollary 2 (exact minimum depth).
+If B∈W_∞, then
+
+d_q(B) = min{k≥0 : B∈W_k}. (7)
+
+This is an exact depth, not merely an upper estimate.
+
+V. WHY THE DECISION PROCEDURE TERMINATES
+
+There are precisely 2^{|X|}−1 nonempty beliefs. The family W_k increases
+monotonically. At every nonterminal iteration that changes the family, at
+least one new belief is added. Therefore a fixed point is reached after
+finitely many rounds; 2^{|X|}−1 is a safe coarse bound on strict
+enlargement rounds and on finite winning depth.
+
+Algorithm 1 (backward lawful recovery):
+
+INPUT: finite X, q, finite experiment family (D_a,o_a), initial B0.
+W := { nonempty B⊆X : q is constant on B }
+depth[B] := 0 for B∈W
+
+repeat
+added := ∅
+for each nonempty B⊆X not in W:
+for each a with B⊆D_a:
+if every nonempty B_{a,y} lies in W:
+added := added ∪ {B}
+witness[B] := a
+depth[B] := 1 + max_y depth[B_{a,y}]
+break
+W := W ∪ added
+until added is empty
+
+OUTPUT:
+if B0∈W: YES; depth[B0]; strategy reconstructed from witness
+else: NO; B0 lies outside the greatest reachable winning region
+
+For exact minimum depth, the algorithm must add beliefs in synchronized
+rounds (using the prior W, not newly added beliefs within the same round),
+as written. Witness selection at the first qualifying round gives an
+optimal worst-case depth. Complexity may be exponential in |X| because
+beliefs are subsets; decidability is not a claim of computational
+efficiency.
+
+A NO answer is also rigorous: the fixed point has stabilized, and no finite
+lawful strategy can succeed, by Theorem 1.
+
+VI. CONSTRUCTIVE WITNESS — ADAPTIVE RECOVERY IS POSSIBLE
+
+Let X={1,2,3,4} with
+
+q(1)=q(2)=A, q(3)=q(4)=B.
+
+Experiment a is lawful on all of X and reports:
+left on {1,3},
+right on {2,4}.
+
+Experiment b is lawful only on {1,3} and distinguishes 1 from 3.
+Experiment c is lawful only on {2,4} and distinguishes 2 from 4.
+
+At the initial belief X, neither b nor c is uniformly lawful. Experiment a
+is lawful but does not yet determine q. After outcome left, belief becomes
+{1,3}, and b is lawful and determines q. After outcome right, belief
+becomes {2,4}, and c is lawful and determines q.
+
+Thus X∈W_2 but X∉W_1, so
+
+d_q(X)=2. (8)
+
+There is no single fixed second experiment lawful across both branches. The
+successful strategy must adapt to the first outcome. This example
+establishes why a search for one universally valid experiment sequence is
+weaker than the actual decision problem.
+
+VII. CONSTRUCTIVE OBSTRUCTION — HYPOTHETICAL DATA IS NOT LAWFUL DATA
+
+Delete experiment c, leaving a and b unchanged. After a produces right, the
+receiver's belief is {2,4}. These states have different q-values.
+Experiment b is not lawful there; experiment a gives the same right outcome
+for both and cannot improve the belief. No finite lawful continuation can
+resolve q on this branch.
+
+Therefore
+
+X∉W_∞. (9)
+
+The missing c outcome could be written in a counterfactual table, but a
+table of inaccessible observations is not an executable experiment. This is
+the authorization gap in operational form.
+
+VIII. RELATIONAL RECOVERY DOES NOT REQUIRE CARRIER IDENTITY
+
+Extend the winning example to
+
+X' = X×{0,1},
+q'(x,z)=q(x).
+
+Lift every experiment so its domain and outcome depend only on x. The same
+adaptive strategy recovers q' in two rounds, but no experiment can
+distinguish (x,0) from (x,1). Therefore the hidden coordinate z is never
+recoverable.
+
+Hence
+
+lawful recovery of q'
+⇏
+identification of the complete hidden state. (10)
+
+This is the precise Kayla I connection: the target relational
+classification can be recovered while an aspect of the original carrier
+remains irretrievable.
+
+IX. THE R7 → R8 LOGICAL CLOSURE
+
+R7 established:
+
+EXTENSIONAL ACCESS ≠ EXECUTABLE LAWFUL ACCESS.
+
+Its obstruction example showed that the distinction matters. It did not
+provide a necessary-and-sufficient criterion for all finite beliefs in a
+specified lawful experiment system.
+
+R8 adds:
+
+EXECUTABLE LAWFUL RECOVERY ⇔ MEMBERSHIP IN W_∞. (11)
+
+That equivalence supplies:
+
+• completeness: every successful strategy is recognized;
+• soundness: every recognized winning belief has a constructive strategy;
+• termination: finite backward iteration reaches a fixed point;
+• optimal depth: the first winning layer gives minimum worst-case rounds;
+• negative certificates: beliefs outside the fixed point are unwinnable.
+
+The exact logical advance is from a counterexample and open
+characterization to a theorem plus an algorithm.
+
+X. WHY THE OTHER R8 RESULTS MATTER — AND WHAT THEY DO NOT PROVE
+
+R8-F1 (survivor factorization) asks whether a target Q can be reconstructed
+from a fixed observation O:
+
+Q = q̄∘O ⇔ ~_O ⊆ ~_Q. (12)
+
+That is an informational sufficiency criterion. It does not determine
+whether a lawful receiver can obtain the required observations.
+
+R8-F4 (linear measurement completion) determines the minimum number of
+freely selectable scalar linear measurements required to reconstruct a
+linear target:
+
+k_min = rank(Q|_{ker O}). (13)
+
+That is an unrestricted algebraic minimum. It does not guarantee that any
+physically available or authorized experiment realizes those measurements.
+Nor is the number of scalar measurements automatically the same as the
+worst-case number of adaptive experiment rounds.
+
+R8-P supplies the missing executable criterion once the permitted
+experiments and their outcome functions are specified. Thus the three
+results are complementary:
+
+FACTORIZATION: What information would suffice?
+COMPLETION: How much unrestricted extra linear information is needed?
+PANDORA FIXPOINT: Can the receiver obtain the target lawfully, adaptively?
+
+None of these equations alone supplies constitutional permission. In R8-P,
+lawful domains D_a are inputs to the mathematical model, not outputs
+inferred from the desired result.
+
+XI. KAYLA II — NECESSITY IS RECEIVER-RELATIVE, NOT UNIVERSAL
+
+For a specified belief B and lawful experiment family:
+
+B∈W_0 no experiment is needed;
+B∈W_k\W_{k−1} k is the minimum worst-case depth;
+B∉W_∞ no finite lawful strategy exists.
+
+The theorem can establish that some further experiment is necessary to meet
+a chosen recovery goal, or that every successful strategy requires at least
+k rounds in the worst case. It does not establish that the receiver is
+obliged to pursue the goal, or that any particular unauthorized experiment
+becomes permitted.
+
+Formally,
+
+necessary for a conditional recovery objective
+≠
+constitutionally compulsory continuation. (14)
+
+This preserves Kayla Second as NECESSITY, theorem four of six, without
+manufacturing a seventh constitutional theorem or equating the finite
+mathematical receiver with Y, V, Z or Rose.
+
+XII. PRECISE LIMIT OF THE SOLUTION
+
+The result settles the finite PANDORA DECISION problem only under the
+stated hypotheses:
+
+• finite hidden-state set X;
+• finite explicitly given experiment family A;
+• deterministic outcomes;
+• nondestructive experiments (hidden x remains fixed);
+• known lawful domains D_a;
+• belief-uniform lawfulness B⊆D_a;
+• finite adaptive strategies with worst-case success;
+• target classification q:X→Q.
+
+It does NOT, by itself, settle:
+
+(a) systems where experiments change the hidden state or permissions;
+(b) stochastic or noisy experiments and probabilistic success thresholds;
+(c) infinite-state or infinite-action systems;
+(d) r-ary relational tests without a specified joint state and permission
+model;
+(e) whether local lawful strategies glue to a global strategy;
+(f) minimal-cost changes to sensors, permissions or receiver capabilities;
+(g) the external legal, ethical or constitutional legitimacy of D_a;
+(h) physical instantiation of FREMDRIFT or a new fundamental law.
+
+In particular, R8's joint lawful-capability optimization and
+local-to-global gluing problems remain open research targets. Calling the
+finite decision problem solved must not be inflated into claiming those
+extensions solved.
+
+XIII. THE DECISIVE DISTINCTION
+
+A decision problem is not solved merely because a possible solution has
+been exhibited. It is solved when an effective procedure determines YES or
+NO for every instance in its declared domain, and when the procedure is
+proved correct.
+
+R8 meets that standard for the finite lawful experimental model:
+
+INSTANCE:
+(X, q, {(D_a,o_a)}_{a∈A}, B0)
+
+QUESTION:
+Does a finite uniformly lawful adaptive recovery strategy exist?
+
+DECISION:
+YES iff B0∈W_∞; otherwise NO.
+
+PROOF:
+Theorem 1, both directions, by induction.
+
+TERMINATION:
+Finitely many belief subsets; monotone stabilization.
+
+WITNESS:
+A successful decision tree for YES; fixed-point exclusion for NO.
+
+OPTIMALITY:
+d_q(B0)=min{k:B0∈W_k} when finite.
+
+That is the exact sense in which R8 solves the PANDORA decision problem.
+
+XIV. SOURCE AND STATUS REGISTER
+
+Primary mathematical source:
+PANDORA — LAWFUL RELATIONAL RECOVERY
+20 November 2026.
+Finite winning-belief theorem, adaptive-passage example,
+impossibility example, doubled-state relational recovery,
+minimum-depth criterion, and stated research limits.
+
+Preceding problem formulation:
+PANDORA — RELATION RECOVERY THROUGH CONTINUATION
+20 November 2026.
+Relational survivors, continuation signatures, extensional
+versus executable identifiability, and authorization-gap question.
+
+Consolidated formalization:
+FREMDRIFT — KAYLA I & II
+THE CARRIER–SURVIVOR THEOREM
+THE NECESSARY-RENDERING LIMIT
+R8, 21 November 2026.
+Especially R7 Definitions 25–31 and P-OPEN,
+R8 Definition 32, Theorem R8-P, Corollary R8-P1,
+Examples R8-P2/P3, Proposition R8-P4,
+R8-F1/F4, and open problems R8-J2/J3.
+
+Novelty status:
+The fixed-point construction is closely related to established
+AND/OR planning, contingent decision trees, partial-observation
+games and automata testing. The claim of “solution” here concerns
+a precisely specified finite decision problem, not priority over
+those existing mathematical techniques.
+
+FINAL RESULT
+
+PANDORA'S FINITE LAWFUL-RECOVERY QUESTION HAS A COMPLETE ANSWER.
+
+LAWFUL RECOVERY EXISTS EXACTLY ON THE WINNING-BELIEF FIXED POINT.
+
+THE FIXED POINT IS COMPUTABLE, ITS WITNESSES ARE CONSTRUCTIVE,
+AND ITS FIRST WINNING LAYER GIVES EXACT WORST-CASE RECOVERY DEPTH.
+
+RELATIONAL RECOVERY DOES NOT REQUIRE COMPLETE STATE IDENTITY.
+
+HYPOTHETICALLY DISTINGUISHING DATA DOES NOT REPLACE LAWFUL ACCESS.
+
+THE DYNAMIC, OPTIMIZATION AND LOCAL-TO-GLOBAL PROBLEMS REMAIN OPEN.
+
+END — STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN.
