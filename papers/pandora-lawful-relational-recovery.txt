@@ -1,0 +1,131 @@
+PANDORA — LAWFUL RELATIONAL RECOVERY
+A finite operational theorem and a sharp admissibility obstruction
+20 November 2026
+
+STATUS: proved finite-model characterization; no claim of original
+mathematical priority or new physics.
+
+1. SOURCE ARCHITECTURE
+The relation is primary at the stated structural scope; a carrier,
+property, rendering, receiver and relation are not identical. Distinguish
+possibility, admissibility, authorization, observation, recoverability and
+execution. A relational survivor need not reconstruct its original carrier.
+The mathematics below is a typed operational realization, not an
+identification of these architectural distinctions with one universal
+mechanism.
+
+2. MODEL
+Let X be a nonempty finite hidden-state set. Let q:X -> Q specify the
+target relational classification. The receiver holds a nonempty belief set
+B subset X. An experiment a consists of a domain D_a subset X and an
+outcome function o_a:D_a -> Y_a. It is safe at B iff B subset D_a. For each
+realized outcome y, B_{a,y}={x in B:o_a(x)=y}. Experiments here are
+nondestructive: hidden x does not change. An adaptive strategy chooses safe
+experiments based on observed outcomes. It succeeds in k rounds if every
+possible hidden x produces a terminal belief set on which q is constant.
+This is a robust, worst-case criterion.
+
+3. THEOREM (LAWFUL RELATIONAL RECOVERY)
+Define W_0 as the nonempty subsets B on which q is constant. Define
+recursively W_{k+1}=W_k union {B: there exists a with B subset D_a and
+every nonempty B_{a,y} belongs to W_k}. Then B belongs to W_k if and only
+if a safe adaptive strategy determines q(x) in at most k experiments for
+every x in B.
+Proof: By induction on k. At k=0, no experiment is needed iff q is
+constant. For k+1, the first safe experiment must be admissible for every
+still-possible state; each possible outcome leads to a smaller or equal
+belief B_{a,y}, on which a depth-k strategy must succeed. Conversely a
+qualifying first experiment and the depth-k continuation strategies form a
+safe adaptive strategy. QED.
+
+For a finite X, define W_infty=union_k W_k. If B is recoverable, it is in
+W_infty. The least k with B in W_k is the exact worst-case recovery depth
+d_q(B). Because W_k increases among at most 2^{|X|}-1 nonempty beliefs, it
+stabilizes after at most 2^{|X|}-1 strict iterations. Thus recovery and its
+minimum depth are decidable for explicitly given finite X and finite
+experiment family. A coarse upper bound on finite winning depth is
+2^{|X|}-1.
+
+4. EXPLICIT ADAPTIVE-PASSAGE EXAMPLE
+Take X={1,2,3,4}, target q(1)=q(2)=A and q(3)=q(4)=B. Experiment a is
+admissible on all X and outputs left for {1,3}, right for {2,4}. Experiment
+b is admissible only on {1,3} and distinguishes 1 from 3. Experiment c is
+admissible only on {2,4} and distinguishes 2 from 4.
+At initial belief X, only a is safe. Its output does not determine q. After
+left, b becomes safe and determines q; after right, c becomes safe and
+determines q. Hence d_q(X)=2. Neither b nor c is initially safe, and there
+is no fixed two-experiment sequence safe for all states; an adaptive
+strategy is essential. This models an admissibility boundary that changes
+with what the receiver has lawfully learned, without claiming that the
+hidden physical state itself changed.
+
+5. IMPOSSIBILITY WITHOUT LOSS OF HYPOTHETICAL INFORMATION
+Delete c. The receiver still has the same initial observation and the same
+experiment a. On right, belief {2,4} remains and q differs, while no safe
+discriminating experiment exists. Hence X is not in W_infty. A table of
+hypothetical outcomes of inadmissible tests would not cure this
+obstruction. Information that would distinguish a state if illegally
+accessed is not information the receiver can lawfully recover.
+
+6. RELATIONAL SURVIVOR WITHOUT OBJECT RECOVERY
+In the full example, q is always recovered after two steps, but neither 1
+versus 2 nor 3 versus 4 is the target. The strategy does happen to identify
+the state in this four-state construction because a and b/c together
+distinguish all four. To demonstrate genuinely relational recovery without
+identity recovery, replace X with X x {0,1}, let q(x,z)=q(x), and let all
+experiments depend only on x. The procedure recovers q exactly but can
+never recover z. Thus the relational classification survives and full
+identity does not.
+
+7. A SHARP NECESSITY RESULT
+If B contains x,x' with q(x) != q(x') and every safe experiment a at B has
+o_a(x)=o_a(x'), then no successful strategy can begin by separating these
+two through a single experiment. This alone does not establish
+impossibility, because a first experiment may separate other candidates and
+thereby unlock new tests. The W_infty fixed point supplies the complete
+criterion. A terminal belief B outside W_infty is an operational
+obstruction, not evidence that q is nonexistent.
+
+8. MINIMUM RECOVERY DEPTH AS A RECEIVER-RELATIVE THRESHOLD
+The number d_q(B) depends on target relation q, receiver's available
+experiment family, admissibility domains and the initial belief. Adding
+safe experiments cannot increase minimum recovery depth; removing
+experiments cannot decrease it. These are order-theoretic consequences of
+the recursion. This is a precise analogue of a receiver-specific recovery
+threshold, not a universal physical MDC constant.
+
+9. LIMITS AND NEXT MATHEMATICAL TARGET
+The current model uses static hidden states, deterministic observations,
+and epistemically changing safe domains. To represent transformations that
+change admissibility itself, extend to state transitions x --a/y--> x' with
+action-dependent safety, then study safety games with partial observation.
+To represent global coherence of local survivors, combine the winning
+belief structure with a presheaf of local relational assignments, and ask
+whether locally winning strategies glue to one globally executable
+strategy. Neither extension is established by the present theorem.
+
+10. PRIOR-ART POSITION
+The fixed-point proof is closely related to standard AND/OR planning,
+contingent decision trees, partial-observation games, and automata testing.
+Dynamic epistemic logic already distinguishes action executability and
+observational equivalence. Sheaf-theoretic contextuality already treats
+global-section obstructions. The originality target is a substantive
+interaction between changing admissibility, lawful strategy gluing, and
+relation-relative recovery—not renaming these results.
+Sources for comparison: Stanford Encyclopedia of Philosophy, Dynamic
+Epistemic Logic, Appendix G (
+https://plato.stanford.edu/archives/spr2026/entries/dynamic-epistemic/appendix-G-EAL.html);
+Abramsky & Brandenburger, The Sheaf-Theoretic Structure of Non-Locality and
+Contextuality (https://arxiv.org/abs/1102.0264).
+
+11. VERDICT
+We have a complete finite theorem, constructive decision procedure, exact
+minimum-depth definition, a concrete adaptive-passsage example, and a
+rigorous nonrecoverability example. We do not yet have a new general
+theorem of mathematical priority or a new physical law. The next
+make-or-break problem is whether locally lawful relational recovery
+strategies admit a globally lawful strategy under changing admissibility,
+and whether its obstruction is genuinely stronger than known contextuality
+and imperfect-information game obstructions.
+
+END — STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN.
