@@ -1,0 +1,96 @@
+PANDORA — RELATION RECOVERY THROUGH CONTINUATION
+Research construction | 20 November 2026
+
+STATUS: Rigorous finite-state results; no claim of novelty against automata
+learning, active diagnosis, or Myhill–Nerode theory.
+
+1. THE QUESTION
+An observation map may erase a relation on hidden states even while future
+controlled experiments recover it. We distinguish state rendering, future
+experiment, recoverability, and admissibility.
+
+2. SETUP
+Let X be a finite set of hidden states, U a finite input alphabet, Y a
+finite output alphabet, delta:X×U→X deterministic, and o:X→Y. For an input
+word w=u_1...u_k, let h_w(x) be the complete output trace starting at x and
+following w (including the initial observation). For a family W of
+experiments, define x ≡_W x' iff h_w(x)=h_w(x') for all w∈W.
+Let R⊆X^r be an r-ary relation. Say R is recoverable by W if its truth
+value is constant on each product of ≡_W equivalence classes. Equivalently,
+there is a function rho on observable signatures such that
+R(x_1,...,x_r)=rho(sig_W(x_1),...,sig_W(x_r)).
+
+3. EXACT RELATIONAL RECOVERY THEOREM
+R is recoverable by W iff for every tuple x and x' with x_i ≡_W x'_i for
+all i, R(x)=R(x').
+Proof: Necessity follows from equal signatures. For sufficiency, define rho
+on signature tuples by selecting representatives; the condition makes the
+value independent of representatives. QED.
+
+4. FINITE MINIMUM EXPERIMENT HORIZON
+Define ≡_k by equality of all output traces under all input words of length
+at most k. These equivalence relations refine monotonically. Since X is
+finite, refinement stabilizes by at most |X|-1 strict refinement rounds
+(possibly earlier). If R is recoverable by some finite experiment family,
+it is recoverable by experiments of length at most |X|-1. If R is not
+constant on the final observational-equivalence classes, no finite
+experiment can recover it. This is the standard partition-refinement
+phenomenon.
+Define d_R = min{k≥0: R is constant on products of ≡_k classes}, with
+infinity if no such k exists. This is a receiver- and
+experiment-class-dependent relational recovery depth, not a universal
+physical constant.
+
+5. EXPLICIT EXAMPLE: RELATION ERASED NOW, RECOVERED LATER
+Take X={a,b,c,d}; initial observation o(x)=0 for all x. One input u
+transitions a→A, b→B, c→A, d→B, where A and B are absorbing terminal states
+with outputs o(A)=0 and o(B)=1. Define binary relation R(x,x') iff both are
+in the same class {a,c} or {b,d}. The present observation cannot recover R:
+all four states look identical. One input u reveals the class, so d_R=1.
+The original identity is not recovered: a and c remain observationally
+equivalent, as do b and d. Thus relational recovery can be strictly weaker
+than state reconstruction.
+
+6. CONTINUATION-CARRIER INVARIANCE
+If a transformation f maps the original states to a new realization with a
+matching controlled output-trace signature (possibly after a declared
+relabeling of inputs and outputs), then every relation that factors through
+those signatures is recoverable in the new realization. The carrier need
+not persist. This is an immediate factorization result, not an independent
+new physical law.
+
+7. ADMISSIBILITY IS A DIFFERENT TYPE
+If some input words are forbidden at some states, experiment signatures
+must include admissibility status as well as output traces. Two states can
+agree on every permitted common trace but differ in whether an action is
+allowed. Recovery of admissibility requires queries or witnesses that
+expose permitted continuations; it cannot be inferred from output equality
+alone. An experiment that is illegal at one state cannot be assumed
+executable there. Thus an operational receiver must specify its permitted
+experimental protocol.
+
+8. THE STRONGER OBSTRUCTION
+A relation may be mathematically recoverable from a collection of
+counterfactual experiments without any single adaptive experiment being
+legally executable from all states. This separates extensional
+identifiability (the full table of possible responses) from executable
+identification (one lawful decision tree). A valid executable strategy
+requires that each chosen action be admissible for every hidden state still
+consistent with observations. This distinction can be studied via a finite
+belief-state game.
+
+9. LIMITS
+These results use known finite-state system identification and automata
+partition refinement. The construction does not prove novel mathematics,
+physical dimensional emergence, or that FREMDRIFT is a physical mechanism.
+It does supply a type-clean candidate for the user's question: the survivor
+can be an observable relational dependency of lawful continuations rather
+than a surviving state, numerical constant, or original carrier.
+
+10. RESEARCH FRONTIER
+Seek a theorem in which the lawful-experiment restriction creates an
+irreducible gap between relational identifiability and executable
+recoverability, and characterize the smallest additional authorization or
+receiver capability that closes the gap. Compare against active automata
+learning, epistemic planning, supervisory control and imperfect-information
+games before claiming originality.
