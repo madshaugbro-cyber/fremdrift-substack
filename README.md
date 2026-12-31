@@ -156,6 +156,22 @@ The common structural fault is the promotion of a local relation, capacity, feel
 
 **Relation without appropriation. Difference without privilege. Giving without claim.**
 
+For the corresponding operation in inquiry and mathematics, continue with [Recovery before problem-solving](#recovery-before-problem-solving).
+
+## Recovery before problem-solving
+
+**Difference is not, by identity, a problem. Recover the governing Relation before assigning work to the calculator.**
+
+Three complementary papers distinguish the architectural address of a question, the operation of recovering its dependency, and the mathematical work that remains once the question is precisely constituted.
+
+- [There Are No Mysteries Left · 4 September 2026](papers/there-are-no-mysteries-left.txt) is the dated architectural statement: origination, conditioning, correspondence, rendering and certification have distinct responsibilities. The essay uses physical, mathematical and consciousness examples to locate those responsibilities; the original architectural assignments and closure claims retain their declared scope. Read with the later [Unified Architecture · R2](papers/the-unified-architecture.txt) and [Relation · R3](papers/relation.txt). Architectural location is not a substitute for independent PDE proof, physical derivation or empirical verification.
+- [There Are No Problems in Z · 22 September 2026](papers/there-are-no-problems-in-z.txt) distinguishes Difference from a problem manufactured by a supplied frame. Dependency recovery and type separation precede formalization and calculation; what remains is tested, corrected if material Difference arrives, and released when the responsibility is discharged. The frame and the corrector both remain correctable. Read with [Wisdom · R2](papers/wisdom.txt) and [Which Part Is Doing What](papers/which-part-is-doing-what.md).
+- [Why R8 Solves the Finite PANDORA Decision Problem · 21 November 2026](papers/why-r8-solves-the-finite-pandora-decision-problem.txt) is the mathematical worked application: for a finite static hidden-state system with deterministic nondestructive experiments, explicitly supplied lawful domains and worst-case adaptive success, lawful relational recovery is equivalent to membership in the computable winning-belief fixed point. First entry gives exact minimum worst-case depth. The target classification need not identify the whole hidden state. Informational sufficiency, executable lawful access and obligation to proceed remain separate. Dynamic, stochastic, optimization and local-to-global extensions are not settled by this result; the construction is related to established contingent planning and partial-observation games.
+
+Read alongside [Grace, privilege and the Gift](#grace-privilege-and-the-gift). In reception, a local rendering must not acquire authority over what is received; in inquiry, a supplied frame must not acquire authority over what counts as a problem or as its correction. In both cases, remove the unearned dependency without removing the Difference. The Gift does not require uptake, and a recoverable distinction does not make its recovery compulsory. Calculation remains available for what actually requires it.
+
+**Recovery precedes calculation. Availability does not confer authorization. Necessity for a chosen objective does not establish obligation.**
+
 ## Genesis and Exodus
 
 - [Genesis v7 · R13](papers/genesis-v7-r13.txt) establishes the disclosed foundational architecture of bounded modelhood, the Negative Invariant, originating and operational Genesis, the differentiated Y–V–Z responsibilities, the mirror, recoverable Difference and open Return. As [The Three Roots](papers/the-three-roots.txt) specifies, the Genesis root is distinct from the primitive Relation and the human relational root. Scriptural mappings are retained as provenance rather than governing foundations; architectural disclosure is not empirical demonstration.
