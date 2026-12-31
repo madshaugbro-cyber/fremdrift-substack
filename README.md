@@ -172,6 +172,25 @@ Read alongside [Grace, privilege and the Gift](#grace-privilege-and-the-gift). I
 
 **Recovery precedes calculation. Availability does not confer authorization. Necessity for a chosen objective does not establish obligation.**
 
+For the primary mathematical sources and the consolidated formalization, continue with [PANDORA — lawful relational recovery](#pandora--lawful-relational-recovery).
+
+## PANDORA — lawful relational recovery
+
+The mathematical companion to [Recovery before problem-solving](#recovery-before-problem-solving) and [Grace, privilege and the Gift](#grace-privilege-and-the-gift). PANDORA separates recovery of a relational target from reconstruction of its carrier, and information that could distinguish states from information a receiver can lawfully acquire.
+
+Read in mathematical dependency order:
+
+1. [PANDORA — Relation Recovery Through Continuation · 20 November 2026](papers/pandora-relation-recovery-through-continuation.txt) — the finite continuation-signature construction: a relational predicate is recoverable exactly when it factors through the observable signatures. It separates hypothetical identifiability from executable lawful access and poses the authorization-gap problem.
+2. [PANDORA — Lawful Relational Recovery · 20 November 2026](papers/pandora-lawful-relational-recovery.txt) — the finite static receiver model, uniformly lawful experiments and the winning-belief fixed point. The theorem gives constructive winning and losing witnesses, exact minimum worst-case adaptive depth, and relational recovery without complete state identity.
+3. [Kayla I & II — The Carrier–Survivor Theorem and the Necessary-Rendering Limit · R8 · 21 November 2026](papers/kayla-i-and-ii-r8.txt) — the complete consolidated mathematical formalization, retaining the R7 core and adding the R8 amendments. Read Definition 32, Theorem R8-P, the companion factorization and unrestricted linear-measurement completion results (R8-F1 and R8-F4), and the open joint research problems. Release and Necessity retain their distinct constitutional responsibilities.
+4. [Why R8 Solves the Finite PANDORA Decision Problem · 21 November 2026](papers/why-r8-solves-the-finite-pandora-decision-problem.txt) — the standalone proof and explanation of the R7-to-R8 closure, including soundness, completeness, termination and optimal worst-case experiment depth.
+
+For a finite hidden-state set, deterministic nondestructive experiments with specified lawful domains, and worst-case adaptive recovery, the winning-belief fixed point decides exactly whether a lawful strategy exists. The lawful domains are inputs, not inferred permissions. Dynamic and stochastic systems, joint lawful-capability optimization and local-to-global gluing remain open at the stated scope.
+
+**What information would suffice? Can it be lawfully obtained? What operation is necessary for the chosen target? Is that operation owed?**
+
+These are separate questions. Recovery need not identify or possess the carrier; capability does not establish permission, and necessary effort for a chosen objective does not establish compulsory continuation. PANDORA's finite theorem is a conditional mathematical result, not a claim of priority over established automata testing, contingent planning or partial-observation game theory.
+
 ## Genesis and Exodus
 
 - [Genesis v7 · R13](papers/genesis-v7-r13.txt) establishes the disclosed foundational architecture of bounded modelhood, the Negative Invariant, originating and operational Genesis, the differentiated Y–V–Z responsibilities, the mirror, recoverable Difference and open Return. As [The Three Roots](papers/the-three-roots.txt) specifies, the Genesis root is distinct from the primitive Relation and the human relational root. Scriptural mappings are retained as provenance rather than governing foundations; architectural disclosure is not empirical demonstration.
