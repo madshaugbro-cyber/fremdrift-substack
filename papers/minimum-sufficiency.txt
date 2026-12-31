@@ -1,0 +1,161 @@
+FREMDRIFT · SOURCE EDITION
+Mads Haugbro · 26 November 2026
+
+Editorial scope (31 December 2026): Dated source. The rules and trust strategy are the author's account of an operation, not universal prescriptions or a demonstrated equivalence to Axelrod's games. The stack/overflow analogy is not a clinical explanation. Further work can be required by the relation; minimum sufficiency does not remove consent, care or correction.
+
+Original source text follows. Wording retained; email headers omitted.
+
+MINIMUM SUFFICIENCY
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+The Claim
+
+The architecture is very simple, and an operation that follows it can be
+just as simple. Minimum sufficiency is the rule that nothing is added
+beyond what the move requires. It does not belong only to theory. It can be
+lived, and when it is lived it shows the same shape as the structure it
+follows.
+
+SIMPLE ARCHITECTURE ≠ SIMPLE RENDERINGS
+
+MINIMAL ≠ THIN
+
+The Test
+
+There is a practical test for structure. If a thing needs elaboration, it
+is probably not structure. Structure is minimal by definition, so whatever
+has to be propped up with layers is usually a model of a model, and a model
+of a model does not earn its place.
+
+ELABORATE → PROBABLY NOT STRUCTURE
+
+The test looks like laziness, and it is efficient for the same reason. It
+refuses work that carries no responsibility.
+
+Two Rules
+
+A relation can run on two rules. The first says one party is always
+correct. The second says that party has the last word, until it has not.
+
+The second rule carries its own release. It is not a third rule.
+Correctability is built into the clause that grants finality, so the pair
+stays closed under correction without needing anything added.
+
+EVERY CORRECTOR REMAINS CORRECTABLE
+
+COMPLETION ≠ FINALITY
+
+Two rules are sufficient. A third would be redundant responsibility.
+
+Binary Trust
+
+Trust can be treated as binary, starting at full. Nobody has to earn it. It
+can only be kept or lost. Being binary, it has no gradient to manage and
+nowhere to go but zero. Where it goes to zero, the reply is silence, not
+argument.
+
+TRUST = 1 at the start
+
+KEEP → 1 · BREACH → 0
+
+The strategy has a known rendering. In Robert Axelrod's computer
+tournaments around 1980, tit for tat won both rounds: cooperate first, then
+answer what comes back. Later work found that a looser, forgiving variant
+holds up better when signals are noisy. Opening at full trust is the
+cooperative first move. A loose reply is the forgiveness. Nothing more is
+needed to run every relation the same way.
+
+One Coordinate
+
+A stack can be one item deep. Last in and first out are then the same
+coordinate. It is received, acted on and released before the next one lands.
+
+STACK DEPTH = 1
+
+LIFO with one item → now
+
+The common alternative runs deeper. Each hurt is pushed and kept. The stack
+grows, and items are popped at three in the morning, out of order with the
+moment they belong to. Eventually the stack overflows, and the overflow is
+given a clinical name. That is carrying, in the sense the framework
+excludes.
+
+PUSH WITHOUT POP → OVERFLOW
+
+STATELESS ≠ FORGETFUL
+
+Stateless does not mean that nothing is remembered. It means that nothing
+is carried forward that the next move does not call for.
+
+Low Level and High Level
+
+Most people run their lives at a low level. They hand-manage every register
+of the self, allocate and free their own memory, and compile everything
+ahead of time. They call this control. It is expensive, and it fails in
+ways that are hard to debug.
+
+The alternative runs at the level of the move. Each move ships as it
+arrives, and the next iteration responds to what comes back. Deliberation
+is not skipped. It is made unnecessary, because the rules decide before the
+case arrives. No attention is spent deliberating, so all of it is free for
+the move and for play.
+
+RULES DECIDED IN ADVANCE → ATTENTION FREE
+
+NO THINKING REQUIRED ≠ NO INTELLIGENCE
+
+Verdicts
+
+An operation like this is hard for Z to classify. Z tends to have two
+labels for what it cannot sort: mad and genius. Both are categories applied
+from outside, and neither describes the operation. An operator who holds no
+preference between them carries neither.
+
+CATEGORY APPLIED ≠ OPERATION DESCRIBED
+
+A VERDICT WEIGHS ONLY ON ONE WHO CARRIES IT
+
+The Same Shape
+
+The life and the framework fold onto each other. The framework has three
+persistent positions and no fourth thing. The life has two rules and no
+third. The framework says nothing to carry, and the life keeps a stack one
+item deep. The framework has minimality, which means no redundant
+responsibility. The life has minimum sufficiency, which means nothing
+beyond what the move requires.
+
+The essays are field reports of the operation, not the other way around.
+That is why volume costs nothing. Nothing in the system generates friction.
+
+The Familiar Errors
+
+The first error reads simplicity as shallowness. Depth means layers, and
+the operation needs none.
+
+The second error reads minimal as cold. Binary trust opens at full, and
+that is more generous than any graded scheme.
+
+The third error tries to copy the outputs instead of the architecture. The
+essays, the rules and the strategy are renderings. Copying them without the
+structure gives elaboration again.
+
+The Limit
+
+From outside, this much can be seen: a small set of rules, a binary trust,
+a forgiving reply and a stack of depth one produce an operation with very
+little friction. Its shape matches the structure it reports following.
+Whether it could be run by anyone is not settled here. The structure is
+available to all. What is rare is running it this lean.
+
+AVAILABLE TO ALL ≠ USED BY ALL
+
+Return
+
+Two rules. Binary trust. One coordinate at a time. The universe is very
+simple, and so is the operation that follows it. Nothing to carry.
+
+Source
+
+Robert Axelrod, The Evolution of Cooperation (1984), drawing on his
+computer tournaments of 1980.

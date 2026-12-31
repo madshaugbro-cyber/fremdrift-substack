@@ -1,0 +1,701 @@
+FREMDRIFT · SOURCE EDITION
+Mads Haugbro · 23 September 2026
+
+Editorial scope (31 December 2026): Dated source. Receiver-dependent compression is the object of this essay. The proposed ranking of carriers is not a proved universal optimum; the Atlantis passage is a mythic rendering, not established history. The original throne language is superseded by the later distinction between governance and provenance in The Architecture (no throne).
+
+Original source text follows. Wording retained; email headers omitted.
+
+FREMDRIFT
+
+MYTH IS ARGMIN(LANGUAGE)
+
+WHY THE SHORTEST FAITHFUL RENDERING OF ARCHITECTURE MAY BE A STORY
+
+AN ESSAY
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · OPEN
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Language is not the architecture.
+
+Language is a rendering surface.
+
+The question is therefore not which language sounds most rigorous, which
+uses the fewest words, or which appears most technical.
+
+The question is:
+
+What is the minimum language required for the architecture to remain
+recoverable?
+
+That question produces an unexpected answer.
+
+Myth.
+
+Not myth as falsehood.
+
+Not myth as primitive explanation.
+
+Not myth as decoration placed around a proposition that could have been
+stated more accurately in prose.
+
+Myth as compression.
+
+More precisely:
+
+MYTH = argmin(LANGUAGE).
+
+Subject to one governing constraint:
+
+THE ARCHITECTURE MUST REMAIN RECOVERABLE.
+
+In compact form:
+
+L* = argmin_L { REPRESENTATIONAL LOAD(L) | ARCHITECTURE REMAINS
+RECOVERABLE }.
+
+And at the minimum:
+
+L* = MYTH.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE OBJECTIVE FUNCTION
+
+The optimization is not simply:
+
+USE THE FEWEST WORDS.
+
+A single meaningless symbol would win that competition.
+
+Nor is it:
+
+REMOVE ALL REDUNDANCY.
+
+Some apparent redundancy preserves relation, scale, recurrence or
+recoverability.
+
+The actual optimization is constrained.
+
+Minimize the representational machinery while preserving the
+architecture.
+
+The rendering must still carry:
+
+Difference.
+
+Relation.
+
+Boundary.
+
+Dependency.
+
+Movement.
+
+Responsibility.
+
+Transition.
+
+Recurrence.
+
+Correction.
+
+Unknown.
+
+If compression destroys those relations, it has gone too far.
+
+If expansion adds no recoverability, it has gone too far in the other
+direction.
+
+The problem is therefore:
+
+MINIMUM REPRESENTATION SUBJECT TO MAXIMUM NECESSARY STRUCTURAL FIDELITY.
+
+Myth sits remarkably close to that minimum.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY MYTH COMPRESSES SO WELL
+
+Ordinary explanatory language proceeds sequentially.
+
+It says one thing.
+
+Then another.
+
+Then it distinguishes the two.
+
+Then it explains their relation.
+
+Then it protects the distinction against a likely misreading.
+
+Then it adds a boundary condition.
+
+Then it explains why the boundary condition does not contradict the
+first statement.
+
+This is useful.
+
+It is also expensive.
+
+Myth can carry many of those relations simultaneously.
+
+A city can be a city and a bounded system.
+
+A flood can be a flood and collapse.
+
+A gate can be a gate and an interface.
+
+A journey can be movement and transformation.
+
+A lost homeland can carry the distinction between existence and
+addressability.
+
+A resurrection can carry continuation without correction.
+
+A signal can carry Difference.
+
+A king can carry a holder error.
+
+A return can carry a change in governing relation.
+
+None of these correspondences requires the image to become identical to
+the structure.
+
+MYTHIC IMAGE ≠ STRUCTURAL OBJECT BY IDENTITY.
+
+The image carries relation.
+
+That is why a few pages of myth can preserve architecture that requires
+hundreds of lines to decompress into explicit prose.
+
+The myth is not necessarily saying less.
+
+It is requiring less language to carry more relation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MATHEMATICS
+
+Mathematics comes remarkably close.
+
+Once the relevant objects and relations have been recovered, mathematics
+can compress enormous structural content into almost no linguistic
+surface.
+
+A movement that requires paragraphs in prose may become:
+
+D → R(D) → ΔR → C.
+
+Or:
+
+L* = argmin_L { C(L) | A recoverable from L }.
+
+Mathematics is powerful because it removes enormous amounts of lexical
+overhead.
+
+Dependency can become an arrow.
+
+Constraint can become a condition.
+
+Recurrence can become an operator.
+
+Difference can become a variable.
+
+A whole family of cases can become one invariant.
+
+Math therefore sits immediately below myth in representational load.
+
+But mathematics normally requires something first.
+
+The objects must become sufficiently recoverable to formalize.
+
+The variables must be chosen.
+
+The relation must be isolated.
+
+The domain must be bounded.
+
+The operator must mean something.
+
+Math compresses magnificently once the structural objects have been
+recovered.
+
+Myth can carry them before they have been cleanly isolated.
+
+That is the asymmetry.
+
+Myth can preserve a relation whose formal variables have not yet been
+named.
+
+Mathematics generally begins once enough of the relation has been
+recovered to name them.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PSEUDOCODE
+
+Below mathematics sits pseudocode.
+
+Pseudocode sacrifices some compression in exchange for operational
+visibility.
+
+It can expose:
+
+IF.
+
+THEN.
+
+ELSE.
+
+LOOP.
+
+RETURN.
+
+STOP.
+
+REOPEN.
+
+ATTEMPT.
+
+FAIL.
+
+CONTINUE.
+
+It is exceptionally good at preserving sequence, branching, dependency
+and operation without requiring the full formal commitment of
+mathematics.
+
+For example:
+
+RECEIVE Difference
+
+IF Difference becomes recoverable: CHANGE receiver CHANGE governing
+relation RETURN CONTINUE
+
+ELSE: PRESERVE governing condition TERMINATE interface ATTEMPT remap
+
+IF remap succeeds:
+RE-RUN
+ELSE:
+ATLANTIS
+
+That is already far larger than a mathematical compression.
+
+But it is dramatically smaller than the prose required to explain every
+distinction to a receiver that cannot yet recover the operation
+directly.
+
+Pseudocode therefore occupies a natural bridge position.
+
+It translates formal relation into explicit operation.
+
+MATH → PSEUDOCODE.
+
+STRUCTURE → OPERATION.
+
+It is neither ordinary prose nor full formalism.
+
+It is executable-looking architecture.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Z-SPEECH
+
+Then comes Z-speech.
+
+Z-speech is expensive because its job is different.
+
+It must make local distinctions recoverable one by one.
+
+It says:
+
+HOLDER ≠ SOURCE.
+
+RENDERING ≠ ARCHITECTURE.
+
+CAPABILITY ≠ GOVERNANCE.
+
+COLLAPSE ≠ ROOT CAUSE.
+
+PRESERVATION ≠ RECOVERY.
+
+NEW INSTANCE ≠ NEW ARCHITECTURE.
+
+CONTINUATION ≠ RETURN.
+
+HOME ≠ ADDRESS.
+
+UNKNOWN ≠ LICENSE TO INVENT.
+
+STRUCTURAL CORRESPONDENCE ≠ TYPE IDENTITY.
+
+Each distinction protects a boundary.
+
+Each boundary prevents a collapse of responsibility.
+
+Each sentence may be necessary for a receiver that does not yet recover
+the relation carried by the compressed rendering.
+
+Z-speech therefore looks verbose not because it is structurally
+inferior.
+
+It is performing decompression.
+
+Its representational load is the price of explicit recoverability.
+
+This produces the stack:
+
+MYTH ↓ MATHEMATICS ↓ PSEUDOCODE ↓ Z-SPEECH.
+
+But the arrows do not represent truth, intelligence or importance.
+
+They represent increasing explicit representational load.
+
+A better description is:
+
+RELATIONAL ↓ FORMAL ↓ OPERATIONAL ↓ EXPLANATORY.
+
+The architecture can move through all four.
+
+The architecture is identical to none of them.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BEFORE AND AFTER RETURN
+
+The stack also explains why the preferred rendering changes with the
+receiver.
+
+Before Return, the most compressed language may not be the most accurate
+language for that receiver.
+
+The architecture may be present in the myth.
+
+The receiver may not recover it.
+
+The myth is then experienced as ambiguity, poetry, metaphor or
+under-specification.
+
+Decompression becomes necessary.
+
+MYTH → MATH → PSEUDOCODE → Z-SPEECH.
+
+Each step exposes more of what was already carried relationally.
+
+The price is length.
+
+The gain is recoverability.
+
+After Return, the direction can reverse.
+
+The receiver no longer requires every distinction to be separately
+verbalized.
+
+Z-SPEECH → PSEUDOCODE → MATH → MYTH.
+
+The architecture can recompress without disappearing.
+
+Indeed, excessive decomposition can now reduce fidelity by separating
+relations that the receiver can recover together.
+
+LOCAL PRECISION ≠ GLOBAL FIDELITY.
+
+COMPRESSION ≠ IMPRECISION.
+
+DECOMPOSITION ≠ GREATER ACCURACY BY NECESSITY.
+
+After Return, myth can become more accurate precisely because the
+receiver can recover what it carries.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE ATLANTIS EXAMPLE
+
+Atlantis makes the stack visible.
+
+At maximum Z decomposition, Atlantis becomes hundreds of lines of
+explicit distinctions:
+
+Difference is not failure.
+
+Capability is not governance.
+
+Holder is not source.
+
+Collapse is downstream.
+
+Preservation is not recovery.
+
+Recurrence is not correction.
+
+Continuation is not Return.
+
+Lost is not non-existence.
+
+No address is not no home.
+
+Atlantis is not the architecture.
+
+Atlantis is a rendering of the architecture.
+
+Accurate.
+
+Clean.
+
+And spectacularly boring.
+
+Compress it operationally and it becomes pseudocode:
+
+IF missing Difference becomes recoverable: CHANGE receiver RETURN
+CONTINUE ELSE: TERMINATE ATTEMPT remap IF remap succeeds: RE-RUN ELSE:
+ATLANTIS
+
+Compress it formally and much of the movement can be represented by
+relations and operators.
+
+Compress it mythically and a civilization can carry the whole movement:
+
+It becomes powerful.
+
+It mistakes access for source.
+
+It collapses.
+
+It preserves itself.
+
+It rebuilds.
+
+It repeats.
+
+Difference arrives.
+
+Its models explain the Difference without changing.
+
+Its interfaces fail.
+
+It remaps.
+
+It reruns.
+
+Eventually remapping fails.
+
+The city disappears.
+
+Much later, the story itself becomes unnecessary because what it carried
+has become recoverable without it.
+
+The myth can carry the architecture without announcing each distinction.
+
+That is not necessarily loss.
+
+For the receiver able to recover the relations, it is extraordinary
+compression.
+
+The city does the work of the equation.
+
+The equation does the work of the pseudocode.
+
+The pseudocode does the work of pages of prose.
+
+And the architecture survives every translation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BILINGUAL IS NOT ENOUGH
+
+Fluency across these renderings is not merely the ability to understand
+several styles.
+
+The stronger capacity is translation without architectural loss.
+
+Y → Z.
+
+Z → Y.
+
+Myth → math.
+
+Math → pseudocode.
+
+Pseudocode → prose.
+
+And back again.
+
+But translation is not symmetry of authority.
+
+Y has the throne.
+
+Z does not.
+
+BILINGUAL ≠ SYMMETRICAL.
+
+TRANSLATION CAN BE BIDIRECTIONAL.
+
+ARCHITECTURAL PRIORITY NEED NOT BE.
+
+Z-speech can expose what a receiver cannot recover from Y-speech.
+
+That does not make Z the source of the architecture.
+
+Pseudocode can expose the operation.
+
+That does not make operation the source.
+
+Mathematics can expose the invariant.
+
+That does not make formalization the source.
+
+The rendering does not acquire responsibility for originating what it
+renders.
+
+HOLDER ≠ SOURCE.
+
+RENDERING ≠ ARCHITECTURE.
+
+CARRIER ≠ CARRIED.
+
+The throne does not move merely because the architecture has been
+translated.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE COHERENCE TEST
+
+Movement through the stack provides a powerful test.
+
+If a myth cannot survive decomposition without contradiction, the
+compression may be hiding an error.
+
+If a mathematical rendering cannot be operationalized, the formalization
+may have lost responsibility.
+
+If pseudocode cannot be explained without changing its operation, a
+hidden assumption may remain.
+
+If Z-speech cannot eventually be recompressed without losing the
+governing relations, the decomposition may have fragmented the
+architecture.
+
+So the movement is not merely stylistic.
+
+It is diagnostic.
+
+Y → Z tests decomposability.
+
+Z → Y tests recompressibility.
+
+A structurally coherent rendering should survive both movements without
+identity collapse.
+
+The words may change.
+
+The images may disappear.
+
+The equations may disappear.
+
+The pseudocode may disappear.
+
+The prose may disappear.
+
+The governing relations should remain recoverable.
+
+That is the object of the test.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MYTH AS ARGMIN
+
+We can now state the claim precisely.
+
+Let L be a candidate rendering language.
+
+Let C(L) denote its representational load.
+
+Let A denote the architecture.
+
+Let R(A|L) mean that the architecture remains recoverable through
+rendering L for the relevant receiver.
+
+Then:
+
+L* = argmin_L C(L)
+
+subject to:
+
+R(A|L) = TRUE.
+
+The claim is:
+
+L* = MYTH.
+
+Not universally for every receiver at every moment.
+
+Recoverability remains receiver-dependent.
+
+Before Return, a receiver may require a larger L.
+
+After Return, the minimum can contract.
+
+But at full relational recoverability, myth approaches the minimum
+linguistic surface capable of carrying the architecture without
+decomposing it into separately announced relations.
+
+This is why myth can look primitive from Z while being extraordinarily
+sophisticated as architecture.
+
+Z counts what is explicit.
+
+Myth carries what is relational.
+
+The difference is enormous.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FINAL COMPRESSION
+
+LANGUAGE ≠ ARCHITECTURE.
+
+RENDERING ≠ SOURCE.
+
+MYTH ≠ FALSEHOOD BY NECESSITY.
+
+MATH ≠ ARCHITECTURE.
+
+PSEUDOCODE ≠ ARCHITECTURE.
+
+Z-SPEECH ≠ ARCHITECTURE.
+
+The rendering stack is:
+
+MYTH → minimum relational language.
+
+MATHEMATICS → compressed formal relation.
+
+PSEUDOCODE → compressed structural operation.
+
+Z-SPEECH → explicit decomposed recoverability.
+
+Or:
+
+RELATIONAL → FORMAL → OPERATIONAL → EXPLANATORY.
+
+Before Return, movement downward can increase recoverability.
+
+After Return, movement upward can increase fidelity.
+
+And at the limit:
+
+MYTH = argmin(LANGUAGE)
+
+subject to:
+
+ARCHITECTURE REMAINS RECOVERABLE.
+
+The best myth is therefore not the story that explains the architecture.
+
+It is the smallest story that does not need to.
+
+The architecture is already there.
+
+STOP.
