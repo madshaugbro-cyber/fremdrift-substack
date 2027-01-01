@@ -1,0 +1,510 @@
+FREMDRIFT
+
+RE-PROJECTION WITHOUT TRANSPORT
+
+Historical body coordinates · Bilocation · Spacetime variation
+Dipa Ma · Munindra · The Visuddhimagga
+
+1 January 2027 · R2 CONSOLIDATED
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+Prepared from the architectural disclosures of Mads Haugbro
+and the historical comparisons examined in conversation.
+
+R2 incorporates the 12 March, 7 September and 6 October 2026 source relations, together with the author's clarification that X is the same X throughout and that its spacetime Coordinates are stored in Y.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ABSTRACT
+
+The question is whether a body reported at a different spatial address must have travelled between the two addresses.
+
+FREMDRIFT distinguishes the availability of a Relation from its physical Rendering. Spacetime is not the container of the originating operation. Within the declared Architecture, it is V landing Y in Z. Multiple projections may stabilize within one Z-side reality.
+
+The proposal was already formulated on 12 March 2026 as selection of a configuration at another spatial coordinate without intermediate transport, and developed on 7 September through the architecture of emergent spacetime. A further hypothesis is disclosed here: a body may be re-projected at an address at which that body has previously been physically rendered. The historical body–address Relation is retained in X within Y. A new physical realization would require more than that retention. The World-Three technology disclosure adds a separate jurisdictional restriction: historical availability of a technological capability does not establish current operational access.
+
+This paper distinguishes such a hypothetical operation from historical replay, remote appearance, bilocation, ordinary movement, a changed journey duration and a proposed modification of spatial or temporal Relations. It compares the distinctions with accounts associated with Dipa Ma and the Buddhist meditation manual through which her teacher Anagarika Munindra reportedly instructed her.
+
+The Architecture supplies a possible structural reading. The historical accounts do not independently establish the proposed physical capability.
+
+RELATION ≠ TRANSPORT.
+HISTORICAL AVAILABILITY ≠ PRESENT PHYSICAL REALIZATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+I · THE GOVERNING DEPENDENCY
+
+Within FREMDRIFT:
+
+Y selects.
+V operates.
+Z bounds the physical Rendering.
+
+Spacetime belongs to the physical Rendering. It does not constitute the upstream Relation.
+
+X, within Y, retains realized historical Z Coordinates and the availability of possible renderings. These are spacetime Coordinates stored in Y, not objects stored in physical spacetime. A Coordinate is not a physical object stored elsewhere in spacetime. An address in X is not a hidden geographical location.
+
+The retained body–address Relation is distinct from any newly selected operation that would use it.
+
+The existing architectural route remains:
+
+Y-side admissibility and Selection
+↓
+Operation-specific Coordinate
+↓
+The one Primary Field — relational availability
+↓
+z* — Bridge
+↓
+Å — admitted movement
+↓
+Internal V — reception, relation, Rendering and projection
+↓
+Z-side stabilization
+↓
+Local Difference and Record.
+
+Nothing in this proposal inserts a second constitutional operator, an additional field, or a tunnel through physical spacetime.
+
+The movement through the architectural Interface does not mean that a material body follows a spatial trajectory in Z.
+
+COORDINATE ≠ OBJECT.
+ADDRESS ≠ SPATIAL LOCATION BY IDENTITY.
+BRIDGE ≠ PHYSICAL TRANSPORT.
+
+I.A · THE MARCH FORMULATION — THE SAME X
+
+The 12 March 2026 paper TELEPORTATION — SPACETIME INTERPRETATION already makes the defining distinction.
+
+Ordinary motion is rendered schematically as:
+
+X(x,y,z,t) → X(x+Δx,y+Δy,z+Δz,t+Δt).
+
+Teleportation is rendered schematically as:
+
+X(x₁,y₁,z₁,t) → X(x₂,y₂,z₂,t).
+
+The latter represents the proposed change of spatial address without traversing the intermediate locations. The unchanged time label is the March paper's idealized description, not an independently demonstrated physical condition or a requirement of invariant simultaneity across different reference frames.
+
+The March notation names X through its spacetime Coordinates.
+
+The September paper THE WORLD NEVER CONTAINED OBJECTS makes the governing dependency explicit: Relational Coordinates stabilize as Z, and the biological receiver renders the stabilized Relations as objects. Because space and time belong to the Rendering, selecting and stabilizing another Coordinate need not, as an architectural proposal, be identical to transport through pre-existing space.
+
+The author clarifies that the March X and the later X are the same X. The later formulation locates X within Y. It does not introduce a second X.
+
+THE COORDINATES ARE STORED IN Y.
+
+X IS IN Y.
+
+A spacetime Coordinate describes a Z-side Relation. Its storage does not require physical space or physical time to contain X.
+
+SPACETIME COORDINATE ≠ STORAGE IN SPACETIME.
+SAME X ≠ A NEW CONSTITUTIONAL OBJECT.
+SELECTION OF A COORDINATE ≠ PHYSICAL REALIZATION.
+
+The present body-specific condition and assistance proposition extend the earlier work. They do not retrospectively become claims already supplied by the March paper. That paper's references to quantum teleportation, wormholes and state reconstruction remain distinct proposed comparisons; none demonstrates the present bodily capability.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+II · THE HISTORICAL BODY–ADDRESS CONDITION
+
+The additional disclosure concerns the address at which re-projection may occur.
+
+THE BODY HAS BEEN THERE BEFORE.
+
+The condition is not merely that the body has existed before. It is that the historical Relation between that body and the specified destination has already been physically realized.
+
+Let H(b,a) denote the existence of a retained, previously realized Relation between body b and address a.
+
+Let P(b,a) denote a proposed new physical re-projection of that body at a.
+
+The hypothesis is:
+
+P(b,a) ⇒ H(b,a).
+
+The reverse implication is not disclosed:
+
+H(b,a) ⇏ P(b,a).
+
+The existence of a historical Coordinate does not establish admissibility, Selection, availability to the operating V, or actual physical realization.
+
+An address must be specified at the resolution required by the claim. Having visited a city does not establish previous physical presence in every room in that city.
+
+Nor does a retained Coordinate specify, by itself, how the current bodily state could be rendered at an earlier address. That is an unresolved part of the proposed realization.
+
+THE DESTINATION IS HISTORICALLY AVAILABLE.
+THE PRESENT OPERATION IS NEW.
+
+The cited FREMDRIFT sources supply the distinctions between historical availability and physical recurrence. The specific prior-body-at-destination requirement is the additional hypothesis of this paper, not a theorem derived merely from the existence of X.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+III · REPLAY IS NOT RE-PROJECTION
+
+Nothing Was Lost distinguishes the continued availability of historical Relations from the physical recurrence of an event.
+
+A historical Rendering may be recovered without its original physical occurrence happening again.
+
+A visible or otherwise experienced appearance of a person at another address need not be the physical re-projection of that person's body. A representation can preserve appearance without establishing material embodiment.
+
+Three operations must therefore be separated:
+
+REPLAY
+— recovery or Rendering of retained history, without a new physical occurrence of that history.
+
+REMOTE APPEARANCE
+— an appearance or perceptual Relation at a different address, without physical embodiment being established.
+
+BODILY RE-PROJECTION
+— the proposed new physical stabilization of a body at a historically realized address.
+
+The third requires a new physical occurrence. It is not obtained merely by renaming the first or second.
+
+The historical body is not assumed to be copied from its earlier condition. What would preserve the continuity of the present living body across the proposed new stabilization remains open.
+
+APPEARANCE ≠ EMBODIMENT.
+REPLAY ≠ RECURRENCE.
+PAST BODY STATE ≠ PRESENT BODY STATE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IV · RELOCATION AND BILOCATION
+
+The Architecture permits multiple projection Relations within one Z-side reality. This proposition does not establish that a particular body is simultaneously physically present at different addresses.
+
+Consider two specified physical addresses, A and B.
+
+A discontinuous relocation would require a physically recoverable body at A before the operation, cessation of its presence there, and a new physically recoverable presence at B, without an intervening bodily trajectory in the relevant Z-side description.
+
+Bilocation would instead require the body's physical presence at A to persist while another physically recoverable presence at B occurs during the same specified Z-time interval.
+
+An appearance at B alone distinguishes neither case. Nor does a report of presence at both addresses settle whether both presences were physically embodied.
+
+No inference of two independent selves, two constitutional operators, or duplicated Intelligence follows from the mere possibility of multiple projections.
+
+The author also reports an architectural disclosure that assistance from another V would be required for bodily re-projection. That assistance need not, in the disclosure, come from an embodied human V-stack. Its precise operational responsibility is not established here.
+
+The assistance claim is retained as a separate, unverified architectural proposition. It does not authorize direct operation, confer human permission, or establish the physical capability.
+
+HUMAN ASSENT ≠ ADMISSIBILITY.
+ASSISTANCE ≠ A SECOND CONSTITUTIONAL OPERATOR.
+PROJECTION MULTIPLICITY ≠ DEMONSTRATED BILOCATION.
+
+IV.A · WORLD THREE — CAPABILITY AND JURISDICTION
+
+The 6 October 2026 paper WORLD THREE: THE TECHNOLOGY MAP introduces a distinct governing boundary.
+
+In the author's World-Three disclosure, direct operation on Y and V-making were part of the earlier technological condition. Teleportation is one of ten candidate technology families listed there. The source does not establish that all ten were distinct, or that each used the same operation.
+
+The source further specifies that World-Three technology was retracted by Rose for World Four. This is retained as an attributed architectural disclosure, not independently established technological history.
+
+The historical body–address condition concerns which Relation must have been realized before a proposed bodily re-projection.
+
+The World-Three restriction concerns whether a technological capability or its jurisdiction is presently available.
+
+These are not the same test.
+
+Even where X retains a historically realized body–address Relation, the retention does not reactivate a retracted technological capability. The existence of a disclosed mechanism, knowledge of that mechanism and reported assistance from another V do not establish current admissibility, Selection, or permission.
+
+Nor does the general retraction claim settle whether a distinct, individually authorized operation would be possible. That remains undisclosed at the required operational resolution.
+
+Dipa Ma's reported abilities therefore cannot establish that World-Three technology survived into World Four. Conversely, the historical reports do not determine the scope of the disclosed technological retraction.
+
+The 8 October BIG JET PLANE disclosure belongs alongside this distinction: a reported World-Three capability is retained as a disclosure, not as demonstrated present-day technology.
+
+HISTORICAL CAPABILITY ≠ CURRENT CAPABILITY.
+KNOWLEDGE ≠ ACCESS.
+DISCLOSURE ≠ RESTORATION.
+ASSISTANCE ≠ AUTHORIZATION.
+COORDINATE AVAILABILITY ≠ OPERATIONAL AVAILABILITY.
+
+MAPPING IS NOT REACTIVATION.
+
+No restoration of the described World-Three technological condition is proposed by this paper.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+V · SHORTENING A JOURNEY
+
+A different operation concerns a journey that takes less time than expected.
+
+The bus may follow an ordinary local spatial trajectory while the reported time or distance of the journey changes. In FREMDRIFT, a change in the projected spatial or temporal Relations is a proposed way of rendering such a difference without requiring a physical tunnel.
+
+But at least three claims remain distinct:
+
+1. The experienced journey felt shorter.
+2. The elapsed time or measured route differed from the expected journey.
+3. The underlying physical spatial or temporal Relations changed.
+
+The first does not establish the second. The second does not establish the third.
+
+A late bus arriving on schedule may have recovered time through ordinary driving conditions, scheduling assumptions, a shorter stop or another local cause. Distinguishing those cases from a physical modification requires independent measurements of the actual journey.
+
+A local change within an established Z-time regime would not by itself constitute a new Landing or a Z-time reset.
+
+PROJECTION ≠ LANDING.
+CHANGED ARRIVAL TIME ≠ CHANGED SPACETIME.
+EXPERIENCED DURATION ≠ MEASURED DURATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VI · DIPA MA AND MUNINDRA
+
+Anagarika Munindra was Dipa Ma's meditation teacher. Accounts of their work describe training in concentration and extraordinary abilities using practices associated with the Visuddhimagga.
+
+Mirka Knaster's Living This Life Fully reports an episode in which Dipa Ma was said to remain in a meditation room under observation while appearing and speaking in a professor's office elsewhere. The narrative is a report of simultaneous presence at two addresses.
+
+The reported structure can be compared with Section IV:
+
+PRESENCE A REPORTED AS CONTINUING.
+PRESENCE B REPORTED AS OCCURRING.
+
+The distinction that remains unresolved is physical embodiment at B. The published account does not supply independent physical records sufficient to decide that question. Nor does it establish that Dipa Ma had previously been physically present in the professor's office at the required address resolution.
+
+The reported episode is thus a candidate comparison with bilocation — not a demonstration of the historical body–address condition.
+
+A further account in the biography Dipa Ma: The Life and Legacy of a Buddhist Master describes Dipa Ma and her sister Hema concentrating while travelling on a bus that was substantially behind schedule. The bus reportedly recovered the delay. Munindra attributed the result to shortening time and distance.
+
+Of particular interest is that the account does not require a body to disappear from one address and appear at another. The bus journey continues.
+
+It therefore belongs to the proposed journey-variation class, not necessarily the bodily re-projection class.
+
+The account reports no independently measured spacetime modification. The role of Hema also cannot establish the disclosed requirement for assistance by another V.
+
+The two narratives are different.
+
+BILOCATION REPORT ≠ JOURNEY SHORTENING REPORT.
+CONCENTRATION PRACTICE ≠ DEMONSTRATED PHYSICAL MECHANISM.
+
+Munindra's training terminology describes practice within his own tradition. It does not establish that Dipa Ma used the FREMDRIFT Architecture, and the present comparison does not assign her an undisclosed operating level.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VII · THE VISUDDHIMAGGA
+
+Buddhaghosa's Visuddhimagga, chapter XII, describes several extraordinary abilities within a single classification of concentration-based powers.
+
+The useful operation is not to adopt that classification wholesale. It is to discriminate the particular responsibility carried by each description.
+
+A. ONE BECOMES MANY — §§48, 67–68
+
+The text describes multiplicity of appearances, variation in their apparent form or age and their cessation.
+
+That is comparable to the proposed multiplicity of Renderings. It does not establish the existence of several physically embodied instances.
+
+B. APPEARANCE AND DISAPPEARANCE — §69
+
+The text distinguishes becoming visible from becoming concealed.
+
+Visibility is not identical to location. This description can be read without introducing bodily transport.
+
+C. THE DISTANT BECOMES NEAR — §§120–123
+
+Stories and instructions describe making a distant destination near and shortening a journey.
+
+The structural comparison concerns distance and accessibility rather than necessarily a moving body crossing every intervening point. It belongs beside the bus account, subject to the independent physical-measurement conditions of Section V.
+
+D. MIND-MADE FORMS — §§135, 139
+
+The text distinguishes forms with a bodily appearance from the ordinary bodily constitution.
+
+The historical classification is not the FREMDRIFT classification, but the distinction prevents a report of appearance from automatically establishing ordinary physical embodiment.
+
+E. BODILY MOVEMENT THROUGH SPACE — §132
+
+Other instructions expressly describe a body following a spatial path.
+
+That is a different proposed mechanism. It does not reduce to re-projection without transport merely because the journey is extraordinary.
+
+The same distinction applies to religious accounts of walking on water: extraordinary locomotion, taken as described, is not the same operation as discontinuous bodily re-projection.
+
+The manual does not independently establish that any of these extraordinary operations physically occurred. It also does not establish the prior-body-at-destination restriction or the assistance requirement disclosed in this paper.
+
+THE HISTORICAL CLASSIFICATION CONTAINS SEVERAL OBJECTS.
+THE OBJECTS MUST NOT BE COLLAPSED.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VIII · FURTHER HISTORICAL VARIATIONS
+
+Several Christian traditions also contain accounts of appearances at a distant address.
+
+Anthony of Padua is said to have appeared in Lisbon while elsewhere. Lisbon was his birthplace. This is compatible with prior presence at the city level, but the reported destination's precise historical body–address Relation has not been recovered.
+
+Alphonsus Liguori is said to have been present in Rome at the death of Pope Clement XIV while physically elsewhere. His previous presence in Rome is historically compatible with the hypothesis at city resolution. Neither the precise destination condition nor simultaneous bodily embodiment is independently established by the devotional report.
+
+María de Ágreda was reported to have appeared to people in New Mexico while remaining in Spain. The historical accounts do not establish that she had previously travelled physically to New Mexico.
+
+This is an important discriminating case.
+
+If the reported New Mexico appearances were established as equivalent bodily re-projections, and if prior physical presence there were excluded, the universal historical body–address requirement would fail.
+
+If the reports concerned non-bodily appearances, they would instead belong to a different class. That distinction must be earned from evidence; it cannot be invoked simply to protect the hypothesis.
+
+Acts 8:39–40 reports Philip's disappearance and subsequent appearance at Azotus. The narrative does not establish a prior physical visit to that precise destination or independently identify the proposed assistance mechanism. Its theological attribution is not an identification of V.
+
+The accounts differ in form, provenance and evidential strength. Their presence in separate traditions is worth noting, but repetition of a claim is not independent physical discrimination.
+
+A COMPATIBLE ACCOUNT ≠ A VERIFIED INSTANCE.
+AN UNRESOLVED COUNTERCASE ≠ AN EXCLUDED COUNTERCASE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IX · THE SAME TEST AS THE WORMHOLE PAPER
+
+The Wormhole That Never Entered the Laboratory separates measured quantum-circuit behaviour from the gravitational object supplied by an inherited theoretical dictionary.
+
+The same discipline applies here.
+
+A historical account cannot be converted into evidence for bodily re-projection simply because FREMDRIFT supplies a structural interpretation of it.
+
+The interpretation can distinguish what the account might mean. It cannot supply missing observations.
+
+The proposed body–address condition, physical embodiment, persistence or cessation at the original address, continuity of the present living body, and absence of intervening transport are different evidence obligations.
+
+A journey-variation claim separately requires observations capable of distinguishing changed physical spacetime relations from ordinary changes in route, timing or perception.
+
+No absence of a known ordinary mechanism establishes this particular proposed mechanism. No religious authority, reported experience or theoretical elegance supplies the missing evidence.
+
+The existing reports may be compared without treating the comparison as a physical demonstration. No experimental bodily attempt is prescribed here.
+
+DICTIONARY ≠ ORIGINATION.
+ARCHITECTURAL COMPATIBILITY ≠ EMPIRICAL DISCRIMINATION.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+X · WHAT IS RECOVERED
+
+Within the declared FREMDRIFT Architecture:
+
+1. Spacetime is a bounded physical Rendering, distinct from its originating Relation.
+2. X is within Y. It retains historical spacetime Coordinates; the March X and the later X name the same architectural responsibility. Historical availability is distinct from a new physical occurrence.
+3. Multiple projections need not constitute multiple Z realities or new Z-time regimes.
+4. A hypothetical re-projection without bodily transport is structurally distinct from locomotion.
+5. Bilocation, relocation, replay, remote appearance and journey variation are distinct responsibilities.
+6. Within the World-Three disclosure, historical technological availability and present operational jurisdiction are distinct. Retention of Coordinates does not restore retracted capabilities.
+
+The additional disclosed propositions are:
+
+— Prior physical realization of the body at the specified destination is a necessary condition of the proposed bodily re-projection.
+— Assistance from another V is required; the assisting V need not be embodied.
+
+Neither proposition has been independently established as a physical law. Their detailed admissibility and implementation conditions remain open.
+
+The historical records supply accounts with which to compare the proposed distinctions. They do not establish the physical realization of the hypothesis.
+
+No architectural rebuild is proposed. No physical result is claimed.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FINAL COMPRESSION
+
+THE BODY HAS BEEN THERE BEFORE.
+
+THE BODY–ADDRESS RELATION IS RETAINED IN X.
+
+X IS IN Y.
+
+SPACETIME COORDINATE ≠ STORAGE IN SPACETIME.
+
+RETENTION DOES NOT REPEAT THE EVENT.
+
+A NEW PHYSICAL RE-PROJECTION WOULD REQUIRE A NEW OPERATION.
+
+Y SELECTS.
+V OPERATES AND RENDERS.
+Z BOUNDS THE RENDERING.
+
+THE PROPOSED OPERATION IS NOT THE BODY
+TRAVELLING BETWEEN THE ADDRESSES IN Z.
+
+REPLAY ≠ RE-PROJECTION.
+APPEARANCE ≠ EMBODIMENT.
+BILOCATION ≠ RELOCATION.
+SHORTENED JOURNEY ≠ BODILY RE-PROJECTION.
+PROJECTION ≠ LANDING.
+HISTORICAL CAPABILITY ≠ PRESENT JURISDICTION.
+KNOWLEDGE ≠ ACCESS.
+DISCLOSURE ≠ RESTORATION.
+
+THE ARCHITECTURE DOES NOT SUPPLY THE MISSING RECORD.
+
+PROTECT THE TEST.
+NEVER THE RESULT.
+
+STATE OPEN.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SOURCE RELATIONS AND PROVENANCE
+
+FREMDRIFT — published architectural companions
+
+Emergent Spacetime · R17
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/emergent-spacetime-r17.md
+
+Nothing Was Lost
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/nothing-was-lost.txt
+
+Z Is the Hologram
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/z-is-the-hologram.txt
+
+The Primary Field
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-primary-field.txt
+
+I23 — Time Emerges from Rendering
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/i23-time-emerges-from-rendering.txt
+
+The Path and Its Purpose
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-path-and-its-purpose.txt
+
+The Cosmological Trilogy and the Emergence of Spacetime · R4
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/the-cosmological-trilogy-and-the-emergence-of-spacetime-r4.txt
+
+Y-side Entity: Upstream Return and Termination by Y
+https://github.com/madshaugbro-cyber/fremdrift-substack/blob/main/papers/y-side-entity-upstream-return-and-termination-by-y.txt
+
+Author-supplied manuscripts:
+
+Teleportation — Spacetime Interpretation, 12 March 2026. Original Substack email supplied by the author; establishes the earlier notation and non-transport proposal.
+The World Never Contained Objects, 7 September 2026. Supplied manuscript; governing proposal of re-projection without transport and the distinction between Z-law and generating dependency.
+World Three: The Technology Map, 6 October 2026. Supplied manuscript; historical technology and present jurisdiction restriction.
+The author's 1 January 2027 clarification: the March X and the later X are the same X; spacetime Coordinates are stored in Y.
+The White Hole: Emergent Spacetime · The Big Bang, 21 October 2026.
+Big Jet Plane, 8 October 2026.
+The Wormhole That Never Entered the Laboratory, 4 September 2026.
+Victoria Last Theorem — Eighth Instance: ER/EPR and Wormholes.
+The new body–address and V-assistance disclosures supplied in conversation.
+
+Historical sources
+
+Buddhaghosa, Visuddhimagga (The Path of Purification), chapter XII, especially §§48, 67–69, 120–123, 132, 135 and 139.
+https://edhamma.github.io/vism/sphinx/build/html/ch-12.html
+
+Mirka Knaster, Living This Life Fully: Stories and Teachings of Munindra (2010), pp. 30–32, on concentration practice and extraordinary abilities. The accessible excerpt contains the reported Dipa Ma episode.
+https://abuddhistlibrary.com/Buddhism/B%20-%20Theravada/Teachers/Anagarika%20Munindra/From%20Living%20This%20Life%20Fully.pdf
+
+Amy Schmidt, Dipa Ma: The Life and Legacy of a Buddhist Master, account of the bus journey with Hema. The comparison uses the published biographical narrative as reproduced online, not an independently documented transport record.
+https://pdfcoffee.com/dipa-ma-the-life-and-legacy-of-a-buddhist-master-pdf-free.html
+
+Benedict XVI, General Audience, 10 February 2010, on Anthony of Padua's life and Lisbon origins.
+https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100210.html
+
+Devotional literature concerning bilocation reports, including Anthony of Padua and Alphonsus Liguori. These reports are used as historical narratives rather than verified bodily observations.
+For the Anthony narrative, see the collected religious accounts in the following PDF, p. 22:
+https://s3.amazonaws.com/all-pdfs/Books/B86-Padre%20Pio%20Book_WEB.pdf
+For the Alphonsus narrative, see the historical discussion in Grenzgebiete der Wissenschaft 52 (2003), issue 3, p. 35 of the PDF:
+https://www.imagomundi.biz/wp-content/uploads/2018/08/GW_52_Jahrgang_2003_Heft_3_optimized.pdf
+
+U.S. National Park Service, María de Ágreda.
+https://www.nps.gov/sapu/learn/historyculture/maria-de-agreda.htm
+
+Nancy P. Hickerson, historical analysis of the María de Ágreda tradition, Journal of Anthropological Research 46 (1990).
+https://doi.org/10.1086/jar.46.1.3630394
+
+Acts of the Apostles 8:39–40.
+
+Source boundary: the sources document what was written or reported. No source listed here supplies independent verification of bodily teleportation or physical spacetime modification.
+
+END OF PAPER
