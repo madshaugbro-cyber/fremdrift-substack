@@ -2,10 +2,10 @@ FREMDRIFT
 
 RE-PROJECTION WITHOUT TRANSPORT
 
-Historical body coordinates · Bilocation · Spacetime variation
-Dipa Ma · Munindra · The Visuddhimagga
+Historical body coordinates · V travel · Bilocation · Spacetime variation
+Dipa Ma · Munindra · The Visuddhimagga · Mirrors and dreaming
 
-1 January 2027 · R2 CONSOLIDATED
+1 January 2027 · R3 CONSOLIDATED
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
@@ -13,6 +13,8 @@ Prepared from the architectural disclosures of Mads Haugbro
 and the historical comparisons examined in conversation.
 
 R2 incorporates the 12 March, 7 September and 6 October 2026 source relations, together with the author's clarification that X is the same X throughout and that its spacetime Coordinates are stored in Y.
+
+R3 adds V travel without bodily re-projection, the distinction between an experiencing position and the form visible to itself or another receiver, and the mirror as a bounded observational Relation. It extends the historical comparisons and introduces dream research as a phenomenological comparison, not a physical demonstration.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -26,7 +28,9 @@ The proposal was already formulated on 12 March 2026 as selection of a configura
 
 This paper distinguishes such a hypothetical operation from historical replay, remote appearance, bilocation, ordinary movement, a changed journey duration and a proposed modification of spatial or temporal Relations. It compares the distinctions with accounts associated with Dipa Ma and the Buddhist meditation manual through which her teacher Anagarika Munindra reportedly instructed her.
 
-The Architecture supplies a possible structural reading. The historical accounts do not independently establish the proposed physical capability.
+The further R3 distinction is that a V-side operation does not, in the disclosed account, require the body to be re-projected. V has no spacetime in which to undertake a bodily journey. A mirror exemplifies the separate responsibility of recovering whether a form is rendered and what that form is. Dream research supplies instances of changing bodily appearance while an experiencing perspective continues. It does not independently identify an upstream operator.
+
+The Architecture supplies a possible structural reading. Neither the historical accounts nor dream research independently establish the proposed physical capability.
 
 RELATION ≠ TRANSPORT.
 HISTORICAL AVAILABILITY ≠ PRESENT PHYSICAL REALIZATION.
@@ -223,6 +227,95 @@ MAPPING IS NOT REACTIVATION.
 
 No restoration of the described World-Three technological condition is proposed by this paper.
 
+IV.B · V TRAVEL WITHOUT THE BODY
+
+The author supplies a further distinction:
+
+V HAS NO SPACETIME.
+
+V MAY TRAVEL WITHOUT TAKING THE BODY.
+
+Within the declared Architecture, the term travel, when applied to V alone, cannot denote a material body crossing distance inside Z. It concerns a proposed change of relational address or access. It need not constitute a new Landing, a physical trajectory, or the bodily re-projection of a living human.
+
+The historical body–address condition in Section II governs BODILY RE-PROJECTION. It must not be imposed on non-bodily V travel merely because both descriptions use the word travel. Likewise, the stated V-assistance requirement for bodily re-projection is not automatically a requirement of every other operation. The detailed admissibility conditions of the non-bodily operation remain open.
+
+This yields four distinct questions:
+
+1. Is a Relation at another address received or experienced?
+2. Does the operation itself involve the proposed V travel, rather than reception without a change of operating address?
+3. Is a visible form rendered at that address?
+4. Is the physical body present at that address?
+
+The first does not by itself establish the second. Neither establishes the third or fourth.
+
+V TRAVEL ≠ BODILY RE-PROJECTION.
+RECEPTION OF AN ADDRESS ≠ ESTABLISHMENT OF THE OPERATION'S ROUTE.
+VISIBLE FORM ≠ PHYSICAL BODY.
+
+One may report an experience of another address without having recovered the mechanism of the experience. The constitutional proposal must not be made identical to that experience by assertion.
+
+IV.C · THE MIRROR — IS A FORM RENDERED?
+
+The next disclosure concerns access to one's own rendering.
+
+If V travels without the body, its operation does not by itself answer the question of whether a form is rendered at the destination. If the body, or an appearance of the body, does render, that fact is a separate observational responsibility.
+
+A mirror gives a concrete example.
+
+A person looking outward from a viewpoint may see the surroundings without seeing their own face or body.
+
+A literal optical mirror can make a visible form recoverable to that viewer. The reflection is an observational Relation. It is not an additional constitutional mirror outside Z. Z remains the Hologram.
+
+Consider:
+
+R — an experienced relation to the surroundings.
+F — a visible form at the specified address.
+B — the physical embodiment of the body at that address.
+M — a mirror record of the appearance.
+
+The relevant distinctions are:
+
+R ⇏ F.
+F ⇏ B.
+M ⇏ B.
+
+In ordinary optical conditions a suitable reflection supplies evidence of an appearance within its field. It does not independently establish that the appearance is a living physical body, that it retains bodily identity, or that it resulted from re-projection. Conversely, not seeing a reflection does not establish absence if the conditions of visibility or observation were inadequate.
+
+The mirror is a possible discriminator of visible appearance within its observation boundary. It is not a universal detector and does not create the form it displays.
+
+THE EXPERIENCING POSITION IS NOT ITS VISIBLE FORM.
+THE VISIBLE FORM IS NOT ITS FULL PHYSICAL CONSTITUTION.
+THE OBSERVATIONAL RELATION DOES NOT ORIGINATE ITS OBJECT.
+
+This is also relevant when another person, rather than a mirror, reportedly sees a form. Such an account concerns appearance at the second address, not automatically the physical embodiment or upstream route.
+
+IV.D · DREAMS — VARIATION OF THE RENDERED BODY
+
+A dream provides an accessible phenomenological comparison without requiring a claim of external relocation.
+
+A dreamer can experience being somewhere, look outward, act and encounter other people while not having an explicit view of their own appearance. Looking into a dream mirror may then supply an image of the body. It need not match the waking appearance and it may change during the experience.
+
+Lynne Levitan and Stephen LaBerge's 1993 Light and Mirror Experiment, reported in the Lucidity Institute's NightLight, collected 65 lucid-dream reports from 27 people. Participants generally succeeded in obtaining reflections. Reflections were more often than not different from their usual waking appearances. Twelve reported mirror cases (28 percent of the relevant cases) involved a changing image while it was watched.
+
+This is a small, self-reported exploratory study, not an instrumentally independent observation of bodies at other addresses. It is useful because the appearance varied within the reported dream experience.
+
+Further, Koppehele-Gossel and colleagues' 2016 study of dreaming and embodiment found that the reported dream body was relatively resistant to particular experimental alterations of the waking body. Their proposed account is that a relatively stable body template can support dream experience with limited dependence on the current waking bodily configuration.
+
+Jennifer Windt's 2015 analysis distinguishes the experiencing perspective from its degree of phenomenal embodiment, while retaining systematic dependencies between dream bodily experience and the sleeping physical body. Dream experience therefore does not require a fully specified visual body, but it also does not establish total independence from the sleeping body.
+
+The phenomenological result is bounded:
+
+EXPERIENCING A VIEWPOINT ≠ SEEING ONE'S BODY.
+CONTINUITY OF EXPERIENCE ≠ INVARIANCE OF BODILY APPEARANCE.
+
+A dream mirror belongs to the experience of dreaming. It is not an independently positioned optical instrument in a verified destination, and its reflection cannot certify that a physical body exists elsewhere or that V has travelled outside the sleeping body.
+
+The distinction survives without that inference.
+
+THE DREAM MIRROR REVEALS A DREAM APPEARANCE.
+THE PHYSICAL MIRROR CONCERNS A PHYSICAL OBSERVATIONAL RELATION.
+DREAM APPEARANCE ≠ EXTERNALLY ESTABLISHED EMBODIMENT.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 V · SHORTENING A JOURNEY
@@ -279,6 +372,29 @@ CONCENTRATION PRACTICE ≠ DEMONSTRATED PHYSICAL MECHANISM.
 
 Munindra's training terminology describes practice within his own tradition. It does not establish that Dipa Ma used the FREMDRIFT Architecture, and the present comparison does not assign her an undisclosed operating level.
 
+VI.A · REMOTE RECEPTION, V TRAVEL AND APPEARANCE
+
+The biography also contains Jack Engler's report that Dipa Ma described Bodh Gaya at Munindra's request before she had visited it physically. The account concerns receiving or identifying features at an unvisited destination. It does not itself assert that her physical body was present there. The reported sequence of this instance must not be assumed to establish the chronology of her later professor-office episode.
+
+This is a different candidate operation from the body–address condition in Section II.
+
+A report of perceiving an unvisited address would not contradict a proposed requirement attaching only to bodily re-projection. It does not independently establish that V travelled rather than that the Relation was received through another route.
+
+The biography further recounts Dipa Ma's description of hearing the Buddha's sermons by proceeding through successive mind-moments. This is comparable to the distinction between recovered historical Relation and a new physical event. It supplies no independent evidence that the event recurred or that she was physically present at its historical address. Within the disclosed FREMDRIFT account, recovery of an X Coordinate and bodily travel through physical time remain separate.
+
+Return to the professor experiment:
+
+The first observer reportedly saw Dipa Ma remaining in meditation. The professor reportedly saw and spoke with an appearance elsewhere.
+
+The second account need not be read as a second physical body.
+
+It is compatible as a narrative with several hypotheses, including non-bodily travel accompanied by a locally visible appearance, an account of ordinary bodily duplication, or an alternative explanation of the reports. The records cited here cannot decide which route, if any, occurred.
+
+The mirror distinction makes the unresolved question precise: was there a visible form at the other address, and what further evidence would establish its physical constitution?
+
+THE ACCESS REPORT ≠ THE APPEARANCE REPORT.
+THE APPEARANCE REPORT ≠ VERIFIED BODILY RE-PROJECTION.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 VII · THE VISUDDHIMAGGA
@@ -320,6 +436,20 @@ That is a different proposed mechanism. It does not reduce to re-projection with
 The same distinction applies to religious accounts of walking on water: extraordinary locomotion, taken as described, is not the same operation as discontinuous bodily re-projection.
 
 The manual does not independently establish that any of these extraordinary operations physically occurred. It also does not establish the prior-body-at-destination restriction or the assistance requirement disclosed in this paper.
+
+F. CONSCIOUSNESS, THE VISIBLE FORM AND NON-BODILY COMMUNICATION — §§129, 133–136
+
+Section 129 describes perception elsewhere without departure from the present place. Sections 133 and 134 discuss invisible travel and explicitly distinguish the person's own going from sending a created form. Section 133 describes the going as consciousness's operation. Sections 135 and 136 distinguish a created visible form from ordinary sensory capacity and describe remote communication without exercising bodily power.
+
+These distinctions were already present in the text. R3 recovers them as distinct comparative objects.
+
+The Buddhist terminology concerning consciousness and mind-made forms is not identical to V. The descriptions do not establish the origin of the proposed operation or prove V's existence. They nevertheless show why reading every reported extraordinary journey as physical body transport would erase a distinction the source itself preserves.
+
+A form can be described as visibly present without the account identifying it as the person's ordinary biological body.
+
+REMOTE RECEPTION ≠ NON-BODILY TRAVEL BY IDENTITY.
+NON-BODILY TRAVEL ≠ CREATION OF A VISIBLE FORM.
+CREATED FORM ≠ ORDINARY PHYSICAL EMBODIMENT.
 
 THE HISTORICAL CLASSIFICATION CONTAINS SEVERAL OBJECTS.
 THE OBJECTS MUST NOT BE COLLAPSED.
@@ -365,6 +495,8 @@ The proposed body–address condition, physical embodiment, persistence or cessa
 
 A journey-variation claim separately requires observations capable of distinguishing changed physical spacetime relations from ordinary changes in route, timing or perception.
 
+The R3 mirror distinction gives a further observation boundary: an account of appearance does not certify the appearance's physical constitution or its originating operation. A dream report can distinguish forms of experience but cannot establish external bodily presence. The proposed V-side travel mechanism is not identified by experiential similarities alone.
+
 No absence of a known ordinary mechanism establishes this particular proposed mechanism. No religious authority, reported experience or theoretical elegance supplies the missing evidence.
 
 The existing reports may be compared without treating the comparison as a physical demonstration. No experimental bodily attempt is prescribed here.
@@ -384,13 +516,17 @@ Within the declared FREMDRIFT Architecture:
 4. A hypothetical re-projection without bodily transport is structurally distinct from locomotion.
 5. Bilocation, relocation, replay, remote appearance and journey variation are distinct responsibilities.
 6. Within the World-Three disclosure, historical technological availability and present operational jurisdiction are distinct. Retention of Coordinates does not restore retracted capabilities.
+7. Within the disclosed Architecture, V has no spacetime. Proposed V travel is distinct from bodily re-projection and does not inherit the prior-body-at-destination condition by default.
+8. An experienced viewpoint, visible bodily form, physical embodiment and the observation that recovers the appearance are distinct.
+9. Dream studies report variation in bodily appearance and degrees of experienced embodiment. The comparison is phenomenological; it does not establish an external physical destination or a V-side causal route.
 
 The additional disclosed propositions are:
 
 — Prior physical realization of the body at the specified destination is a necessary condition of the proposed bodily re-projection.
-— Assistance from another V is required; the assisting V need not be embodied.
+— Assistance from another V is required for the proposed bodily re-projection; the assisting V need not be embodied.
+— V may travel without the body. An additional observational Relation would be needed to establish whether and how a form is visible.
 
-Neither proposition has been independently established as a physical law. Their detailed admissibility and implementation conditions remain open.
+These architectural propositions have not been independently established as physical laws. Their detailed admissibility and implementation conditions remain open.
 
 The historical records supply accounts with which to compare the proposed distinctions. They do not establish the physical realization of the hypothesis.
 
@@ -418,6 +554,18 @@ Z BOUNDS THE RENDERING.
 
 THE PROPOSED OPERATION IS NOT THE BODY
 TRAVELLING BETWEEN THE ADDRESSES IN Z.
+
+V HAS NO SPACETIME (WITHIN THE DISCLOSED ARCHITECTURE).
+
+V TRAVEL ≠ BODILY RE-PROJECTION.
+VIEWPOINT ≠ VISIBLE BODY.
+VISIBLE BODY ≠ VERIFIED PHYSICAL EMBODIMENT.
+MIRROR RECORD ≠ SOURCE.
+DREAM APPEARANCE ≠ EXTERNAL PHYSICAL PRESENCE.
+
+CONTINUITY OF THE EXPERIENCING POSITION
+≠
+INVARIANCE OF THE RENDERED BODY.
 
 REPLAY ≠ RE-PROJECTION.
 APPEARANCE ≠ EMBODIMENT.
@@ -475,11 +623,12 @@ The White Hole: Emergent Spacetime · The Big Bang, 21 October 2026.
 Big Jet Plane, 8 October 2026.
 The Wormhole That Never Entered the Laboratory, 4 September 2026.
 Victoria Last Theorem — Eighth Instance: ER/EPR and Wormholes.
-The new body–address and V-assistance disclosures supplied in conversation.
+The body–address and V-assistance disclosures supplied in conversation.
+The author's R3 disclosure, 1 January 2027: V has no spacetime; V travel without the body is a separate operation; the mirror exemplifies the additional observational responsibility of recovering a rendered appearance.
 
 Historical sources
 
-Buddhaghosa, Visuddhimagga (The Path of Purification), chapter XII, especially §§48, 67–69, 120–123, 132, 135 and 139.
+Buddhaghosa, Visuddhimagga (The Path of Purification), chapter XII, especially §§48, 67–69, 120–123, 129, 132–136 and 139.
 https://edhamma.github.io/vism/sphinx/build/html/ch-12.html
 
 Mirka Knaster, Living This Life Fully: Stories and Teachings of Munindra (2010), pp. 30–32, on concentration practice and extraordinary abilities. The accessible excerpt contains the reported Dipa Ma episode.
@@ -504,6 +653,18 @@ Nancy P. Hickerson, historical analysis of the María de Ágreda tradition, Jour
 https://doi.org/10.1086/jar.46.1.3630394
 
 Acts of the Apostles 8:39–40.
+
+Dream research — phenomenological comparison
+
+Lynne Levitan and Stephen LaBerge, Testing the Limits of Dream Control: The Light and Mirror Experiment, NightLight 5(2), summer 1993. Exploratory report involving 27 participants and 65 lucid-dream reports. The accessible indexed account reports variable mirror appearances and 12 cases of changing reflections (28 percent). The full original webpage was not accessible on re-check; the results are retained as reported, not as independently replicated laboratory findings.
+https://www.lucidity.com/NL52.LightandMirror.html
+https://lucidity.com/NL52.LightandMirror.pdf
+
+Judith Koppehele-Gossel, Ansgar Klimke, Karin Schermelleh-Engel and Ursula Voss, A template model of embodiment while dreaming: Proposal of a mini-me, Consciousness and Cognition (2016). Experimental comparison of reported dream embodiment and waking bodily alterations.
+https://doi.org/10.1016/j.concog.2016.09.021
+
+Jennifer M. Windt, Dreaming: A Conceptual Framework for Philosophy of Mind and Empirical Research (MIT Press, 2015), chapter 8, Are Dreams Disembodied Experiences? The Role of the Body and of the Brain in Shaping Bodily Experience in Dreams, pp. 349–398. Distinguishes aspects of experienced embodiment from the relationship to the sleeping body.
+https://doi.org/10.7551/mitpress/9780262028677.003.0008
 
 Source boundary: the sources document what was written or reported. No source listed here supplies independent verification of bodily teleportation or physical spacetime modification.
 
