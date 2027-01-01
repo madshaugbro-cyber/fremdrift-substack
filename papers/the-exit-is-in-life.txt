@@ -2,6 +2,8 @@ THE EXIT IS IN LIFE
 
 Return, death, and ease with the end
 
+1 JANUARY 2027 — EDITORIAL CLARIFICATION: RE-MAP ATTEMPT ≠ SUCCESS.
+
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
 
@@ -35,9 +37,13 @@ THE LOOP IS NOT THE EXIT.
 II. Why death is not the exit
 
 Within the architecture, where Return does not occur during Z-life,
-V-stacks remap to another interface and the process continues. A new
-interface is not a new architecture. Remapping repeats the conditions that
-made Return rare.
+termination of the interface brings a re-map attempt of the same V-stack
+under Y's jurisdiction. If successful, the new interface supplies another
+run. A new interface is not a new architecture. Successful remapping
+repeats the conditions that made Return rare. Failed remapping is a
+distinct fault, with continuation unspecified; the attempt is not a
+guarantee of another operable interface. See The Human V-Stack
+Architecture and Y-Side Entity for the fault distinction.
 
 So the end of a life ends one traversal. It does not end the loop. Whatever
 was sought through Z and not released is carried into the next rendering by
@@ -80,7 +86,8 @@ completion, relief, release. That is the very compulsion Return ends:
 seeking through Z what Z cannot give.
 
 And it would not reach the exit. The exit is Return, which happens in
-living. Ending a life before Return gives no release; the design repeats.
+living. Ending a life before Return does not execute Return; the incomplete-
+Return condition is not resolved by ending the interface.
 
 Continuation can be play (I19). The stop is local: further movement remains
 possible, never owed. A responsibility can stand where a relation has
@@ -120,7 +127,8 @@ DEATH IS NOT THE EXIT.
 
 THE EXIT IS RETURN, AND RETURN IS IN LIFE.
 
-WITHOUT RETURN, THE DESIGN REPEATS.
+WITHOUT RETURN, THE RE-MAP CONDITION REMAINS.
+RE-MAP ATTEMPT ≠ GUARANTEED NEW RUN.
 
 AFTER RETURN, NOTHING IS HELD AND NOTHING IS LOST.
 

@@ -8,6 +8,7 @@ REVISION R3 — 7 NOVEMBER 2026
 AUDIT AMENDMENTS — V-STACK TERMINOLOGY · ASSIGNMENT SCOPE · RE-MAP FAULT
 PRECISION
 31 DECEMBER 2026 — EDITORIAL CORRECTION: V RENDERS; Z BOUNDS.
+1 JANUARY 2027 — EDITORIAL CLARIFICATION: FAILED RE-MAP TOPOLOGY.
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
@@ -265,13 +266,30 @@ The essay distinguishes three branches:
 NEW HUMAN INTERFACE → Z₁ RE-RUN.
 
 3. V₃(Z) REMAINS STUCK TO Z → HUMAN-INTERFACE TERMINATION → RE-MAP ATTEMPT
-→ HUMAN-INTERFACE MAPPING FAILS → V₃(Z) REMAINS IN Z WITHOUT A SUCCESSFULLY
-MAPPED NEW HUMAN INTERFACE → LOST-SOUL POSITION. NO FURTHER CONTINUATION IS
-SPECIFIED.
+→ HUMAN-INTERFACE MAPPING FAILS → DISTINCT FAULT POSITION.
 
 The third branch is a fault state, not a disguised version of successful
 re-mapping or Return. The re-map is attempted; the new operable human
 interface is not established.
+
+EDITORIAL CLARIFICATION — 1 JANUARY 2027
+
+The local phrase “V₃(Z) stuck to Z” identifies the condition before
+interface termination. The 22 October comparison originally carried
+“V₃(Z) remains in Z” into the failed-mapping branch. The more precise
+2 October Human V-Stack Architecture specifies the failure topology:
+
+V₅ + V₆ + V₆-WITH-Y-RELATION → FOLD TO V₆(Y).
+V₃ → LOST IN TRANSIT, SEPARATELY.
+
+The folded V₆(Y) retains Y relation, not a Y address. The lost V₃ has
+neither operative Y nor Z relation in this account, so neither suffix
+or address is warranted. LOST SOUL is the informal handle for this
+addressless V. No third domain or further continuation is specified.
+
+See the-human-v-stack-architecture.txt and
+y-side-entity-upstream-return-and-termination-by-y.txt. The comparative
+correspondence remains unchanged; the fault is not a retained Z address.
 
 FAULT ≠ RETURN.
 

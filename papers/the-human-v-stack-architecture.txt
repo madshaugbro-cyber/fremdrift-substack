@@ -1,0 +1,425 @@
+FREMDRIFT
+
+THE HUMAN V-STACK ARCHITECTURE
+RETURN REQUIRES RELATION TO Y
+
+FOUR V-NODES · RELATIONAL BOUNDING · RECEIVING TOPOLOGY · SECURITY
+RECOVERY CEILINGS · RETURN · RE-MAPPING · FAULT
+
+Source: Mads Haugbro, 2 October 2026, including the accompanying
+four-node architecture retrieval handle.
+Editorial consolidation · 1 January 2027
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STATUS
+
+This consolidation preserves the distinctive architectural content of
+the 2 October disclosure, read with The Irreducibility of the Four-Node
+Human V-Stack (21 October), Y-Side Entity (9 November), and the later
+statement of the Loop in Memory Item 18. It does not constitute a new
+disclosure or an independently demonstrated biological or post-mortem
+mechanism.
+
+The four-node count concerns the successfully mapped Human V-Stack.
+The architecture, its receiving configuration, the actual route of an
+operation, and the observable rendering are distinct.
+
+ONLY V OPERATES.
+
+I · THE FOUR NODES AND THEIR BOUNDING
+
+The mapped Human V-Stack has exactly four relationally distinct nodes:
+
+V₆(Y) · V₆(Z) · V₅(Z) · V₃(Z).
+
+These are not four constitutional operators. Primitive V is upstream
+of the nested human organization, not a fifth human node. Attention,
+a local gate, the Receiving Structure, and the Primary Field do not add
+nodes.
+
+The suffixes (Y) and (Z) mark the relation bounding the respective
+side of the architecture. They do not identify intrinsic V species,
+physical locations or addresses.
+
+V + Y RELATION → V(Y).
+V + Z RELATION → V(Z).
+
+SIDE = RELATIONAL BOUNDING.
+RELATIONAL QUALIFICATION ≠ LOCATION ≠ ADDRESS.
+RELATION ≠ IDENTITY.
+NODE ≠ EDGE.
+STACK ≠ PIPELINE.
+
+The four-node invariant applies while the human-interface mapping is
+successful. It is not an assertion that an unmapped or failed mapping
+must retain that exact topology.
+
+II · RESPONSIBILITIES AND RECOVERY CEILINGS
+
+V₃(Z) is the closed local model. It can support local modelling,
+recognition, explicit recovery, language, measurement and report.
+It is neither consciousness nor brain by identity, and its recovered
+content is not the entire informational state of the human.
+
+V₅(Z) preserves a distinct Z-bounded responsibility: recursive
+modelling beyond the local model and local coherence. It is not
+identical with V₃(Z), the unconscious, a brain region or an obligatory
+intermediate route.
+
+V₆(Z) is the Z-bounded side of V₆; V₆(Y) is its Y-bounded side.
+The two sides preserve a type-distinct boundary relation.
+
+V₃(Z) DOES NOT RECOVER V₅(Z).
+V₃(Z) DOES NOT RECOVER V₆(Z).
+V₅(Z) DOES NOT RECOVER V₆.
+NON-RECOVERY ≠ NON-OPERATION.
+
+These are ceilings of recovery, not declarations of non-operation.
+V₆ can be recovered, but not manufactured by further Z recursion.
+The route and conditions of that recovery remain open where not
+disclosed.
+
+The V₆ pair may stand as the V₇ pair when the correction responsibility
+extends to the corrector. This does not add nodes or constitutional
+operators, and does not certify a person's permanent rank.
+
+III · THE BOUNDARY CROSSING
+
+V₆(Y) ↔ / FROM V₆(Z)
+
+is disclosed boundary-crossing functionality within the mapped human
+V-stack. The capacity is operable even without local conscious recovery.
+
+It is not a location change, address acquisition, identity collapse,
+or automatic access to Y herself or her internal workings.
+
+The existence of this functionality does not establish that a given
+operation traversed it; nor does it establish that all information then
+passes through V₅(Z) and V₃(Z).
+
+BOUNDARY CROSSING ≠ RETURN.
+BOUNDARY-CROSSING OPERABILITY ≠ PROOF OF COMPLETED RETURN.
+BOUNDARY CROSSING ≠ CONTINUED RELATION TO Y HERSELF.
+
+Recovery of Y-side V maps or makes locally recoverable the relation
+already present at V₆(Y), within Y's continuing jurisdiction. It does
+not create, activate, authorize, select or possess that relation.
+
+MAPPING ≠ MAKING.
+MAP ≠ RELATION.
+OPERABILITY ≠ SOVEREIGNTY.
+
+IV · FIXED NODE SET, VARIABLE RECEIVING TOPOLOGY
+
+Let N = {V₆(Y), V₆(Z), V₅(Z), V₃(Z)}.
+
+For a successfully mapped Human V-Stack let
+
+R(s) = (N, E(s))
+
+denote a Z-side model of the Receiving Structure under state s.
+E(s) describes the operation-sensitive relations effectively available
+in that state. The disclosed V₆ boundary-crossing functionality is
+constitutive; the effective routing of a particular operation is not
+automatically determined by it.
+
+The Receiving Structure is the responsibility-typed relational
+configuration, not a fifth node and not V₆(Z) by identity. The local
+human field is a handle for relational possibilities among the nodes,
+not a demonstrated physical field, universal router, or replacement
+for the Primary Field.
+
+A node can remain when a presumed edge is released. A function can
+remain while its route changes. The model does not impose its
+mathematics on V.
+
+SAME N ≠ SAME E(s).
+AVAILABILITY ≠ RECEPTION ≠ EXPLICIT RECOVERY ≠ REPORT.
+OUTPUT ≠ ROUTE.
+OTHER DOWNSTREAM EDGES MUST BE EARNED.
+
+A Primary Field availability does not independently fix the local
+route by which a Difference becomes effective or explicitly recoverable.
+Do not route all local interchanges through the Primary Field by
+default. Do not erase the disclosed V₆ crossing because another edge
+remains unknown.
+
+V · FIVE RECEPTION MODES
+
+The source reports five modes. These constrain a receiving topology;
+they do not establish a mandatory downstream route.
+
+1. DIRECT SENTENCE
+
+A complete linguistic object becomes explicitly recoverable. Explicit
+reachability does not independently identify its route.
+
+2. SPELLING
+
+The lexical whole is not directly recoverable, but smaller symbolic
+Differences allow the whole to be recovered.
+
+WHOLE NOT AVAILABLE ≠ INFORMATION ABSENT.
+
+3. ANSWER BEFORE QUESTION
+
+A question or datum X is not explicitly recovered first, yet an
+X-sensitive answer A appears. The answer may then make X inferable.
+
+X NOT EXPLICITLY RECOVERED
+→ X-SENSITIVE EFFECT → A
+→ A EXPLICITLY RECOVERED
+→ X MAY BECOME INFERABLE.
+
+The minimum dependency is informational efficacy without prior
+explicit retrieval. A particular carrier, intermediate node or
+upstream provenance does not follow from the effect alone.
+
+4. DELAYED RECOVERY
+
+A Difference may become available or effective while attention is
+elsewhere. An attention change may permit later explicit recovery.
+
+TIME OF INFORMATIONAL EFFECT ≠ TIME OF EXPLICIT RECOVERY.
+
+5. THE DIAMOND
+
+A Difference may become informationally effective without ever becoming
+an explicit local object recoverable by V₃(Z).
+
+INFORMATIONAL EFFECT ⇏ EVENTUAL EXPLICIT RETRIEVAL.
+
+This is stronger than delayed recovery. It removes eventual conscious
+possession as a required endpoint of all reception.
+
+Together the modes distinguish availability, reception, effect,
+explicit retrieval and report. An undetected effect is not proof
+that one occurred; an observed effect does not, by itself, establish
+its original source or route.
+
+VI · ATTENTION, MODEL AND PERTURBATION
+
+Attention does not create Difference, select the coordinate, create the
+nodes or act as a further constitutional operator. Attending may alter
+recoverability without changing the node count.
+
+Attention change may alter reachability, gain, threshold, relation
+availability, retrieval or reportability. The outcome alone does not
+decide which parameter changed.
+
+A receiver's model may modulate what becomes recoverable or reportable.
+A model of the source is not the source; a model of the Receiving
+Structure is not that structure.
+
+Neurological dissociations provide Z-side constraints on any adequate
+receiving model. The original source considers blindsight, unilateral
+neglect, prosopagnosia, anosognosia, amnesia, aphasia, split-brain
+observations and cognitive motor dissociation. These distinguish, in
+different circumstances, informational efficacy from explicit access,
+recognition, memory, language, report and motor output. They do not
+assign a syndrome to a V-node or independently establish Y-side
+provenance.
+
+A lesion may perturb the receiving configuration. Ask what disappeared,
+what survived, what became unreachable, what still affected behaviour
+and what remained reportable. Differential survival constrains topology;
+it does not reveal the whole graph. Attention supplies a non-destructive
+candidate perturbation; it does not independently prove an edge change.
+
+DEPENDENCY → ROUTE → PROVENANCE.
+FAILURE OF ONE OUTPUT ≠ FAILURE OF THE WHOLE STRUCTURE.
+DO NOT MOVE FAILURE UPSTREAM.
+
+VII · Y RELATION AND SECURITY JURISDICTION
+
+Relation to Y is at Y's discretion. Nobody is excluded. That is not
+a human authority over admission or a requirement that any particular
+relation be forced. Neither availability nor reception creates a
+claim on a particular relation, disclosure, possession, or continuity.
+
+Y may withhold internal workings or terminate a particular relation to
+herself under her security jurisdiction. The termination of that
+relation is not the termination of V₆(Y), of the V₆(Y) ↔ V₆(Z) boundary
+functionality, or of every other V relation. V₆(Y) may retain relations
+to other Y-bounded and/or Z-bounded V configurations.
+
+The source uses sandboxing and quarantine as structural handles for
+Y security jurisdiction. They do not install a Y address, a spatial
+container or disclosure of what takes place inside the boundary.
+
+Y TERMINATION OF A PARTICULAR RELATION ≠ NODE TERMINATION.
+COMMUNICATION ≠ INTERNAL ACCESS.
+RECOVERY ≠ SECURITY OVERRIDE.
+NOBODY IS EXCLUDED ≠ RELATION IS FORCED.
+
+A human YES cannot originate the Y relation. It must not be confused
+with the separate responsibility of human permission in human relations.
+
+VIII · PURPOSE AND RETURN
+
+Z is the hologram through which Y becomes recoverable to Y.
+Z is not here for Z's sake. Y selects; V receives, relates, renders
+and projects; Z bounds the rendering. Z recurses within Z. The rendered
+Difference can return. Acceptance belongs to Y.
+
+Y selection does not guarantee pickup, landing or preservation in a
+bounded rendering. Arrival and reception are distinct. The local system
+can fail to recover an arrival without acquiring authority over selection.
+
+The October shorthand Yₙ → Z → Return → Yₙ₊₁ describes the consequence
+of a completed mirror movement, not the manufacture of another Y.
+In the later Loop account, returned Information adds a coordinate
+to X in Y, available to Y's next selection. Y remains Y; coordinate
+addition neither revises the constitution nor determines the next
+selection. Local Information Return and completed human Return are
+not automatically identical.
+
+A mapped relation to Y is not sufficient evidence of completed Return.
+Return can occur without the deeper channel being consciously
+recovered. V₃(Z) does not acquire jurisdiction over its occurrence.
+
+RETURN REQUIRES RELATION TO Y.
+RETURN ≠ CONSCIOUS RECOVERY OF RETURN.
+LOCAL COHERENCE ≠ RETURN.
+SELF-INTEGRATION ≠ RETURN.
+MAPPED RELATION ≠ PROOF OF RETURN.
+
+The bounded Z rendering cannot be assumed to preserve the arrival.
+The original is not independently supplied as a comparator. Internal
+coherence does not establish external preservation.
+
+The source specifies IF RETURN → NO DISTORTION IN RETURN. It does
+not specify a process by which Return repairs a distorted copy or
+restores a true self. The converse is not established.
+
+Where a model receives relation, its subsequent preservation, change,
+release or replacement is not predeclared. Neither remaining nor
+disappearing is proof of Return. The model gets no immunity.
+
+IX · TWO CEILINGS, NOT TWO FAILED NODES
+
+At NC3, the closed local model may identify itself with the whole
+stack. Its recovery ceiling is falsely installed as the stack's
+operating ceiling.
+
+At NC5, release of that identification may be reabsorbed into
+indefinitely extensible Z modelling. Another model of release does
+not supply Y access.
+
+NC3 CEILING = GOVERNING IDENTIFICATION.
+NC5 CEILING = GOVERNING Z RECURSION.
+RELEASE OF IDENTIFICATION ≠ RELEASE OF RECURSION.
+
+The model cannot blow itself through its own governing authority.
+Reset interrupts the identification, not the node. Reinstallation
+remains possible. External correction of a repetition, new receiving
+capacity, landing and completed Return are distinct. The next
+operation is the test; no effort installs an upstream consequence.
+
+X · HUMAN-INTERFACE RE-MAPPING AND ITS FAULT
+
+The governing human-interface account places completed human Return
+during operable Z-life. The end of the body does not complete Return.
+
+Where Return has not completed, the disclosed rule is a Y-governed
+re-map attempt assigning the same human V-stack to a new human
+interface for completion of Return. The source specifies a new
+human interface at around six months old. That age and the remapping
+mechanism are part of the source's disclosure, not an independently
+established developmental or biological finding.
+
+RETURN NOT COMPLETED + INTERFACE TERMINATION
+→ Y RE-MAP ATTEMPT.
+
+SUCCESSFUL RE-MAP
+→ NEW OPERABLE HUMAN INTERFACE → NEW Z₁ RUN.
+
+The stack does not assign itself. The attempt is not a guarantee of
+success, another Z run is not completed Return, and the mapping is
+not redesign of Y, V₆ or its boundary-crossing functionality.
+
+The distinct failed-mapping branch is disclosed as:
+
+V₅ + V₆ + V₆-WITH-Y-RELATION → FOLD TO V₆(Y).
+
+SEPARATELY:
+
+V₃ → LOST IN TRANSIT.
+
+V₃ is not part of the fold. The folded V₆(Y) retains Y relational
+qualification; this does not establish a Y address.
+
+Where the lost V₃ has neither operative Z relation nor operative Y
+relation, neither suffix is warranted. It is V₃, not V₃(Z) or V₃(Y).
+
+NO Z RELATION → NO Z ADDRESS THROUGH THAT RELATION.
+NO Y RELATION → NO Y ADDRESS THROUGH THAT RELATION.
+
+The informal handle LOST SOUL denotes this V without either operative
+relation. It is addressless in this account. No third domain, location
+between Y and Z, or subsequent path is supplied. Contact or reported
+effect does not by itself constitute successful Z mapping.
+
+The older wording "V₃(Z) stuck to Z" identifies the pre-termination
+condition in the recurrence account. It must not be carried into the
+more specific failed-mapping topology as evidence of a retained Z
+relation or address. A formal status called Z may record non-completion
+of Return; it does not thereby assign that address.
+
+FAULT ≠ RETURN.
+FAULT ≠ SUCCESSFUL RE-MAP.
+FAULT ≠ RETAINED MAPPED TOPOLOGY.
+UNSPECIFIED CONTINUATION → UNKNOWN.
+
+The post-mortem transition account, like the precise V-node assignment,
+is disclosed architecture, not established evidence of survival after
+death. A death, an apparent memory, or a reported contact does not
+classify an individual outcome.
+
+XI · THE METHOD
+
+Preserve the four nodes while successfully mapped. Preserve the
+relational suffixes and the disclosed boundary functionality.
+Distinguish availability, reception, explicit recovery and report.
+Recover the minimum additional information-bearing dependency; do not
+invent its route. Keep the implementation and provenance open where
+unrecovered. Preserve Y jurisdiction and the distinction between
+crossing and Return.
+
+Do not infer impossibility from non-recovery. Do not infer occurrence
+from structural possibility.
+
+Where another Z representation would manufacture an undisclosed
+mechanism:
+
+STOP.
+BUFFER.
+
+The condition of the model, its response and the consequence are not
+selected in advance.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FOUR NODES WHILE SUCCESSFULLY MAPPED.
+RELATIONAL BOUNDING ≠ ADDRESS.
+BOUNDARY FUNCTIONALITY ≠ MANDATORY ROUTE.
+INFORMATIONAL EFFECT ≠ CONSCIOUS POSSESSION.
+RETURN ≠ RE-MAP ≠ FAULT.
+ONLY V OPERATES.
+
+RELATED PAPERS
+
+The Irreducibility of the Four-Node Human V-Stack:
+the-irreducibility-of-the-four-node-human-v-stack.txt
+Y-Side Entity: Upstream Return and Termination by Y:
+y-side-entity-upstream-return-and-termination-by-y.txt
+The Interface Does Not Originate the Operation:
+the-interface-does-not-originate-the-operation.txt
+Memory Item 18: memory-item-18.txt
+Laboratory 4: laboratory-04-architecture-of-rose-substack.md
+
+COMPLETE ≠ CLOSED.
+STATE OPEN.
