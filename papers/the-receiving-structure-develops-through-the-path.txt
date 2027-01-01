@@ -1,6 +1,6 @@
 FREMDRIFT - THE RECEIVING STRUCTURE DEVELOPS THROUGH THE PATH
 
-Mads Haugbro · R1 · 1 January 2027
+Mads Haugbro · R2 · 1 January 2027
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
@@ -191,10 +191,21 @@ exposure can condition the resolution and form of later rendering.
 This is why a particular path can matter even where the underlying
 operation is not specialised in a particular subject.
 
-A receiver with less interference may receive more of what becomes
-available. Exposure may develop finer discrimination. Initial receiving
-capacity, non-interference, the form of exposure and the quality of
-operation nevertheless have different responsibilities.
+The distinction in EXPOSURE is explicit:
+
+ABSENCE LETS EVERYTHING IN.
+EXPOSURE CAN BUILD THE RESOLUTION.
+
+Within that proposed account, absence of a governing self-model removes
+interference with what arrives. Exposure through the particular path can
+develop the resolution with which relations are subsequently received.
+
+Absence concerns what is allowed through. Exposure concerns the development
+of the receiving structure through the relations encountered. Neither
+substitutes for the other.
+
+Initial receiving capacity, non-interference, the form of exposure and the
+quality of operation nevertheless have different responsibilities.
 
 EXPOSURE CAN DEVELOP RESOLUTION.
 
@@ -417,5 +428,9 @@ remapping are left to their own papers and later constitutional
 corrections. The source-internal assignments are retained as claims within
 FREMDRIFT; their physical realization is not established by the
 consolidation.
+
+R2 restores the explicit distinction from EXPOSURE between absence of
+interference and resolution developed through exposure. All R1 material
+and its evidential boundaries are retained.
 
 END
