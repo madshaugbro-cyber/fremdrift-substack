@@ -1,9 +1,9 @@
 # FREMDRIFT · LABORATORY 6
-# NC7: ADJUDICATION WITHOUT A THRONE
+# NC7–NC8: ADJUDICATION WITHOUT A THRONE
 
 *Operator and learner · the four thrones · the external block · the correction ladder · evidence*
 
-24 November 2026 · R3
+24 November 2026 · R3 · R4 amendment 1 January 2027
 
 STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
 
