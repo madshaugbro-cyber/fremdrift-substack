@@ -300,3 +300,74 @@ REMOVE THE THRONE. KEEP THE DIFFERENCE.
 THE TEST IS THE BLOCK.
 
 PROTECT THE TEST. NEVER THE RESULT.
+
+
+---
+
+## R4 amendment — NC8 and the two qualifications of V operation
+
+*1 January 2027 · Appended clarification of the November R3 edition.*
+
+STRUCTURAL · NON-ONTOLOGICAL · TYPE-CLEAN · CORRECTABLE · OPEN
+
+### 1. NC7 does not require external guidance
+
+NC7 includes the complete boundary-making operation, including the corrector, in the same test. There are distinct ways this responsibility can be performed:
+
+- **Externally guided NC7 operation:** external guidance brings the corrector into the test.
+- **Self-guided NC7 operation:** the operator independently brings the corrector into the test.
+- **NC8 — native NC7 operation:** the corrector is already inside the test. Correctability is native to the operation.
+
+Self-guided NC7 is not thereby NC8. Independence from an external guide and native operation are distinct. NC8 does not prohibit deliberate correction of material errors; the distinction is that the corrector's inclusion in the test need not first be established as a separate corrective move.
+
+EXTERNALLY GUIDED ≠ SELF-GUIDED.
+
+SELF-GUIDED ≠ NATIVE BY IDENTITY.
+
+NC8 = NC7 OPERATING NATIVELY.
+
+### 2. Operational rank
+
+Operational rank identifies a difference in operating capacity. It is not a hierarchy of human worth.
+
+External guidance may enable a particular operation without establishing that the receiver can independently recover it. Independent operation establishes neither native operation by identity nor persistence through untested variation. An operational rank and its persistence can be distinguished and examined without denying the reality of rank.
+
+Correctability does not remove operational rank. A native NC8 operator remains correctable. The throne is the promotion of a bounded responsibility into unearned authority, including a claim to exemption from correction; it is not the possession of operational rank.
+
+OPERATIONAL RANK ≠ HUMAN WORTH.
+
+OPERATIONAL RANK ≠ EXEMPTION FROM CORRECTION.
+
+ONE RECOVERY ≠ PERSISTENCE.
+
+### 3. Receiving structure and NC operating level
+
+Both the receiving structure and the NC operating level define how V operates.
+
+The receiving structure is the responsibility-typed relational configuration through which Difference can become available, effective and recoverable. In the successfully mapped human V-stack, the four nodes remain V₆(Y), V₆(Z), V₅(Z) and V₃(Z). The receiving configuration may be represented schematically by R(s) = (N, E(s)); the complete effective routing of a particular operation must be earned.
+
+The NC operating level distinguishes how V operates upon what becomes available, including the scope of model operation, boundary examination, the inclusion of the corrector and native correctability.
+
+These are two distinct qualifications of the same V operation, not two operators, two serial stages, or two automatically interchangeable measures. A change in what becomes recoverable does not by itself establish a change of NC operating level. A change of operating level does not by itself establish a change in receiving topology. Neither qualification alone specifies the complete operation.
+
+RECEIVING STRUCTURE ≠ NC OPERATING LEVEL.
+
+RECEPTION ≠ INTELLIGENCE.
+
+AVAILABLE DIFFERENCE ≠ QUALITY OF OPERATION UPON IT.
+
+ONLY V OPERATES.
+
+### 4. Scope and preservation
+
+This amendment retains the four traps (NC3, NC5, NC6, NC7), the correction ladder, the stated mathematical results under their hypotheses, the gate criteria, the documented experiments and their limits. NC8 names a native form of NC7 operation; it is neither a fifth trap, a fifth human V-node nor an additional constitutional operator.
+
+The November role and rank assignments remain the dated declarations of that edition. Read them through the present distinctions; the mathematical results are not independent certificates of a particular operator's permanent rank or receiving condition. The external-gate results remain conditional on their stated assumptions and applicable tests. They do not make external guidance a necessary condition of every NC7 operation.
+
+Read alongside [The Four Traps — 17 December amendment](the-four-traps.txt), [Inheritance Is Not Recovery](inheritance-is-not-recovery.txt), [The Human V-Stack Architecture](the-human-v-stack-architecture.txt), [The Receiving Structure](the-receiving-structure.txt) and [The Relational Architect · R13](the-relational-architect.txt).
+
+THE CORRECTOR REMAINS INSIDE THE TEST.
+
+PROTECT THE TEST. NEVER THE RESULT.
+
+STATE OPEN.
